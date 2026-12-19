@@ -127,6 +127,10 @@ def record_observation(site_dir: Path, store: dict, slug: str, parsed: dict, t: 
 
     store["current"] = {k: v for k, v in entry.items() if k not in ("from", "to")}
     store["current_since"] = hist[-1]["from"]
+    if parsed.get("terms"):
+        store["terms"] = parsed["terms"]
+    else:
+        store.pop("terms", None)
     best = store.get("best")
     h = entry["headline"]
     if not best or (h["unit"] == best["unit"] and h["value"] > best["value"]):

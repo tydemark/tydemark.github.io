@@ -21,6 +21,14 @@ _N = r"(\$)?(\d+(?:\.\d+)?)\s*(%)?"
 TIER_TABLE_RE = re.compile(r"\bstandard\W+upsized\b\W+[A-Za-z][A-Za-z &'-]{0,40}?\s" + _N + r"\s+" + _N, re.I)
 STANDARD_RE = re.compile(r"\bstandard\b(?![\W]+upsized)[^%$\d]{0,40}?(?P<cur>\$)?(?P<num>\d+(?:\.\d+)?)\s*(?P<pct>%)?", re.I)
 UPSIZED_RE = re.compile(r"\bupsized\b(?![^%$\d]*\bstandard\b)[^%$\d]{0,40}?(?P<cur>\$)?(?P<num>\d+(?:\.\d+)?)\s*(?P<pct>%)?", re.I)
+# Offer conditions worth showing beside a high rate: who qualifies and any stated cap.
+# ShopBack's generic advice ("check carefully for exclusions and caps") names no rule, so it does not match.
+TERMS_RE = re.compile(
+    r"new (?:subscribers?|customers?|users?|members?|sign[- ]?ups?)|first[- ](?:time )?(?:purchase|order|transaction|booking|subscription)"
+    r"|capp?ed at\s*(?:[A-Z]{0,3}\$)?\d|max(?:imum)?\.? cashback (?:of |is |per \w+ )?(?:[A-Z]{0,3}\$)?\d"
+    r"|only paid (?:upon|after|once)", re.I)
+TERMS_MAX = 3
+TERMS_LEN = 220
 PAY_ONLY_RE = re.compile(r"with\s+shopback\s+pay\b", re.I)
 WAS_RE = re.compile(r"\b(?:was|prev(?:iously)?\.?)\s*(?:up\s+to\s+)?(?P<cur>\$)?(?P<num>\d+(?:\.\d+)?)\s*(?P<pct>%)?", re.I)
 
@@ -136,6 +144,16 @@ def parse_store_page(raw_html: str) -> dict:
             or (st is not None and (st["unit"] != up["unit"] or st["value"] >= up["value"])):
         result.pop("standard", None)
         result.pop("upsized", None)
+    terms = []
+    for sentence in re.split(r"(?<=[.!?])\s+", body):
+        sentence = sentence.strip()
+        if (TERMS_RE.search(sentence) and len(sentence) <= TERMS_LEN and sentence not in terms
+                and not re.search(r"\bupsized\b", sentence, re.I)):
+            terms.append(sentence)
+        if len(terms) >= TERMS_MAX:
+            break
+    if terms:
+        result["terms"] = terms
     wm = WAS_RE.search(body)
     if wm:
         result["was"] = dict(zip(("value", "unit"), _num(wm)))

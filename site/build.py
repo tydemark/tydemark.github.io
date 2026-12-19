@@ -7,6 +7,9 @@ Layout:
   index.html                  every portal, plus stores paying more than usual
   {site}/index.html           all stores on one portal in one country
   {site}/store/{slug}.html    one store's history, with the same store on other portals
+  free.html                   stores paying 100% or more right now
+  weekly.html, weekly.xml     the week's highest rates, as a page and an RSS feed
+  weekly.txt                  the same list as plain text, ready to paste into a post
   about.html
 """
 from __future__ import annotations
@@ -17,11 +20,19 @@ import html
 import json
 import re
 import shutil
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 HERE = Path(__file__).resolve().parent
 LEARNING_DAYS = 14
+FREE_AT = 100.0             # a % rate at or above this pays back the whole purchase
+PATTERN_MIN_DAYS = 28       # history needed before a weekday pattern is shown
+PATTERN_MIN_BOOSTS = 3
+PATTERN_SHARE = 0.6
+WEEKLY_TOP = 15
+WEEKLY_WEEKS = 4
+WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 LOGO = ('<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#0B6E69"/>'
         '<path d="M6 19c3 0 3-3 6-3s3 3 6 3 3-3 6-3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'
         '<path d="M6 11h18" stroke="#7FD1C7" stroke-width="2.2" stroke-linecap="round"/></svg>')
@@ -93,6 +104,67 @@ def verdict(cur, hist, now):
     return ("high", "Higher than usual") if cur["value"] > usual["value"] else ("low", "Lower than usual")
 
 
+def is_free(rate):
+    return bool(rate) and rate.get("unit") == "%" and rate.get("value", 0) >= FREE_AT
+
+
+def record_high(hist):
+    """True when today's rate beats every earlier rate on record for the store."""
+    if len(hist) < 2:
+        return False
+    cur = hist[-1]["headline"]
+    before = [h["headline"]["value"] for h in hist[:-1] if h["headline"]["unit"] == cur["unit"]]
+    return bool(before) and cur["value"] > max(before)
+
+
+def boost_pattern(hist, usual, now):
+    """The weekday a store most often goes above its usual rate, once there is enough history."""
+    if not usual or not hist or (now - parse_iso(hist[0]["from"])).days < PATTERN_MIN_DAYS:
+        return ""
+
+    def above(h):
+        v = h["headline"]
+        return v["unit"] == usual["unit"] and v["value"] > usual["value"]
+    days = [parse_iso(h["from"]).astimezone(NZ).weekday()
+            for i, h in enumerate(hist) if i and above(h) and not above(hist[i - 1])]
+    if len(days) < PATTERN_MIN_BOOSTS:
+        return ""
+    day, count = Counter(days).most_common(1)[0]
+    if count / len(days) < PATTERN_SHARE:
+        return ""
+    return f"Usually goes above its usual rate on a {WEEKDAYS[day]} ({count} of {len(days)} times so far)."
+
+
+def week_start(t):
+    """Monday 00:00 New Zealand time for the week holding t, in UTC."""
+    d = t.astimezone(NZ)
+    d = (d - dt.timedelta(days=d.weekday())).replace(hour=0, minute=0, second=0, microsecond=0)
+    return d.astimezone(dt.timezone.utc)
+
+
+def peak_in(hist, a, b):
+    """Highest % rate a store showed between a and b."""
+    best = None
+    for i, h in enumerate(hist):
+        start = parse_iso(h["from"])
+        end = parse_iso(hist[i + 1]["from"]) if i + 1 < len(hist) else parse_iso(h.get("to") or h["from"])
+        v = h["headline"]
+        if end < a or start >= b or v["unit"] != "%":
+            continue
+        if not best or v["value"] > best["value"]:
+            best = v
+    return best
+
+
+def chips(r):
+    out = ""
+    if r.get("free"):
+        out += '<span class="chip free">Free after cashback</span>'
+    if r.get("record"):
+        out += '<span class="chip record">Best on record</span>'
+    return out
+
+
 def chart_svg(hist, now, cur_sym, usual=None, W=720, H=240):
     pts = [h for h in hist if h["headline"]["unit"] == hist[-1]["headline"]["unit"]]
     if not pts:
@@ -149,7 +221,7 @@ def page(brand, portals, title, body, desc, depth=0, canonical=""):
 <link rel="stylesheet" href="{up}static/style.css">
 <link rel="icon" href="{up}static/favicon.svg" type="image/svg+xml"></head>
 <body><header class="top"><div class="wrap"><a class="logo" href="{up}index.html">{LOGO}{E(brand['name'])}</a>
-<nav aria-label="Main"><a href="{up}index.html#sites">Cashback sites</a><a href="{up}about.html">How it works</a></nav></div></header>
+<nav aria-label="Main"><a href="{up}free.html">Free after cashback</a><a href="{up}weekly.html">Top this week</a><a href="{up}index.html#sites">Cashback sites</a><a href="{up}about.html">How it works</a></nav></div></header>
 <main>{body}</main>
 <footer><div class="wrap"><p>{E(brand['name'])} is independent and is not affiliated with {E(owners)}. Rates change often, so check the rate on the cashback site before you buy.</p>
 <p><a href="{up}about.html">How it works</a></p></div></footer></body></html>"""
@@ -223,7 +295,9 @@ def main():
             usual = usual_rate(hist, now)
             vkey, vtext = verdict(cur, hist, now)
             rows[sid].append({"sid": sid, "slug": slug, "name": s.get("name") or slug, "store": s, "hist": hist,
-                              "cur": cur, "usual": usual, "best": s.get("best") or cur, "v": vkey, "vt": vtext})
+                              "cur": cur, "usual": usual, "best": s.get("best") or cur, "v": vkey, "vt": vtext,
+                              "free": is_free(cur), "record": record_high(hist),
+                              "pattern": boost_pattern(hist, usual, now)})
 
     # the same store on other cashback sites in the same country
     by_country: dict[tuple, list] = {}
@@ -257,6 +331,12 @@ def main():
             if (cs and cu and cs.get("unit") == cu.get("unit") == cur_h.get("unit")
                     and cu.get("value") == cur_h.get("value") and cs.get("value", 0) < cu.get("value", 0)):
                 tiers = f'<p class="note">Standard rate {E(fmt(cs, sym))}, upsized to {E(fmt(cu, sym))} for now.</p>'
+            if r["pattern"]:
+                tiers += f'<p class="note">{E(r["pattern"])}</p>'
+            if s.get("terms"):
+                tiers += ('<div class="terms"><h3>Offer conditions</h3><ul>'
+                          + "".join(f"<li>{E(t)}</li>" for t in s["terms"])
+                          + f'</ul><p>From the {E(site["portal"])} store page.</p></div>')
             others = [o for o in by_country.get((site["country"], name_key(name)), []) if o["sid"] != sid]
             elsewhere = ""
             if others:
@@ -277,6 +357,7 @@ def main():
             sentence = verdict_line(vkey, name, site["portal"], best, sym)
             store_url = site["base_url"].rstrip("/") + (s.get("path") or "/" + r["slug"])
             chip = f'<span class="chip {vkey}">{E(vtext)}</span>' if vkey in ("high", "low", "usual", "learning") else ""
+            chip = chips(r) + chip
             body = f"""<section class="wrap page-head"><p class="crumb"><a href="../../index.html#sites">Cashback sites</a> / <a href="../index.html">{E(label)}</a></p>
 <div class="title-row"><h1>{E(name)} cashback history</h1>{chip}</div><p class="lede">{E(sentence)}</p></section>
 <section class="wrap" style="margin-top:0"><div class="tiles">{tile_html}</div>{tiers}
@@ -297,7 +378,7 @@ def main():
             f'<tr data-n="{E(r["name"].lower())}"><td><a href="store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
             f'<td class="r"><b>{E(fmt(r["cur"], sym))}</b></td><td class="r dim">{E(fmt(r["usual"], sym))}</td>'
             f'<td class="r dim">{E(fmt(r["best"], sym, plain=True))}</td>'
-            f'<td><span class="chip {r["v"]}">{E(r["vt"])}</span></td></tr>' for r in rows[sid])
+            f'<td class="chips">{chips(r)}<span class="chip {r["v"]}">{E(r["vt"])}</span></td></tr>' for r in rows[sid])
         empty = '<tr><td colspan="5">The first rates will appear here after the first check.</td></tr>'
         meta = metas[sid]
         since = meta.get("collecting_since")
@@ -322,6 +403,15 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
         urls.append(f"{site_url}/{sid}/")
 
     boosted.sort(key=lambda b: -b[0])
+    all_rows = [r for rs in rows.values() for r in rs]
+    free_rows = sorted((r for r in all_rows if r["free"]), key=lambda r: (-r["cur"]["value"], r["name"].lower()))
+    free_band = ""
+    if free_rows:
+        n_free = len(free_rows)
+        free_band = (f'<section class="wrap"><a class="band" href="free.html"><span><b>{n_free} '
+                     f'{"store is" if n_free == 1 else "stores are"} free after cashback right now</b>'
+                     f'<small>Paying 100% or more back, with each offer\'s conditions.</small></span>'
+                     f'<span class="go">See the list</span></a></section>')
 
     def sym_of(r):
         return sites[r["sid"]].get("currency", "$")
@@ -380,6 +470,7 @@ q.addEventListener('input',show)})();</script>"""
 <section class="wrap stats"><div class="grid3"><div><b>{total:,}</b><span>stores tracked</span></div>
 <div><b>{len(sites)}</b><span>cashback sites in {E(country_text)}</span></div>
 <div><b>24/7</b><span>rate checks, every change logged</span></div></div></section>
+{free_band}
 {boost_section}
 <section class="wrap" id="sites"><h2>Cashback sites we track</h2><div class="cards">{site_cards}</div></section>
 <section class="wrap"><h2>How the record works</h2><div class="steps">
@@ -391,6 +482,115 @@ q.addEventListener('input',show)})();</script>"""
     (out / "index.html").write_text(page(brand, portals, f"{brand['name']}: {brand['tagline']}", body,
                                          f"Daily cashback rate history for {portal_names} stores. See the usual rate, the best rate and which stores are paying more than usual.",
                                          canonical=f"{site_url}/"), encoding="utf-8")
+
+    # free after cashback
+    def site_name(r):
+        return f'{sites[r["sid"]]["portal"]} {sites[r["sid"]]["country"]}'
+
+    def conditions(r):
+        terms = r["store"].get("terms") or []
+        if terms:
+            return "<ul>" + "".join(f"<li>{E(t)}</li>" for t in terms) + "</ul>"
+        return f'None listed. Check caps and eligibility on {E(sites[r["sid"]]["portal"])}.'
+    free_table = "".join(
+        f'<tr><td><a href="{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
+        f'<td class="dim">{E(site_name(r))}</td>'
+        f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span></td>'
+        f'<td class="dim">{E(nz_date(r["store"].get("current_since")))}</td>'
+        f'<td class="cond">{conditions(r)}</td></tr>' for r in free_rows)
+    free_empty = '<tr><td colspan="5">No store is paying 100% or more right now. We check every hour.</td></tr>'
+    free_body = f"""<section class="wrap page-head"><div class="title-row"><h1>Free after cashback</h1></div>
+<p class="lede">Stores paying 100% or more back right now, ranked by how far over 100% they go.</p></section>
+<section class="wrap" style="margin-top:32px"><div class="box"><table class="wide"><thead><tr><th>Store</th><th>Cashback site</th><th class="r">Cashback</th><th>Since</th><th>Conditions</th></tr></thead>
+<tbody>{free_table or free_empty}</tbody></table></div>
+<p class="note">Offers at this level often cap the cashback or apply only to new customers. Check the terms on the cashback site before you buy.</p></section>"""
+    (out / "free.html").write_text(page(brand, portals, f"Free after cashback | {brand['name']}", free_body,
+                                        "Stores paying 100% or more cashback right now, with each offer's conditions.",
+                                        canonical=f"{site_url}/free.html"), encoding="utf-8")
+    urls.append(f"{site_url}/free.html")
+
+    # weekly top rates: the highest % rate each store reached in each New Zealand week (Monday to Sunday)
+    def nz_day(t, year=False):
+        d = t.astimezone(NZ)
+        return f"{d.day} {d:%b %Y}" if year else f"{d.day} {d:%b}"
+
+    def week_rows(a, b):
+        out_rows = []
+        for r in all_rows:
+            pk = peak_in(r["hist"], a, b)
+            if pk:
+                out_rows.append((pk, r))
+        out_rows.sort(key=lambda pr: (-pr[0]["value"], pr[1]["name"].lower()))
+        return out_rows[:WEEKLY_TOP]
+
+    first_seen = min((parse_iso(r["hist"][0]["from"]) for r in all_rows), default=now)
+    this_week = week_start(now)
+    weeks = []
+    a = this_week
+    for _ in range(WEEKLY_WEEKS + 1):
+        b = a + dt.timedelta(days=7)
+        if b <= first_seen:
+            break
+        weeks.append((a, b, week_rows(a, min(b, now))))
+        a = week_start(a - dt.timedelta(hours=12))
+
+    def week_label(a, b):
+        last = (b - dt.timedelta(seconds=1))
+        return f"{nz_day(a)} to {nz_day(last, year=True)}"
+
+    def week_table(wr):
+        if not wr:
+            return '<p class="note">No rates recorded for this week yet.</p>'
+        body_rows = "".join(
+            f'<tr><td class="dim">{i}</td><td><a href="{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a>{chips(r)}</td>'
+            f'<td class="dim">{E(site_name(r))}</td><td class="r"><span class="pill">{E(fmt(pk, sym_of(r)))}</span></td>'
+            f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td><td class="r">{E(fmt(r["cur"], sym_of(r)))}</td></tr>'
+            for i, (pk, r) in enumerate(wr, 1))
+        return (f'<div class="box"><table class="wide"><thead><tr><th>#</th><th>Store</th><th>Cashback site</th>'
+                f'<th class="r">Peak</th><th class="r">Usually</th><th class="r">Now</th></tr></thead>'
+                f'<tbody>{body_rows}</tbody></table></div>')
+    sections = ""
+    for i, (a, b, wr) in enumerate(weeks[:2]):
+        title = "This week so far" if i == 0 else "Last week"
+        sections += (f'<section class="wrap" style="margin-top:{32 if i == 0 else 48}px"><h2>{title}</h2>'
+                     f'<p class="sub">{E(week_label(a, b))}</p>{week_table(wr)}</section>')
+    weekly_body = f"""<section class="wrap page-head"><div class="title-row"><h1>Top cashback rates this week</h1></div>
+<p class="lede">The highest rate each store reached, across every cashback site we track. Weeks run Monday to Sunday, New Zealand time.</p>
+<p class="stamp"><a href="weekly.xml">Follow by RSS</a></p></section>
+{sections}"""
+    (out / "weekly.html").write_text(page(brand, portals, f"Top cashback rates this week | {brand['name']}", weekly_body,
+                                          "The highest cashback rates of the week across ShopBack and Kiwiwallet, updated every hour.",
+                                          canonical=f"{site_url}/weekly.html"), encoding="utf-8")
+    urls.append(f"{site_url}/weekly.html")
+
+    def week_text(a, b, wr, so_far):
+        head = f"Top cashback rates {'this week so far' if so_far else 'this week'} ({week_label(a, b)})"
+        lines = [head, ""]
+        for i, (pk, r) in enumerate(wr[:10], 1):
+            extra = " (free after cashback)" if is_free(pk) else ""
+            lines.append(f"{i}. {r['name']} on {site_name(r)}: {fmt(pk, sym_of(r))}{extra}")
+        lines += ["", f"Full rate history for every store: {site_url}/weekly.html"]
+        return "\n".join(lines) + "\n"
+
+    done = [w for w in weeks if w[1] <= now and w[2]]
+    pick = done[0] if done else (weeks[0] if weeks else None)
+    (out / "weekly.txt").write_text(week_text(pick[0], pick[1], pick[2], pick[1] > now) if pick and pick[2]
+                                    else "No rates recorded yet.\n", encoding="utf-8")
+    items = ""
+    for a, b, wr in weeks:
+        if not wr:
+            continue
+        so_far = b > now
+        desc = "".join(f"<li>{E(r['name'])} on {E(site_name(r))}: {E(fmt(pk, sym_of(r)))}</li>" for pk, r in wr[:10])
+        items += (f"<item><title>{E(('Top cashback rates so far, ' if so_far else 'Top cashback rates, ') + week_label(a, b))}</title>"
+                  f"<link>{E(site_url)}/weekly.html</link><guid isPermaLink=\"false\">tydemark-week-{a.astimezone(NZ):%Y-%m-%d}</guid>"
+                  f"<pubDate>{min(b, now):%a, %d %b %Y %H:%M:%S} +0000</pubDate>"
+                  f"<description>{E('<ol>' + desc + '</ol>')}</description></item>")
+    (out / "weekly.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+        f"<title>{E(brand['name'])}: top cashback rates each week</title><link>{E(site_url)}/weekly.html</link>"
+        f"<description>The highest cashback rates of each week across the sites {E(brand['name'])} tracks.</description>"
+        f"{items}</channel></rss>\n", encoding="utf-8")
 
     contact = brand.get("contact_email")
     names = [f"{s['portal']} {s['country_name']}" for s in sites.values()]
@@ -405,6 +605,7 @@ q.addEventListener('input',show)})();</script>"""
 <h2>What we record</h2>
 <p>Around the clock we read the public store pages of {E(portal_list)} and note each store's cashback rate. When a rate changes, we log the new rate and the date it changed. Over weeks and months this becomes a record of each store's usual rate, its best rate and how often it gets boosted.</p>
 <p>The usual rate is the rate a store has offered for the most days since we started tracking it. A store shows as higher than usual when today's rate beats that.</p>
+<p>Free after cashback means the rate is 100% or more of what you spend, before any cap. Best on record means today's rate is higher than any rate we have recorded for that store.</p>
 <h2>How we collect it</h2>
 <p>We only read pages anyone can see without signing in. We follow each site's robots.txt, including any request to wait between pages, and our crawler names itself so each site can see who is visiting.</p>
 <h2>Check before you buy</h2>

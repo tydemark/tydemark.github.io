@@ -26,6 +26,57 @@ def read(name):
     return (FIX / name).read_text(encoding="utf-8")
 
 
+sys.path.insert(0, str(ROOT / "site"))
+import build  # noqa: E402
+
+
+def run(frm, value, unit="%", to=None):
+    return {"from": frm, "to": to or frm, "headline": {"value": value, "unit": unit, "up_to": False}}
+
+
+class FeatureTests(unittest.TestCase):
+    def test_free_after_cashback(self):
+        self.assertTrue(build.is_free({"value": 100.0, "unit": "%"}))
+        self.assertTrue(build.is_free({"value": 120.0, "unit": "%"}))
+        self.assertFalse(build.is_free({"value": 99.5, "unit": "%"}))
+        self.assertFalse(build.is_free({"value": 150.0, "unit": "$"}))
+
+    def test_best_on_record(self):
+        self.assertFalse(build.record_high([run("2026-12-01T00:00:00Z", 5)]))
+        self.assertTrue(build.record_high([run("2026-12-01T00:00:00Z", 5), run("2026-12-03T00:00:00Z", 8)]))
+        self.assertFalse(build.record_high([run("2026-12-01T00:00:00Z", 8), run("2026-12-03T00:00:00Z", 5),
+                                            run("2026-12-05T00:00:00Z", 8)]))
+
+    def test_weekday_pattern(self):
+        now = build.parse_iso("2027-02-01T00:00:00Z")
+        hist = [run("2026-12-01T00:00:00Z", 5)]
+        # boosts start on Fridays NZ time (Thursday evening UTC), back to 5% two days later
+        for day in ("2026-12-10", "2026-12-17", "2026-12-24", "2027-01-07"):
+            t = build.parse_iso(day + "T20:00:00Z")
+            hist.append(run(build.iso(t), 10))
+            hist.append(run(build.iso(t + build.dt.timedelta(days=2)), 5))
+        usual = build.usual_rate(hist, now)
+        note = build.boost_pattern(hist, usual, now)
+        self.assertIn("Friday", note)
+        self.assertEqual(build.boost_pattern(hist, usual, build.parse_iso("2026-12-20T00:00:00Z")), "")
+
+    def test_weekly_peak(self):
+        hist = [run("2026-12-01T00:00:00Z", 5, to="2026-12-14T00:00:00Z"), run("2026-12-15T00:00:00Z", 12, to="2026-12-16T00:00:00Z"),
+                run("2026-12-16T00:00:00Z", 6, to="2026-12-19T00:00:00Z")]
+        a = build.week_start(build.parse_iso("2026-12-17T00:00:00Z"))
+        self.assertEqual(build.peak_in(hist, a, a + build.dt.timedelta(days=7))["value"], 12)
+        old = a - build.dt.timedelta(days=14)
+        self.assertEqual(build.peak_in(hist, old, old + build.dt.timedelta(days=7))["value"], 5)
+
+    def test_offer_conditions(self):
+        page = ("<html><head><title>Apple Music | 100% Cashback, Promo &amp; Discount Codes</title></head><body>"
+                "<p>Limited time offer for new subscribers redeeming on eligible devices.</p>"
+                "<p>Check carefully for Cashback exclusions and caps before you buy.</p>"
+                "<p>Upsized 98% Cashback on Adobe for new customers.</p></body></html>")
+        r = p.parse_store_page(page)
+        self.assertEqual(r["terms"], ["Limited time offer for new subscribers redeeming on eligible devices."])
+
+
 class ParserTests(unittest.TestCase):
     def test_store_with_tiers(self):
         r = p.parse_store_page(read("kathmandu.html"))
@@ -190,6 +241,10 @@ class EndToEnd(unittest.TestCase):
         self.assertIn("Tydemark", (out / "index.html").read_text())
         self.assertTrue((out / "kiwiwallet-nz" / "index.html").exists())
         self.assertNotIn("—", (out / "index.html").read_text())  # no em dashes in copy
+        for f in ("free.html", "weekly.html", "weekly.xml", "weekly.txt"):
+            self.assertTrue((out / f).exists(), f)
+            self.assertNotIn("—", (out / f).read_text())
+        self.assertIn("<rss", (out / "weekly.xml").read_text())
 
     def test_blocked_exit_code(self):
         FakeSite.pages.pop("/robots.txt")

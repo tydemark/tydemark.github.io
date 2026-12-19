@@ -114,3 +114,15 @@ footer p{margin:0;max-width:640px}
 :focus-visible{outline:3px solid var(--sea-bright);outline-offset:2px}
 @media (max-width:640px){.wrap{padding:0 20px}.hero{padding:40px 0 64px}.stats .grid3>div{border-right:0;border-bottom:1px solid var(--line)}.list-head input{min-width:0;width:100%}th,td{padding-left:16px;padding-right:16px}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* v4: free after cashback, best on record, weekly top rates */
+.chip.free{background:var(--sea);color:#fff}.chip.record{background:var(--ink);color:var(--foam)}
+.title-row .chip+.chip,td .chip+.chip,td a+.chip{margin-left:6px}
+td.chips{white-space:nowrap}
+.band{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:22px 28px;border-radius:var(--r);background:var(--sea);color:#fff;text-decoration:none}
+.band:hover{color:#fff;background:var(--sea-dark)}
+.band b{display:block;font-family:var(--head);font-size:22px}.band small{display:block;color:#D4EFEB;font-size:15px;margin-top:4px}
+.band .go{font-weight:600;white-space:nowrap}
+.terms{margin-top:20px;padding:18px 22px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.terms h3{font-size:17px}.terms ul{margin:10px 0 0;padding-left:20px}.terms p{margin:10px 0 0;color:var(--muted);font-size:14px}
+td.cond{font-size:14px;color:var(--muted);min-width:220px}td.cond ul{margin:0;padding-left:18px}
+@media (max-width:640px){.top nav{flex-wrap:wrap;gap:8px 18px;font-size:14px}table.wide{display:block;overflow-x:auto}}
