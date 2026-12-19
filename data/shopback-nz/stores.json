@@ -6450,64 +6450,516 @@
   ]
  },
  "muscle-nation": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:41:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.3
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.3
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.3
+   }
+  },
+  "current_since": "2026-12-19T15:41:53Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:41:53Z",
+  "last_status": "ok",
+  "name": "Muscle Nation",
+  "no_rate_count": 0
  },
  "mwave": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:42:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-19T15:42:24Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:42:24Z",
+  "last_status": "ok",
+  "name": "Mwave",
+  "no_rate_count": 0
  },
  "myprotein": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:42:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 16.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 16.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 16.0
+   }
+  },
+  "current_since": "2026-12-19T15:42:55Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:42:55Z",
+  "last_status": "ok",
+  "name": "Myprotein",
+  "no_rate_count": 0
  },
  "najo": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:43:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T15:43:26Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:43:26Z",
+  "last_status": "ok",
+  "name": "Najo",
+  "no_rate_count": 0
  },
  "nba-league-pass": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:43:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T15:43:57Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:43:57Z",
+  "last_status": "ok",
+  "name": "NBA League Pass",
+  "no_rate_count": 0
  },
  "nena-and-pasadena": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:44:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T15:44:28Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:44:28Z",
+  "last_status": "ok",
+  "name": "Nena and Pasadena",
+  "no_rate_count": 0,
+  "terms": [
+   "Full Priced Item - New Customer"
+  ]
  },
  "net-a-porter": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:44:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T15:44:59Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:44:59Z",
+  "last_status": "ok",
+  "name": "Net-A-Porter",
+  "no_rate_count": 0
  },
  "neverland-store": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:45:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T15:45:30Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:45:30Z",
+  "last_status": "ok",
+  "name": "Neverland Store",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer (Non-Sale Order)"
+  ]
  },
  "new-balance": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:46:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T15:46:00Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:46:00Z",
+  "last_status": "ok",
+  "name": "New Balance",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $40 per order"
+  ]
  },
  "niccolo-hotels": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:46:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T15:46:31Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:46:31Z",
+  "last_status": "ok",
+  "name": "Niccolo Hotels",
+  "no_rate_count": 0
  },
  "nomad-esim": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:47:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T15:47:02Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:47:02Z",
+  "last_status": "ok",
+  "name": "Nomad eSIM",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "nomad-the-label": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:47:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T15:47:33Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:47:33Z",
+  "last_status": "ok",
+  "name": "Nomad The Label",
+  "no_rate_count": 0
  },
  "nordpass": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:48:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-19T15:48:03Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:48:03Z",
+  "last_status": "ok",
+  "name": "Nordpass",
+  "no_rate_count": 0
  },
  "nordvpn": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:48:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 98.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 98.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 10.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 98.0
+   }
+  },
+  "current_since": "2026-12-19T15:48:34Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:48:34Z",
+  "last_status": "ok",
+  "name": "NordVPN",
+  "no_rate_count": 0
  },
  "norton": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:49:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 60.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 60.0
+   }
+  },
+  "current_since": "2026-12-19T15:49:05Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:49:05Z",
+  "last_status": "ok",
+  "name": "Norton",
+  "no_rate_count": 0
  },
  "nourished-life": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:49:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T15:49:36Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:49:36Z",
+  "last_status": "ok",
+  "name": "Nourished Life",
+  "no_rate_count": 0
  },
  "novo-shoes": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:50:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T15:50:07Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:50:07Z",
+  "last_status": "ok",
+  "name": "Novo Shoes",
+  "no_rate_count": 0
  },
  "oakley": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:50:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T15:50:38Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:50:38Z",
+  "last_status": "ok",
+  "name": "Oakley",
+  "no_rate_count": 0
  },
  "oaks-hotels": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:51:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T15:51:09Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:51:09Z",
+  "last_status": "ok",
+  "name": "Oaks hotels",
+  "no_rate_count": 0
  },
  "ode-hotels": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T15:51:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.25
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T15:51:40Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T15:51:40Z",
+  "last_status": "ok",
+  "name": "EVT Stays",
+  "no_rate_count": 0
  },
  "olive-young": {
   "first_seen": "2026-12-19T04:48:08Z"
