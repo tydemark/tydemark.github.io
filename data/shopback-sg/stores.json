@@ -2642,124 +2642,574 @@
   "no_rate_count": 0
  },
  "cj-onstyle": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T08:48:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T08:48:23Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:48:23Z",
+  "last_status": "ok",
+  "name": "CJ ONSTYLE",
+  "no_rate_count": 0
  },
  "click-and-grow": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T08:48:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T08:48:54Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:48:54Z",
+  "last_status": "ok",
+  "name": "Click & Grow",
+  "no_rate_count": 0
  },
  "clickboat": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T08:49:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T08:49:25Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:49:25Z",
+  "last_status": "ok",
+  "name": "Click&Boat",
+  "no_rate_count": 0
  },
  "clout9-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:49:56Z",
+  "last_status": "pay_only",
+  "name": "Clout9",
+  "parked_until": "2027-01-18T08:49:56Z"
  },
  "cloversoft": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:50:27Z",
+  "last_status": "pay_only",
+  "name": "Cloversoft",
+  "parked_until": "2027-01-18T08:50:27Z"
  },
  "cmcr": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:50:58Z",
+  "last_status": "pay_only",
+  "name": "Common Man Coffee Roasters",
+  "parked_until": "2027-01-18T08:50:58Z"
  },
  "cocoandeve": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T08:51:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T08:51:28Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:51:28Z",
+  "last_status": "ok",
+  "name": "Coco & Eve",
+  "no_rate_count": 0
  },
  "cocomi": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:52:00Z",
+  "last_status": "pay_only",
+  "name": "COCOMI",
+  "parked_until": "2027-01-18T08:52:00Z"
  },
  "codashop": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T08:52:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T08:52:30Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:52:30Z",
+  "last_status": "ok",
+  "name": "Codashop",
+  "no_rate_count": 0
  },
  "cole-haan": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:53:01Z",
+  "last_status": "pay_only",
+  "name": "Cole Haan",
+  "parked_until": "2027-01-18T08:53:01Z"
  },
  "colony-clothings": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:53:32Z",
+  "last_status": "pay_only",
+  "name": "Colony Clothing",
+  "parked_until": "2027-01-18T08:53:32Z"
  },
  "colourpop": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T08:54:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T08:54:03Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:54:03Z",
+  "last_status": "ok",
+  "name": "ColourPop",
+  "no_rate_count": 0
  },
  "connect-it": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:54:34Z",
+  "last_status": "pay_only",
+  "name": "ConnectIT",
+  "parked_until": "2027-01-18T08:54:34Z"
  },
  "convivial-teas": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:55:05Z",
+  "last_status": "pay_only",
+  "name": "Convivial Teas",
+  "parked_until": "2027-01-18T08:55:05Z"
  },
  "coohom": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T08:55:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 35.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-19T08:55:36Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:55:36Z",
+  "last_status": "ok",
+  "name": "Coohom",
+  "no_rate_count": 0
  },
  "cos-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T08:56:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.3
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.3
+   }
+  },
+  "current_since": "2026-12-19T08:56:07Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:56:07Z",
+  "last_status": "ok",
+  "name": "COS",
+  "no_rate_count": 0
  },
  "cosmic-beauty": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:56:38Z",
+  "last_status": "pay_only",
+  "name": "Cosmic Beauty",
+  "parked_until": "2027-01-18T08:56:38Z"
  },
  "cosmos-makeup-beauty": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:57:09Z",
+  "last_status": "pay_only",
+  "name": "Cosmos Makeup Beauty",
+  "parked_until": "2027-01-18T08:57:09Z"
  },
  "cosmowolf": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:57:40Z",
+  "last_status": "pay_only",
+  "name": "COSMOWOLF",
+  "parked_until": "2027-01-18T08:57:40Z"
  },
  "cotton-on": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T08:58:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T08:58:11Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:58:11Z",
+  "last_status": "ok",
+  "name": "Cotton On",
+  "no_rate_count": 0
  },
  "coursera-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T08:58:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 18.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 18.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 18.0
+   }
+  },
+  "current_since": "2026-12-19T08:58:42Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:58:42Z",
+  "last_status": "ok",
+  "name": "Coursera",
+  "no_rate_count": 0
  },
  "covet-crystals": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:59:13Z",
+  "last_status": "pay_only",
+  "name": "Covet Crystals",
+  "parked_until": "2027-01-18T08:59:13Z"
  },
  "crimson-and-clover": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T08:59:44Z",
+  "last_status": "pay_only",
+  "name": "Crimson & Clover",
+  "parked_until": "2027-01-18T08:59:44Z"
  },
  "crocs": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T09:00:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 6.6
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T09:00:15Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:00:15Z",
+  "last_status": "ok",
+  "name": "Crocs",
+  "no_rate_count": 0
  },
  "crolo-by-swee-heng": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:00:46Z",
+  "last_status": "pay_only",
+  "name": "Crolo by Swee Heng",
+  "parked_until": "2027-01-18T09:00:46Z"
  },
  "crown-sports": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:01:17Z",
+  "last_status": "pay_only",
+  "name": "Crown Sports",
+  "parked_until": "2027-01-18T09:01:17Z"
  },
  "cruisedirect": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T09:01:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T09:01:48Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:01:48Z",
+  "last_status": "ok",
+  "name": "Cruise Direct",
+  "no_rate_count": 0
  },
  "cult-beauty": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T09:02:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T09:02:19Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:02:19Z",
+  "last_status": "ok",
+  "name": "Cult Beauty",
+  "no_rate_count": 0
  },
  "culturekings": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T09:02:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T09:02:51Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:02:51Z",
+  "last_status": "ok",
+  "name": "Culture Kings",
+  "no_rate_count": 0
  },
  "cuperpedia": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:03:22Z",
+  "last_status": "pay_only",
+  "name": "CUBERPEDIA",
+  "parked_until": "2027-01-18T09:03:22Z"
  },
  "curious-creatures": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:03:53Z",
+  "last_status": "pay_only",
+  "name": "Curious Creatures",
+  "parked_until": "2027-01-18T09:03:53Z"
  },
  "cyberghostvpn": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T09:04:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-19T09:04:25Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:04:25Z",
+  "last_status": "ok",
+  "name": "Cyberghost VPN",
+  "no_rate_count": 0
  },
  "cyberlink": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T09:04:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T09:04:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:04:56Z",
+  "last_status": "ok",
+  "name": "CyberLink",
+  "no_rate_count": 0
  },
  "cyclexafe": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:05:27Z",
+  "last_status": "pay_only",
+  "name": "CYCLEXAFE",
+  "parked_until": "2027-01-18T09:05:27Z"
  },
  "daily-n-co": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:05:58Z",
+  "last_status": "pay_only",
+  "name": "Daily&Co",
+  "parked_until": "2027-01-18T09:05:58Z"
  },
  "dainaabyruzainahrashid": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:06:29Z",
+  "last_status": "pay_only",
+  "name": "DainaaByRuzainahRashid",
+  "parked_until": "2027-01-18T09:06:29Z"
  },
  "dasher": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:07:00Z",
+  "last_status": "pay_only",
+  "name": "Dasher",
+  "parked_until": "2027-01-18T09:07:00Z"
  },
  "dbsaltitude": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T09:07:31Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T09:07:31Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:07:31Z",
+  "last_status": "ok",
+  "name": "DBS Altitude Visa Signature Card",
+  "no_rate_count": 0
  },
  "dbsyuu": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T09:08:03Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T09:08:03Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:08:03Z",
+  "last_status": "ok",
+  "name": "DBS yuu Visa Card",
+  "no_rate_count": 0
  },
  "dear-bliss": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:08:33Z",
+  "last_status": "pay_only",
+  "name": "Dear Bliss",
+  "parked_until": "2027-01-18T09:08:33Z"
  },
  "dear-lyla": {
   "first_seen": "2026-12-19T03:29:04Z"
