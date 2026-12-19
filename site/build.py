@@ -10,6 +10,9 @@ Layout:
   free.html                   stores paying 100% or more right now
   weekly.html, weekly.xml     the week's highest rates, as a page and an RSS feed
   weekly.txt                  the same list as plain text, ready to paste into a post
+  movers.html                 the largest rate increases and drops in the last 24 hours
+  categories.html, category/{slug}.html   stores grouped by ShopBack's category
+  {site}/store/{slug}.xml     an RSS feed of one store's rate changes
   about.html
 """
 from __future__ import annotations
@@ -32,6 +35,9 @@ PATTERN_MIN_BOOSTS = 3
 PATTERN_SHARE = 0.6
 WEEKLY_TOP = 15
 WEEKLY_WEEKS = 4
+MOVERS_HOURS = 24
+MOVERS_TOP = 15
+FEED_ITEMS = 20
 WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 LOGO = ('<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#0B6E69"/>'
         '<path d="M6 19c3 0 3-3 6-3s3 3 6 3 3-3 6-3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'
@@ -97,7 +103,7 @@ def verdict(cur, hist, now):
     if not cur or not hist:
         return "unknown", "No current rate"
     if (now - parse_iso(hist[0]["from"])).days < LEARNING_DAYS:
-        return "learning", "Still learning"
+        return "learning", "Building history"
     usual = usual_rate(hist, now)
     if usual["unit"] != cur["unit"] or cur["value"] == usual["value"]:
         return "usual", "Usual rate"
@@ -132,7 +138,7 @@ def boost_pattern(hist, usual, now):
     day, count = Counter(days).most_common(1)[0]
     if count / len(days) < PATTERN_SHARE:
         return ""
-    return f"Usually goes above its usual rate on a {WEEKDAYS[day]} ({count} of {len(days)} times so far)."
+    return f"Most increases start on a {WEEKDAYS[day]} ({count} of {len(days)} so far)."
 
 
 def week_start(t):
@@ -154,6 +160,24 @@ def peak_in(hist, a, b):
         if not best or v["value"] > best["value"]:
             best = v
     return best
+
+
+def rate_changes(hist):
+    """(previous run, new run) pairs where the headline rate itself changed."""
+    out = []
+    for prev, h in zip(hist, hist[1:]):
+        a, b = prev["headline"], h["headline"]
+        if (a["value"], a["unit"]) != (b["value"], b["unit"]):
+            out.append((prev, h))
+    return out
+
+
+def slugify(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower().replace("&", "and")).strip("-")
+
+
+def rfc822(t):
+    return t.astimezone(dt.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
 
 
 def chips(r):
@@ -205,7 +229,7 @@ def chart_svg(hist, now, cur_sym, usual=None, W=720, H=240):
         f'<text x="{W - R}" y="{H - 8}" text-anchor="end" class="axis">Today</text></svg>')
 
 
-def page(brand, portals, title, body, desc, depth=0, canonical=""):
+def page(brand, portals, title, body, desc, depth=0, canonical="", feed=""):
     up = "../" * depth
     names = sorted(set(portals))
     owners = " or ".join(names) if len(names) < 3 else ", ".join(names[:-1]) + " or " + names[-1]
@@ -219,11 +243,12 @@ def page(brand, portals, title, body, desc, depth=0, canonical=""):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="{up}static/style.css">
-<link rel="icon" href="{up}static/favicon.svg" type="image/svg+xml"></head>
+<link rel="icon" href="{up}static/favicon.svg" type="image/svg+xml">
+{f'<link rel="alternate" type="application/rss+xml" title="{E(title)}" href="{E(feed)}">' if feed else ''}</head>
 <body><header class="top"><div class="wrap"><a class="logo" href="{up}index.html">{LOGO}{E(brand['name'])}</a>
-<nav aria-label="Main"><a href="{up}free.html">Free after cashback</a><a href="{up}weekly.html">Top this week</a><a href="{up}index.html#sites">Cashback sites</a><a href="{up}about.html">How it works</a></nav></div></header>
+<nav aria-label="Main"><a href="{up}free.html">Free after cashback</a><a href="{up}movers.html">Movers</a><a href="{up}weekly.html">Top this week</a><a href="{up}categories.html">Categories</a><a href="{up}about.html">How it works</a></nav></div></header>
 <main>{body}</main>
-<footer><div class="wrap"><p>{E(brand['name'])} is independent and is not affiliated with {E(owners)}. Rates change often, so check the rate on the cashback site before you buy.</p>
+<footer><div class="wrap"><p>{E(brand['name'])} is independent and not affiliated with {E(owners)}. Confirm rates and terms on the cashback site before you buy.</p>
 <p><a href="{up}about.html">How it works</a></p></div></footer></body></html>"""
 
 
@@ -232,18 +257,18 @@ def referral_box(site):
     if not r.get("url"):
         return ""
     portal = site["portal"]
-    you = f" You get {E(r['you_get'])} once your first cashback is confirmed." if r.get("you_get") else ""
-    return (f'<aside class="ref"><h3>New to {E(portal)}?</h3><p>Join with our referral link.{you} '
-            f'We get a referral bonus too, which keeps this site running.</p>'
-            f'<a class="btn ghost" href="{E(r["url"])}" rel="sponsored nofollow">Join {E(portal)} with our referral link</a></aside>')
+    you = f" and get {E(r['you_get'])} once your first cashback is confirmed" if r.get("you_get") else ""
+    return (f'<aside class="ref"><h3>New to {E(portal)}?</h3><p>Join through our referral link{you}. '
+            f'Tydemark also receives a referral bonus.</p>'
+            f'<a class="btn ghost" href="{E(r["url"])}" rel="sponsored nofollow">Join {E(portal)}</a></aside>')
 
 
-def verdict_line(vkey, name, portal, best, sym):
+def verdict_line(vkey, name, portal, best, sym, since=""):
     return {
-        "high": f"{name} is paying more than usual on {portal} right now.",
-        "low": f"{name} is paying less than usual on {portal}. It has paid up to {fmt(best, sym, plain=True)} before.",
+        "high": f"{name} is paying above its usual rate on {portal}.",
+        "low": f"{name} is paying below its usual rate on {portal}. Its best recorded rate is {fmt(best, sym, plain=True)}.",
         "usual": f"{name} is paying its usual rate on {portal}.",
-        "learning": f"We started tracking {name} recently, so the usual rate will firm up over the next few weeks.",
+        "learning": f"Tracking began on {since}. The usual rate is set once there are {LEARNING_DAYS} days of history.",
     }.get(vkey, "")
 
 
@@ -297,7 +322,19 @@ def main():
             rows[sid].append({"sid": sid, "slug": slug, "name": s.get("name") or slug, "store": s, "hist": hist,
                               "cur": cur, "usual": usual, "best": s.get("best") or cur, "v": vkey, "vt": vtext,
                               "free": is_free(cur), "record": record_high(hist),
-                              "pattern": boost_pattern(hist, usual, now)})
+                              "pattern": boost_pattern(hist, usual, now),
+                              "changes": rate_changes(hist), "category": s.get("category")})
+
+    # stores without a category of their own take one from the same store name on another site
+    cat_by_name = {}
+    for rs in rows.values():
+        for r in rs:
+            if r["category"]:
+                cat_by_name.setdefault(name_key(r["name"]), r["category"])
+    for rs in rows.values():
+        for r in rs:
+            if not r["category"]:
+                r["category"] = cat_by_name.get(name_key(r["name"]))
 
     # the same store on other cashback sites in the same country
     by_country: dict[tuple, list] = {}
@@ -319,9 +356,9 @@ def main():
             now_cls = "now low" if vkey == "low" else "now"
             tiles = [
                 ("Today", fmt(cur, sym), vtext, now_cls),
-                ("Usual rate", fmt(usual, sym), "Held for the most days", ""),
-                ("Best seen", fmt(best, sym, plain=True), nz_date(best.get("at")), ""),
-                ("Changes", str(s.get("changes", 0)), f"Since {nz_date(hist[0]['from'])}", ""),
+                ("Usual rate", fmt(usual, sym), "Most common rate", ""),
+                ("Best recorded", fmt(best, sym, plain=True), nz_date(best.get("at")), ""),
+                ("Changes", str(len(r["changes"])), f"Since {nz_date(hist[0]['from'])}", ""),
             ]
             tile_html = "".join(f'<div class="tile {c}"><span class="k">{E(k)}</span><span class="n">{E(v)}</span>'
                                 f'<span class="s">{E(sub)}</span></div>' for k, v, sub, c in tiles)
@@ -330,13 +367,13 @@ def main():
             cur_h = s["current"].get("headline") or {}
             if (cs and cu and cs.get("unit") == cu.get("unit") == cur_h.get("unit")
                     and cu.get("value") == cur_h.get("value") and cs.get("value", 0) < cu.get("value", 0)):
-                tiers = f'<p class="note">Standard rate {E(fmt(cs, sym))}, upsized to {E(fmt(cu, sym))} for now.</p>'
+                tiers = f'<p class="note">Upsized from a standard rate of {E(fmt(cs, sym))}.</p>'
             if r["pattern"]:
                 tiers += f'<p class="note">{E(r["pattern"])}</p>'
             if s.get("terms"):
                 tiers += ('<div class="terms"><h3>Offer conditions</h3><ul>'
                           + "".join(f"<li>{E(t)}</li>" for t in s["terms"])
-                          + f'</ul><p>From the {E(site["portal"])} store page.</p></div>')
+                          + f'</ul><p>Source: {E(site["portal"])} store page.</p></div>')
             others = [o for o in by_country.get((site["country"], name_key(name)), []) if o["sid"] != sid]
             elsewhere = ""
             if others:
@@ -350,36 +387,65 @@ def main():
                 if i == 0:
                     return "r up" if vkey == "high" else "r down" if vkey == "low" else "r"
                 return "r"
+            runs = []  # one row per headline rate, merging tier-only updates
+            for h in hist:
+                if runs and runs[-1]["headline"]["value"] == h["headline"]["value"] and runs[-1]["headline"]["unit"] == h["headline"]["unit"]:
+                    runs[-1] = dict(runs[-1], to=h["to"])
+                else:
+                    runs.append(dict(h))
             log = "".join(
                 f'<tr><td>{E(nz_date(h["from"]))}</td><td>{E(nz_date(h["to"]))}</td>'
                 f'<td class="{cls(h, i)}">{E(fmt(h["headline"], sym))}</td></tr>'
-                for i, h in enumerate(reversed(hist)))
-            sentence = verdict_line(vkey, name, site["portal"], best, sym)
+                for i, h in enumerate(reversed(runs)))
+            cat_link = (f'<a href="../../category/{E(slugify(r["category"]))}.html">{E(r["category"])}</a>'
+                        if r["category"] else "")
+            sentence = verdict_line(vkey, name, site["portal"], best, sym, nz_date(hist[0]["from"]))
             store_url = site["base_url"].rstrip("/") + (s.get("path") or "/" + r["slug"])
             chip = f'<span class="chip {vkey}">{E(vtext)}</span>' if vkey in ("high", "low", "usual", "learning") else ""
             chip = chips(r) + chip
             body = f"""<section class="wrap page-head"><p class="crumb"><a href="../../index.html#sites">Cashback sites</a> / <a href="../index.html">{E(label)}</a></p>
-<div class="title-row"><h1>{E(name)} cashback history</h1>{chip}</div><p class="lede">{E(sentence)}</p></section>
+<div class="title-row"><h1>{E(name)} cashback history</h1>{chip}</div><p class="lede">{E(sentence)}</p>
+<p class="meta">{cat_link}<a href="{E(r['slug'])}.xml">RSS feed for {E(name)}</a></p></section>
 <section class="wrap" style="margin-top:0"><div class="tiles">{tile_html}</div>{tiers}
 <div class="card"><div class="chart-head"><h2>Rate over time</h2><div class="legend"><span><i></i>Cashback rate</span><span><i class="u"></i>Usual rate</span></div></div>
 {chart_svg(hist, now, sym, usual, W=1040, H=300)}</div>
-<div class="cta"><a class="btn" href="{E(store_url)}" rel="nofollow">See {E(name)} on {E(site['portal'])}</a><p>Check the rate and terms on {E(site['portal'])} before you buy.</p></div></section>
+<div class="cta"><a class="btn" href="{E(store_url)}" rel="nofollow">View {E(name)} on {E(site['portal'])}</a></div></section>
 {elsewhere}
 <section class="wrap"><div class="split"><div class="box"><h2>Every change</h2><table><thead><tr><th>From</th><th>Last seen</th><th class="r">Rate</th></tr></thead>
 <tbody>{log}</tbody></table></div>{referral_box(site)}</div></section>"""
-            desc = (f"{name} cashback on {label} today is {fmt(cur, sym)}. "
-                    f"See the usual rate, the best rate and every change since {nz_date(hist[0]['from'])}.")
+            desc = (f"{name} cashback on {label}: {fmt(cur, sym)} today. "
+                    f"Usual rate, best recorded rate and every change since {nz_date(hist[0]['from'])}.")
             (out / sid / "store" / f"{r['slug']}.html").write_text(
                 page(brand, portals, f"{name} cashback rate history, {label} | {brand['name']}", body, desc, depth=2,
-                     canonical=f"{site_url}/{sid}/store/{r['slug']}.html"), encoding="utf-8")
+                     canonical=f"{site_url}/{sid}/store/{r['slug']}.html", feed=f"{r['slug']}.xml"), encoding="utf-8")
             urls.append(f"{site_url}/{sid}/store/{r['slug']}.html")
+            # RSS feed of this store's rate changes, newest first
+            page_url = f"{site_url}/{sid}/store/{r['slug']}.html"
+            items = ""
+            for prev, h in list(reversed(r["changes"]))[:FEED_ITEMS]:
+                was, new, on = fmt(prev["headline"], sym), fmt(h["headline"], sym), nz_date(h["from"])
+                items += (f"<item><title>{E(f'{name} on {label}: {new}, was {was}')}</title><link>{E(page_url)}</link>"
+                          f"<guid isPermaLink=\"false\">tydemark-{sid}-{r['slug']}-{h['from']}</guid>"
+                          f"<pubDate>{rfc822(parse_iso(h['from']))}</pubDate>"
+                          f"<description>{E(f'{name} cashback on {label} changed from {was} to {new} on {on}.')}</description></item>")
+            began, feed_title = nz_date(hist[0]["from"]), f"{name} cashback rate on {label} | {brand['name']}"
+            if not items:
+                items = (f"<item><title>{E(f'{name} on {label}: {fmt(cur, sym)}')}</title><link>{E(page_url)}</link>"
+                         f"<guid isPermaLink=\"false\">tydemark-{sid}-{r['slug']}-{hist[0]['from']}</guid>"
+                         f"<pubDate>{rfc822(parse_iso(hist[0]['from']))}</pubDate>"
+                         f"<description>{E(f'Tracking began on {began} at {fmt(cur, sym)}.')}</description></item>")
+            (out / sid / "store" / f"{r['slug']}.xml").write_text(
+                '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+                f"<title>{E(feed_title)}</title><link>{E(page_url)}</link>"
+                f"<description>{E(f'Every cashback rate change for {name} on {label}.')}</description>{items}</channel></rss>\n",
+                encoding="utf-8")
 
         table = "".join(
             f'<tr data-n="{E(r["name"].lower())}"><td><a href="store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
             f'<td class="r"><b>{E(fmt(r["cur"], sym))}</b></td><td class="r dim">{E(fmt(r["usual"], sym))}</td>'
             f'<td class="r dim">{E(fmt(r["best"], sym, plain=True))}</td>'
             f'<td class="chips">{chips(r)}<span class="chip {r["v"]}">{E(r["vt"])}</span></td></tr>' for r in rows[sid])
-        empty = '<tr><td colspan="5">The first rates will appear here after the first check.</td></tr>'
+        empty = '<tr><td colspan="5">No rates recorded yet.</td></tr>'
         meta = metas[sid]
         since = meta.get("collecting_since")
         last = (meta.get("last_run") or {}).get("finished")
@@ -391,27 +457,36 @@ def main():
 <p class="stamp">{stamp}</p></section>
 <section class="wrap" style="margin-top:32px"><div class="box"><div class="list-head"><h2>All stores</h2>
 <input id="q" type="search" placeholder="Search stores" aria-label="Search stores"></div>
-<table class="stores"><thead><tr><th>Store</th><th class="r">Today</th><th class="r">Usual</th><th class="r">Best seen</th><th></th></tr></thead>
+<table class="stores"><thead><tr><th>Store</th><th class="r">Today</th><th class="r">Usual</th><th class="r">Best recorded</th><th></th></tr></thead>
 <tbody>{table or empty}</tbody></table></div></section>
 {f'<section class="wrap">{ref}</section>' if ref else ''}
 <script>document.getElementById('q').addEventListener('input',function(e){{var q=e.target.value.toLowerCase();
 document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.style.display=r.dataset.n.indexOf(q)>-1?'':'none'}})}});</script>"""
         (out / sid / "index.html").write_text(
             page(brand, portals, f"{label} cashback rate history | {brand['name']}", body,
-                 f"Daily cashback rate history for every {label} store. See the usual rate, the best rate and which stores are paying more than usual.",
+                 f"Cashback rate history for every {label} store, with each store's usual rate and best recorded rate.",
                  depth=1, canonical=f"{site_url}/{sid}/"), encoding="utf-8")
         urls.append(f"{site_url}/{sid}/")
 
     boosted.sort(key=lambda b: -b[0])
     all_rows = [r for rs in rows.values() for r in rs]
+    categories: dict[str, list] = {}
+    for r in all_rows:
+        if r["category"]:
+            categories.setdefault(r["category"], []).append(r)
+    cat_section = ""
+    if categories:
+        cat_links = "".join(f'<a href="category/{E(slugify(c))}.html">{E(c)}<span>{len(rs)}</span></a>'
+                            for c, rs in sorted(categories.items(), key=lambda kv: kv[0].lower()))
+        cat_section = f'<section class="wrap"><h2>Categories</h2><div class="cats">{cat_links}</div></section>'
     free_rows = sorted((r for r in all_rows if r["free"]), key=lambda r: (-r["cur"]["value"], r["name"].lower()))
     free_band = ""
     if free_rows:
         n_free = len(free_rows)
         free_band = (f'<section class="wrap"><a class="band" href="free.html"><span><b>{n_free} '
                      f'{"store is" if n_free == 1 else "stores are"} free after cashback right now</b>'
-                     f'<small>Paying 100% or more back, with each offer\'s conditions.</small></span>'
-                     f'<span class="go">See the list</span></a></section>')
+                     f'<small>100% or more back, with each offer\'s conditions.</small></span>'
+                     f'<span class="go">View list</span></a></section>')
 
     def sym_of(r):
         return sites[r["sid"]].get("currency", "$")
@@ -422,14 +497,13 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
         f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td>'
         f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span></td></tr>' for _, r in boosted[:12])
     boost_section = (f'<section class="wrap"><h2>Paying more than usual</h2>'
-                     f'<p class="sub">Today\'s rate beats the rate each store offers on most days.</p>'
                      f'<div class="box"><table><thead><tr><th>Store</th><th>Cashback site</th><th class="r">Usually</th>'
                      f'<th class="r">Today</th></tr></thead><tbody>{boost_rows}</tbody></table></div></section>'
                      if boost_rows else "")
     site_cards = "".join(
         f'<a class="site-card" href="{E(sid)}/index.html"><p class="k">{E(s["country_name"])}</p>'
         f'<p class="n">{E(s["portal"])}</p><p class="s">{len(rows[sid])} stores tracked</p>'
-        f'<p class="go">Browse stores</p></a>' for sid, s in sites.items())
+        f'<p class="go">View stores</p></a>' for sid, s in sites.items())
     total = sum(len(r) for r in rows.values())
     portal_names = " and ".join(sorted(set(portals)))
     countries = []
@@ -440,7 +514,7 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
 
     # hero card: the most boosted store, else the store with the most changes
     feature = boosted[0][1] if boosted else max((r for rs in rows.values() for r in rs),
-                                                 key=lambda r: r["store"].get("changes", 0), default=None)
+                                                 key=lambda r: len(r["changes"]), default=None)
     hero_card = ""
     if feature:
         fsym = sym_of(feature)
@@ -462,25 +536,26 @@ q.addEventListener('focus',function(){if(!idx)fetch('search.json').then(function
 q.addEventListener('input',show)})();</script>"""
     body = f"""<section class="hero"><div class="wrap"><div class="hero-text">
 <p class="eyebrow">Cashback rate history</p>
-<h1>Is that cashback rate actually any good?</h1>
-<p class="lede">{E(brand['name'])} checks cashback sites around the clock and keeps the record. See each store's usual rate, its best rate and whether today's offer beats them.</p>
+<h1>Know a good cashback rate when you see one.</h1>
+<p class="lede">{E(brand['name'])} records every cashback rate change on {E(portal_names)}, so you can see each store's usual rate, its best rate and how today compares.</p>
 <form class="find" role="search" onsubmit="return false"><label for="hero-q" class="sr">Search stores</label>
 <input id="hero-q" type="search" placeholder="Search a store" autocomplete="off"><ul id="hits"></ul></form></div>
 {hero_card}</div></section>
 <section class="wrap stats"><div class="grid3"><div><b>{total:,}</b><span>stores tracked</span></div>
 <div><b>{len(sites)}</b><span>cashback sites in {E(country_text)}</span></div>
-<div><b>24/7</b><span>rate checks, every change logged</span></div></div></section>
+<div><b>Hourly</b><span>rate checks, every change recorded</span></div></div></section>
 {free_band}
 {boost_section}
-<section class="wrap" id="sites"><h2>Cashback sites we track</h2><div class="cards">{site_cards}</div></section>
-<section class="wrap"><h2>How the record works</h2><div class="steps">
-<div><p class="num">01</p><h3>Checked around the clock</h3><p>We keep reading each store's public page on the cashback site and note the rate.</p></div>
-<div><p class="num">02</p><h3>Every change logged</h3><p>When a rate moves, the new rate and the date go into that store's history.</p></div>
-<div><p class="num">03</p><h3>Judged against the usual</h3><p>The usual rate is the one a store offers on the most days. Today's offer is measured against it.</p></div>
+<section class="wrap" id="sites"><h2>Cashback sites</h2><div class="cards">{site_cards}</div></section>
+{cat_section}
+<section class="wrap"><h2>How it works</h2><div class="steps">
+<div><p class="num">01</p><h3>Checked hourly</h3><p>Each store's public page on the cashback site is read on a rolling hourly schedule.</p></div>
+<div><p class="num">02</p><h3>Every change recorded</h3><p>Each new rate is saved with the date it changed.</p></div>
+<div><p class="num">03</p><h3>Compared with the usual</h3><p>The usual rate is the one a store offers on the most days. Today's rate is shown against it.</p></div>
 </div></section>
 {search_js}"""
     (out / "index.html").write_text(page(brand, portals, f"{brand['name']}: {brand['tagline']}", body,
-                                         f"Daily cashback rate history for {portal_names} stores. See the usual rate, the best rate and which stores are paying more than usual.",
+                                         f"Cashback rate history for {portal_names} stores in {country_text}, with each store's usual rate, best recorded rate and current offers.",
                                          canonical=f"{site_url}/"), encoding="utf-8")
 
     # free after cashback
@@ -491,19 +566,19 @@ q.addEventListener('input',show)})();</script>"""
         terms = r["store"].get("terms") or []
         if terms:
             return "<ul>" + "".join(f"<li>{E(t)}</li>" for t in terms) + "</ul>"
-        return f'None listed. Check caps and eligibility on {E(sites[r["sid"]]["portal"])}.'
+        return f'None listed by {E(sites[r["sid"]]["portal"])}.'
     free_table = "".join(
         f'<tr><td><a href="{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
         f'<td class="dim">{E(site_name(r))}</td>'
         f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span></td>'
         f'<td class="dim">{E(nz_date(r["store"].get("current_since")))}</td>'
         f'<td class="cond">{conditions(r)}</td></tr>' for r in free_rows)
-    free_empty = '<tr><td colspan="5">No store is paying 100% or more right now. We check every hour.</td></tr>'
+    free_empty = '<tr><td colspan="5">No store is paying 100% or more at the moment.</td></tr>'
     free_body = f"""<section class="wrap page-head"><div class="title-row"><h1>Free after cashback</h1></div>
-<p class="lede">Stores paying 100% or more back right now, ranked by how far over 100% they go.</p></section>
+<p class="lede">Stores currently paying 100% or more back, highest first.</p></section>
 <section class="wrap" style="margin-top:32px"><div class="box"><table class="wide"><thead><tr><th>Store</th><th>Cashback site</th><th class="r">Cashback</th><th>Since</th><th>Conditions</th></tr></thead>
 <tbody>{free_table or free_empty}</tbody></table></div>
-<p class="note">Offers at this level often cap the cashback or apply only to new customers. Check the terms on the cashback site before you buy.</p></section>"""
+<p class="note">Offers at this level often carry a cap or apply to new customers only.</p></section>"""
     (out / "free.html").write_text(page(brand, portals, f"Free after cashback | {brand['name']}", free_body,
                                         "Stores paying 100% or more cashback right now, with each offer's conditions.",
                                         canonical=f"{site_url}/free.html"), encoding="utf-8")
@@ -555,11 +630,11 @@ q.addEventListener('input',show)})();</script>"""
         sections += (f'<section class="wrap" style="margin-top:{32 if i == 0 else 48}px"><h2>{title}</h2>'
                      f'<p class="sub">{E(week_label(a, b))}</p>{week_table(wr)}</section>')
     weekly_body = f"""<section class="wrap page-head"><div class="title-row"><h1>Top cashback rates this week</h1></div>
-<p class="lede">The highest rate each store reached, across every cashback site we track. Weeks run Monday to Sunday, New Zealand time.</p>
-<p class="stamp"><a href="weekly.xml">Follow by RSS</a></p></section>
+<p class="lede">The highest rate each store reached on {E(portal_names)}. Weeks run Monday to Sunday, New Zealand time.</p>
+<p class="stamp"><a href="weekly.xml">RSS feed</a></p></section>
 {sections}"""
     (out / "weekly.html").write_text(page(brand, portals, f"Top cashback rates this week | {brand['name']}", weekly_body,
-                                          "The highest cashback rates of the week across ShopBack and Kiwiwallet, updated every hour.",
+                                          f"This week's highest cashback rates across {portal_names}.",
                                           canonical=f"{site_url}/weekly.html"), encoding="utf-8")
     urls.append(f"{site_url}/weekly.html")
 
@@ -592,26 +667,95 @@ q.addEventListener('input',show)})();</script>"""
         f"<description>The highest cashback rates of each week across the sites {E(brand['name'])} tracks.</description>"
         f"{items}</channel></rss>\n", encoding="utf-8")
 
+    # biggest movers: rate changes in the last 24 hours, largest relative move first
+    since = now - dt.timedelta(hours=MOVERS_HOURS)
+    ups, downs = [], []
+    for r in all_rows:
+        for prev, h in r["changes"]:
+            if parse_iso(h["from"]) < since:
+                continue
+            a, b = prev["headline"], h["headline"]
+            if a["unit"] != b["unit"]:
+                continue
+            ratio = (b["value"] - a["value"]) / max(a["value"], 0.1)
+            (ups if ratio > 0 else downs).append((ratio, prev, h, r))
+    ups.sort(key=lambda m: -m[0])
+    downs.sort(key=lambda m: m[0])
+
+    def movers_table(ms, cls):
+        if not ms:
+            verb = "raised" if cls == "up" else "lowered"
+            return f'<p class="note">No store has {verb} its rate in the last 24 hours.</p>'
+        body_rows = "".join(
+            f'<tr><td><a href="{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
+            f'<td class="dim">{E(site_name(r))}</td><td class="r dim">{E(fmt(prev["headline"], sym_of(r)))}</td>'
+            f'<td class="r {cls}"><b>{E(fmt(h["headline"], sym_of(r)))}</b></td>'
+            f'<td class="dim">{E(nz_time(h["from"]))}</td></tr>' for _, prev, h, r in ms[:MOVERS_TOP])
+        return (f'<div class="box"><table class="wide"><thead><tr><th>Store</th><th>Cashback site</th><th class="r">Was</th>'
+                f'<th class="r">Now</th><th>Changed</th></tr></thead><tbody>{body_rows}</tbody></table></div>')
+
+    def nz_time(s_):
+        d = parse_iso(s_).astimezone(NZ)
+        return f"{d.day} {d:%b}, {d:%-I:%M %p}".replace("AM", "am").replace("PM", "pm")
+    movers_body = f"""<section class="wrap page-head"><div class="title-row"><h1>Biggest movers</h1></div>
+<p class="lede">The largest cashback rate increases and drops in the last 24 hours, ranked by size of change. Times are New Zealand time.</p></section>
+<section class="wrap" style="margin-top:32px"><h2>Biggest increases</h2>{movers_table(ups, "up")}</section>
+<section class="wrap" style="margin-top:48px"><h2>Biggest drops</h2>{movers_table(downs, "down")}</section>"""
+    (out / "movers.html").write_text(page(brand, portals, f"Biggest cashback rate movers today | {brand['name']}", movers_body,
+                                          f"The largest cashback rate increases and drops in the last 24 hours across {portal_names}.",
+                                          canonical=f"{site_url}/movers.html"), encoding="utf-8")
+    urls.append(f"{site_url}/movers.html")
+
+    # category pages
+    (out / "category").mkdir()
+    cat_cards = ""
+    for c, rs in sorted(categories.items(), key=lambda kv: kv[0].lower()):
+        rs = sorted(rs, key=lambda r: (r["name"].lower(), r["sid"]))
+        rows_html = "".join(
+            f'<tr><td><a href="../{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
+            f'<td class="dim">{E(site_name(r))}</td><td class="r"><b>{E(fmt(r["cur"], sym_of(r)))}</b></td>'
+            f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td>'
+            f'<td class="chips">{chips(r)}<span class="chip {r["v"]}">{E(r["vt"])}</span></td></tr>' for r in rs)
+        body_c = f"""<section class="wrap page-head"><p class="crumb"><a href="../categories.html">Categories</a></p>
+<div class="title-row"><h1>{E(c)} cashback rates</h1></div>
+<p class="lede">{len(rs)} {"store" if len(rs) == 1 else "stores"} on {E(portal_names)}, with today's rate and the usual rate.</p></section>
+<section class="wrap" style="margin-top:32px"><div class="box"><table class="wide"><thead><tr><th>Store</th><th>Cashback site</th>
+<th class="r">Today</th><th class="r">Usual</th><th></th></tr></thead><tbody>{rows_html}</tbody></table></div></section>"""
+        slug_c = slugify(c)
+        (out / "category" / f"{slug_c}.html").write_text(
+            page(brand, portals, f"{c} cashback rates | {brand['name']}", body_c,
+                 f"Current and usual cashback rates for {len(rs)} {c.lower()} stores on {portal_names}.",
+                 depth=1, canonical=f"{site_url}/category/{slug_c}.html"), encoding="utf-8")
+        urls.append(f"{site_url}/category/{slug_c}.html")
+        cat_cards += (f'<a class="site-card" href="category/{E(slug_c)}.html"><p class="n">{E(c)}</p>'
+                      f'<p class="s">{len(rs)} {"store" if len(rs) == 1 else "stores"}</p></a>')
+    cats_body = f"""<section class="wrap page-head"><div class="title-row"><h1>Categories</h1></div>
+<p class="lede">Stores grouped by the category ShopBack lists them under.</p></section>
+<section class="wrap" style="margin-top:32px">{f'<div class="cards">{cat_cards}</div>' if cat_cards else '<p class="note">No categories recorded yet.</p>'}</section>"""
+    (out / "categories.html").write_text(page(brand, portals, f"Cashback rates by category | {brand['name']}", cats_body,
+                                              f"Cashback rates by store category across {portal_names}.",
+                                              canonical=f"{site_url}/categories.html"), encoding="utf-8")
+    urls.append(f"{site_url}/categories.html")
+
     contact = brand.get("contact_email")
     names = [f"{s['portal']} {s['country_name']}" for s in sites.values()]
     portal_list = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else "".join(names)
     pays = ""
     if any((s_.get("referral") or {}).get("url") for s_ in sites.values()):
-        pays = ("<h2>How the site pays for itself</h2>\n<p>Some links are referral links and are labelled as referral links. "
-                "If you join a cashback site through one, that site pays us a referral bonus once your first cashback is "
-                "confirmed. It costs you nothing.</p>\n")
+        pays = ("<h2>Referral links</h2>\n<p>Links marked as referral links pay Tydemark a bonus when you join a cashback "
+                "site through them and your first cashback is confirmed. There is no cost to you.</p>\n")
     about = f"""<section class="wrap page-head"><div class="title-row"><h1>How {E(brand['name'])} works</h1></div></section>
 <section class="wrap" style="margin-top:0"><div class="card prose">
 <h2>What we record</h2>
-<p>Around the clock we read the public store pages of {E(portal_list)} and note each store's cashback rate. When a rate changes, we log the new rate and the date it changed. Over weeks and months this becomes a record of each store's usual rate, its best rate and how often it gets boosted.</p>
-<p>The usual rate is the rate a store has offered for the most days since we started tracking it. A store shows as higher than usual when today's rate beats that.</p>
-<p>Free after cashback means the rate is 100% or more of what you spend, before any cap. Best on record means today's rate is higher than any rate we have recorded for that store.</p>
+<p>{E(brand['name'])} reads the public store pages of {E(portal_list)} on a rolling hourly schedule and records each store's cashback rate. Every change is saved with its date, building a record of each store's usual rate, best rate and how often it rises.</p>
+<p>The usual rate is the rate a store has offered on the most days since tracking began. A rate above it is marked Higher than usual.</p>
+<p>Free after cashback marks a rate of 100% or more of the purchase price, before any cap. Best on record marks a rate higher than any previously recorded for that store.</p>
 <h2>How we collect it</h2>
-<p>We only read pages anyone can see without signing in. We follow each site's robots.txt, including any request to wait between pages, and our crawler names itself so each site can see who is visiting.</p>
-<h2>Check before you buy</h2>
-<p>Rates change without notice and some only apply to certain products. Always confirm the rate and the terms on the cashback site before you shop.</p>
+<p>Only pages visible without signing in are read. {E(brand['name'])} follows each site's robots.txt, including any requested delay between pages, and identifies its crawler by name.</p>
+<h2>Before you buy</h2>
+<p>Rates change without notice, and some apply only to certain products or customers. Confirm the rate and terms on the cashback site before you buy.</p>
 {pays}<h2>Independent</h2>
-<p>{E(brand['name'])} is not affiliated with, endorsed by or sponsored by any of the cashback sites it tracks. Their names are trademarks of their owners.</p>
+<p>{E(brand['name'])} is not affiliated with, endorsed by or sponsored by any cashback site it tracks. All trademarks belong to their owners.</p>
 {f'<h2>Contact</h2><p><a href="mailto:{E(contact)}">{E(contact)}</a></p>' if contact else ''}
 </div></section>"""
     (out / "about.html").write_text(page(brand, portals, f"How it works | {brand['name']}", about,

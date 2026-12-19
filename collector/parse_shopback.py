@@ -44,6 +44,9 @@ class _TextAndMeta(HTMLParser):
         self._href: str | None = None
         self._link_text: list[str] = []
         self.text: list[str] = []
+        self.blocks: list[str] = []   # the same text with a line break at each block element
+        self._last_text = ""          # last visible text seen so far
+        self.before_h1: str | None = None  # the text just before the first <h1> (ShopBack's category label)
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -58,10 +61,16 @@ class _TextAndMeta(HTMLParser):
         elif tag == "a":
             self._href = a.get("href")
             self._link_text = []
+        if tag == "h1" and self.before_h1 is None:
+            self.before_h1 = self._last_text
         if tag in ("br", "p", "div", "li", "tr", "td", "th", "h1", "h2", "h3", "span"):
             self.text.append(" ")
+        if tag in ("br", "p", "div", "li", "tr", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "section"):
+            self.blocks.append("\n")
 
     def handle_endtag(self, tag):
+        if tag in ("p", "div", "li", "tr", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "section"):
+            self.blocks.append("\n")
         if tag == "title":
             self._in_title = False
         elif tag in ("script", "style", "noscript") and self._skip:
@@ -77,6 +86,9 @@ class _TextAndMeta(HTMLParser):
         if self._skip:
             return
         self.text.append(data)
+        self.blocks.append(data)
+        if data.strip():
+            self._last_text = " ".join(data.split())
         if self._href is not None:
             self._link_text.append(data)
 
@@ -144,9 +156,13 @@ def parse_store_page(raw_html: str) -> dict:
             or (st is not None and (st["unit"] != up["unit"] or st["value"] >= up["value"])):
         result.pop("standard", None)
         result.pop("upsized", None)
+    cat = (p.before_h1 or "").strip()
+    if (2 <= len(cat) <= 40 and cat.lower() != (name or "").lower() and not re.search(r"\d|%|cashback", cat, re.I)
+            and len(cat.split()) <= 5):
+        result["category"] = cat
     terms = []
-    for sentence in re.split(r"(?<=[.!?])\s+", body):
-        sentence = sentence.strip()
+    for sentence in re.split(r"\n+|(?<=[.!?])\s+", "".join(p.blocks)):
+        sentence = " ".join(sentence.split())
         if (TERMS_RE.search(sentence) and len(sentence) <= TERMS_LEN and sentence not in terms
                 and not re.search(r"\bupsized\b", sentence, re.I)):
             terms.append(sentence)

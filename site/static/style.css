@@ -126,3 +126,8 @@ td.chips{white-space:nowrap}
 .terms h3{font-size:17px}.terms ul{margin:10px 0 0;padding-left:20px}.terms p{margin:10px 0 0;color:var(--muted);font-size:14px}
 td.cond{font-size:14px;color:var(--muted);min-width:220px}td.cond ul{margin:0;padding-left:18px}
 @media (max-width:640px){.top nav{flex-wrap:wrap;gap:8px 18px;font-size:14px}table.wide{display:block;overflow-x:auto}}
+.meta{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px}
+.cats{display:flex;flex-wrap:wrap;gap:10px}
+.cats a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:500}
+.cats a:hover{border-color:var(--sea)}.cats span{color:var(--muted);font-size:13px}
+td.r.up{color:var(--sea-dark)}td.r.down{color:var(--amber)}

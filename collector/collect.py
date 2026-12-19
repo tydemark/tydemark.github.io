@@ -127,6 +127,8 @@ def record_observation(site_dir: Path, store: dict, slug: str, parsed: dict, t: 
 
     store["current"] = {k: v for k, v in entry.items() if k not in ("from", "to")}
     store["current_since"] = hist[-1]["from"]
+    if parsed.get("category"):
+        store["category"] = parsed["category"]
     if parsed.get("terms"):
         store["terms"] = parsed["terms"]
     else:

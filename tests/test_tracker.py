@@ -77,6 +77,23 @@ class FeatureTests(unittest.TestCase):
         self.assertEqual(r["terms"], ["Limited time offer for new subscribers redeeming on eligible devices."])
 
 
+    def test_rate_changes_ignore_tier_updates(self):
+        a = run("2026-12-01T00:00:00Z", 5)
+        b = dict(run("2026-12-02T00:00:00Z", 5), standard={"value": 1.0, "unit": "%"})
+        c = run("2026-12-03T00:00:00Z", 9)
+        changes = build.rate_changes([a, b, c])
+        self.assertEqual(len(changes), 1)
+        self.assertEqual((changes[0][0]["headline"]["value"], changes[0][1]["headline"]["value"]), (5, 9))
+
+    def test_category(self):
+        page = ("<html><head><title>Kathmandu | 7% Cashback, Promo &amp; Discount Codes</title></head><body>"
+                "<a href='/'>Home</a><a href='/category/fashion'>Fashion</a><h1>Kathmandu</h1>"
+                "<span>7% Cashback</span></body></html>")
+        self.assertEqual(p.parse_store_page(page)["category"], "Fashion")
+        self.assertNotIn("category", p.parse_store_page(page.replace("Fashion", "Up to 7% Cashback")))
+        self.assertEqual(build.slugify("Travel & Holidays"), "travel-and-holidays")
+
+
 class ParserTests(unittest.TestCase):
     def test_store_with_tiers(self):
         r = p.parse_store_page(read("kathmandu.html"))
@@ -245,6 +262,20 @@ class EndToEnd(unittest.TestCase):
             self.assertTrue((out / f).exists(), f)
             self.assertNotIn("—", (out / f).read_text())
         self.assertIn("<rss", (out / "weekly.xml").read_text())
+        # new pages: biggest movers, categories, a feed per store
+        for f in ("movers.html", "categories.html", "category/fashion.html", "shopback-nz/store/kathmandu.xml"):
+            self.assertTrue((out / f).exists(), f)
+            self.assertNotIn("—", (out / f).read_text())
+        movers = (out / "movers.html").read_text()
+        self.assertIn("Kathmandu", movers.split("Biggest drops")[1])
+        self.assertIn("No store has raised its rate", movers)
+        self.assertIn("Kathmandu", (out / "category/fashion.html").read_text())
+        feed = (out / "shopback-nz/store/kathmandu.xml").read_text()
+        self.assertIn("<rss", feed)
+        self.assertIn("7%", feed)
+        self.assertIn("3%", feed)
+        self.assertIn("kathmandu.xml", page)  # store page links its feed
+        self.assertIn("category/fashion.html", page)
 
     def test_blocked_exit_code(self):
         FakeSite.pages.pop("/robots.txt")
