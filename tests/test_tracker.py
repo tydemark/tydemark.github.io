@@ -94,6 +94,19 @@ class FeatureTests(unittest.TestCase):
         self.assertEqual(build.slugify("Travel & Holidays"), "travel-and-holidays")
 
 
+    def test_region_tags(self):
+        build.REGION_OF.clear()
+        build.REGION_OF.update({"shopback-nz": "NZ", "shopback-sg": "SG"})
+        html = ('<table><tbody><tr><td><a href="shopback-sg/store/x.html">X</a></td></tr>'
+                '<tr><td><a href="../shopback-nz/store/y.html">Y</a></td></tr><tr><td>No link</td></tr></tbody></table>'
+                '<a class="site-card" href="shopback-nz/index.html">NZ</a>')
+        out = build.tag_regions(html)
+        self.assertIn('<tr data-region="SG"><td><a href="shopback-sg', out)
+        self.assertIn('<tr data-region="NZ"><td><a href="../shopback-nz', out)
+        self.assertIn("<tr><td>No link</td></tr>", out)
+        self.assertIn('class="site-card" href="shopback-nz/index.html" data-region="NZ"', out)
+
+
 class ParserTests(unittest.TestCase):
     def test_store_with_tiers(self):
         r = p.parse_store_page(read("kathmandu.html"))
@@ -276,6 +289,13 @@ class EndToEnd(unittest.TestCase):
         self.assertIn("3%", feed)
         self.assertIn("kathmandu.xml", page)  # store page links its feed
         self.assertIn("category/fashion.html", page)
+        # region selector on every page; rows and cards tagged with their country
+        home = (out / "index.html").read_text()
+        self.assertIn('<select id="region">', home)
+        self.assertIn('<option value="ALL">All regions</option>', home)
+        self.assertIn('class="site-card" href="kiwiwallet-nz/index.html" data-region="NZ"', home)
+        self.assertIn('<select id="region">', page)
+        self.assertIn('data-region="NZ"', movers)
 
     def test_blocked_exit_code(self):
         FakeSite.pages.pop("/robots.txt")

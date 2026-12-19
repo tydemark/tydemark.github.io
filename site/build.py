@@ -229,6 +229,60 @@ def chart_svg(hist, now, cur_sym, usual=None, W=720, H=240):
         f'<text x="{W - R}" y="{H - 8}" text-anchor="end" class="axis">Today</text></svg>')
 
 
+REGION_OF: dict[str, str] = {}   # site id -> country code, set in main()
+REGIONS: list[tuple[str, str]] = []  # (code, country name) in config order
+FALLBACK_REGION = "ALL"  # visitors outside the tracked countries see every region
+
+REGION_JS = """<script>(function(){var R=%s,F=%s,K='tdRegion',sel=document.getElementById('region');
+function detect(){var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
+if(/^(Pacific\\/(Auckland|Chatham)|NZ|NZ-CHAT)$/.test(tz))return'NZ';
+if(/^Australia\\//.test(tz))return'AU';
+if(/^(Asia\\/Singapore|Singapore)$/.test(tz))return'SG';
+var ls=navigator.languages||[navigator.language||''];
+for(var i=0;i<ls.length;i++){var m=/-(NZ|AU|SG)$/i.exec(ls[i]||'');if(m)return m[1].toUpperCase()}return F}
+function ok(c){return c==='ALL'||R.indexOf(c)>-1}
+var cur;try{cur=sessionStorage.getItem(K)}catch(e){}if(!cur||!ok(cur))cur=detect();if(!ok(cur))cur='ALL';
+function apply(){document.documentElement.setAttribute('data-region',cur);if(sel)sel.value=cur;
+var els=document.querySelectorAll('[data-region]');for(var i=0;i<els.length;i++){var e=els[i];if(e===document.documentElement)continue;
+e.hidden=!(cur==='ALL'||e.getAttribute('data-region')===cur)}
+var only=document.querySelectorAll('[data-only]');for(var j=0;j<only.length;j++)only[j].hidden=only[j].getAttribute('data-only')!==cur;
+var bodies=document.querySelectorAll('tbody');for(var b=0;b<bodies.length;b++){var tb=bodies[b],rows=tb.querySelectorAll('tr[data-region]');
+if(!rows.length)continue;var vis=0,old=tb.querySelector('tr.none');if(old)old.remove();
+var head=tb.parentNode.querySelector('thead th'),num=head&&head.textContent==='#';
+for(var r=0;r<rows.length;r++)if(!rows[r].hidden){vis++;if(num)rows[r].cells[0].textContent=vis}
+if(!vis){var tr=document.createElement('tr'),td=document.createElement('td');tr.className='none';
+td.colSpan=tb.parentNode.querySelectorAll('thead th').length||1;td.textContent='No stores in this region at the moment.';tr.appendChild(td);tb.appendChild(tr)}}
+document.dispatchEvent(new Event('tdregion'))}
+if(sel)sel.addEventListener('change',function(){cur=sel.value;try{sessionStorage.setItem(K,cur)}catch(e){}apply()});
+window.tdRegion=function(){return cur};apply()})();</script>"""
+
+
+def tag_regions(body):
+    """Mark rows and cards that belong to one country so the region selector can filter them."""
+    def region_for(fragment):
+        m = re.search(r'href="(?:\.\./)*([a-z0-9-]+)/(?:store/|index\.html)', fragment)
+        return REGION_OF.get(m.group(1)) if m else None
+
+    def tr(m):
+        code = region_for(m.group(2))
+        if not code or "data-region" in m.group(1):
+            return m.group(0)
+        return f'<tr{m.group(1)} data-region="{code}">{m.group(2)}</tr>'
+    body = re.sub(r"<tr([^>]*)>(.*?)</tr>", tr, body, flags=re.S)
+
+    def card(m):
+        code = REGION_OF.get(m.group(1))
+        return m.group(0) + (f' data-region="{code}"' if code else "")
+    return re.sub(r'<a class="site-card" href="(?:\.\./)*([a-z0-9-]+)/index\.html"', card, body)
+
+
+def region_picker():
+    if len(REGIONS) < 2:
+        return ""
+    opts = "".join(f'<option value="{c}">{E(n)}</option>' for c, n in REGIONS) + '<option value="ALL">All regions</option>'
+    return f'<label class="region"><span class="sr">Region</span><select id="region">{opts}</select></label>'
+
+
 def page(brand, portals, title, body, desc, depth=0, canonical="", feed=""):
     up = "../" * depth
     names = sorted(set(portals))
@@ -246,10 +300,11 @@ def page(brand, portals, title, body, desc, depth=0, canonical="", feed=""):
 <link rel="icon" href="{up}static/favicon.svg" type="image/svg+xml">
 {f'<link rel="alternate" type="application/rss+xml" title="{E(title)}" href="{E(feed)}">' if feed else ''}</head>
 <body><header class="top"><div class="wrap"><a class="logo" href="{up}index.html">{LOGO}{E(brand['name'])}</a>
-<nav aria-label="Main"><a href="{up}free.html">Free after cashback</a><a href="{up}movers.html">Movers</a><a href="{up}weekly.html">Top this week</a><a href="{up}categories.html">Categories</a><a href="{up}about.html">How it works</a></nav></div></header>
-<main>{body}</main>
+<nav aria-label="Main"><a href="{up}free.html">Free after cashback</a><a href="{up}movers.html">Movers</a><a href="{up}weekly.html">Top this week</a><a href="{up}categories.html">Categories</a><a href="{up}about.html">How it works</a></nav>{region_picker()}</div></header>
+<main>{tag_regions(body)}</main>
 <footer><div class="wrap"><p>{E(brand['name'])} is independent and not affiliated with {E(owners)}. Confirm rates and terms on the cashback site before you buy.</p>
-<p><a href="{up}about.html">How it works</a></p></div></footer></body></html>"""
+<p><a href="{up}about.html">How it works</a></p></div></footer>
+{REGION_JS % (json.dumps([c for c, _ in REGIONS]), json.dumps(FALLBACK_REGION)) if len(REGIONS) > 1 else ""}</body></html>"""
 
 
 def referral_box(site):
@@ -295,6 +350,12 @@ def main():
     brand = cfg["brand"]
     # "publish": false keeps collecting a site's rates but leaves it off the public site
     sites = {k: v for k, v in cfg["sites"].items() if v.get("enabled") and v.get("publish", True)}
+    REGION_OF.clear()
+    REGION_OF.update({sid: s["country"] for sid, s in sites.items()})
+    REGIONS.clear()
+    for s in sites.values():
+        if s["country"] not in [c for c, _ in REGIONS]:
+            REGIONS.append((s["country"], s["country_name"]))
     portals = [s["portal"] for s in sites.values()]
     site_url = brand["site_url"].rstrip("/")
     data_dir = Path(a.data)
@@ -480,13 +541,21 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
                             for c, rs in sorted(categories.items(), key=lambda kv: kv[0].lower()))
         cat_section = f'<section class="wrap"><h2>Categories</h2><div class="cats">{cat_links}</div></section>'
     free_rows = sorted((r for r in all_rows if r["free"]), key=lambda r: (-r["cur"]["value"], r["name"].lower()))
+    def band(n_free, only):
+        return (f'<section class="wrap"{only}><a class="band" href="free.html"><span><b>{n_free} '
+                f'{"store is" if n_free == 1 else "stores are"} free after cashback right now</b>'
+                f'<small>100% or more back, with each offer\'s conditions.</small></span>'
+                f'<span class="go">View list</span></a></section>')
     free_band = ""
     if free_rows:
-        n_free = len(free_rows)
-        free_band = (f'<section class="wrap"><a class="band" href="free.html"><span><b>{n_free} '
-                     f'{"store is" if n_free == 1 else "stores are"} free after cashback right now</b>'
-                     f'<small>100% or more back, with each offer\'s conditions.</small></span>'
-                     f'<span class="go">View list</span></a></section>')
+        if len(REGIONS) > 1:
+            free_band = band(len(free_rows), ' data-only="ALL"')
+            for code, _ in REGIONS:
+                n = sum(1 for r in free_rows if REGION_OF[r["sid"]] == code)
+                if n:
+                    free_band += band(n, f' data-only="{code}"')
+        else:
+            free_band = band(len(free_rows), "")
 
     def sym_of(r):
         return sites[r["sid"]].get("currency", "$")
@@ -513,27 +582,44 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
     country_text = ", ".join(countries[:-1]) + " and " + countries[-1] if len(countries) > 1 else "".join(countries)
 
     # hero card: the most boosted store, else the store with the most changes
-    feature = boosted[0][1] if boosted else max((r for rs in rows.values() for r in rs),
-                                                 key=lambda r: len(r["changes"]), default=None)
-    hero_card = ""
-    if feature:
+    def pick_feature(code=None):
+        def mine(r):
+            return code is None or REGION_OF[r["sid"]] == code
+        boosted_here = [r for _, r in boosted if mine(r)]
+        if boosted_here:
+            return boosted_here[0]
+        return max((r for rs in rows.values() for r in rs if mine(r)), key=lambda r: len(r["changes"]), default=None)
+
+    def feature_card(feature, only=""):
         fsym = sym_of(feature)
         fsite = sites[feature["sid"]]
         flag = f'<span>{E(feature["vt"])}</span>' if feature["v"] in ("high", "low", "usual") else ""
-        hero_card = (f'<a class="hero-card" href="{E(feature["sid"])}/store/{E(feature["slug"])}.html">'
-                     f'<p class="k">{E(feature["name"])} on {E(fsite["portal"])} {E(fsite["country"])}</p>'
-                     f'<p class="n">{E(fmt(feature["cur"], fsym))}{flag}</p>'
-                     f'{chart_svg(feature["hist"], now, fsym, feature["usual"], W=400, H=190)}</a>')
+        return (f'<a class="hero-card"{only} href="{E(feature["sid"])}/store/{E(feature["slug"])}.html">'
+                f'<p class="k">{E(feature["name"])} on {E(fsite["portal"])} {E(fsite["country"])}</p>'
+                f'<p class="n">{E(fmt(feature["cur"], fsym))}{flag}</p>'
+                f'{chart_svg(feature["hist"], now, fsym, feature["usual"], W=400, H=190)}</a>')
+    hero_card = ""
+    feature = pick_feature()
+    if feature and len(REGIONS) > 1:
+        hero_card = feature_card(feature, ' data-only="ALL"')
+        for code, _ in REGIONS:
+            f_ = pick_feature(code)
+            if f_:
+                hero_card += feature_card(f_, f' data-only="{code}"')
+    elif feature:
+        hero_card = feature_card(feature)
     index = [{"n": r["name"], "u": f'{r["sid"]}/store/{r["slug"]}.html',
               "p": f'{sites[r["sid"]]["portal"]} {sites[r["sid"]]["country"]}'} for rs in rows.values() for r in rs]
     (out / "search.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     search_js = """<script>(function(){var q=document.getElementById('hero-q'),ul=document.getElementById('hits'),idx=null;
 function show(){var v=q.value.trim().toLowerCase();ul.innerHTML='';if(!v||!idx)return;
-idx.filter(function(s){return s.n.toLowerCase().indexOf(v)>-1}).slice(0,8).forEach(function(s){
+var reg=window.tdRegion?window.tdRegion():'ALL',RO=%s;
+function local(s){return reg==='ALL'||RO[s.u.split('/')[0]]===reg?0:1}
+idx.filter(function(s){return s.n.toLowerCase().indexOf(v)>-1}).sort(function(a,b){return local(a)-local(b)}).slice(0,8).forEach(function(s){
 var li=document.createElement('li'),a=document.createElement('a'),sp=document.createElement('span');
 a.href=s.u;a.textContent=s.n;sp.textContent=s.p;a.appendChild(sp);li.appendChild(a);ul.appendChild(li)})}
 q.addEventListener('focus',function(){if(!idx)fetch('search.json').then(function(r){return r.json()}).then(function(d){idx=d;show()})});
-q.addEventListener('input',show)})();</script>"""
+q.addEventListener('input',show);document.addEventListener('tdregion',show)})();</script>""" % json.dumps(REGION_OF)
     body = f"""<section class="hero"><div class="wrap"><div class="hero-text">
 <p class="eyebrow">Cashback rate history</p>
 <h1>Know a good cashback rate when you see one.</h1>
