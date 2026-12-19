@@ -7926,124 +7926,479 @@
   "parked_until": "2027-01-18T17:06:10Z"
  },
  "liv-activ": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:38:46Z",
+  "last_status": "pay_only",
+  "name": "Liv Activ",
+  "parked_until": "2027-01-18T17:38:46Z"
  },
  "living-dna": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:39:17Z",
+  "last_status": "pay_only",
+  "name": "Living DNA",
+  "parked_until": "2027-01-18T17:39:17Z"
  },
  "living-gems": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:39:48Z",
+  "last_status": "pay_only",
+  "name": "Living Gems",
+  "parked_until": "2027-01-18T17:39:48Z"
  },
  "livingcare": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:40:19Z",
+  "last_status": "pay_only",
+  "name": "Livingcare",
+  "parked_until": "2027-01-18T17:40:19Z"
  },
  "livvhealthy": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:40:50Z",
+  "last_status": "pay_only",
+  "name": "Livvhealthy",
+  "parked_until": "2027-01-18T17:40:50Z"
  },
  "llora": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:41:21Z",
+  "last_status": "pay_only",
+  "name": "Blest Ventura Pte Ltd",
+  "parked_until": "2027-01-18T17:41:21Z"
  },
  "ln-cc": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:41:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T17:41:52Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:41:52Z",
+  "last_status": "ok",
+  "name": "LN-CC",
+  "no_rate_count": 0
  },
  "loccitane-canada": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:42:23Z",
+  "last_status": "no_rate",
+  "name": "L'occitane Canada",
+  "no_rate_count": 1
  },
  "loft-home-furniture": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:42:53Z",
+  "last_status": "pay_only",
+  "name": "Loft Home Furniture",
+  "parked_until": "2027-01-18T17:42:53Z"
  },
  "lojel": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:43:24Z",
+  "last_status": "pay_only",
+  "name": "LOJEL",
+  "parked_until": "2027-01-18T17:43:24Z"
  },
  "lookfantastic": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:43:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T17:43:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:43:56Z",
+  "last_status": "ok",
+  "name": "Lookfantastic Singapore",
+  "no_rate_count": 0
  },
  "loom-and-stone": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:44:27Z",
+  "last_status": "pay_only",
+  "name": "Loom & Stone",
+  "parked_until": "2027-01-18T17:44:27Z"
  },
  "loopy-fruppy": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:44:57Z",
+  "last_status": "pay_only",
+  "name": "Loopy Fruppy",
+  "parked_until": "2027-01-18T17:44:57Z"
  },
  "lorna-jane": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:45:28Z",
+  "last_status": "no_rate",
+  "name": "Lorna Jane",
+  "no_rate_count": 1
  },
  "love-and-co": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:46:00Z",
+  "last_status": "no_rate",
+  "name": "Cashback, Promo Codes + Vouchers",
+  "no_rate_count": 1
  },
  "love-bonito": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:46:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-19T17:46:31Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:46:31Z",
+  "last_status": "ok",
+  "name": "Love, Bonito",
+  "no_rate_count": 0,
+  "terms": [
+   "Love, Bonito first order deal Singapore"
+  ]
  },
  "love-for-crystals": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:47:02Z",
+  "last_status": "pay_only",
+  "name": "Love For Crystals",
+  "parked_until": "2027-01-18T17:47:02Z"
  },
  "love-toodle": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:47:33Z",
+  "last_status": "pay_only",
+  "name": "Love, Toodle",
+  "parked_until": "2027-01-18T17:47:33Z"
  },
  "lovehoney": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:48:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T17:48:04Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:48:04Z",
+  "last_status": "ok",
+  "name": "Lovehoney",
+  "no_rate_count": 0
  },
  "lovelystrokes": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:48:35Z",
+  "last_status": "pay_only",
+  "name": "Lovelystrokes",
+  "parked_until": "2027-01-18T17:48:35Z"
  },
  "lovet-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:49:06Z",
+  "last_status": "pay_only",
+  "name": "Lovet",
+  "parked_until": "2027-01-18T17:49:06Z"
  },
  "loville": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:49:37Z",
+  "last_status": "pay_only",
+  "name": "Loville",
+  "parked_until": "2027-01-18T17:49:37Z"
  },
  "lufthansa": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:50:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T17:50:08Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:50:08Z",
+  "last_status": "ok",
+  "name": "Lufthansa",
+  "no_rate_count": 0
  },
  "lulu-beaute": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:50:39Z",
+  "last_status": "pay_only",
+  "name": "Lulu Beaute",
+  "parked_until": "2027-01-18T17:50:39Z"
  },
  "lululemon": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:51:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T17:51:10Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:51:10Z",
+  "last_status": "ok",
+  "name": "lululemon",
+  "no_rate_count": 0
  },
  "luna-play": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:51:41Z",
+  "last_status": "pay_only",
+  "name": "Luna Play",
+  "parked_until": "2027-01-18T17:51:41Z"
  },
  "lush-addiction": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:52:12Z",
+  "last_status": "pay_only",
+  "name": "Lush addiction",
+  "parked_until": "2027-01-18T17:52:12Z"
  },
  "lussocitta": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:52:43Z",
+  "last_status": "pay_only",
+  "name": "Lussocitta",
+  "parked_until": "2027-01-18T17:52:43Z"
  },
  "lux-lumens": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:53:14Z",
+  "last_status": "pay_only",
+  "name": "Lux Lumens",
+  "parked_until": "2027-01-18T17:53:14Z"
  },
  "luxffinity": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:53:45Z",
+  "last_status": "pay_only",
+  "name": "Luxffinity",
+  "parked_until": "2027-01-18T17:53:45Z"
  },
  "luxury-escapes": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:54:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T17:54:17Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:54:17Z",
+  "last_status": "ok",
+  "name": "Luxury Escapes",
+  "no_rate_count": 0
  },
  "luxus-digital": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:54:48Z",
+  "last_status": "pay_only",
+  "name": "Luxus Digital Lock",
+  "parked_until": "2027-01-18T17:54:48Z"
  },
  "luzerne": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:55:19Z",
+  "last_status": "pay_only",
+  "name": "Luzerne",
+  "parked_until": "2027-01-18T17:55:19Z"
  },
  "lylo-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:55:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T17:55:50Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:55:50Z",
+  "last_status": "ok",
+  "name": "LyLo",
+  "no_rate_count": 0
  },
  "lyte-protein": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:56:21Z",
+  "last_status": "pay_only",
+  "name": "Lyte Protein",
+  "parked_until": "2027-01-18T17:56:21Z"
  },
  "mac-cosmetics": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:56:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T17:56:52Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:56:52Z",
+  "last_status": "ok",
+  "name": "MAC Cosmetics",
+  "no_rate_count": 0
  },
  "macpaw": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:57:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.14
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.14
+   }
+  },
+  "current_since": "2026-12-19T17:57:24Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:57:24Z",
+  "last_status": "ok",
+  "name": "MacPaw",
+  "no_rate_count": 0
  },
  "macy": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:57:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T17:57:55Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:57:55Z",
+  "last_status": "ok",
+  "name": "Macy's Singapore",
+  "no_rate_count": 0
  },
  "madam-partum": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:58:26Z",
+  "last_status": "no_rate",
+  "name": "Madam Partum",
+  "no_rate_count": 1
  },
  "madametussauds": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T17:58:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-19T17:58:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T17:58:56Z",
+  "last_status": "ok",
+  "name": "Madame Tussauds Singapore",
+  "no_rate_count": 0
  },
  "mae-global-singapore": {
   "first_seen": "2026-12-19T03:29:04Z"
