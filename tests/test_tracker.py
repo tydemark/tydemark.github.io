@@ -17,6 +17,7 @@ FIX = ROOT / "tests" / "fixtures" / "shopback-nz"
 sys.path.insert(0, str(ROOT / "collector"))
 import parse_shopback as p  # noqa: E402
 import parse_kiwiwallet as kw  # noqa: E402
+import robots  # noqa: E402
 
 KW = ROOT / "tests" / "fixtures" / "kiwiwallet-nz"
 
@@ -57,6 +58,13 @@ class ParserTests(unittest.TestCase):
         self.assertEqual((r["name"], r["headline"]["value"]), ("Sephora", 4.0))
         r = p.parse_store_page("<html><head><title>Nike | Temporarily unavailable</title></head><body></body></html>")
         self.assertEqual(r["status"], "no_rate")
+
+    def test_robots_longest_match(self):
+        r = robots.Robots(read("robots.txt"), "TydemarkBot/1.0")
+        self.assertTrue(r.can_fetch("https://www.shopback.co.nz/kathmandu"))
+        self.assertFalse(r.can_fetch("https://www.shopback.co.nz/deals/abc"))
+        self.assertFalse(r.can_fetch("https://www.shopback.co.nz/mystery"))
+        self.assertEqual(r.crawl_delay, 30)
 
     def test_kiwiwallet_list(self):
         r = kw.parse_all_retailers((KW / "all-retailers.html").read_text(encoding="utf-8"), "https://www.kiwiwallet.co.nz")
