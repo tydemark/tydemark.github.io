@@ -7441,64 +7441,523 @@
   "no_rate_count": 0
  },
  "princess-highway": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:49:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T18:49:10Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:49:10Z",
+  "last_status": "ok",
+  "name": "Princess Highway",
+  "no_rate_count": 0
  },
  "princess-polly": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:49:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T18:49:41Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:49:41Z",
+  "last_status": "ok",
+  "name": "Princess Polly",
+  "no_rate_count": 0
  },
  "private-internet-access": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:50:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-19T18:50:12Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:50:12Z",
+  "last_status": "ok",
+  "name": "Private Internet Access",
+  "no_rate_count": 0
  },
  "proton": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:50:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T18:50:43Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:50:43Z",
+  "last_status": "ok",
+  "name": "Proton",
+  "no_rate_count": 0
  },
  "proviz": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:51:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T18:51:14Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:51:14Z",
+  "last_status": "ok",
+  "name": "Proviz",
+  "no_rate_count": 0
  },
  "puma": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:51:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T18:51:45Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:51:45Z",
+  "last_status": "ok",
+  "name": "Puma",
+  "no_rate_count": 0
  },
  "pure-milford": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:52:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T18:52:16Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:52:16Z",
+  "last_status": "ok",
+  "name": "Pure Milford",
+  "no_rate_count": 0
  },
  "purevpn": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:52:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.5
+   }
+  },
+  "current_since": "2026-12-19T18:52:47Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:52:47Z",
+  "last_status": "ok",
+  "name": "PureVPN",
+  "no_rate_count": 0
  },
  "qatar-airways": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:53:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T18:53:18Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:53:18Z",
+  "last_status": "ok",
+  "name": "Qatar Airways",
+  "no_rate_count": 0
  },
  "qt-hotels-and-resorts": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:53:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.75
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T18:53:49Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:53:49Z",
+  "last_status": "ok",
+  "name": "QT Hotels & Resorts",
+  "no_rate_count": 0
  },
  "quicklens": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:54:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T18:54:20Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:54:20Z",
+  "last_status": "ok",
+  "name": "Quicklens",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "radisson": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:54:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T18:54:51Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:54:51Z",
+  "last_status": "ok",
+  "name": "Radisson",
+  "no_rate_count": 0
  },
  "rakuten-travel": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:55:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T18:55:22Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:55:22Z",
+  "last_status": "ok",
+  "name": "Rakuten Travel",
+  "no_rate_count": 0
  },
  "ray-ban": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:55:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T18:55:53Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:55:53Z",
+  "last_status": "ok",
+  "name": "Ray-Ban",
+  "no_rate_count": 0
  },
  "rboutique": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:56:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T18:56:25Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:56:25Z",
+  "last_status": "ok",
+  "name": "RBoutique",
+  "no_rate_count": 0
  },
  "rc-co": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:56:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T18:56:56Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:56:56Z",
+  "last_status": "ok",
+  "name": "RC & CO",
+  "no_rate_count": 0
  },
  "readyset-travel-insurance": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:57:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T18:57:27Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:57:27Z",
+  "last_status": "ok",
+  "name": "ReadySet Travel Insurance",
+  "no_rate_count": 0
  },
  "red-rat-clothing": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:57:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T18:57:58Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:57:58Z",
+  "last_status": "ok",
+  "name": "Red Rat Clothing",
+  "no_rate_count": 0
  },
  "redballoon": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:58:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T18:58:29Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:58:29Z",
+  "last_status": "ok",
+  "name": "RedBalloon",
+  "no_rate_count": 0
  },
  "reebok": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T18:59:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T18:59:00Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T18:59:00Z",
+  "last_status": "ok",
+  "name": "Reebok",
+  "no_rate_count": 0
  },
  "regent-hotels-resorts": {
   "first_seen": "2026-12-19T04:48:08Z"
