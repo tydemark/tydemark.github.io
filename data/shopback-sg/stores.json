@@ -10560,124 +10560,535 @@
   "no_rate_count": 0
  },
  "prettyballerinas": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:13:20Z",
+  "last_status": "pay_only",
+  "name": "Pretty Ballerinas",
+  "parked_until": "2027-01-18T22:13:20Z"
  },
  "priceline": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:13:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T22:13:59Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:13:59Z",
+  "last_status": "ok",
+  "name": "Priceline",
+  "no_rate_count": 0
  },
  "prime-decor-furnishing": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:14:37Z",
+  "last_status": "pay_only",
+  "name": "Prime Decor Furnishing",
+  "parked_until": "2027-01-18T22:14:37Z"
  },
  "princess-gem": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:15:16Z",
+  "last_status": "pay_only",
+  "name": "Princess Gem",
+  "parked_until": "2027-01-18T22:15:16Z"
  },
  "princess-polly": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:15:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T22:15:54Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:15:54Z",
+  "last_status": "ok",
+  "name": "Princess Polly",
+  "no_rate_count": 0
  },
  "pristine-aroma": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:16:33Z",
+  "last_status": "pay_only",
+  "name": "Pristine Aroma",
+  "parked_until": "2027-01-18T22:16:33Z"
  },
  "privateinternetaccess-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:17:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 30.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-19T22:17:12Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:17:12Z",
+  "last_status": "ok",
+  "name": "Private Internet Access",
+  "no_rate_count": 0,
+  "terms": [
+   "The 30-day money-back guarantee applies to new subscribers who request a refund within 30 days of the initial purchase; refunds for app-store purchases follow Apple or Google terms instead."
+  ]
  },
  "propstation": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:17:51Z",
+  "last_status": "pay_only",
+  "name": "Propstation",
+  "parked_until": "2027-01-18T22:17:51Z"
  },
  "propup-store": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:18:30Z",
+  "last_status": "pay_only",
+  "name": "PropUp Store",
+  "parked_until": "2027-01-18T22:18:30Z"
  },
  "proton-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:19:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T22:19:08Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:19:08Z",
+  "last_status": "ok",
+  "name": "Proton",
+  "no_rate_count": 0
  },
  "protradersnetwork": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:19:47Z",
+  "last_status": "pay_only",
+  "name": "ProTradersNetwork",
+  "parked_until": "2027-01-18T22:19:47Z"
  },
  "prynwan": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:20:25Z",
+  "last_status": "pay_only",
+  "name": "Prynwan",
+  "parked_until": "2027-01-18T22:20:25Z"
  },
  "puma": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:21:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T22:21:04Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:21:04Z",
+  "last_status": "ok",
+  "name": "Puma SG",
+  "no_rate_count": 0
  },
  "purest-nest": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:21:43Z",
+  "last_status": "pay_only",
+  "name": "Purest Nest",
+  "parked_until": "2027-01-18T22:21:43Z"
  },
  "purevpn": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:22:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-19T22:22:21Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:22:21Z",
+  "last_status": "ok",
+  "name": "PureVPN",
+  "no_rate_count": 0
  },
  "purpur-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:23:00Z",
+  "last_status": "pay_only",
+  "name": "Purpur (Purpur (BG) Pte Ltd)",
+  "parked_until": "2027-01-18T22:23:00Z"
  },
  "push-pull-give": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:23:38Z",
+  "last_status": "pay_only",
+  "name": "Push Pull Give",
+  "parked_until": "2027-01-18T22:23:38Z"
  },
  "puttot": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:24:17Z",
+  "last_status": "pay_only",
+  "name": "Puttot Singapore",
+  "parked_until": "2027-01-18T22:24:17Z"
  },
  "q-menswear": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:24:55Z",
+  "last_status": "pay_only",
+  "name": "Q MENSWEAR",
+  "parked_until": "2027-01-18T22:24:55Z"
  },
  "qatarairways": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:25:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T22:25:33Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:25:33Z",
+  "last_status": "ok",
+  "name": "Qatar Airways",
+  "no_rate_count": 0
  },
  "qcare": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:26:12Z",
+  "last_status": "pay_only",
+  "name": "Qcare",
+  "parked_until": "2027-01-18T22:26:12Z"
  },
  "qt-hotels-resorts-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:26:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T22:26:50Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:26:50Z",
+  "last_status": "ok",
+  "name": "QT Hotels & Resorts",
+  "no_rate_count": 0
  },
  "quayaustralia": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:27:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T22:27:29Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:27:29Z",
+  "last_status": "ok",
+  "name": "Quay Australia",
+  "no_rate_count": 0
  },
  "quicksilver": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:28:07Z",
+  "last_status": "pay_only",
+  "name": "Quiksilver",
+  "parked_until": "2027-01-18T22:28:07Z"
  },
  "raab-family": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:28:46Z",
+  "last_status": "pay_only",
+  "name": "RaaB Family",
+  "parked_until": "2027-01-18T22:28:46Z"
  },
  "radissonhotels": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:29:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T22:29:24Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:29:24Z",
+  "last_status": "ok",
+  "name": "Radisson Hotels",
+  "no_rate_count": 0
  },
  "rakuten-travel": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:30:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T22:30:03Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:30:03Z",
+  "last_status": "ok",
+  "name": "Rakuten Travel",
+  "no_rate_count": 0
  },
  "randoseru": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:30:42Z",
+  "last_status": "pay_only",
+  "name": "Randoseru",
+  "parked_until": "2027-01-18T22:30:42Z"
  },
  "razer": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:31:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T22:31:20Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:31:20Z",
+  "last_status": "ok",
+  "name": "Razer",
+  "no_rate_count": 0
  },
  "rc-co-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:31:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T22:31:59Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:31:59Z",
+  "last_status": "ok",
+  "name": "RC & CO",
+  "no_rate_count": 0
  },
  "reality-yoga-pilates": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:32:38Z",
+  "last_status": "pay_only",
+  "name": "Reality Yoga & Pilates",
+  "parked_until": "2027-01-18T22:32:38Z"
  },
  "reculture-life": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:33:16Z",
+  "last_status": "pay_only",
+  "name": "Reculture Life",
+  "parked_until": "2027-01-18T22:33:16Z"
  },
  "red-coral-pilates": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:33:54Z",
+  "last_status": "pay_only",
+  "name": "Red Coral Pilates",
+  "parked_until": "2027-01-18T22:33:54Z"
  },
  "red-dot-running-company": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:34:33Z",
+  "last_status": "pay_only",
+  "name": "Red Dot Running Company",
+  "parked_until": "2027-01-18T22:34:33Z"
  },
  "reerth": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:35:11Z",
+  "last_status": "pay_only",
+  "name": "RE:ERTH",
+  "parked_until": "2027-01-18T22:35:11Z"
  },
  "refa": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:35:50Z",
+  "last_status": "pay_only",
+  "name": "Refa",
+  "parked_until": "2027-01-18T22:35:50Z"
  },
  "refash": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:36:28Z",
+  "last_status": "pay_only",
+  "name": "REFASH",
+  "parked_until": "2027-01-18T22:36:28Z"
  },
  "regina-specialties": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:37:07Z",
+  "last_status": "pay_only",
+  "name": "Regina Specialties",
+  "parked_until": "2027-01-18T22:37:07Z"
  },
  "resorts-world": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:37:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T22:37:45Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:37:45Z",
+  "last_status": "ok",
+  "name": "Resorts World",
+  "no_rate_count": 0
  },
  "retrosuperfuture": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:38:24Z",
+  "last_status": "pay_only",
+  "name": "Retrosuperfuture",
+  "parked_until": "2027-01-18T22:38:24Z"
  },
  "rever-goods": {
   "first_seen": "2026-12-19T03:29:04Z"
