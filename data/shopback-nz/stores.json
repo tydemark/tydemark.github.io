@@ -556,64 +556,548 @@
   "no_rate_count": 0
  },
  "angles90": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:45:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T05:45:01Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:45:01Z",
+  "last_status": "ok",
+  "name": "Angles90",
+  "no_rate_count": 0
  },
  "antonioli": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:45:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T05:45:32Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:45:32Z",
+  "last_status": "ok",
+  "name": "Antonioli",
+  "no_rate_count": 0
  },
  "apex-car-rentals": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:46:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T05:46:03Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:46:03Z",
+  "last_status": "ok",
+  "name": "Apex Car Rentals",
+  "no_rate_count": 0
  },
  "apple": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:46:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T05:46:34Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:46:34Z",
+  "last_status": "ok",
+  "name": "Apple",
+  "no_rate_count": 0
  },
  "apple-music": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:47:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 90.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 90.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 90.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 98.0
+   }
+  },
+  "current_since": "2026-12-19T05:47:05Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:47:05Z",
+  "last_status": "ok",
+  "name": "Apple Music",
+  "no_rate_count": 0
  },
  "appliances-online": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:47:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T05:47:36Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:47:36Z",
+  "last_status": "ok",
+  "name": "Appliances Online",
+  "no_rate_count": 0
  },
  "apt-collections": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:48:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T05:48:07Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:48:07Z",
+  "last_status": "ok",
+  "name": "Apt Collections",
+  "no_rate_count": 0
  },
  "arabianadventures": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:48:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T05:48:38Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:48:38Z",
+  "last_status": "ok",
+  "name": "Arabian Adventures",
+  "no_rate_count": 0
  },
  "arms-of-eve": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:49:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T05:49:09Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:49:09Z",
+  "last_status": "ok",
+  "name": "Arms Of Eve",
+  "no_rate_count": 0
  },
  "asos": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:49:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T05:49:40Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:49:40Z",
+  "last_status": "ok",
+  "name": "ASOS",
+  "no_rate_count": 0
  },
  "atura": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:50:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T05:50:10Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:50:10Z",
+  "last_status": "ok",
+  "name": "Atura",
+  "no_rate_count": 0
  },
  "aunt-betty": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:50:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T05:50:42Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:50:42Z",
+  "last_status": "ok",
+  "name": "Aunt Betty",
+  "no_rate_count": 0
  },
  "avast-software": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:51:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 15.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 98.0
+   }
+  },
+  "current_since": "2026-12-19T05:51:14Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:51:14Z",
+  "last_status": "ok",
+  "name": "Avast Software",
+  "no_rate_count": 0
  },
  "avid-hotels": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:51:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T05:51:45Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:51:45Z",
+  "last_status": "ok",
+  "name": "avid hotels",
+  "no_rate_count": 0
  },
  "avis": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:52:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T05:52:16Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:52:16Z",
+  "last_status": "ok",
+  "name": "Avis",
+  "no_rate_count": 0
  },
  "babbel": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:52:47Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 75.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 75.0
+   },
+   "standard": {
+    "unit": "$",
+    "value": 40.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 98.0
+   }
+  },
+  "current_since": "2026-12-19T05:52:47Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:52:47Z",
+  "last_status": "ok",
+  "name": "Babbel",
+  "no_rate_count": 0
  },
  "banner-buzz": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:53:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T05:53:18Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:53:18Z",
+  "last_status": "ok",
+  "name": "Banner Buzz",
+  "no_rate_count": 0
  },
  "banyantreebintan": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:53:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T05:53:49Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:53:49Z",
+  "last_status": "ok",
+  "name": "Banyan Tree Bintan",
+  "no_rate_count": 0
  },
  "bardot": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:54:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T05:54:20Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:54:20Z",
+  "last_status": "ok",
+  "name": "Bardot",
+  "no_rate_count": 0
  },
  "bardot-junior": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T05:54:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T05:54:51Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T05:54:51Z",
+  "last_status": "ok",
+  "name": "Bardot Junior",
+  "no_rate_count": 0
  },
  "base-blu": {
   "first_seen": "2026-12-19T04:48:08Z"
