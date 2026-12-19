@@ -552,124 +552,553 @@
   "no_rate_count": 0
  },
  "all-watches": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:49:11Z",
+  "last_status": "no_rate",
+  "name": "All Watches",
+  "no_rate_count": 1
  },
  "all-would-envy": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:49:42Z",
+  "last_status": "no_rate",
+  "name": "All Would Envy",
+  "no_rate_count": 1
  },
  "allianz": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T04:50:15Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 52.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 52.0
+   }
+  },
+  "current_since": "2026-12-19T04:50:15Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:50:15Z",
+  "last_status": "ok",
+  "name": "Allianz Travel Insurance",
+  "no_rate_count": 0
  },
  "allsole": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:50:46Z",
+  "last_status": "no_rate",
+  "name": "Allsole",
+  "no_rate_count": 1
  },
  "alluora": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:51:18Z",
+  "last_status": "no_rate",
+  "name": "Alluora",
+  "no_rate_count": 1
  },
  "alodge": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:51:49Z",
+  "last_status": "no_rate",
+  "name": "Alodge",
+  "no_rate_count": 1
  },
  "alternative-airlines": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T04:52:20Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 12.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-19T04:52:20Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:52:20Z",
+  "last_status": "ok",
+  "name": "Alternative Airlines (flights)",
+  "no_rate_count": 0
  },
  "althea": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T04:52:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T04:52:51Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:52:51Z",
+  "last_status": "ok",
+  "name": "Althea",
+  "no_rate_count": 0
  },
  "amazon": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T04:53:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T04:53:22Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:53:22Z",
+  "last_status": "ok",
+  "name": "Amazon SG",
+  "no_rate_count": 0
  },
  "amber-baltic-jewellery": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:53:53Z",
+  "last_status": "no_rate",
+  "name": "Amber Baltic Jewellery",
+  "no_rate_count": 1
  },
  "amber-yoga": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:54:24Z",
+  "last_status": "no_rate",
+  "name": "Amber Yoga",
+  "no_rate_count": 1
  },
  "ameliorate": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T04:54:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T04:54:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:54:56Z",
+  "last_status": "ok",
+  "name": "Ameliorate",
+  "no_rate_count": 0
  },
  "american-tourister-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T04:55:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T04:55:27Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:55:27Z",
+  "last_status": "ok",
+  "name": "American Tourister",
+  "no_rate_count": 0
  },
  "amore-mall": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T04:55:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T04:55:58Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:55:58Z",
+  "last_status": "ok",
+  "name": "Amore Mall",
+  "no_rate_count": 0
  },
  "ana-hana": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:56:29Z",
+  "last_status": "no_rate",
+  "name": "Ana Hana",
+  "no_rate_count": 1
  },
  "anarchy-club": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:57:00Z",
+  "last_status": "no_rate",
+  "name": "Anarchy Club",
+  "no_rate_count": 1
  },
  "anatara": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:57:32Z",
+  "last_status": "no_rate",
+  "name": "Anatara",
+  "no_rate_count": 1
  },
  "angel-aurora": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:58:03Z",
+  "last_status": "no_rate",
+  "name": "ANGELAURORA",
+  "no_rate_count": 1
  },
  "anta": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T04:58:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T04:58:34Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:58:34Z",
+  "last_status": "ok",
+  "name": "ANTA",
+  "no_rate_count": 0
  },
  "anti-clockwise": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:59:05Z",
+  "last_status": "no_rate",
+  "name": "Anticlockwise",
+  "no_rate_count": 1
  },
  "antidote": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T04:59:36Z",
+  "last_status": "no_rate",
+  "name": "Antidote",
+  "no_rate_count": 1
  },
  "antonioli": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:00:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T05:00:07Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:00:07Z",
+  "last_status": "ok",
+  "name": "Antonioli",
+  "no_rate_count": 0
  },
  "any-day-florist": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:00:38Z",
+  "last_status": "no_rate",
+  "name": "Any Day Florist",
+  "no_rate_count": 1
  },
  "anya-active": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:01:09Z",
+  "last_status": "no_rate",
+  "name": "Anya Active",
+  "no_rate_count": 1
  },
  "aphy-active": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:01:41Z",
+  "last_status": "no_rate",
+  "name": "Aphy Active",
+  "no_rate_count": 1
  },
  "apol-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:02:12Z",
+  "last_status": "no_rate",
+  "name": "APOL",
+  "no_rate_count": 1
  },
  "apple-music": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:02:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-19T05:02:43Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:02:43Z",
+  "last_status": "ok",
+  "name": "Apple Music",
+  "no_rate_count": 0
  },
  "apple-online-store": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:03:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T05:03:15Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:03:15Z",
+  "last_status": "ok",
+  "name": "Apple Store Online",
+  "no_rate_count": 0
  },
  "aptimos": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:03:46Z",
+  "last_status": "no_rate",
+  "name": "Aptimos",
+  "no_rate_count": 1
  },
  "arabianadventures": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:04:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T05:04:17Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:04:17Z",
+  "last_status": "ok",
+  "name": "Arabian Adventures",
+  "no_rate_count": 0
  },
  "arden-teal": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:04:48Z",
+  "last_status": "no_rate",
+  "name": "Arden Teal",
+  "no_rate_count": 1
  },
  "aromatic-global": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:05:19Z",
+  "last_status": "no_rate",
+  "name": "Aromatic Global",
+  "no_rate_count": 1
  },
  "arsenal-direct": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:05:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T05:05:51Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:05:51Z",
+  "last_status": "ok",
+  "name": "Arsenal Direct",
+  "no_rate_count": 0
  },
  "art-salwa": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:06:22Z",
+  "last_status": "no_rate",
+  "name": "Art Salwa",
+  "no_rate_count": 1
  },
  "artclay-asia": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:06:53Z",
+  "last_status": "no_rate",
+  "name": "ArtClay Asia",
+  "no_rate_count": 1
  },
  "ascott-star-rewards-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:07:24Z",
+  "last_status": "no_rate",
+  "name": "Ascott Star Rewards",
+  "no_rate_count": 1
  },
  "ashford": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:07:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T05:07:57Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:07:57Z",
+  "last_status": "ok",
+  "name": "Ashford",
+  "no_rate_count": 0
  },
  "ashley-summer": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:08:28Z",
+  "last_status": "no_rate",
+  "name": "Ashley Summer",
+  "no_rate_count": 1
  },
  "asia-excel": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:08:59Z",
+  "last_status": "no_rate",
+  "name": "Asia Excel",
+  "no_rate_count": 1
  },
  "asos": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:09:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T05:09:30Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:09:30Z",
+  "last_status": "ok",
+  "name": "ASOS",
+  "no_rate_count": 0
  },
  "asus": {
   "first_seen": "2026-12-19T03:29:04Z"
