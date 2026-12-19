@@ -1,0 +1,57 @@
+# Tydemark v3
+
+Tydemark records cashback rates and turns them into a rate history site. The code lives in the GitHub repository `tydemark/tydemark.github.io` (account: tydemark), which runs collection every hour on free GitHub Actions.
+
+## What's running
+
+| Site | Checked |
+|---|---|
+| ShopBack New Zealand | Every store, in hourly batches |
+| ShopBack Australia | Every store, in hourly batches (ShopBack asks for 30 seconds between pages) |
+| ShopBack Singapore | Every store, in hourly batches. Stores that only offer ShopBack Pay in-store deals are set aside for 30 days |
+| Kiwiwallet New Zealand | Every store, once a day, from one page |
+
+## The design
+
+The site uses the Tideline look: navy and sea green, Space Grotesk headings, Inter text with even-width figures, and a wave logo. The design canvas and a preview built from sample data are on claude.ai as "Tydemark website design v1" and "Tydemark design preview v3". The look lives in `site/build.py` and `site/static/style.css`.
+
+## Publish the site
+
+The site is public at https://tydemark.github.io. These are the settings that publish it:
+
+1. Settings, then Pages. Under Build and deployment, keep Source on **GitHub Actions**.
+2. Settings, then Secrets and variables, then Actions, then Variables. Add `PUBLISH_SITE` with the value `true`.
+3. Each hourly run rebuilds and republishes it.
+
+Kiwiwallet's rates are on the public site while Tydemark earns nothing. Its terms limit use of its site to personal, non-commercial use, so get Kiwiwallet's written permission before adding any referral link, advert or other income to the site. To take Kiwiwallet off the public site but keep collecting its rates, add `"publish": false` to its entry in `config.json`.
+
+## Referral links
+
+Each site in `config.json` has a `referral` entry. Fill in `url` with your refer-a-friend link and `you_get` with the new-member bonus, for example `$10`. The labelled referral box then appears on that site's pages. Left empty, it stays hidden.
+
+## Turn a site on or off
+
+Set `"enabled": false` for that site in `config.json` and remove it from the `site:` list in `.github/workflows/collect.yml`. Another ShopBack country takes a copy of the `shopback-sg` entry with the new address and currency, plus its name in that list.
+
+## What's in the folder
+
+| Path | Purpose |
+|---|---|
+| `collector/collect.py` | Picks the stores due for a check, fetches them at each site's pace, records changes |
+| `collector/robots.py` | Reads robots.txt the standard way (longest matching rule wins) |
+| `collector/parse_shopback.py`, `collector/parse_kiwiwallet.py` | Read the rates from each site's pages |
+| `site/build.py`, `site/static/` | Build the static site from the data |
+| `data/{site}/` | `stores.json` (latest per store), `history/` (every change per store), `runs.jsonl` (one line per run) |
+| `.github/workflows/collect.yml` | Hourly schedule, one job per site, saves data, publishes when `PUBLISH_SITE` is on |
+| `tests/` | `python3 -m unittest discover -s tests` (12 tests) |
+| `docs/copy_v3.md` | Current site copy for review |
+| `docs/plan_v2.md` | Sites, rules, costs and the earnings estimate |
+
+## When something breaks
+
+GitHub emails the tydemark account when a job fails.
+
+- **Exit code 2:** the site refused or rate limited a request. One now and then is normal. Several in a row means a block.
+- **Exit code 3:** most pages loaded without a readable rate, so the site has probably changed its layout.
+
+To pause everything, open Actions, then Collect rates, then the three dots menu, and choose Disable workflow.

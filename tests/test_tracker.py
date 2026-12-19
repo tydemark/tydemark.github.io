@@ -134,6 +134,7 @@ class EndToEnd(unittest.TestCase):
         threading.Thread(target=self.srv.serve_forever, daemon=True).start()
         cfg = json.loads((ROOT / "config.json").read_text())
         cfg["sites"]["kiwiwallet-nz"]["min_expected_stores"] = 3
+        cfg["sites"]["kiwiwallet-nz"]["publish"] = True
         self.cfg_path = self.tmp / "config.json"
         self.cfg_path.write_text(json.dumps(cfg))
         self.env = dict(os.environ, TRACKER_BASE_URL_OVERRIDE=base, TRACKER_MIN_DELAY_OVERRIDE="0")

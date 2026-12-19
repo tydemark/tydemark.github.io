@@ -196,7 +196,8 @@ def main():
 
     cfg = json.loads(Path(a.config).read_text(encoding="utf-8"))
     brand = cfg["brand"]
-    sites = {k: v for k, v in cfg["sites"].items() if v.get("enabled")}
+    # "publish": false keeps collecting a site's rates but leaves it off the public site
+    sites = {k: v for k, v in cfg["sites"].items() if v.get("enabled") and v.get("publish", True)}
     portals = [s["portal"] for s in sites.values()]
     site_url = brand["site_url"].rstrip("/")
     data_dir = Path(a.data)
@@ -394,6 +395,11 @@ q.addEventListener('input',show)})();</script>"""
     contact = brand.get("contact_email")
     names = [f"{s['portal']} {s['country_name']}" for s in sites.values()]
     portal_list = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else "".join(names)
+    pays = ""
+    if any((s_.get("referral") or {}).get("url") for s_ in sites.values()):
+        pays = ("<h2>How the site pays for itself</h2>\n<p>Some links are referral links and are labelled as referral links. "
+                "If you join a cashback site through one, that site pays us a referral bonus once your first cashback is "
+                "confirmed. It costs you nothing.</p>\n")
     about = f"""<section class="wrap page-head"><div class="title-row"><h1>How {E(brand['name'])} works</h1></div></section>
 <section class="wrap" style="margin-top:0"><div class="card prose">
 <h2>What we record</h2>
@@ -403,9 +409,7 @@ q.addEventListener('input',show)})();</script>"""
 <p>We only read pages anyone can see without signing in. We follow each site's robots.txt, including any request to wait between pages, and our crawler names itself so each site can see who is visiting.</p>
 <h2>Check before you buy</h2>
 <p>Rates change without notice and some only apply to certain products. Always confirm the rate and the terms on the cashback site before you shop.</p>
-<h2>How the site pays for itself</h2>
-<p>Some links are referral links and are labelled as referral links. If you join a cashback site through one, that site pays us a referral bonus once your first cashback is confirmed. It costs you nothing.</p>
-<h2>Independent</h2>
+{pays}<h2>Independent</h2>
 <p>{E(brand['name'])} is not affiliated with, endorsed by or sponsored by any of the cashback sites it tracks. Their names are trademarks of their owners.</p>
 {f'<h2>Contact</h2><p><a href="mailto:{E(contact)}">{E(contact)}</a></p>' if contact else ''}
 </div></section>"""
