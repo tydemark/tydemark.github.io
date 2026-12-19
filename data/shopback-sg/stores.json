@@ -6481,124 +6481,449 @@
   "no_rate_count": 0
  },
  "ilash-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:42:46Z",
+  "last_status": "pay_only",
+  "name": "iLASH Singapore",
+  "parked_until": "2027-01-18T14:42:46Z"
  },
  "illa-nocte": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:43:17Z",
+  "last_status": "pay_only",
+  "name": "ILLA NOCTE",
+  "parked_until": "2027-01-18T14:43:17Z"
  },
  "imala": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:43:48Z",
+  "last_status": "pay_only",
+  "name": "IMALA",
+  "parked_until": "2027-01-18T14:43:48Z"
  },
  "income-insurance": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:44:19Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Insurance",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-19T14:44:19Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:44:19Z",
+  "last_status": "ok",
+  "name": "Income Insurance",
+  "no_rate_count": 0,
+  "terms": [
+   "Does Income Insurance have a new customer discount in Singapore?"
+  ]
  },
  "indosole": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:44:50Z",
+  "last_status": "pay_only",
+  "name": "Indosole",
+  "parked_until": "2027-01-18T14:44:50Z"
  },
  "infantino": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:45:21Z",
+  "last_status": "pay_only",
+  "name": "Infantino",
+  "parked_until": "2027-01-18T14:45:21Z"
  },
  "infitnity-fitness": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:45:53Z",
+  "last_status": "pay_only",
+  "name": "Infitnity Fitness",
+  "parked_until": "2027-01-18T14:45:53Z"
  },
  "innerstatement": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:46:24Z",
+  "last_status": "pay_only",
+  "name": "Inner Statement",
+  "parked_until": "2027-01-18T14:46:24Z"
  },
  "innisfree": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:46:56Z",
+  "last_status": "pay_only",
+  "name": "Innisfree",
+  "parked_until": "2027-01-18T14:46:56Z"
  },
  "insta360-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:47:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T14:47:27Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:47:27Z",
+  "last_status": "ok",
+  "name": "Insta360",
+  "no_rate_count": 0
  },
  "instantpot": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:47:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T14:47:59Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:47:59Z",
+  "last_status": "ok",
+  "name": "Instant Pot",
+  "no_rate_count": 0
  },
  "intero": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:48:30Z",
+  "last_status": "pay_only",
+  "name": "Intero",
+  "parked_until": "2027-01-18T14:48:30Z"
  },
  "interstellar-goods": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:49:01Z",
+  "last_status": "pay_only",
+  "name": "Interstellar Goods",
+  "parked_until": "2027-01-18T14:49:01Z"
  },
  "intimeincense": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:49:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T14:49:31Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:49:31Z",
+  "last_status": "ok",
+  "name": "In Time Incense",
+  "no_rate_count": 0
  },
  "iqueen": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:50:02Z",
+  "last_status": "pay_only",
+  "name": "iQueen",
+  "parked_until": "2027-01-18T14:50:02Z"
  },
  "irun": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:50:33Z",
+  "last_status": "pay_only",
+  "name": "iRun",
+  "parked_until": "2027-01-18T14:50:33Z"
  },
  "irvins-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:51:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T14:51:04Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:51:04Z",
+  "last_status": "ok",
+  "name": "IRVINS",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "ishopchangi-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:51:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-19T14:51:35Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:51:35Z",
+  "last_status": "ok",
+  "name": "iShopChangi",
+  "no_rate_count": 0
  },
  "island-run-club": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:52:06Z",
+  "last_status": "pay_only",
+  "name": "Island Run Club",
+  "parked_until": "2027-01-18T14:52:06Z"
  },
  "itai-sports": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:52:38Z",
+  "last_status": "pay_only",
+  "name": "ITAI Sports",
+  "parked_until": "2027-01-18T14:52:38Z"
  },
  "iven-betta": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:53:09Z",
+  "last_status": "pay_only",
+  "name": "Iven Betta",
+  "parked_until": "2027-01-18T14:53:09Z"
  },
  "j-platform": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:53:40Z",
+  "last_status": "pay_only",
+  "name": "J PLATFORM",
+  "parked_until": "2027-01-18T14:53:40Z"
  },
  "jabra": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:54:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T14:54:11Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:54:11Z",
+  "last_status": "ok",
+  "name": "Jabra",
+  "no_rate_count": 0
  },
  "jaedals": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:54:43Z",
+  "last_status": "pay_only",
+  "name": "Jaedals",
+  "parked_until": "2027-01-18T14:54:43Z"
  },
  "jal-yoga": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:55:14Z",
+  "last_status": "pay_only",
+  "name": "Jal Yoga",
+  "parked_until": "2027-01-18T14:55:14Z"
  },
  "jamstones": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:55:45Z",
+  "last_status": "pay_only",
+  "name": "Jamstones",
+  "parked_until": "2027-01-18T14:55:45Z"
  },
  "japhethchiara": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:56:16Z",
+  "last_status": "pay_only",
+  "name": "JAPHETHCHIARA",
+  "parked_until": "2027-01-18T14:56:16Z"
  },
  "jarrons-co": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:56:48Z",
+  "last_status": "pay_only",
+  "name": "JARRONS & CO.",
+  "parked_until": "2027-01-18T14:56:48Z"
  },
  "jbl-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:57:19Z",
+  "last_status": "pay_only",
+  "name": "JBL",
+  "parked_until": "2027-01-18T14:57:19Z"
  },
  "jd-sports": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:57:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T14:57:50Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:57:50Z",
+  "last_status": "ok",
+  "name": "JD Sports",
+  "no_rate_count": 0,
+  "terms": [
+   "JD Sports Singapore typically issues its own promo codes around newsletter sign-up, first-order welcome offers, app-only campaigns and headline sale windows (9.9, 11.11, 12.12, GSS, Black Friday).",
+   "Yes, JD Sports publishes its own promo codes on its site and in its email newsletter, usually tied to sign-up, first orders and sale windows."
+  ]
  },
  "jeep-sing-fashion": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:58:22Z",
+  "last_status": "pay_only",
+  "name": "Jeep Sing Fashion",
+  "parked_until": "2027-01-18T14:58:22Z"
  },
  "jeff-and-belle": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:58:53Z",
+  "last_status": "pay_only",
+  "name": "JEFF AND BELLE",
+  "parked_until": "2027-01-18T14:58:53Z"
  },
  "jemaimeco": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:59:24Z",
+  "last_status": "pay_only",
+  "name": "JEMAIME.CO",
+  "parked_until": "2027-01-18T14:59:24Z"
  },
  "jepetz": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:59:55Z",
+  "last_status": "pay_only",
+  "name": "Jepetz",
+  "parked_until": "2027-01-18T14:59:55Z"
  },
  "jetpac-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:00:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T15:00:26Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:00:26Z",
+  "last_status": "ok",
+  "name": "Jetpac",
+  "no_rate_count": 0,
+  "terms": [
+   "Savings come from platform-wide promo codes (first-purchase discount, mega-sale windows), referral credits when you invite friends to Jetpac, and periodic returning-customer email offers."
+  ]
  },
  "jj-gold-fine-jewellery": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:00:57Z",
+  "last_status": "pay_only",
+  "name": "JJ Gold Fine Jewellery",
+  "parked_until": "2027-01-18T15:00:57Z"
  },
  "jl-heart": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:01:28Z",
+  "last_status": "pay_only",
+  "name": "JL Heart",
+  "parked_until": "2027-01-18T15:01:28Z"
  },
  "jovial-crystals": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:02:00Z",
+  "last_status": "pay_only",
+  "name": "Jovial Crystals",
+  "parked_until": "2027-01-18T15:02:00Z"
  },
  "jungsaemmool": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:02:31Z",
+  "last_status": "pay_only",
+  "name": "JUNGSAEMMOOL",
+  "parked_until": "2027-01-18T15:02:31Z"
  },
  "just-anthony": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:03:02Z",
+  "last_status": "pay_only",
+  "name": "Just Anthony",
+  "parked_until": "2027-01-18T15:03:02Z"
  },
  "jyx-shop": {
   "first_seen": "2026-12-19T03:29:04Z"
