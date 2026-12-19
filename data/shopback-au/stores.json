@@ -7300,184 +7300,1473 @@
   "no_rate_count": 0
  },
  "compass-hospitality": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:19:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-19T11:19:09Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:19:09Z",
+  "last_status": "ok",
+  "name": "Compass Hospitality",
+  "no_rate_count": 0
  },
  "connetix": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:19:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-19T11:19:39Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:19:39Z",
+  "last_status": "ok",
+  "name": "Connetix",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "connor": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:20:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.1
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-19T11:20:11Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:20:11Z",
+  "last_status": "ok",
+  "name": "Connor",
+  "no_rate_count": 0
  },
  "conns-home-plus": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:20:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-19T11:20:42Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:20:42Z",
+  "last_status": "ok",
+  "name": "Conns HomePlus",
+  "no_rate_count": 0
  },
  "conserving-beauty": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:21:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T11:21:13Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:21:13Z",
+  "last_status": "ok",
+  "name": "Conserving Beauty",
+  "no_rate_count": 0
  },
  "contiki": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:21:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T11:21:44Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:21:44Z",
+  "last_status": "ok",
+  "name": "Contiki",
+  "no_rate_count": 0
  },
  "converse": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:22:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T11:22:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:22:15Z",
+  "last_status": "ok",
+  "name": "Converse",
+  "no_rate_count": 0
  },
  "cookware-brands": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:22:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-19T11:22:47Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:22:47Z",
+  "last_status": "ok",
+  "name": "Cookware Brands",
+  "no_rate_count": 0
  },
  "coolthings-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:23:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.2
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T11:23:17Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:23:17Z",
+  "last_status": "ok",
+  "name": "CoolThings Australia",
+  "no_rate_count": 0
  },
  "corbona": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:23:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 11.9
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 11.9
+   }
+  },
+  "current_since": "2026-12-19T11:23:48Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:23:48Z",
+  "last_status": "ok",
+  "name": "Corbona",
+  "no_rate_count": 0
  },
  "cordis-hong-kong": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:24:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T11:24:20Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:24:20Z",
+  "last_status": "ok",
+  "name": "Cordis (Hong Kong)",
+  "no_rate_count": 0
  },
  "cordishotels": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:24:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T11:24:51Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:24:51Z",
+  "last_status": "ok",
+  "name": "Cordis Hotels & Resorts (Pacific)",
+  "no_rate_count": 0
  },
  "cos": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:25:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T11:25:22Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:25:22Z",
+  "last_status": "ok",
+  "name": "COS",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "cosmetic-capital": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:25:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.7
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.7
+   }
+  },
+  "current_since": "2026-12-19T11:25:53Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:25:53Z",
+  "last_status": "ok",
+  "name": "Cosmetic Capital",
+  "no_rate_count": 0
  },
  "costway": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:26:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T11:26:24Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:26:24Z",
+  "last_status": "ok",
+  "name": "Costway",
+  "no_rate_count": 0
  },
  "cosy-camp": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:26:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T11:26:55Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:26:55Z",
+  "last_status": "ok",
+  "name": "Cosy Camp",
+  "no_rate_count": 0
  },
  "cotton-on-body": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:27:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T11:27:25Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:27:25Z",
+  "last_status": "ok",
+  "name": "Cotton On BODY",
+  "no_rate_count": 0
  },
  "cotton-on-co": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:27:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T11:27:56Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:27:56Z",
+  "last_status": "ok",
+  "name": "Cotton On & Co",
+  "no_rate_count": 0,
+  "terms": [
+   "New members get a free delivery code for a first order of $30 or more, plus bonus points for sharing a birthday or following the brands on social.",
+   "New Perks members get a free delivery code for a first order over a minimum spend."
+  ]
  },
  "cotton-on-kids": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:28:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T11:28:27Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:28:27Z",
+  "last_status": "ok",
+  "name": "Cotton On KIDS",
+  "no_rate_count": 0
  },
  "country-road": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:28:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T11:28:58Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:28:58Z",
+  "last_status": "ok",
+  "name": "Country Road",
+  "no_rate_count": 0
  },
  "coursera": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:29:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 7.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T11:29:29Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:29:29Z",
+  "last_status": "ok",
+  "name": "Coursera",
+  "no_rate_count": 0
  },
  "cover-more-travel-insurance": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:30:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Insurance",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T11:30:00Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:30:00Z",
+  "last_status": "ok",
+  "name": "Cover-More Travel Insurance",
+  "no_rate_count": 0
  },
  "crazy-sales": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:30:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T11:30:30Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:30:30Z",
+  "last_status": "ok",
+  "name": "Crazy Sales",
+  "no_rate_count": 0
  },
  "cremm": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:31:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-19T11:31:01Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:31:01Z",
+  "last_status": "ok",
+  "name": "Cremm",
+  "no_rate_count": 0
  },
  "crocs-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:31:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 14.0
+   }
+  },
+  "current_since": "2026-12-19T11:31:32Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:31:32Z",
+  "last_status": "ok",
+  "name": "Crocs",
+  "no_rate_count": 0,
+  "terms": [
+   "Kids' sizing runs on the C size ladder distinct from the adult M/W chart, so double-checking the size guide before ordering matters, especially since a Crocs Club welcome offer usually applies only to the first purchase.",
+   "For a first purchase, joining Crocs Club gives a welcome offer, so waiting out a sitewide window is not the only route.",
+   "For Australian shoppers planning any Crocs purchase in the next twelve months, joining is a low-friction way to lower the first-order price and receive periodic member offers."
+  ]
  },
  "crop-shop-boutique": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:32:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T11:32:03Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:32:03Z",
+  "last_status": "ok",
+  "name": "Crop Shop Boutique",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer & Non-Sale Item",
+   "New Customer & Sale Item"
+  ]
  },
  "crowne-plaza": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:32:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T11:32:34Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:32:34Z",
+  "last_status": "ok",
+  "name": "Crowne Plaza",
+  "no_rate_count": 0
  },
  "crypto": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:33:05Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 64.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 64.0
+   }
+  },
+  "current_since": "2026-12-19T11:33:05Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:33:05Z",
+  "last_status": "ok",
+  "name": "Crypto.com",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers (First Transaction)"
+  ]
  },
  "cult-beauty": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:33:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T11:33:37Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:33:37Z",
+  "last_status": "ok",
+  "name": "Cult Beauty",
+  "no_rate_count": 0
  },
  "culturekings": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:34:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T11:34:08Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:34:08Z",
+  "last_status": "ok",
+  "name": "Culture Kings",
+  "no_rate_count": 0
  },
  "cupshe": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:34:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T11:34:39Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:34:39Z",
+  "last_status": "ok",
+  "name": "CUPSHE",
+  "no_rate_count": 0
  },
  "curtain-wonderland": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:35:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T11:35:10Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:35:10Z",
+  "last_status": "ok",
+  "name": "Curtain Wonderland",
+  "no_rate_count": 0
  },
  "cyberghost-vpn": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:35:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-19T11:35:40Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:35:40Z",
+  "last_status": "ok",
+  "name": "CyberGhost VPN",
+  "no_rate_count": 0,
+  "terms": [
+   "ShopBack also upsizes VPN Cashback from time to time, and because the ShopBack CyberGhost VPN listing is for new customers only, it pays to line up a CyberGhost campaign price with a strong ShopBack rate.",
+   "Each brand has its own ShopBack listing, and Cashback tracks only when you click through from that brand's own ShopBack page as a new customer."
+  ]
  },
  "damac-hotels-and-resorts": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:36:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.3
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.3
+   }
+  },
+  "current_since": "2026-12-19T11:36:12Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:36:12Z",
+  "last_status": "ok",
+  "name": "DAMAC Hotels and Resorts",
+  "no_rate_count": 0
  },
  "dangerfield": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:36:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.2
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T11:36:43Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:36:43Z",
+  "last_status": "ok",
+  "name": "Dangerfield",
+  "no_rate_count": 0,
+  "terms": [
+   "Its standing offer is a welcome discount on your first order when you subscribe to the newsletter."
+  ]
  },
  "daniel-wellington": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:37:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T11:37:13Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:37:13Z",
+  "last_status": "ok",
+  "name": "Daniel Wellington",
+  "no_rate_count": 0
  },
  "david-jones": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:37:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.35
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.35
+   }
+  },
+  "current_since": "2026-12-19T11:37:44Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:37:44Z",
+  "last_status": "ok",
+  "name": "David Jones",
+  "no_rate_count": 0,
+  "terms": [
+   "David Jones Australia occasionally issues its own promo codes tied to newsletter signup, first-order welcome offers, David Jones Rewards member exclusives, and app-only tiers."
+  ]
  },
  "david-lawrence": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:38:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.3
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.3
+   }
+  },
+  "current_since": "2026-12-19T11:38:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:38:15Z",
+  "last_status": "ok",
+  "name": "David Lawrence",
+  "no_rate_count": 0
  },
  "db-desginer-brands": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:38:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.4
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.4
+   }
+  },
+  "current_since": "2026-12-19T11:38:47Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:38:47Z",
+  "last_status": "ok",
+  "name": "DB Designer Brands",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "dc-shoes": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:39:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T11:39:18Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:39:18Z",
+  "last_status": "ok",
+  "name": "DC Shoes",
+  "no_rate_count": 0
  },
  "deadly-ponies": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:39:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T11:39:50Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:39:50Z",
+  "last_status": "ok",
+  "name": "Deadly Ponies",
+  "no_rate_count": 0
  },
  "deaf-lottery": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:40:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T11:40:21Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:40:21Z",
+  "last_status": "ok",
+  "name": "Deaf Lottery",
+  "no_rate_count": 0
  },
  "decjuba": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:40:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-19T11:40:52Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:40:52Z",
+  "last_status": "ok",
+  "name": "DECJUBA",
+  "no_rate_count": 0
  },
  "decorug": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:41:23Z",
+  "last_status": "no_rate",
+  "name": "DecoRug",
+  "no_rate_count": 1
  },
  "delonghi": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:41:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-19T11:41:54Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:41:54Z",
+  "last_status": "ok",
+  "name": "De'Longhi",
+  "no_rate_count": 0
  },
  "depop": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:42:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T11:42:25Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:42:25Z",
+  "last_status": "ok",
+  "name": "Depop",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "designer-appliances": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:42:55Z",
+  "last_status": "no_rate",
+  "name": "Designer Appliances",
+  "no_rate_count": 1
  },
  "designer-plants": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:43:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T11:43:26Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:43:26Z",
+  "last_status": "ok",
+  "name": "Designer Plants",
+  "no_rate_count": 0
  },
  "designer-vertical-gardens": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:43:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T11:43:58Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:43:58Z",
+  "last_status": "ok",
+  "name": "Designer Vertical Gardens",
+  "no_rate_count": 0
  },
  "dfb-fanshop": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:44:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-19T11:44:29Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:44:29Z",
+  "last_status": "ok",
+  "name": "DFB-Fanshop",
+  "no_rate_count": 0
  },
  "diesel": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:45:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.2
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T11:45:01Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:45:01Z",
+  "last_status": "ok",
+  "name": "Diesel",
+  "no_rate_count": 0
  },
  "digidirect": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:45:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T11:45:32Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:45:32Z",
+  "last_status": "ok",
+  "name": "digiDirect",
+  "no_rate_count": 0
  },
  "digital-goods": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:46:03Z",
+  "last_status": "no_rate",
+  "name": "Digital & VPNs",
+  "no_rate_count": 1
  },
  "direct-ferries": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:46:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-19T11:46:34Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:46:34Z",
+  "last_status": "ok",
+  "name": "Direct Ferries",
+  "no_rate_count": 0
  },
  "discover-cars": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:47:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 17.5
+  },
+  "category": "Transport",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 17.5
+   }
+  },
+  "current_since": "2026-12-19T11:47:05Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:47:05Z",
+  "last_status": "ok",
+  "name": "Discover Cars",
+  "no_rate_count": 0
  },
  "disney-plus": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:47:36Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 30.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 30.0
+   },
+   "standard": {
+    "unit": "$",
+    "value": 15.0
+   },
+   "upsized": {
+    "unit": "$",
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-19T11:47:36Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:47:36Z",
+  "last_status": "ok",
+  "name": "Disney+",
+  "no_rate_count": 0,
+  "terms": [
+   "New sign-ups activated through the ShopBack Disney+ merchant page earn Cashback at the current published rate on eligible new subscriptions.",
+   "These features apply whichever plan you buy; ShopBack Cashback at the rate shown depends only on choosing an annual plan as a new customer."
+  ]
  },
  "divano": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:48:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T11:48:07Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:48:07Z",
+  "last_status": "ok",
+  "name": "Divano",
+  "no_rate_count": 0
  },
  "dji": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:48:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T11:48:37Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:48:37Z",
+  "last_status": "ok",
+  "name": "DJI",
+  "no_rate_count": 0
  },
  "dl-chic": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:49:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T11:49:08Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:49:08Z",
+  "last_status": "ok",
+  "name": "DL Chic",
+  "no_rate_count": 0
  },
  "do-not-age": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T11:49:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T11:49:39Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T11:49:39Z",
+  "last_status": "ok",
+  "name": "DoNotAge",
+  "no_rate_count": 0
  },
  "dodo-power-and-gas": {
   "first_seen": "2026-12-19T05:43:51Z"
