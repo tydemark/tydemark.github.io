@@ -1101,124 +1101,435 @@
   "no_rate_count": 0
  },
  "asus": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:44:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T05:44:54Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:44:54Z",
+  "last_status": "ok",
+  "name": "ASUS",
+  "no_rate_count": 0
  },
  "atom": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:45:26Z",
+  "last_status": "no_rate",
+  "name": "ATOM",
+  "no_rate_count": 1
  },
  "atura-hotels-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:45:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T05:45:57Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:45:57Z",
+  "last_status": "ok",
+  "name": "Atura Hotels",
+  "no_rate_count": 0
  },
  "atwood": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:46:28Z",
+  "last_status": "no_rate",
+  "name": "Atwood",
+  "no_rate_count": 1
  },
  "augustberg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:47:00Z",
+  "last_status": "no_rate",
+  "name": "August Berg",
+  "no_rate_count": 1
  },
  "auolive-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:47:31Z",
+  "last_status": "no_rate",
+  "name": "Auolive Singapore",
+  "no_rate_count": 1
  },
  "aura-blender": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:48:02Z",
+  "last_status": "no_rate",
+  "name": "Aura Blender",
+  "no_rate_count": 1
  },
  "aussiebum": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:48:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T05:48:33Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:48:33Z",
+  "last_status": "ok",
+  "name": "aussieBum",
+  "no_rate_count": 0
  },
  "authentic-movement": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:49:05Z",
+  "last_status": "no_rate",
+  "name": "Authentic Movement",
+  "no_rate_count": 1
  },
  "auto-europe": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:49:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T05:49:36Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:49:36Z",
+  "last_status": "ok",
+  "name": "Auto Europe",
+  "no_rate_count": 0
  },
  "autodesk": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:50:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-19T05:50:08Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:50:08Z",
+  "last_status": "ok",
+  "name": "Autodesk",
+  "no_rate_count": 0
  },
  "avalon": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:50:39Z",
+  "last_status": "no_rate",
+  "name": "AVALON",
+  "no_rate_count": 1
  },
  "avenue-on-3": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:51:10Z",
+  "last_status": "no_rate",
+  "name": "Avenue on 3",
+  "no_rate_count": 1
  },
  "avg-technologies": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:51:41Z",
+  "last_status": "no_rate",
+  "name": "AVG Technologies",
+  "no_rate_count": 1
  },
  "avodah-active": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:52:13Z",
+  "last_status": "no_rate",
+  "name": "Avodah Active",
+  "no_rate_count": 1
  },
  "baa-baa-sheepz": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:52:44Z",
+  "last_status": "no_rate",
+  "name": "Baa Baa Sheepz",
+  "no_rate_count": 1
  },
  "babecave-batik": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:53:15Z",
+  "last_status": "no_rate",
+  "name": "BabeCave Batik",
+  "no_rate_count": 1
  },
  "baby-central": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:53:47Z",
+  "last_status": "no_rate",
+  "name": "Baby Central",
+  "no_rate_count": 1
  },
  "babyluxe": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:54:18Z",
+  "last_status": "no_rate",
+  "name": "BABYLUXE",
+  "no_rate_count": 1
  },
  "bag-of-beautiful": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:54:49Z",
+  "last_status": "no_rate",
+  "name": "Bag Of Beautiful",
+  "no_rate_count": 1
  },
  "banyantreebintan": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:55:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T05:55:20Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:55:20Z",
+  "last_status": "ok",
+  "name": "Banyan Tree Bintan",
+  "no_rate_count": 0
  },
  "barani-shoes": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:55:52Z",
+  "last_status": "no_rate",
+  "name": "Barani Shoes",
+  "no_rate_count": 1
  },
  "barking-good": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:56:23Z",
+  "last_status": "no_rate",
+  "name": "Barking Good",
+  "no_rate_count": 1
  },
  "basepiece": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T05:56:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T05:56:54Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:56:54Z",
+  "last_status": "ok",
+  "name": "Base Piece",
+  "no_rate_count": 0
  },
  "bathroom-guru": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:57:25Z",
+  "last_status": "no_rate",
+  "name": "Bathroom Guru",
+  "no_rate_count": 1
  },
  "bbyeol": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:57:56Z",
+  "last_status": "no_rate",
+  "name": "Bbyeol",
+  "no_rate_count": 1
  },
  "beachme": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:58:27Z",
+  "last_status": "no_rate",
+  "name": "Beachme",
+  "no_rate_count": 1
  },
  "beato-fiore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:58:58Z",
+  "last_status": "no_rate",
+  "name": "Beato Fiore",
+  "no_rate_count": 1
  },
  "beau": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T05:59:29Z",
+  "last_status": "no_rate",
+  "name": "Beau",
+  "no_rate_count": 1
  },
  "beauty-emporium": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T06:00:02Z",
+  "last_status": "no_rate",
+  "name": "Beauty Emporium",
+  "no_rate_count": 1
  },
  "beauty-garage": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T06:00:33Z",
+  "last_status": "no_rate",
+  "name": "Beauty Garage",
+  "no_rate_count": 1
  },
  "beauty-in-u": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T06:01:04Z",
+  "last_status": "no_rate",
+  "name": "Beauty In U",
+  "no_rate_count": 1
  },
  "beauty-planet": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T06:01:35Z",
+  "last_status": "no_rate",
+  "name": "Aurella",
+  "no_rate_count": 1
  },
  "beauty-promos": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T06:02:07Z",
+  "last_status": "no_rate",
+  "name": "Beauty",
+  "no_rate_count": 1
  },
  "bedding-affairs": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T06:02:38Z",
+  "last_status": "no_rate",
+  "name": "Affairs Living",
+  "no_rate_count": 1
  },
  "bedding-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T06:03:10Z",
+  "last_status": "no_rate",
+  "name": "Bedding SG",
+  "no_rate_count": 1
  },
  "beddinginn": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T06:03:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T06:03:41Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T06:03:41Z",
+  "last_status": "ok",
+  "name": "Beddinginn",
+  "no_rate_count": 0
  },
  "bedtribe": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T06:04:12Z",
+  "last_status": "no_rate",
+  "name": "Bedtribe",
+  "no_rate_count": 1
  },
  "belviore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T06:04:43Z",
+  "last_status": "no_rate",
+  "name": "Belviore",
+  "no_rate_count": 1
  },
  "berjaya-hotels-and-resorts": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T06:05:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T06:05:15Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T06:05:15Z",
+  "last_status": "ok",
+  "name": "Berjaya Hotels and Resorts",
+  "no_rate_count": 0
  },
  "berrylook": {
   "first_seen": "2026-12-19T03:29:04Z"
