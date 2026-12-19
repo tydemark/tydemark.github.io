@@ -1,0 +1,77 @@
+{
+  "brand": {
+    "name": "Tydemark",
+    "tagline": "Cashback rate history, store by store",
+    "site_url": "https://tydemark.github.io",
+    "contact_email": "",
+    "referral": {}
+  },
+  "sites": {
+    "shopback-nz": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "NZ",
+      "country_name": "New Zealand",
+      "currency": "$",
+      "base_url": "https://www.shopback.co.nz",
+      "sitemap_path": "/sitemap.xml",
+      "hot_list_path": "/all-stores",
+      "batch_size": 20,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": ["travel", "all-stores", "raf-content-system", "deals", "luxury-escapes"],
+      "skip_slug_patterns": ["-survey$", "^sb-survey"],
+      "referral": {"url": "", "you_get": ""}
+    },
+    "shopback-au": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "AU",
+      "country_name": "Australia",
+      "currency": "A$",
+      "base_url": "https://www.shopback.com.au",
+      "sitemap_path": "/sitemap.xml",
+      "hot_list_path": "/all-stores",
+      "batch_size": 60,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": ["travel", "all-stores", "raf-content-system", "deals"],
+      "skip_slug_patterns": ["-survey$", "^sb-survey", "^guide$", "^blog$"],
+      "referral": {"url": "", "you_get": ""}
+    },
+    "shopback-sg": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "SG",
+      "country_name": "Singapore",
+      "currency": "S$",
+      "base_url": "https://www.shopback.sg",
+      "sitemap_path": "/sitemap.xml",
+      "hot_list_path": "/all-stores",
+      "batch_size": 40,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": ["travel", "all-stores", "raf-content-system", "deals"],
+      "skip_slug_patterns": ["-survey$", "^sb-survey"],
+      "referral": {"url": "", "you_get": ""}
+    },
+    "kiwiwallet-nz": {
+      "enabled": true,
+      "kind": "list_page",
+      "portal": "Kiwiwallet",
+      "country": "NZ",
+      "country_name": "New Zealand",
+      "currency": "$",
+      "base_url": "https://www.kiwiwallet.co.nz",
+      "list_path": "/Retailer/GetAll",
+      "min_hours_between_checks": 20,
+      "min_expected_stores": 100,
+      "min_delay_seconds": 10,
+      "referral": {"url": "", "you_get": ""}
+    }
+  },
+  "user_agent": "TydemarkBot/1.0 (+{site_url}/about.html; cashback rate history; honours robots.txt)"
+}

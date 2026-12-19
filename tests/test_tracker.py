@@ -1,0 +1,189 @@
+"""Tests: parser on fixture pages, plus a full collect-and-build run against a
+local fake site. Run: python3 -m unittest discover -s tests -v
+"""
+import http.server
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import threading
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+FIX = ROOT / "tests" / "fixtures" / "shopback-nz"
+sys.path.insert(0, str(ROOT / "collector"))
+import parse_shopback as p  # noqa: E402
+import parse_kiwiwallet as kw  # noqa: E402
+
+KW = ROOT / "tests" / "fixtures" / "kiwiwallet-nz"
+
+
+def read(name):
+    return (FIX / name).read_text(encoding="utf-8")
+
+
+class ParserTests(unittest.TestCase):
+    def test_store_with_tiers(self):
+        r = p.parse_store_page(read("kathmandu.html"))
+        self.assertEqual(r["name"], "Kathmandu")
+        self.assertEqual(r["status"], "ok")
+        self.assertEqual(r["headline"], {"value": 7.0, "unit": "%", "up_to": False})
+        self.assertEqual(r["standard"]["value"], 1.0)
+        self.assertEqual(r["upsized"]["value"], 7.0)
+
+    def test_up_to_and_was(self):
+        r = p.parse_store_page(read("agoda.html"))
+        self.assertEqual(r["headline"], {"value": 20.0, "unit": "%", "up_to": True})
+        self.assertEqual(r["was"], {"value": 5.5, "unit": "%"})
+
+    def test_flat_dollar(self):
+        r = p.parse_store_page(read("flat.html"))
+        self.assertEqual(r["headline"], {"value": 40.0, "unit": "$", "up_to": False})
+
+    def test_no_rate(self):
+        r = p.parse_store_page(read("travel.html"))
+        self.assertEqual(r["status"], "no_rate")
+
+    def test_hot_list(self):
+        h = p.parse_hot_list(read("all-stores.html"), "https://www.shopback.co.nz")
+        self.assertEqual(set(h), {"agoda", "kathmandu", "hellofresh"})
+        self.assertTrue(h["agoda"]["up_to"])
+
+    def test_shopback_au_titles(self):
+        r = p.parse_store_page("<html><head><title>Sephora | &lt; 4% Cashback, Discount Codes &amp; Vouchers</title></head><body></body></html>")
+        self.assertEqual((r["name"], r["headline"]["value"]), ("Sephora", 4.0))
+        r = p.parse_store_page("<html><head><title>Nike | Temporarily unavailable</title></head><body></body></html>")
+        self.assertEqual(r["status"], "no_rate")
+
+    def test_kiwiwallet_list(self):
+        r = kw.parse_all_retailers((KW / "all-retailers.html").read_text(encoding="utf-8"), "https://www.kiwiwallet.co.nz")
+        self.assertEqual(len(r), 5)
+        self.assertEqual(r["1password"]["headline"], {"value": 20.0, "unit": "%", "up_to": False})
+        self.assertEqual(r["kathmandu"]["name"], "Kathmandu")
+        self.assertTrue(r["de-longhi"]["headline"]["up_to"])
+        self.assertEqual(r["hellofresh"]["headline"]["unit"], "$")
+        self.assertNotIn("about", r)
+
+    def test_sitemap(self):
+        s = p.parse_sitemap(read("sitemap.xml"), "https://www.shopback.co.nz")
+        self.assertIn("kathmandu", s)
+        self.assertEqual(len(s), 7)
+
+
+class FakeSite(http.server.SimpleHTTPRequestHandler):
+    pages = {}
+
+    def do_GET(self):
+        path = self.path.split("?")[0]
+        body = self.pages.get(path)
+        if body is None:
+            self.send_response(404)
+            self.end_headers()
+            return
+        self.send_response(200)
+        ctype = "text/plain" if path.endswith(".txt") else "application/xml" if path.endswith(".xml") else "text/html"
+        self.send_header("Content-Type", ctype + "; charset=utf-8")
+        self.end_headers()
+        self.wfile.write(body.encode())
+
+    def log_message(self, *a):
+        pass
+
+
+class EndToEnd(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        FakeSite.pages = {
+            "/robots.txt": read("robots.txt"),
+            "/sitemap.xml": read("sitemap.xml").replace("https://www.shopback.co.nz", "BASE"),
+            "/all-stores": read("all-stores.html").replace("https://www.shopback.co.nz", "BASE"),
+            "/kathmandu": read("kathmandu.html"),
+            "/agoda": read("agoda.html"),
+            "/hellofresh": read("flat.html"),
+            "/mystery": read("kathmandu.html"),
+            "/Retailer/GetAll": (KW / "all-retailers.html").read_text(encoding="utf-8").replace("https://www.kiwiwallet.co.nz", "BASE"),
+        }
+        self.srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), FakeSite)
+        base = f"http://127.0.0.1:{self.srv.server_port}"
+        for k, v in FakeSite.pages.items():
+            FakeSite.pages[k] = v.replace("BASE", base)
+        threading.Thread(target=self.srv.serve_forever, daemon=True).start()
+        cfg = json.loads((ROOT / "config.json").read_text())
+        cfg["sites"]["kiwiwallet-nz"]["min_expected_stores"] = 3
+        self.cfg_path = self.tmp / "config.json"
+        self.cfg_path.write_text(json.dumps(cfg))
+        self.env = dict(os.environ, TRACKER_BASE_URL_OVERRIDE=base, TRACKER_MIN_DELAY_OVERRIDE="0")
+
+    def tearDown(self):
+        self.srv.shutdown()
+        shutil.rmtree(self.tmp)
+
+    def collect(self, site="shopback-nz"):
+        return subprocess.run(
+            [sys.executable, str(ROOT / "collector" / "collect.py"), "--site", site,
+             "--config", str(self.cfg_path), "--data", str(self.tmp / "data")],
+            env=self.env, capture_output=True, text=True)
+
+    def test_collect_then_change_then_build(self):
+        # crawl delay from robots is 30s; the override only lowers our floor, so patch robots
+        FakeSite.pages["/robots.txt"] = FakeSite.pages["/robots.txt"].replace("Crawl-delay: 30", "")
+        r = self.collect()
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        stores = json.loads((self.tmp / "data/shopback-nz/stores.json").read_text())
+        self.assertNotIn("travel", stores)
+        self.assertNotIn("prime-survey", stores)
+        self.assertEqual(stores["kathmandu"]["current"]["headline"]["value"], 7.0)
+        self.assertEqual(stores["mystery"]["last_status"], "disallowed")  # robots.txt respected
+        self.assertEqual(stores["old-store"]["last_status"], "gone")
+
+        # rate drops at Kathmandu: history should gain a second entry
+        FakeSite.pages["/kathmandu"] = FakeSite.pages["/kathmandu"].replace("7%", "3%")
+        r = self.collect()
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        hist = json.loads((self.tmp / "data/shopback-nz/history/kathmandu.json").read_text())
+        self.assertEqual([h["headline"]["value"] for h in hist], [7.0, 3.0])
+        stores = json.loads((self.tmp / "data/shopback-nz/stores.json").read_text())
+        self.assertEqual(stores["kathmandu"]["best"]["value"], 7.0)
+
+        # Kiwiwallet: one list page, one request
+        r = self.collect("kiwiwallet-nz")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        kws = json.loads((self.tmp / "data/kiwiwallet-nz/stores.json").read_text())
+        self.assertEqual(kws["kathmandu"]["current"]["headline"]["value"], 0.5)
+        r = self.collect("kiwiwallet-nz")  # second run within 20 hours does nothing
+        self.assertIn("nothing to do", r.stdout)
+
+        out = self.tmp / "site"
+        b = subprocess.run([sys.executable, str(ROOT / "site" / "build.py"), "--config", str(self.cfg_path),
+                            "--data", str(self.tmp / "data"), "--out", str(out)], capture_output=True, text=True)
+        self.assertEqual(b.returncode, 0, b.stdout + b.stderr)
+        self.assertTrue((out / "index.html").exists())
+        page = (out / "shopback-nz" / "store" / "kathmandu.html").read_text()
+        self.assertIn("Kathmandu", page)
+        self.assertIn("<svg", page)
+        self.assertIn("kiwiwallet-nz/store/kathmandu.html", page)  # same store on the other NZ site
+        self.assertIn("Tydemark", (out / "index.html").read_text())
+        self.assertTrue((out / "kiwiwallet-nz" / "index.html").exists())
+        self.assertNotIn("—", (out / "index.html").read_text())  # no em dashes in copy
+
+    def test_blocked_exit_code(self):
+        FakeSite.pages.pop("/robots.txt")
+        FakeSite.pages["/robots.txt"] = None
+        handler_get = FakeSite.do_GET
+
+        def refuse(self):
+            self.send_response(429)
+            self.end_headers()
+        FakeSite.do_GET = refuse
+        try:
+            r = self.collect()
+        finally:
+            FakeSite.do_GET = handler_get
+        self.assertEqual(r.returncode, 2, r.stdout + r.stderr)
+
+
+if __name__ == "__main__":
+    unittest.main()

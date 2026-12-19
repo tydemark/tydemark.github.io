@@ -1,0 +1,67 @@
+:root{
+  --ink:#15171c; --muted:#5d6370; --paper:#faf7f2; --card:#ffffff; --line:#ece6dc;
+  --coral:#ff6b4a; --mint:#22b07d; --sun:#ffc23d; --sky:#3f7bff; --plum:#7b4fd6;
+  --radius:22px;
+  --font: ui-rounded, "SF Pro Rounded", "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--font)}
+a{color:inherit}
+main{max-width:1040px;margin:0 auto;padding:8px 20px 48px}
+.top{max-width:1040px;margin:0 auto;padding:18px 20px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.01em}
+.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--coral);color:#fff;font-weight:900}
+nav a{margin-left:18px;text-decoration:none;color:var(--muted);font-weight:600}
+nav a:hover{color:var(--ink)}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.03;letter-spacing:-.03em;margin:10px 0 14px;font-weight:850}
+h2{font-size:22px;letter-spacing:-.01em;margin:0 0 14px}
+.hero{padding:28px 0 18px}
+.hero.small h1{font-size:clamp(30px,5vw,46px)}
+.lede{font-size:19px;color:var(--muted);max-width:620px;margin:0 0 10px}
+.stamp{font-size:14px;color:var(--muted);font-weight:600}
+section{margin:22px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.tile{display:flex;flex-direction:column;gap:2px;padding:18px 18px 16px;border-radius:var(--radius);color:#fff;text-decoration:none;min-height:140px;transition:transform .15s ease}
+a.tile:hover{transform:translateY(-3px)}
+.tile .k{font-weight:700;font-size:15px;opacity:.92}
+.tile .n{font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1.05;margin-top:auto;font-variant-numeric:tabular-nums}
+.tile .s{font-size:14px;opacity:.9}
+.coral{background:var(--coral)} .mint{background:var(--mint)} .sky{background:var(--sky)} .plum{background:var(--plum)}
+.sun{background:var(--sun);color:var(--ink)}
+.list-head{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:6px}
+.list-head h2{margin:0}
+input[type=search]{font:inherit;padding:11px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);min-width:240px;outline:none}
+input[type=search]:focus{border-color:var(--sky)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:left;padding:10px 8px;border-bottom:1.5px solid var(--line)}
+td{padding:12px 8px;border-bottom:1px solid var(--line)}
+td a{font-weight:700;text-decoration:none}
+td a:hover{text-decoration:underline}
+.r{text-align:right}
+.chip{display:inline-block;font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap;background:#f1ede6;color:var(--muted)}
+.chip.high{background:#ffe5de;color:#c23a1c}
+.chip.low{background:#e9eefc;color:#2c56c4}
+.chip.usual{background:#e2f5ec;color:#16784f}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:800;padding:14px 22px;border-radius:999px}
+.btn:hover{opacity:.9}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.ref{background:#fff6d9;border-radius:var(--radius);padding:20px 22px;margin:22px 0}
+.ref h3{margin:0 0 6px}
+.ref p{margin:0 0 14px;color:#4a4536}
+.crumb{margin:0;font-weight:600;color:var(--muted)}
+.crumb a{text-decoration:none}
+.note{color:var(--muted);font-weight:600}
+.chart{width:100%;height:auto;display:block}
+.chart .line{fill:none;stroke:var(--coral);stroke-width:3;stroke-linejoin:round}
+.chart .area{fill:var(--coral);opacity:.12}
+.chart .grid{stroke:var(--line);stroke-width:1}
+.chart .axis{font-size:12px;fill:var(--muted);font-family:var(--font)}
+.prose p{max-width:680px}
+.prose h2{margin-top:22px}
+footer{max-width:1040px;margin:0 auto;padding:24px 20px 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:640px){
+  .stores th:nth-child(3),.stores td:nth-child(3),.stores th:nth-child(5),.stores td:nth-child(5){display:none}
+  .tile .n{font-size:36px}
+}
