@@ -6962,64 +6962,483 @@
   "no_rate_count": 0
  },
  "olive-young": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:46:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T16:46:05Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:46:05Z",
+  "last_status": "ok",
+  "name": "Olive Young",
+  "no_rate_count": 0
  },
  "omnisend": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:46:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T16:46:37Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:46:37Z",
+  "last_status": "ok",
+  "name": "Omnisend",
+  "no_rate_count": 0
  },
  "onemile": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:47:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Transport",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T16:47:08Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:47:08Z",
+  "last_status": "ok",
+  "name": "Onemile",
+  "no_rate_count": 0
  },
  "oxford-shop": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:47:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T16:47:39Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:47:39Z",
+  "last_status": "ok",
+  "name": "Oxford Shop",
+  "no_rate_count": 0
  },
  "oxyenergy": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:48:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T16:48:10Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:48:10Z",
+  "last_status": "ok",
+  "name": "Oxyenergy",
+  "no_rate_count": 0
  },
  "oz-hair-and-beauty": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:48:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T16:48:41Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:48:41Z",
+  "last_status": "ok",
+  "name": "Oz Hair and Beauty",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "paddock-to-pantry": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:49:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T16:49:12Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:49:12Z",
+  "last_status": "ok",
+  "name": "Paddock to Pantry",
+  "no_rate_count": 0
  },
  "pan-pacific-hotels-group": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:49:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T16:49:42Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:49:42Z",
+  "last_status": "ok",
+  "name": "Pan Pacific Hotels Group",
+  "no_rate_count": 0
  },
  "papinelle-sleepwear": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:50:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T16:50:14Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:50:14Z",
+  "last_status": "ok",
+  "name": "Papinelle Sleepwear",
+  "no_rate_count": 0
  },
  "parkhotelgroup": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:50:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T16:50:45Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:50:45Z",
+  "last_status": "ok",
+  "name": "Park Hotel Group",
+  "no_rate_count": 0
  },
  "pdffiller": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:51:16Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-19T16:51:16Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:51:16Z",
+  "last_status": "ok",
+  "name": "pdfFiller",
+  "no_rate_count": 0
  },
  "pelago": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:51:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T16:51:47Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:51:47Z",
+  "last_status": "ok",
+  "name": "Pelago by Singapore Airlines",
+  "no_rate_count": 0
  },
  "petal-pup": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:52:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T16:52:18Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:52:18Z",
+  "last_status": "ok",
+  "name": "Petal & Pup",
+  "no_rate_count": 0
  },
  "petals-network": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:52:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T16:52:49Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:52:49Z",
+  "last_status": "ok",
+  "name": "Petals Network",
+  "no_rate_count": 0
  },
  "petstock": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:53:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T16:53:20Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:53:20Z",
+  "last_status": "ok",
+  "name": "Petstock",
+  "no_rate_count": 0
  },
  "philips-hue": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:53:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T16:53:51Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:53:51Z",
+  "last_status": "ok",
+  "name": "Philips Hue",
+  "no_rate_count": 0
  },
  "platypus": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:54:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T16:54:22Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:54:22Z",
+  "last_status": "ok",
+  "name": "Platypus",
+  "no_rate_count": 0
  },
  "plaud": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:54:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T16:54:53Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:54:53Z",
+  "last_status": "ok",
+  "name": "Plaud",
+  "no_rate_count": 0
  },
  "preply-learners": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:55:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-19T16:55:24Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:55:24Z",
+  "last_status": "ok",
+  "name": "Preply Learners",
+  "no_rate_count": 0
  },
  "pretty-green": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T16:55:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T16:55:55Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T16:55:55Z",
+  "last_status": "ok",
+  "name": "Pretty Green",
+  "no_rate_count": 0
  },
  "princess-highway": {
   "first_seen": "2026-12-19T04:48:08Z"
