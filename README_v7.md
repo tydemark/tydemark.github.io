@@ -1,0 +1,81 @@
+# Tydemark v7
+
+Tydemark records cashback rates and turns them into a rate history site. The code lives in the GitHub repository `tydemark/tydemark.github.io` (account: tydemark), which runs collection every hour on free GitHub Actions.
+
+## What's running
+
+| Site | Checked |
+|---|---|
+| ShopBack New Zealand | Every store, in hourly batches |
+| ShopBack Australia | Every store, in hourly batches (ShopBack asks for 30 seconds between pages) |
+| ShopBack Singapore | Every store, in hourly batches. Stores that only offer ShopBack Pay in-store deals are set aside for 30 days |
+| Kiwiwallet New Zealand | Every store, once a day, from one page |
+
+## The design
+
+The site uses the Tideline look: navy and sea green, Space Grotesk headings, Inter text with even-width figures, and a wave logo. The design canvas and a preview built from sample data are on claude.ai as "Tydemark website design v1" and "Tydemark design preview v3". The look lives in `site/build.py` and `site/static/style.css`.
+
+## Deal features
+
+| Page | What it shows |
+|---|---|
+| `free.html` | Stores paying 100% or more right now, highest first, with the offer conditions read from each ShopBack store page (who qualifies, stated caps). Kiwiwallet gives no conditions, so those rows point people to Kiwiwallet's terms. |
+| Store pages and lists | A "Free after cashback" badge at 100% or more, and a "Best on record" badge when today's rate beats every earlier rate for that store. After four weeks of history, a store page notes the weekday it usually goes above its usual rate, once that has happened at least three times and one weekday accounts for 60% or more. |
+| `weekly.html` | The highest rate each store reached this week and last week, top 15 each. Weeks run Monday to Sunday, New Zealand time. |
+| `weekly.xml` | The same list as an RSS feed, one item per week for the last four weeks. |
+| `movers.html` | The largest rate increases and drops in the last 24 hours, top 15 each, ranked by relative change, with the old and new rate and the time of the change. |
+| `categories.html`, `category/{name}.html` | Stores grouped by the category ShopBack shows above each store's name. Kiwiwallet stores take the category of the same store on ShopBack. Categories fill in as each store is rechecked, so the first day or two is sparse. |
+| `{site}/store/{store}.xml` | An RSS feed for each store with its last 20 rate changes, linked from the store page. Readers can follow one store. |
+| `weekly.txt` | The latest full week's top 10 as plain text, ready to paste into a post. Before the first full week ends it holds this week so far. Nothing is posted anywhere automatically. |
+
+## Region
+
+Every page has a region menu in the header: New Zealand, Australia, Singapore or All regions. On each visit the site picks the visitor's own country from the browser's time zone, then its language setting (for example en-NZ), with no lookup service and nothing sent anywhere. Visitors outside New Zealand, Australia and Singapore start on All regions. A choice made in the menu holds until the browser tab closes, so the next visit starts on the visitor's own country again.
+
+The region filters the home page (featured store, free after cashback count, Paying more than usual, Cashback sites), Free after cashback, Movers, Top this week and each category page. Search shows the visitor's region first. Without JavaScript every region shows. `weekly.txt` and the RSS feeds cover all regions.
+
+## Publish the site
+
+The site is public at https://tydemark.github.io. These are the settings that publish it:
+
+1. Settings, then Pages. Under Build and deployment, keep Source on **GitHub Actions**.
+2. Settings, then Secrets and variables, then Actions, then Variables. Add `PUBLISH_SITE` with the value `true`.
+3. Each hourly run rebuilds and republishes it.
+
+Kiwiwallet's rates are on the public site while Tydemark earns nothing. Its terms limit use of its site to personal, non-commercial use, so get Kiwiwallet's written permission before adding any referral link, advert or other income to the site. To take Kiwiwallet off the public site but keep collecting its rates, add `"publish": false` to its entry in `config.json`.
+
+## Referral links
+
+Each site in `config.json` has a `referral` entry. Fill in `url` with your refer-a-friend link and `you_get` with the new-member bonus, for example `$10`. The labelled referral box then appears on that site's pages. Left empty, it stays hidden.
+
+## Turn a site on or off
+
+Set `"enabled": false` for that site in `config.json` and remove it from the `site:` list in `.github/workflows/collect.yml`. Another ShopBack country takes a copy of the `shopback-sg` entry with the new address and currency, plus its name in that list.
+
+## What's in the folder
+
+| Path | Purpose |
+|---|---|
+| `collector/collect.py` | Picks the stores due for a check, fetches them at each site's pace, records changes |
+| `collector/health.py` | Checks each site's last good run and writes the alert text |
+| `collector/robots.py` | Reads robots.txt the standard way (longest matching rule wins) |
+| `collector/parse_shopback.py`, `collector/parse_kiwiwallet.py` | Read the rates from each site's pages |
+| `site/build.py`, `site/static/` | Build the static site from the data |
+| `data/{site}/` | `stores.json` (latest per store), `history/` (every change per store), `runs.jsonl` (one line per run) |
+| `.github/workflows/collect.yml` | Hourly schedule, one job per site, saves data, publishes when `PUBLISH_SITE` is on |
+| `tests/` | `python3 -m unittest discover -s tests` (24 tests) |
+| `docs/copy_v7.md` | Current site copy for review |
+| `docs/plan_v2.md` | Sites, rules, costs and the earnings estimate |
+
+## Collection pace
+
+- **Each store has its own interval.** A store whose rate has changed in the last 14 days is checked every 6 hours. Every other store is checked once a day. New stores are checked first.
+- **Requests are spread out.** Each hourly run starts each site at a random minute in the first ten, then spaces its requests over about 25 minutes, never closer than the site's robots.txt crawl delay or 30 seconds.
+- **Refusals pause the site.** If a site refuses a request (401, 403, 429 or 503), collection for that site stops and waits 1 hour, then 2, 4 and up to 12 hours for refusals in a row, or longer if the site sends a Retry-After time. One good run resets it.
+- **Honest identity.** The collector names itself as TydemarkBot with a link to the How it works page, and follows robots.txt. It uses no proxies or disguised browser details.
+
+## Alerts
+
+A refusal or layout change no longer fails the workflow, so GitHub's per-run failure emails stop. After each run, `collector/health.py` checks every site. If a site has had no good run for 24 hours, the workflow opens one GitHub issue labelled `collector-alert` in this repository and mentions @tydemark, so GitHub emails the tydemark account once. While the problem lasts, the same issue is kept up to date without new emails. When every site is collecting again, the workflow closes the issue with a short comment.
+
+To pause everything, open Actions, then Collect rates, then the three dots menu, and choose Disable workflow.

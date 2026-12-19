@@ -12,16 +12,24 @@ Each run:
   5. writes data/<site>/stores.json, data/<site>/history/<slug>.json and
      appends a line to data/<site>/runs.jsonl
 
-Exit codes: 0 ok, 2 the site refused or rate limited us (run stopped early),
-3 most pages fetched fine but no rates parsed (page layout probably changed).
-GitHub emails the repo owner when a scheduled run fails, which is the alert.
+Pacing: each store has its own check interval (a few hours for stores whose
+rate moves, about a day for quiet ones), requests are spread over the run
+window, and a refusal or Retry-After puts the whole site on hold before the
+next attempt. A refusal never fails the job. collector/health.py reads
+data/<site>/meta.json and raises one GitHub issue when a site has had no
+good run for a day.
+
+Exit codes: 0 for every collection outcome, including a refusal or a layout
+change (both recorded in meta.json for health.py). 1 only for a crash.
 """
 from __future__ import annotations
 
 import argparse
 import datetime as dt
+import email.utils
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -38,6 +46,11 @@ ROOT = Path(__file__).resolve().parent.parent
 NOT_STORE_AFTER = 3          # consecutive no-rate checks before a slug is parked
 NOT_STORE_PARK_DAYS = 30
 HOT_LIST_MAX = 10
+BUSY_HOURS = 6               # check interval for stores whose rate has moved recently
+QUIET_HOURS = 24             # check interval for stores with no recent change
+BUSY_WINDOW_DAYS = 14        # a change within this window marks a store as busy
+HOLD_FIRST_HOURS = 1         # hold after a refusal: 1h, then 2h, 4h ... up to HOLD_MAX_HOURS
+HOLD_MAX_HOURS = 12
 
 
 def now() -> dt.datetime:
@@ -69,7 +82,50 @@ def save_json(path: Path, data) -> None:
 
 
 class Blocked(Exception):
-    pass
+    def __init__(self, msg: str, retry_after: float | None = None):
+        super().__init__(msg)
+        self.retry_after = retry_after
+
+
+def retry_after_seconds(value: str | None) -> float | None:
+    """Retry-After is either a number of seconds or an HTTP date."""
+    if not value:
+        return None
+    value = value.strip()
+    if value.isdigit():
+        return float(value)
+    try:
+        when = email.utils.parsedate_to_datetime(value)
+    except (TypeError, ValueError):
+        return None
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=dt.timezone.utc)
+    return max(0.0, (when - now()).total_seconds())
+
+
+def check_interval(store: dict, t: dt.datetime) -> dt.timedelta:
+    """How long to wait before checking a store again."""
+    since = parse_iso(store.get("current_since"))
+    moved_recently = store.get("changes", 0) >= 1 and since and (t - since).days < BUSY_WINDOW_DAYS
+    override = os.environ.get("TRACKER_INTERVAL_HOURS_OVERRIDE")
+    if override is not None:
+        return dt.timedelta(hours=float(override))
+    return dt.timedelta(hours=BUSY_HOURS if moved_recently else QUIET_HOURS)
+
+
+def is_due(store: dict, t: dt.datetime) -> bool:
+    parked = parse_iso(store.get("parked_until"))
+    if parked and parked > t:
+        return False
+    last = parse_iso(store.get("last_checked"))
+    return not last or t - last >= check_interval(store, t)
+
+
+def hold_for(meta: dict, retry_after: float | None) -> dt.timedelta:
+    """Exponential hold after consecutive refusals, never shorter than the site's Retry-After."""
+    n = max(1, int(meta.get("refusals_in_a_row", 1)))
+    hours = min(HOLD_MAX_HOURS, HOLD_FIRST_HOURS * 2 ** (n - 1))
+    return max(dt.timedelta(hours=hours), dt.timedelta(seconds=retry_after or 0))
 
 
 class Fetcher:
@@ -95,6 +151,8 @@ class Fetcher:
                 status = resp.status
         except urllib.error.HTTPError as e:
             status, body = e.code, ""
+            if status in (429, 503):
+                raise Blocked(f"{status} on {url}", retry_after_seconds(e.headers.get("Retry-After"))) from None
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             status, body = 0, str(e)
         finally:
@@ -151,6 +209,9 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--site", default="shopback-nz")
     ap.add_argument("--batch", type=int)
+    ap.add_argument("--jitter", type=float, default=0, help="random start delay, up to this many seconds")
+    ap.add_argument("--spread", type=float, default=0,
+                    help="spread the batch's requests over about this many seconds")
     ap.add_argument("--config", default=str(ROOT / "config.json"))
     ap.add_argument("--data", default=str(ROOT / "data"))
     args = ap.parse_args()
@@ -160,6 +221,10 @@ def main() -> int:
     if not cfg.get("enabled"):
         print(f"{args.site} is disabled in config.json")
         return 0
+    if args.jitter > 0:
+        pause = random.uniform(0, args.jitter)
+        print(f"Starting in {pause:.0f}s so sites are not all checked at the same minute")
+        time.sleep(pause)
     base = os.environ.get("TRACKER_BASE_URL_OVERRIDE") or cfg["base_url"]
     base = base.rstrip("/")
     ua = config["user_agent"].format(site_url=config["brand"]["site_url"].rstrip("/"))
@@ -174,15 +239,20 @@ def main() -> int:
     t0 = now()
     run = {"started": iso(t0), "checked": 0, "changed": 0, "no_rate": 0, "errors": 0, "new_stores": 0}
 
+    hold = parse_iso(meta.get("hold_until"))
+    if hold and hold > t0:
+        print(f"On hold after a refusal until {iso(hold)}, nothing to do")
+        return 0
+
     # robots.txt
     fetch = Fetcher(ua, min_delay)
     try:
         status, robots_txt = fetch.get(base + "/robots.txt")
     except Blocked as e:
         print(f"Refused at robots.txt: {e}")
-        run.update(result="blocked", detail=str(e))
-        _finish(site_dir, run, meta, meta_path, stores, state_path)
-        return 2
+        run["detail"] = str(e)
+        _hold(meta, e)
+        return _end(site_dir, run, meta, meta_path, stores, state_path, fetch, "blocked")
     rp = robots.Robots(robots_txt if status == 200 else "", ua)
     fetch.delay = max(min_delay, float(rp.crawl_delay or 0))
     allowed = rp.can_fetch
@@ -195,6 +265,7 @@ def main() -> int:
         except Blocked as e:
             print(f"Stopped early, the site refused a request: {e}")
             run["detail"] = str(e)
+            _hold(meta, e)
             result = "blocked"
         return _end(site_dir, run, meta, meta_path, stores, state_path, fetch, result)
     try:
@@ -227,16 +298,18 @@ def main() -> int:
                     if cur != rate:
                         priority.append(slug)
 
-        # queue: priority first, then never-checked, then oldest checked
-        def due(slug):
-            s = stores[slug]
-            parked = parse_iso(s.get("parked_until"))
+        # queue: stores whose listed rate moved first, then never-checked, then the most overdue
+        def not_parked(slug):
+            parked = parse_iso(stores[slug].get("parked_until"))
             return not parked or parked <= t0
 
-        rest = sorted((s for s in stores if due(s) and s not in priority),
+        rest = sorted((s for s in stores if s not in priority and is_due(stores[s], t0)),
                       key=lambda s: stores[s].get("last_checked") or "")
-        queue = [s for s in priority[:HOT_LIST_MAX] if due(s)] + rest
+        queue = [s for s in priority[:HOT_LIST_MAX] if not_parked(s)] + rest
         queue = queue[:batch]
+        if args.spread > 0 and queue:
+            fetch.delay = max(fetch.delay, min(args.spread / len(queue), 300.0))
+        print(f"{len(queue)} stores due, {fetch.delay:.0f}s between requests")
 
         for slug in queue:
             url = f"{base}/{slug}"
@@ -280,25 +353,34 @@ def main() -> int:
     except Blocked as e:
         print(f"Stopped early, the site refused a request: {e}")
         run["detail"] = str(e)
+        _hold(meta, e)
         result = "blocked"
 
     return _end(site_dir, run, meta, meta_path, stores, state_path, fetch, result)
 
 
+def _hold(meta: dict, e: Blocked) -> None:
+    meta["refusals_in_a_row"] = int(meta.get("refusals_in_a_row", 0)) + 1
+    until = now() + hold_for(meta, e.retry_after)
+    meta["hold_until"] = iso(until)
+    print(f"Holding this site until {iso(until)}")
+
+
 def _end(site_dir, run, meta, meta_path, stores, state_path, fetch, result):
     run["requests"] = fetch.requests
+    fetched_ok = run["checked"] - run["errors"] - run.get("pay_only", 0)
+    if result == "ok" and fetched_ok >= 5 and run["no_rate"] / fetched_ok > 0.6:
+        print("Most pages had no readable rate. The page layout has probably changed.")
+        result = "layout"
     run["result"] = result
+    if result == "ok":
+        meta["last_ok"] = run["started"]
+        meta["refusals_in_a_row"] = 0
+        meta.pop("hold_until", None)
     _finish(site_dir, run, meta, meta_path, stores, state_path)
     print(json.dumps(run))
-    if result == "blocked":
-        return 2
     if result == "layout":
         print("The list page had too few readable rates. The page layout has probably changed.")
-        return 3
-    fetched_ok = run["checked"] - run["errors"] - run.get("pay_only", 0)
-    if fetched_ok >= 5 and run["no_rate"] / fetched_ok > 0.6:
-        print("Most pages had no readable rate. The page layout has probably changed.")
-        return 3
     return 0
 
 

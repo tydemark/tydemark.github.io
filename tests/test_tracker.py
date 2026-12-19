@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "collector"))
 import parse_shopback as p  # noqa: E402
 import parse_kiwiwallet as kw  # noqa: E402
 import robots  # noqa: E402
+import collect  # noqa: E402
 
 KW = ROOT / "tests" / "fixtures" / "kiwiwallet-nz"
 
@@ -218,7 +219,8 @@ class EndToEnd(unittest.TestCase):
         cfg["sites"]["kiwiwallet-nz"]["publish"] = True
         self.cfg_path = self.tmp / "config.json"
         self.cfg_path.write_text(json.dumps(cfg))
-        self.env = dict(os.environ, TRACKER_BASE_URL_OVERRIDE=base, TRACKER_MIN_DELAY_OVERRIDE="0")
+        self.env = dict(os.environ, TRACKER_BASE_URL_OVERRIDE=base, TRACKER_MIN_DELAY_OVERRIDE="0",
+                        TRACKER_INTERVAL_HOURS_OVERRIDE="0")
 
     def tearDown(self):
         self.srv.shutdown()
@@ -297,21 +299,64 @@ class EndToEnd(unittest.TestCase):
         self.assertIn('<select id="region">', page)
         self.assertIn('data-region="NZ"', movers)
 
-    def test_blocked_exit_code(self):
-        FakeSite.pages.pop("/robots.txt")
-        FakeSite.pages["/robots.txt"] = None
+    def test_refusal_holds_site_without_failing(self):
         handler_get = FakeSite.do_GET
 
         def refuse(self):
             self.send_response(429)
+            self.send_header("Retry-After", "7200")
             self.end_headers()
         FakeSite.do_GET = refuse
         try:
             r = self.collect()
         finally:
             FakeSite.do_GET = handler_get
-        self.assertEqual(r.returncode, 2, r.stdout + r.stderr)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)  # a refusal no longer fails the job
+        meta = json.loads((self.tmp / "data/shopback-nz/meta.json").read_text())
+        self.assertEqual(meta["last_run"]["result"], "blocked")
+        self.assertEqual(meta["refusals_in_a_row"], 1)
+        hold = build.parse_iso(meta["hold_until"]) - build.parse_iso(meta["last_run"]["started"])
+        self.assertGreaterEqual(hold.total_seconds(), 7190)  # Retry-After of two hours respected
+        r = self.collect()  # next run stays away while on hold
+        self.assertIn("On hold", r.stdout)
 
+        # a day with no good run raises the alert, naming the site
+        import health
+        meta["last_ok"] = None
+        meta["collecting_since"] = "2026-01-01T00:00:00Z"
+        (self.tmp / "data/shopback-nz/meta.json").write_text(json.dumps(meta))
+        cfg = json.loads(self.cfg_path.read_text())
+        problems = health.site_problems(cfg, self.tmp / "data", build.parse_iso("2026-12-19T00:00:00Z"), 24)
+        self.assertEqual([p["site"] for p in problems], ["ShopBack New Zealand"])
+        text = health.alert_text(problems)
+        self.assertIn("@tydemark", text)
+        self.assertIn("refused requests", text)
+        self.assertNotIn("\u2014", text)
+
+
+class PacingTests(unittest.TestCase):
+    def setUp(self):
+        self.t = build.parse_iso("2026-12-19T12:00:00Z")
+        os.environ.pop("TRACKER_INTERVAL_HOURS_OVERRIDE", None)
+
+    def test_quiet_store_checked_daily(self):
+        quiet = {"changes": 0, "current_since": "2026-12-10T00:00:00Z", "last_checked": "2026-12-19T00:00:00Z"}
+        self.assertFalse(collect.is_due(quiet, self.t))  # 12 hours ago
+        quiet["last_checked"] = "2026-12-18T11:00:00Z"
+        self.assertTrue(collect.is_due(quiet, self.t))
+
+    def test_busy_store_checked_every_few_hours(self):
+        busy = {"changes": 2, "current_since": "2026-12-17T00:00:00Z", "last_checked": "2026-12-19T05:00:00Z"}
+        self.assertTrue(collect.is_due(busy, self.t))  # 7 hours ago
+        self.assertTrue(collect.is_due({"first_seen": "2026-12-19T11:00:00Z"}, self.t))  # never checked
+
+    def test_hold_grows_and_respects_retry_after(self):
+        self.assertEqual(collect.hold_for({"refusals_in_a_row": 1}, None).total_seconds(), 3600)
+        self.assertEqual(collect.hold_for({"refusals_in_a_row": 3}, None).total_seconds(), 4 * 3600)
+        self.assertEqual(collect.hold_for({"refusals_in_a_row": 9}, None).total_seconds(), 12 * 3600)
+        self.assertEqual(collect.hold_for({"refusals_in_a_row": 1}, 18000).total_seconds(), 18000)
+        self.assertEqual(collect.retry_after_seconds("120"), 120)
+        self.assertIsNone(collect.retry_after_seconds("soon"))
 
 if __name__ == "__main__":
     unittest.main()

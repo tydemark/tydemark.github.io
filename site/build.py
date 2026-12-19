@@ -629,13 +629,13 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
 {hero_card}</div></section>
 <section class="wrap stats"><div class="grid3"><div><b>{total:,}</b><span>stores tracked</span></div>
 <div><b>{len(sites)}</b><span>cashback sites in {E(country_text)}</span></div>
-<div><b>Hourly</b><span>rate checks, every change recorded</span></div></div></section>
+<div><b>Daily</b><span>checks on every store, more often when rates move</span></div></div></section>
 {free_band}
 {boost_section}
 <section class="wrap" id="sites"><h2>Cashback sites</h2><div class="cards">{site_cards}</div></section>
 {cat_section}
 <section class="wrap"><h2>How it works</h2><div class="steps">
-<div><p class="num">01</p><h3>Checked hourly</h3><p>Each store's public page on the cashback site is read on a rolling hourly schedule.</p></div>
+<div><p class="num">01</p><h3>Checked every day</h3><p>Stores whose rates move are checked every few hours, and the rest once a day.</p></div>
 <div><p class="num">02</p><h3>Every change recorded</h3><p>Each new rate is saved with the date it changed.</p></div>
 <div><p class="num">03</p><h3>Compared with the usual</h3><p>The usual rate is the one a store offers on the most days. Today's rate is shown against it.</p></div>
 </div></section>
@@ -833,11 +833,11 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
     about = f"""<section class="wrap page-head"><div class="title-row"><h1>How {E(brand['name'])} works</h1></div></section>
 <section class="wrap" style="margin-top:0"><div class="card prose">
 <h2>What we record</h2>
-<p>{E(brand['name'])} reads the public store pages of {E(portal_list)} on a rolling hourly schedule and records each store's cashback rate. Every change is saved with its date, building a record of each store's usual rate, best rate and how often it rises.</p>
+<p>{E(brand['name'])} reads the public store pages of {E(portal_list)} and records each store's cashback rate. Stores whose rates move are checked every few hours, and the rest once a day. Every change is saved with its date, building a record of each store's usual rate, best rate and how often it rises.</p>
 <p>The usual rate is the rate a store has offered on the most days since tracking began. A rate above it is marked Higher than usual.</p>
 <p>Free after cashback marks a rate of 100% or more of the purchase price, before any cap. Best on record marks a rate higher than any previously recorded for that store.</p>
 <h2>How we collect it</h2>
-<p>Only pages visible without signing in are read. {E(brand['name'])} follows each site's robots.txt, including any requested delay between pages, and identifies its crawler by name.</p>
+<p>Only pages visible without signing in are read. {E(brand['name'])} follows each site's robots.txt, including any requested delay between pages, and identifies its crawler by name. Requests are spaced out over the hour, and if a site asks for a pause, collection stops for that site until the pause is over.</p>
 <h2>Before you buy</h2>
 <p>Rates change without notice, and some apply only to certain products or customers. Confirm the rate and terms on the cashback site before you buy.</p>
 {pays}<h2>Independent</h2>
