@@ -23092,184 +23092,1481 @@
   "no_rate_count": 0
  },
  "osmo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:13:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T22:13:18Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:13:18Z",
+  "last_status": "ok",
+  "name": "Osmo by Tangible Play",
+  "no_rate_count": 0
  },
  "osuga": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:13:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T22:13:50Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:13:50Z",
+  "last_status": "ok",
+  "name": "Osuga",
+  "no_rate_count": 0
  },
  "otterbox": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:14:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.6
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.6
+   }
+  },
+  "current_since": "2026-12-19T22:14:21Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:14:21Z",
+  "last_status": "ok",
+  "name": "OtterBox",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "outback-equipment": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:14:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T22:14:51Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:14:51Z",
+  "last_status": "ok",
+  "name": "Outback Equipment",
+  "no_rate_count": 0
  },
  "ovo-energy-compare": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:15:22Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "Utilities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-19T22:15:22Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:15:22Z",
+  "last_status": "ok",
+  "name": "OVO Energy (Econnex)",
+  "no_rate_count": 0,
+  "terms": [
+   "Both earn ShopBack Cashback on eligible new sign-ups.",
+   "Open OVO's quote flow from the ShopBack OVO Energy (Compare) page and complete the new sign-up in your own name."
+  ]
  },
  "oxford-shop": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:15:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.9
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.9
+   }
+  },
+  "current_since": "2026-12-19T22:15:53Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:15:53Z",
+  "last_status": "ok",
+  "name": "Oxford Shop",
+  "no_rate_count": 0
  },
  "oxygen-clothing": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:16:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T22:16:24Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:16:24Z",
+  "last_status": "ok",
+  "name": "Oxygen Clothing",
+  "no_rate_count": 0
  },
  "oz-hair-and-beauty": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:16:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T22:16:55Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:16:55Z",
+  "last_status": "ok",
+  "name": "Oz Hair and Beauty",
+  "no_rate_count": 0
  },
  "oz-smart-things": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:17:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T22:17:26Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:17:26Z",
+  "last_status": "ok",
+  "name": "Oz Smart Things",
+  "no_rate_count": 0
  },
  "ozdingo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:17:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T22:17:57Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:17:57Z",
+  "last_status": "ok",
+  "name": "OzDingo",
+  "no_rate_count": 0
  },
  "ozmosis": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:18:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-19T22:18:28Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:18:28Z",
+  "last_status": "ok",
+  "name": "Ozmosis",
+  "no_rate_count": 0
  },
  "oztrail": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:18:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T22:18:59Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:18:59Z",
+  "last_status": "ok",
+  "name": "OzTrail",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "pace-athletic": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:19:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.8
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.8
+   }
+  },
+  "current_since": "2026-12-19T22:19:30Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:19:30Z",
+  "last_status": "ok",
+  "name": "Pace Athletic",
+  "no_rate_count": 0
  },
  "pagnian-imports": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:20:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-19T22:20:02Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:20:02Z",
+  "last_status": "ok",
+  "name": "Pagnian Imports",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer Cashback"
+  ]
  },
  "palazzo-versace-dubai": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:20:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-19T22:20:33Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:20:33Z",
+  "last_status": "ok",
+  "name": "Palazzo Versace Dubai",
+  "no_rate_count": 0
  },
  "pan-pacific-hotels": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:21:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T22:21:04Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:21:04Z",
+  "last_status": "ok",
+  "name": "Pan Pacific Hotels Group",
+  "no_rate_count": 0
  },
  "pandahall": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:21:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-19T22:21:35Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:21:35Z",
+  "last_status": "ok",
+  "name": "PandaHall",
+  "no_rate_count": 0
  },
  "pandora": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:22:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T22:22:06Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:22:06Z",
+  "last_status": "ok",
+  "name": "Pandora",
+  "no_rate_count": 0
  },
  "parallels": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:22:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T22:22:37Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:22:37Z",
+  "last_status": "ok",
+  "name": "Parallels",
+  "no_rate_count": 0
  },
  "paris-pass": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:23:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.1
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-19T22:23:08Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:23:08Z",
+  "last_status": "ok",
+  "name": "Paris Pass",
+  "no_rate_count": 0
  },
  "park-booker": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:23:40Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T22:23:40Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:23:40Z",
+  "last_status": "ok",
+  "name": "ParkBooker",
+  "no_rate_count": 0
  },
  "park-hotel-group": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:24:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T22:24:11Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:24:11Z",
+  "last_status": "ok",
+  "name": "Park Hotel Group",
+  "no_rate_count": 0
  },
  "parzin-eyewear": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:24:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 14.0
+   }
+  },
+  "current_since": "2026-12-19T22:24:42Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:24:42Z",
+  "last_status": "ok",
+  "name": "Parzin Eyewear",
+  "no_rate_count": 0
  },
  "patpat": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:25:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.6
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.6
+   }
+  },
+  "current_since": "2026-12-19T22:25:12Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:25:12Z",
+  "last_status": "ok",
+  "name": "Patpat",
+  "no_rate_count": 0
  },
  "patrick-ta-beauty": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:25:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T22:25:44Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:25:44Z",
+  "last_status": "ok",
+  "name": "Patrick Ta Beauty",
+  "no_rate_count": 0
  },
  "patricks": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:26:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T22:26:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:26:15Z",
+  "last_status": "ok",
+  "name": "Patricks",
+  "no_rate_count": 0
  },
  "paulas-choice": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:26:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T22:26:46Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:26:46Z",
+  "last_status": "ok",
+  "name": "Paula's Choice",
+  "no_rate_count": 0,
+  "terms": [
+   "Paula's Choice issues its own first-purchase code for new subscribers, so check out through ShopBack before you pay, where ShopBack Cashback works like a discount, only easier than a promo code.",
+   "Paula's Choice's own promotional terms say the first-purchase code is for new subscribers only, applies to full-priced products, is limited to one use and cannot be combined with other offers."
+  ]
  },
  "pay-com-au": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:27:18Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 275.0
+  },
+  "category": "Bank",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 275.0
+   }
+  },
+  "current_since": "2026-12-19T22:27:18Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:27:18Z",
+  "last_status": "ok",
+  "name": "pay.com.au",
+  "no_rate_count": 0
  },
  "pazzion": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:27:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T22:27:49Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:27:49Z",
+  "last_status": "ok",
+  "name": "PAZZION",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "pdffiller": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:28:20Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 19.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 19.0
+   }
+  },
+  "current_since": "2026-12-19T22:28:20Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:28:20Z",
+  "last_status": "ok",
+  "name": "pdfFiller",
+  "no_rate_count": 0
  },
  "pe-nation": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:28:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T22:28:51Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:28:51Z",
+  "last_status": "ok",
+  "name": "P.E Nation",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "peak-chocolate": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:29:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 22.0
+  },
+  "category": "Grocery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 22.0
+   }
+  },
+  "current_since": "2026-12-19T22:29:22Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:29:22Z",
+  "last_status": "ok",
+  "name": "Peak Chocolate",
+  "no_rate_count": 0,
+  "terms": [
+   "Variety packs bundle 7 bars across the range, which is the typical first-order format for consumers testing the brand."
+  ]
  },
  "pedro": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:29:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.9
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.9
+   }
+  },
+  "current_since": "2026-12-19T22:29:53Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:29:53Z",
+  "last_status": "ok",
+  "name": "Pedro",
+  "no_rate_count": 0
  },
  "pelago-by-singapore-airlines": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:30:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T22:30:24Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:30:24Z",
+  "last_status": "ok",
+  "name": "Pelago by Singapore Airlines",
+  "no_rate_count": 0
  },
  "peoplecare": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:30:55Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 65.0
+  },
+  "category": "Insurance",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 65.0
+   }
+  },
+  "current_since": "2026-12-19T22:30:55Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:30:55Z",
+  "last_status": "ok",
+  "name": "Peoplecare via Compare Club",
+  "no_rate_count": 0,
+  "terms": [
+   "New members also get a 30-day cooling-off period after joining or upgrading."
+  ]
  },
  "pepperstone-crypto": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:31:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T22:31:25Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:31:25Z",
+  "last_status": "ok",
+  "name": "Pepperstone Crypto",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $100 per order",
+   "Cashback is for New Customers only."
+  ]
  },
  "percival": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:31:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-19T22:31:56Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:31:56Z",
+  "last_status": "ok",
+  "name": "Percival",
+  "no_rate_count": 0
  },
  "perfect-moment": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:32:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.1
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-19T22:32:27Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:32:27Z",
+  "last_status": "ok",
+  "name": "Perfect Moment",
+  "no_rate_count": 0
  },
  "pergolux": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:32:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T22:32:58Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:32:58Z",
+  "last_status": "ok",
+  "name": "PERGOLUX",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "perri-cutten": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:33:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T22:33:29Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:33:29Z",
+  "last_status": "ok",
+  "name": "Perri Cutten",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "perriconemd": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:34:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T22:34:00Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:34:00Z",
+  "last_status": "ok",
+  "name": "Perricone MD",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "pet": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:34:31Z",
+  "last_status": "no_rate",
+  "name": "Pet",
+  "no_rate_count": 1
  },
  "pet-circle": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:35:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T22:35:02Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:35:02Z",
+  "last_status": "ok",
+  "name": "Pet Circle",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "petal-pup": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:35:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.25
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.25
+   }
+  },
+  "current_since": "2026-12-19T22:35:33Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:35:33Z",
+  "last_status": "ok",
+  "name": "Petal & Pup",
+  "no_rate_count": 0
  },
  "petals": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:36:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T22:36:04Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:36:04Z",
+  "last_status": "ok",
+  "name": "Petals",
+  "no_rate_count": 0
  },
  "petbarn": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:36:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 13.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 13.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 13.0
+   }
+  },
+  "current_since": "2026-12-19T22:36:35Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:36:35Z",
+  "last_status": "ok",
+  "name": "Petbarn",
+  "no_rate_count": 0,
+  "terms": [
+   "Does Petbarn have a first-order or new customer discount in Australia?",
+   "Going through ShopBack is an essential step before your first order too, so check the live rate on this page before you check out."
+  ]
  },
  "peter-jackson": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:37:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.3
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.3
+   }
+  },
+  "current_since": "2026-12-19T22:37:07Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:37:07Z",
+  "last_status": "ok",
+  "name": "Peter Jackson",
+  "no_rate_count": 0
  },
  "petpost": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:37:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-19T22:37:37Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:37:37Z",
+  "last_status": "ok",
+  "name": "Petpost",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers",
+   "Start the first order from the ShopBack Petpost page so the click is tracked."
+  ]
  },
  "petsafe": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:38:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T22:38:08Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:38:08Z",
+  "last_status": "ok",
+  "name": "PetSafe",
+  "no_rate_count": 0
  },
  "petsonme-pet-insurance": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:38:39Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-19T22:38:39Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:38:39Z",
+  "last_status": "ok",
+  "name": "PetsOnMe Pet Insurance",
+  "no_rate_count": 0
  },
  "petstock": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:39:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T22:39:10Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:39:10Z",
+  "last_status": "ok",
+  "name": "Petstock",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer",
+   "Does Petstock have a first order or new customer discount in Australia?",
+   "Any new customer offer Petstock runs is listed on petstock.com.au with its own terms, so check there before your first order rather than relying on codes from other sites."
+  ]
  },
  "petzyo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:39:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T22:39:41Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:39:41Z",
+  "last_status": "ok",
+  "name": "Petzyo",
+  "no_rate_count": 0
  },
  "pharmacy-direct": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:40:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-19T22:40:12Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:40:12Z",
+  "last_status": "ok",
+  "name": "Pharmacy Direct",
+  "no_rate_count": 0
  },
  "philips-hue": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:40:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T22:40:43Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:40:43Z",
+  "last_status": "ok",
+  "name": "Philips Hue",
+  "no_rate_count": 0
  },
  "phonebot": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:41:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.6
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.6
+   }
+  },
+  "current_since": "2026-12-19T22:41:14Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:41:14Z",
+  "last_status": "ok",
+  "name": "Phonebot",
+  "no_rate_count": 0
  },
  "pillow-talk": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:41:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T22:41:45Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:41:45Z",
+  "last_status": "ok",
+  "name": "Pillow Talk",
+  "no_rate_count": 0,
+  "terms": [
+   "Does Pillow Talk have a promo code for first orders?"
+  ]
  },
  "pizza-hut": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:42:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Dine Out",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T22:42:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:42:15Z",
+  "last_status": "ok",
+  "name": "Pizza Hut",
+  "no_rate_count": 0
  },
  "platypus-shoes": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:42:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-19T22:42:46Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:42:46Z",
+  "last_status": "ok",
+  "name": "Platypus Shoes",
+  "no_rate_count": 0
  },
  "plaud-ai": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:43:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T22:43:17Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:43:17Z",
+  "last_status": "ok",
+  "name": "Plaud",
+  "no_rate_count": 0
  },
  "plaza-premium-lounge": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T22:43:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T22:43:49Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T22:43:49Z",
+  "last_status": "ok",
+  "name": "Plaza Premium Lounge",
+  "no_rate_count": 0
  },
  "plouise": {
   "first_seen": "2026-12-19T05:43:51Z"
