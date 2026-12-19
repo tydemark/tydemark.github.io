@@ -7960,64 +7960,488 @@
   "no_rate_count": 0
  },
  "regent-hotels-resorts": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:43:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T19:43:16Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:43:16Z",
+  "last_status": "ok",
+  "name": "Regent Hotels & Resorts",
+  "no_rate_count": 0
  },
  "review": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:43:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T19:43:47Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:43:47Z",
+  "last_status": "ok",
+  "name": "Review",
+  "no_rate_count": 0
  },
  "rockwear": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:44:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-19T19:44:18Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:44:18Z",
+  "last_status": "ok",
+  "name": "Rockwear",
+  "no_rate_count": 0
  },
  "rodd-and-gunn": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:44:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T19:44:49Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:44:49Z",
+  "last_status": "ok",
+  "name": "Rodd & Gunn",
+  "no_rate_count": 0
  },
  "rolife": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:45:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T19:45:20Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:45:20Z",
+  "last_status": "ok",
+  "name": "Rolife",
+  "no_rate_count": 0
  },
  "rollas-jeans": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:45:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T19:45:51Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:45:51Z",
+  "last_status": "ok",
+  "name": "Rolla's Jeans",
+  "no_rate_count": 0
  },
  "rollie": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:46:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T19:46:23Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:46:23Z",
+  "last_status": "ok",
+  "name": "Rollie",
+  "no_rate_count": 0
  },
  "rove-hotels": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:46:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T19:46:54Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:46:54Z",
+  "last_status": "ok",
+  "name": "Rove Hotels",
+  "no_rate_count": 0
  },
  "rydges": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:47:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.25
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T19:47:25Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:47:25Z",
+  "last_status": "ok",
+  "name": "Rydges",
+  "no_rate_count": 0
  },
  "sachin-and-babi": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:47:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T19:47:56Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:47:56Z",
+  "last_status": "ok",
+  "name": "Sachin and Babi",
+  "no_rate_count": 0
  },
  "saii-resorts": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:48:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T19:48:27Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:48:27Z",
+  "last_status": "ok",
+  "name": "SAii Resorts",
+  "no_rate_count": 0
  },
  "saily": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:48:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T19:48:58Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:48:58Z",
+  "last_status": "ok",
+  "name": "Saily",
+  "no_rate_count": 0
  },
  "sakuramobile": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:49:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T19:49:30Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:49:30Z",
+  "last_status": "ok",
+  "name": "Sakura Mobile",
+  "no_rate_count": 0
  },
  "samsonite": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:50:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T19:50:01Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:50:01Z",
+  "last_status": "ok",
+  "name": "Samsonite",
+  "no_rate_count": 0
  },
  "sasa": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:50:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T19:50:32Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:50:32Z",
+  "last_status": "ok",
+  "name": "Sasa",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "sea-life-kelly-tarltons": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:51:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T19:51:02Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:51:02Z",
+  "last_status": "ok",
+  "name": "SEA LIFE Kelly Tarltons",
+  "no_rate_count": 0
  },
  "sentrypc": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:51:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T19:51:33Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:51:33Z",
+  "last_status": "ok",
+  "name": "SentryPC",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $200 per order"
+  ]
  },
  "sephora": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:52:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T19:52:04Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:52:04Z",
+  "last_status": "ok",
+  "name": "Sephora",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers",
+   "New Customer means you haven't made any purchase with Sephora online AND offline."
+  ]
  },
  "shark-ninja": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:52:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T19:52:35Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:52:35Z",
+  "last_status": "ok",
+  "name": "Shark Ninja",
+  "no_rate_count": 0,
+  "terms": [
+   "New customers get 15% off [Code: EXTRA15]."
+  ]
  },
  "shaver-shop": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T19:53:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T19:53:06Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T19:53:06Z",
+  "last_status": "ok",
+  "name": "Shaver Shop",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "sheike": {
   "first_seen": "2026-12-19T04:48:08Z"
