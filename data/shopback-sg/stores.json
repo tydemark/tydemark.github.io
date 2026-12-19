@@ -4802,124 +4802,664 @@
   "parked_until": "2027-01-18T11:39:25Z"
  },
  "flujo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:51:16Z",
+  "last_status": "pay_only",
+  "name": "FLUJO",
+  "parked_until": "2027-01-18T11:51:16Z"
  },
  "focuswater": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:51:47Z",
+  "last_status": "pay_only",
+  "name": "focuswater",
+  "parked_until": "2027-01-18T11:51:47Z"
  },
  "food": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:52:18Z",
+  "last_status": "no_rate",
+  "name": "Food",
+  "no_rate_count": 1
  },
  "foodline-catering": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:52:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T11:52:49Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:52:49Z",
+  "last_status": "ok",
+  "name": "FoodLine",
+  "no_rate_count": 0
  },
  "foodpanda-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:53:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.1
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.1
+   }
+  },
+  "current_since": "2026-12-19T11:53:20Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:53:20Z",
+  "last_status": "ok",
+  "name": "foodpanda",
+  "no_rate_count": 0,
+  "terms": [
+   "foodpanda first order deal SG",
+   "Those are foodpanda's own first-order savings.",
+   "Separately, going through ShopBack Singapore before you pay on your first order brings part of it back as Cashback."
+  ]
  },
  "foreo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:53:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T11:53:51Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:53:51Z",
+  "last_status": "ok",
+  "name": "FOREO",
+  "no_rate_count": 0,
+  "terms": [
+   "FOREO newsletter signup and first-order discount Singapore",
+   "FOREO typically offers a first-order welcome discount for new account signups on foreo.com, delivered via newsletter email confirmation."
+  ]
  },
  "forth-co": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:54:23Z",
+  "last_status": "pay_only",
+  "name": "Forth Co",
+  "parked_until": "2027-01-18T11:54:23Z"
  },
  "fortytwo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:54:54Z",
+  "last_status": "pay_only",
+  "name": "Fortytwo",
+  "parked_until": "2027-01-18T11:54:54Z"
  },
  "free-people": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:55:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T11:55:25Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:55:25Z",
+  "last_status": "ok",
+  "name": "Free People",
+  "no_rate_count": 0
  },
  "full-circle-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:55:56Z",
+  "last_status": "pay_only",
+  "name": "Full Circle",
+  "parked_until": "2027-01-18T11:55:56Z"
  },
  "furniture-mart": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:56:28Z",
+  "last_status": "pay_only",
+  "name": "Furniture Mart",
+  "parked_until": "2027-01-18T11:56:28Z"
  },
  "furryskitchen": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:56:59Z",
+  "last_status": "pay_only",
+  "name": "Furry's Kitchen",
+  "parked_until": "2027-01-18T11:56:59Z"
  },
  "futurelearn": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:57:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T11:57:30Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:57:30Z",
+  "last_status": "ok",
+  "name": "Futurelearn",
+  "no_rate_count": 0
  },
  "futurliving": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:58:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T11:58:01Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:58:01Z",
+  "last_status": "ok",
+  "name": "Futur Living",
+  "no_rate_count": 0,
+  "terms": [
+   "Cashback capped at $50",
+   "Capped at $50 per item"
+  ]
  },
  "fwd-insurance-promo-code": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:58:33Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Insurance",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 35.0
+   },
+   "upsized": {
+    "unit": "$",
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-19T11:58:33Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:58:33Z",
+  "last_status": "ok",
+  "name": "FWD Travel Insurance",
+  "no_rate_count": 0
  },
  "g2000-old": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:59:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T11:59:04Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:59:04Z",
+  "last_status": "ok",
+  "name": "G2000",
+  "no_rate_count": 0
  },
  "gamersgate-com": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:59:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Games",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T11:59:36Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:59:36Z",
+  "last_status": "ok",
+  "name": "GamersGate.com",
+  "no_rate_count": 0
  },
  "gardenofwellness-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:00:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T12:00:08Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:00:08Z",
+  "last_status": "ok",
+  "name": "Garden of Wellness",
+  "no_rate_count": 0
  },
  "garmin": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:00:39Z",
+  "last_status": "pay_only",
+  "name": "Garmin Brand Store",
+  "parked_until": "2027-01-18T12:00:39Z"
  },
  "gelareh": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:01:09Z",
+  "last_status": "no_rate",
+  "name": "Gelareh",
+  "no_rate_count": 1
  },
  "gentle-giant-cyclery": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:01:40Z",
+  "last_status": "pay_only",
+  "name": "Gentle Giant Cyclery",
+  "parked_until": "2027-01-18T12:01:40Z"
  },
  "gentleclouds": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:02:12Z",
+  "last_status": "pay_only",
+  "name": "GentleClouds",
+  "parked_until": "2027-01-18T12:02:12Z"
  },
  "getblood": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:02:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T12:02:43Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:02:43Z",
+  "last_status": "ok",
+  "name": "Blood",
+  "no_rate_count": 0
  },
  "getsmarter": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:03:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T12:03:14Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:03:14Z",
+  "last_status": "ok",
+  "name": "GetSmarter",
+  "no_rate_count": 0
  },
  "getyourguide-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:03:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T12:03:45Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:03:45Z",
+  "last_status": "ok",
+  "name": "GetYourGuide",
+  "no_rate_count": 0
  },
  "gfteam-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:04:16Z",
+  "last_status": "pay_only",
+  "name": "GFTEAM SINGAPORE",
+  "parked_until": "2027-01-18T12:04:16Z"
  },
  "ghetto-fitness": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:04:47Z",
+  "last_status": "pay_only",
+  "name": "Ghetto Fitness",
+  "parked_until": "2027-01-18T12:04:47Z"
  },
  "giglio-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:05:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T12:05:19Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:05:19Z",
+  "last_status": "ok",
+  "name": "GIGLIO.COM",
+  "no_rate_count": 0
  },
  "ginger-and-bear": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:05:50Z",
+  "last_status": "no_rate",
+  "name": "Ginger and Bear",
+  "no_rate_count": 1
  },
  "glace-crystals": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:06:21Z",
+  "last_status": "pay_only",
+  "name": "Glace Crystals",
+  "parked_until": "2027-01-18T12:06:21Z"
  },
  "glasses-shop": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:06:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-19T12:06:52Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:06:52Z",
+  "last_status": "ok",
+  "name": "Glasses Shop",
+  "no_rate_count": 0
  },
  "glassons-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:07:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T12:07:23Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:07:23Z",
+  "last_status": "ok",
+  "name": "Glassons",
+  "no_rate_count": 0
  },
  "gnc-lac": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:07:54Z",
+  "last_status": "pay_only",
+  "name": "LAC",
+  "parked_until": "2027-01-18T12:07:54Z"
  },
  "go-digital-lock": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:08:25Z",
+  "last_status": "pay_only",
+  "name": "Go digital lock",
+  "parked_until": "2027-01-18T12:08:25Z"
  },
  "gocity": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:08:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T12:08:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:08:56Z",
+  "last_status": "ok",
+  "name": "Go City",
+  "no_rate_count": 0
  },
  "godaddy": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:09:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T12:09:27Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:09:27Z",
+  "last_status": "ok",
+  "name": "GoDaddy.com",
+  "no_rate_count": 0
  },
  "goelia-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:09:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T12:09:58Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:09:58Z",
+  "last_status": "ok",
+  "name": "GOELIA",
+  "no_rate_count": 0,
+  "terms": [
+   "For a first order, size up one size if you sit between EU M and L; check the item-level size chart in centimetres for a like-for-like reading against a well-fitting reference piece."
+  ]
  },
  "gohub": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:10:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T12:10:29Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:10:29Z",
+  "last_status": "ok",
+  "name": "Gohub",
+  "no_rate_count": 0
  },
  "golden-village": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:11:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T12:11:01Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:11:01Z",
+  "last_status": "ok",
+  "name": "Golden Village",
+  "no_rate_count": 0,
+  "terms": [
+   "Standard Movies (Cashback capped at 2 SGD)",
+   "Capped at $2 per item"
+  ]
  },
  "gomo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:11:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T12:11:31Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:11:31Z",
+  "last_status": "ok",
+  "name": "GOMO",
+  "no_rate_count": 0
  },
  "good-dog-people": {
   "first_seen": "2026-12-19T03:29:04Z"
