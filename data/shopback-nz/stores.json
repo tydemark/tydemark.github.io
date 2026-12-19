@@ -1636,64 +1636,536 @@
   "no_rate_count": 0
  },
  "booktopia": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:53:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T07:53:11Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:53:11Z",
+  "last_status": "ok",
+  "name": "Booktopia",
+  "no_rate_count": 0
  },
  "boost-mobile-nz": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:53:43Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 27.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 27.5
+   }
+  },
+  "current_since": "2026-12-19T07:53:43Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:53:43Z",
+  "last_status": "ok",
+  "name": "Boost Mobile NZ",
+  "no_rate_count": 0
  },
  "bras-n-things": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:54:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T07:54:14Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:54:14Z",
+  "last_status": "ok",
+  "name": "Bras n Things",
+  "no_rate_count": 0
  },
  "braun": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:54:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T07:54:46Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:54:46Z",
+  "last_status": "ok",
+  "name": "Braun",
+  "no_rate_count": 0
  },
  "budget": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:55:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T07:55:17Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:55:17Z",
+  "last_status": "ok",
+  "name": "Budget",
+  "no_rate_count": 0
  },
  "calvin-klein": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:55:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T07:55:49Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:55:49Z",
+  "last_status": "ok",
+  "name": "Calvin Klein",
+  "no_rate_count": 0
  },
  "camper": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:56:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-19T07:56:20Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:56:20Z",
+  "last_status": "ok",
+  "name": "Camper",
+  "no_rate_count": 0
  },
  "camplify": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:56:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T07:56:51Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:56:51Z",
+  "last_status": "ok",
+  "name": "Camplify",
+  "no_rate_count": 0
  },
  "canningvale": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:57:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T07:57:23Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:57:23Z",
+  "last_status": "ok",
+  "name": "Canningvale",
+  "no_rate_count": 0
  },
  "casetify": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:57:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T07:57:55Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:57:55Z",
+  "last_status": "ok",
+  "name": "CASETiFY",
+  "no_rate_count": 0
  },
  "celebration-box": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:58:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T07:58:26Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:58:26Z",
+  "last_status": "ok",
+  "name": "Celebration Box",
+  "no_rate_count": 0
  },
  "champion": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:58:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T07:58:57Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:58:57Z",
+  "last_status": "ok",
+  "name": "Champion",
+  "no_rate_count": 0
  },
  "charles-keith": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:59:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T07:59:29Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:59:29Z",
+  "last_status": "ok",
+  "name": "Charles & Keith",
+  "no_rate_count": 0
  },
  "charles-tyrwhitt": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:00:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T08:00:00Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:00:00Z",
+  "last_status": "ok",
+  "name": "Charles Tyrwhitt",
+  "no_rate_count": 0
  },
  "chemist-warehouse": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:00:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T08:00:31Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:00:31Z",
+  "last_status": "ok",
+  "name": "Chemist Warehouse",
+  "no_rate_count": 0
  },
  "chief-nutrition": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:01:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T08:01:02Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:01:02Z",
+  "last_status": "ok",
+  "name": "Chief Nutrition",
+  "no_rate_count": 0
  },
  "circa-nz": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:01:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T08:01:33Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:01:33Z",
+  "last_status": "ok",
+  "name": "CIRCA NZ",
+  "no_rate_count": 0
  },
  "city-beach": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:02:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T08:02:04Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:02:04Z",
+  "last_status": "ok",
+  "name": "City Beach",
+  "no_rate_count": 0
  },
  "city-chic": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:02:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T08:02:35Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:02:35Z",
+  "last_status": "ok",
+  "name": "City Chic",
+  "no_rate_count": 0
  },
  "clean-email": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:03:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 15.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 98.0
+   }
+  },
+  "current_since": "2026-12-19T08:03:06Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:03:06Z",
+  "last_status": "ok",
+  "name": "Clean Email",
+  "no_rate_count": 0
  },
  "clearly": {
   "first_seen": "2026-12-19T04:48:08Z"
