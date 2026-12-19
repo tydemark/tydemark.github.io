@@ -129,6 +129,13 @@ def parse_store_page(raw_html: str) -> dict:
             result["standard"] = dict(zip(("value", "unit"), _num(sm)))
         if um:
             result["upsized"] = dict(zip(("value", "unit"), _num(um)))
+    # Keep tiers only when they describe this store's headline rate. Elsewhere on the
+    # page ShopBack lists other stores' upsized offers, which must not be read as this one's.
+    st, up = result.get("standard"), result.get("upsized")
+    if headline is None or up is None or up != {"value": headline["value"], "unit": headline["unit"]} \
+            or (st is not None and (st["unit"] != up["unit"] or st["value"] >= up["value"])):
+        result.pop("standard", None)
+        result.pop("upsized", None)
     wm = WAS_RE.search(body)
     if wm:
         result["was"] = dict(zip(("value", "unit"), _num(wm)))

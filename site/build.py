@@ -252,7 +252,9 @@ def main():
                                 f'<span class="s">{E(sub)}</span></div>' for k, v, sub, c in tiles)
             tiers = ""
             cs, cu = s["current"].get("standard"), s["current"].get("upsized")
-            if cs and cu and cs != cu:
+            cur_h = s["current"].get("headline") or {}
+            if (cs and cu and cs.get("unit") == cu.get("unit") == cur_h.get("unit")
+                    and cu.get("value") == cur_h.get("value") and cs.get("value", 0) < cu.get("value", 0)):
                 tiers = f'<p class="note">Standard rate {E(fmt(cs, sym))}, upsized to {E(fmt(cu, sym))} for now.</p>'
             others = [o for o in by_country.get((site["country"], name_key(name)), []) if o["sid"] != sid]
             elsewhere = ""
@@ -390,7 +392,8 @@ q.addEventListener('input',show)})();</script>"""
                                          canonical=f"{site_url}/"), encoding="utf-8")
 
     contact = brand.get("contact_email")
-    portal_list = ", ".join(f"{s['portal']} {s['country_name']}" for s in sites.values())
+    names = [f"{s['portal']} {s['country_name']}" for s in sites.values()]
+    portal_list = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else "".join(names)
     about = f"""<section class="wrap page-head"><div class="title-row"><h1>How {E(brand['name'])} works</h1></div></section>
 <section class="wrap" style="margin-top:0"><div class="card prose">
 <h2>What we record</h2>

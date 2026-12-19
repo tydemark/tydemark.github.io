@@ -35,6 +35,14 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(r["standard"]["value"], 1.0)
         self.assertEqual(r["upsized"]["value"], 7.0)
 
+    def test_other_stores_upsized_ignored(self):
+        page = ("<html><head><title>4S eSIM | 12% Cashback, Promo &amp; Discount Codes</title></head><body>"
+                "<p>Standard 12%</p><p>Similar stores</p><p>Upsized 98% Cashback on Adobe</p></body></html>")
+        r = p.parse_store_page(page)
+        self.assertEqual(r["headline"]["value"], 12.0)
+        self.assertNotIn("upsized", r)
+        self.assertNotIn("standard", r)
+
     def test_up_to_and_was(self):
         r = p.parse_store_page(read("agoda.html"))
         self.assertEqual(r["headline"], {"value": 20.0, "unit": "%", "up_to": True})
