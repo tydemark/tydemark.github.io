@@ -4575,184 +4575,1371 @@
   "no_rate_count": 0
  },
  "bluetti-au": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:48:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T08:48:31Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:48:31Z",
+  "last_status": "ok",
+  "name": "Bluetti",
+  "no_rate_count": 0
  },
  "blunt-umbrellas": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:49:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T08:49:02Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:49:02Z",
+  "last_status": "ok",
+  "name": "BLUNT Umbrellas",
+  "no_rate_count": 0
  },
  "blys": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:49:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.6
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.6
+   }
+  },
+  "current_since": "2026-12-19T08:49:33Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:49:33Z",
+  "last_status": "ok",
+  "name": "Blys",
+  "no_rate_count": 0
  },
  "bobbi-brown": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:50:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-19T08:50:04Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:50:04Z",
+  "last_status": "ok",
+  "name": "Bobbi Brown",
+  "no_rate_count": 0
  },
  "bodybuilding": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:50:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T08:50:35Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:50:35Z",
+  "last_status": "ok",
+  "name": "Bodybuilding.Com",
+  "no_rate_count": 0
  },
  "bogs-footwear": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:51:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.9
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.9
+   }
+  },
+  "current_since": "2026-12-19T08:51:07Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:51:07Z",
+  "last_status": "ok",
+  "name": "Bogs Footwear",
+  "no_rate_count": 0
  },
  "bohemian-traders": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:51:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T08:51:39Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:51:39Z",
+  "last_status": "ok",
+  "name": "Bohemian Traders",
+  "no_rate_count": 0
  },
  "bondi-sands": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:52:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-19T08:52:11Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:52:11Z",
+  "last_status": "ok",
+  "name": "Bondi Sands",
+  "no_rate_count": 0
  },
  "bonds": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:52:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T08:52:42Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:52:42Z",
+  "last_status": "ok",
+  "name": "Bonds",
+  "no_rate_count": 0
  },
  "bonny": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:53:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T08:53:13Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:53:13Z",
+  "last_status": "ok",
+  "name": "Bonny",
+  "no_rate_count": 0
  },
  "boody-eco-wear": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:53:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T08:53:44Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:53:44Z",
+  "last_status": "ok",
+  "name": "Boody",
+  "no_rate_count": 0
  },
  "boohoo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:54:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T08:54:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:54:15Z",
+  "last_status": "ok",
+  "name": "boohoo",
+  "no_rate_count": 0
  },
  "boohooman": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:54:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T08:54:47Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:54:47Z",
+  "last_status": "ok",
+  "name": "BoohooMan",
+  "no_rate_count": 0
  },
  "bookabach": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:55:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.4
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.4
+   }
+  },
+  "current_since": "2026-12-19T08:55:18Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:55:18Z",
+  "last_status": "ok",
+  "name": "Bookabach",
+  "no_rate_count": 0
  },
  "booking-com": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:55:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T08:55:49Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:55:49Z",
+  "last_status": "ok",
+  "name": "Booking.com",
+  "no_rate_count": 0
  },
  "booktopia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:56:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T08:56:20Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:56:20Z",
+  "last_status": "ok",
+  "name": "Booktopia",
+  "no_rate_count": 0
  },
  "boost-mobile": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:56:52Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 58.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 58.0
+   }
+  },
+  "current_since": "2026-12-19T08:56:52Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:56:52Z",
+  "last_status": "ok",
+  "name": "Boost Mobile",
+  "no_rate_count": 0
  },
  "boost-refurb-shop": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:57:23Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T08:57:23Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:57:23Z",
+  "last_status": "ok",
+  "name": "Boost - The Refurb Shop",
+  "no_rate_count": 0
  },
  "boozebud": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:57:54Z",
+  "last_status": "no_rate",
+  "name": "Bottle Stop",
+  "no_rate_count": 1
  },
  "bose": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:58:25Z",
+  "last_status": "no_rate",
+  "name": "Bose",
+  "no_rate_count": 1
  },
  "bow-wow-meow": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:58:56Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 9.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T08:58:56Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:58:56Z",
+  "last_status": "ok",
+  "name": "Bow Wow Meow",
+  "no_rate_count": 0
  },
  "bras-n-things": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:59:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.7
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.7
+   }
+  },
+  "current_since": "2026-12-19T08:59:28Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:59:28Z",
+  "last_status": "ok",
+  "name": "Bras n Things",
+  "no_rate_count": 0
  },
  "braun-household": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T08:59:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T08:59:58Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T08:59:58Z",
+  "last_status": "ok",
+  "name": "Braun Household",
+  "no_rate_count": 0
  },
  "bravofly": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:00:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T09:00:31Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:00:31Z",
+  "last_status": "ok",
+  "name": "Bravofly",
+  "no_rate_count": 0
  },
  "breville": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:01:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T09:01:02Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:01:02Z",
+  "last_status": "ok",
+  "name": "Breville",
+  "no_rate_count": 0
  },
  "brewquets": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:01:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T09:01:33Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:01:33Z",
+  "last_status": "ok",
+  "name": "Brewquets",
+  "no_rate_count": 0
  },
  "brita": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:02:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T09:02:04Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:02:04Z",
+  "last_status": "ok",
+  "name": "BRITA",
+  "no_rate_count": 0
  },
  "british-and-irish-lions": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:02:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-19T09:02:35Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:02:35Z",
+  "last_status": "ok",
+  "name": "British & Irish Lions",
+  "no_rate_count": 0
  },
  "broadband-comparison": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:03:06Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 45.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 45.0
+   }
+  },
+  "current_since": "2026-12-19T09:03:06Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:03:06Z",
+  "last_status": "ok",
+  "name": "Broadband Comparison",
+  "no_rate_count": 0
  },
  "brooks-running": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:03:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-19T09:03:37Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:03:37Z",
+  "last_status": "ok",
+  "name": "Brooks Running",
+  "no_rate_count": 0
  },
  "bstn": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:04:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T09:04:08Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:04:08Z",
+  "last_status": "ok",
+  "name": "BSTN",
+  "no_rate_count": 0
  },
  "budget-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:04:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T09:04:39Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:04:39Z",
+  "last_status": "ok",
+  "name": "Budget",
+  "no_rate_count": 0
  },
  "bugaboo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:05:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.3
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.3
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.2
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.3
+   }
+  },
+  "current_since": "2026-12-19T09:05:11Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:05:11Z",
+  "last_status": "ok",
+  "name": "Bugaboo",
+  "no_rate_count": 0
  },
  "bupa": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:05:42Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 65.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 65.0
+   }
+  },
+  "current_since": "2026-12-19T09:05:42Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:05:42Z",
+  "last_status": "ok",
+  "name": "Bupa via Compare Club",
+  "no_rate_count": 0
  },
  "bupa-health-insurance": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:06:13Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 480.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 480.0
+   }
+  },
+  "current_since": "2026-12-19T09:06:13Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:06:13Z",
+  "last_status": "ok",
+  "name": "Bupa Health Insurance",
+  "no_rate_count": 0
  },
  "bush-tucker-blends": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:06:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T09:06:44Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:06:44Z",
+  "last_status": "ok",
+  "name": "Bush Tucker Blends",
+  "no_rate_count": 0
  },
  "butchercrowd": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:07:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.2
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T09:07:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:07:15Z",
+  "last_status": "ok",
+  "name": "ButcherCrowd",
+  "no_rate_count": 0
  },
  "buttchique": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:07:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T09:07:46Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:07:46Z",
+  "last_status": "ok",
+  "name": "Buttchique",
+  "no_rate_count": 0
  },
  "butter-insurance": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:08:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 10.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T09:08:17Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:08:17Z",
+  "last_status": "ok",
+  "name": "Butter Travel Insurance",
+  "no_rate_count": 0
  },
  "bws": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:08:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T09:08:48Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:08:48Z",
+  "last_status": "ok",
+  "name": "BWS",
+  "no_rate_count": 0
  },
  "by-charlotte": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:09:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T09:09:20Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:09:20Z",
+  "last_status": "ok",
+  "name": "By Charlotte",
+  "no_rate_count": 0
  },
  "bydee": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:09:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T09:09:51Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:09:51Z",
+  "last_status": "ok",
+  "name": "Bydee",
+  "no_rate_count": 0
  },
  "byojet": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:10:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-19T09:10:22Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:10:22Z",
+  "last_status": "ok",
+  "name": "BYOJet",
+  "no_rate_count": 0
  },
  "cablemelbourne": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:10:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T09:10:53Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:10:53Z",
+  "last_status": "ok",
+  "name": "Cable Melbourne",
+  "no_rate_count": 0
  },
  "calvin-klein": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:11:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-19T09:11:25Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:11:25Z",
+  "last_status": "ok",
+  "name": "Calvin Klein",
+  "no_rate_count": 0
  },
  "cameo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:11:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-19T09:11:56Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:11:56Z",
+  "last_status": "ok",
+  "name": "Cameo",
+  "no_rate_count": 0
  },
  "camera-house": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:12:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.3
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.3
+   }
+  },
+  "current_since": "2026-12-19T09:12:27Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:12:27Z",
+  "last_status": "ok",
+  "name": "Camera House",
+  "no_rate_count": 0
  },
  "camerapro": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:12:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-19T09:12:58Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:12:58Z",
+  "last_status": "ok",
+  "name": "CameraPro",
+  "no_rate_count": 0
  },
  "camilla": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:13:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.8
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T09:13:29Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:13:29Z",
+  "last_status": "ok",
+  "name": "CAMILLA",
+  "no_rate_count": 0
  },
  "camper": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:14:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-19T09:14:01Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:14:01Z",
+  "last_status": "ok",
+  "name": "Camper",
+  "no_rate_count": 0
  },
  "camplify": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:14:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T09:14:32Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:14:32Z",
+  "last_status": "ok",
+  "name": "Camplify",
+  "no_rate_count": 0
  },
  "candlewood-suites": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:15:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.1
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-19T09:15:03Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:15:03Z",
+  "last_status": "ok",
+  "name": "Candlewood Suites",
+  "no_rate_count": 0
  },
  "canningvale": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:15:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T09:15:34Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:15:34Z",
+  "last_status": "ok",
+  "name": "Canningvale",
+  "no_rate_count": 0
  },
  "canstar": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:16:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T09:16:05Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:16:05Z",
+  "last_status": "ok",
+  "name": "Canstar",
+  "no_rate_count": 0
  },
  "capcut": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:16:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 25.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-19T09:16:37Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:16:37Z",
+  "last_status": "ok",
+  "name": "Capcut",
+  "no_rate_count": 0
  },
  "car-mods-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:17:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T09:17:08Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:17:08Z",
+  "last_status": "ok",
+  "name": "Car Mods Australia",
+  "no_rate_count": 0
  },
  "caravan-rv-camping": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:17:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.89
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.89
+   }
+  },
+  "current_since": "2026-12-19T09:17:39Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:17:39Z",
+  "last_status": "ok",
+  "name": "Caravan RV Camping",
+  "no_rate_count": 0
  },
  "care-you": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:18:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T09:18:10Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:18:10Z",
+  "last_status": "ok",
+  "name": "Care You",
+  "no_rate_count": 0
  },
  "carla-zampatti": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:18:41Z",
+  "last_status": "no_rate",
+  "name": "Carla Zampatti",
+  "no_rate_count": 1
  },
  "carmatsculture": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T09:19:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.6
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.6
+   }
+  },
+  "current_since": "2026-12-19T09:19:13Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T09:19:13Z",
+  "last_status": "ok",
+  "name": "CarMatsCulture",
+  "no_rate_count": 0
  },
  "carolina-lifestyle": {
   "first_seen": "2026-12-19T05:43:51Z"
