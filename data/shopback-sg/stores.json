@@ -4283,124 +4283,523 @@
   "parked_until": "2027-01-18T11:01:40Z"
  },
  "euyansang-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:19:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T11:19:06Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:19:06Z",
+  "last_status": "ok",
+  "name": "Eu Yan Sang",
+  "no_rate_count": 0
  },
  "everdesk-plus": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:19:37Z",
+  "last_status": "pay_only",
+  "name": "EverDesk Plus",
+  "parked_until": "2027-01-18T11:19:37Z"
  },
  "everything-good-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:20:09Z",
+  "last_status": "pay_only",
+  "name": "Everything Good Singapore",
+  "parked_until": "2027-01-18T11:20:09Z"
  },
  "everything-hijab": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:20:40Z",
+  "last_status": "pay_only",
+  "name": "EVERYTHING HIJAB",
+  "parked_until": "2027-01-18T11:20:40Z"
  },
  "evt-stays-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:21:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T11:21:11Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:21:11Z",
+  "last_status": "ok",
+  "name": "EVT Stays",
+  "no_rate_count": 0
  },
  "exclusivia": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:21:43Z",
+  "last_status": "pay_only",
+  "name": "Exclusivia",
+  "parked_until": "2027-01-18T11:21:43Z"
  },
  "exit": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:22:14Z",
+  "last_status": "no_rate",
+  "name": "EXIT",
+  "no_rate_count": 1
  },
  "expedia": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:22:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T11:22:45Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:22:45Z",
+  "last_status": "ok",
+  "name": "Expedia",
+  "no_rate_count": 0
  },
  "eyechamp-optical": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:23:16Z",
+  "last_status": "pay_only",
+  "name": "EyeChamp Optical",
+  "parked_until": "2027-01-18T11:23:16Z"
  },
  "fabrique": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:23:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T11:23:47Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:23:47Z",
+  "last_status": "ok",
+  "name": "Fabrique",
+  "no_rate_count": 0
  },
  "faire-leather-co": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:24:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T11:24:19Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:24:19Z",
+  "last_status": "ok",
+  "name": "Faire Collective",
+  "no_rate_count": 0
  },
  "fairebelle-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:24:50Z",
+  "last_status": "pay_only",
+  "name": "Fairebelle",
+  "parked_until": "2027-01-18T11:24:50Z"
  },
  "fairprice-online-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:25:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T11:25:22Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:25:22Z",
+  "last_status": "ok",
+  "name": "FairPrice Online",
+  "no_rate_count": 0,
+  "terms": [
+   "FairPrice New Customers",
+   "Capped at $5 per order",
+   "Capped at $2.47 per order"
+  ]
  },
  "famous-amos": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:25:53Z",
+  "last_status": "pay_only",
+  "name": "Famous Amos",
+  "parked_until": "2027-01-18T11:25:53Z"
  },
  "fanatical": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:26:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T11:26:24Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:26:24Z",
+  "last_status": "ok",
+  "name": "Fanatical SG",
+  "no_rate_count": 0
  },
  "fareastflora-com": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:26:55Z",
+  "last_status": "no_rate",
+  "name": "Far East Flora: Flowers and Gifts",
+  "no_rate_count": 1
  },
  "farfetch": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:27:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.5
+   }
+  },
+  "current_since": "2026-12-19T11:27:26Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:27:26Z",
+  "last_status": "ok",
+  "name": "FARFETCH",
+  "no_rate_count": 0
  },
  "faria-farzana": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:27:58Z",
+  "last_status": "pay_only",
+  "name": "Faria Farzana",
+  "parked_until": "2027-01-18T11:27:58Z"
  },
  "farm-florist": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:28:29Z",
+  "last_status": "pay_only",
+  "name": "Farm Florist",
+  "parked_until": "2027-01-18T11:28:29Z"
  },
  "farm-fresh-to-you": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:29:00Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T11:29:00Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:29:00Z",
+  "last_status": "ok",
+  "name": "Farm Fresh To You",
+  "no_rate_count": 0
  },
  "faroshah": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:29:32Z",
+  "last_status": "pay_only",
+  "name": "Faroshah",
+  "parked_until": "2027-01-18T11:29:32Z"
  },
  "fashion": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:30:03Z",
+  "last_status": "no_rate",
+  "name": "Fashion",
+  "no_rate_count": 1
  },
  "fatbraintoys": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:30:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T11:30:34Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:30:34Z",
+  "last_status": "ok",
+  "name": "Fat Brain Toys",
+  "no_rate_count": 0
  },
  "feith-london": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:31:05Z",
+  "last_status": "pay_only",
+  "name": "Feith London",
+  "parked_until": "2027-01-18T11:31:05Z"
  },
  "fen-perfumes": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:31:37Z",
+  "last_status": "pay_only",
+  "name": "Fen Perfumes",
+  "parked_until": "2027-01-18T11:31:37Z"
  },
  "fernsnpetals": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:32:08Z",
+  "last_status": "no_rate",
+  "name": "Ferns N Petal - Flower & Gift Shop",
+  "no_rate_count": 1
  },
  "fever": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:32:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T11:32:39Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:32:39Z",
+  "last_status": "ok",
+  "name": "Fever",
+  "no_rate_count": 0
  },
  "fii-beauty": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:33:10Z",
+  "last_status": "no_rate",
+  "name": "FII BEAUTY",
+  "no_rate_count": 1
  },
  "fil": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:33:41Z",
+  "last_status": "pay_only",
+  "name": "FIL",
+  "parked_until": "2027-01-18T11:33:41Z"
  },
  "filem-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:34:12Z",
+  "last_status": "pay_only",
+  "name": "Filem SG",
+  "parked_until": "2027-01-18T11:34:12Z"
  },
  "finance": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:34:44Z",
+  "last_status": "no_rate",
+  "name": "Finance",
+  "no_rate_count": 1
  },
  "fitbeat": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:35:15Z",
+  "last_status": "pay_only",
+  "name": "FitBeat",
+  "parked_until": "2027-01-18T11:35:15Z"
  },
  "fitflop-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:35:46Z",
+  "last_status": "pay_only",
+  "name": "Fitflop Singapore",
+  "parked_until": "2027-01-18T11:35:46Z"
  },
  "fitty-store": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:36:18Z",
+  "last_status": "pay_only",
+  "name": "Fitty Store",
+  "parked_until": "2027-01-18T11:36:18Z"
  },
  "flightergo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:36:49Z",
+  "last_status": "pay_only",
+  "name": "Flight Ergo",
+  "parked_until": "2027-01-18T11:36:49Z"
  },
  "flora-moments": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:37:20Z",
+  "last_status": "pay_only",
+  "name": "Flora Moments - Web",
+  "parked_until": "2027-01-18T11:37:20Z"
  },
  "flow-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:37:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T11:37:51Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:37:51Z",
+  "last_status": "ok",
+  "name": "Flow SG",
+  "no_rate_count": 0,
+  "terms": [
+   "New accounts automatically receive a first-booking voucher that must be applied before paying for the first booking."
+  ]
  },
  "flower-advisor": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:38:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T11:38:22Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:38:22Z",
+  "last_status": "ok",
+  "name": "Flower Advisor",
+  "no_rate_count": 0
  },
  "flowerchimp": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:38:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T11:38:54Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:38:54Z",
+  "last_status": "ok",
+  "name": "Flower Chimp",
+  "no_rate_count": 0,
+  "terms": [
+   "New members receive a joining credit of Petal Points worth S$10 after verifying their email."
+  ]
  },
  "floxha": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:39:25Z",
+  "last_status": "pay_only",
+  "name": "Floxha",
+  "parked_until": "2027-01-18T11:39:25Z"
  },
  "flujo": {
   "first_seen": "2026-12-19T03:29:04Z"
