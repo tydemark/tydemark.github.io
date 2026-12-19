@@ -3212,124 +3212,509 @@
   "parked_until": "2027-01-18T09:08:33Z"
  },
  "dear-lyla": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:54:44Z",
+  "last_status": "pay_only",
+  "name": "Dear Lyla",
+  "parked_until": "2027-01-18T09:54:44Z"
  },
  "decor-fan-sea": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:55:16Z",
+  "last_status": "pay_only",
+  "name": "Decor Fan Sea",
+  "parked_until": "2027-01-18T09:55:16Z"
  },
  "define-pc": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:55:47Z",
+  "last_status": "no_rate",
+  "name": "Define PC",
+  "no_rate_count": 1
  },
  "delegance": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:56:18Z",
+  "last_status": "pay_only",
+  "name": "Delegance",
+  "parked_until": "2027-01-18T09:56:18Z"
  },
  "delonghi": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T09:56:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T09:56:49Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:56:49Z",
+  "last_status": "ok",
+  "name": "De'Longhi",
+  "no_rate_count": 0
  },
  "denon-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:57:20Z",
+  "last_status": "pay_only",
+  "name": "Denon Singapore",
+  "parked_until": "2027-01-18T09:57:20Z"
  },
  "desky": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:57:52Z",
+  "last_status": "pay_only",
+  "name": "Desky Singapore",
+  "parked_until": "2027-01-18T09:57:52Z"
  },
  "devour": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:58:23Z",
+  "last_status": "pay_only",
+  "name": "De'vour",
+  "parked_until": "2027-01-18T09:58:23Z"
  },
  "digital-services": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:58:53Z",
+  "last_status": "no_rate",
+  "name": "Digital Services",
+  "no_rate_count": 1
  },
  "directasia": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T09:59:25Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 90.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 90.0
+   }
+  },
+  "current_since": "2026-12-19T09:59:25Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:59:25Z",
+  "last_status": "ok",
+  "name": "DirectAsia Insurance",
+  "no_rate_count": 0
  },
  "directferries": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T09:59:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T09:59:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T09:59:56Z",
+  "last_status": "ok",
+  "name": "Direct Ferries",
+  "no_rate_count": 0
  },
  "discovercars-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:00:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T10:00:27Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:00:27Z",
+  "last_status": "ok",
+  "name": "Discover Cars",
+  "no_rate_count": 0
  },
  "disney-plus": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:00:58Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 15.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T10:00:58Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:00:58Z",
+  "last_status": "ok",
+  "name": "Disney+",
+  "no_rate_count": 0
  },
  "disneystore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:01:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T10:01:29Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:01:29Z",
+  "last_status": "ok",
+  "name": "Disney Store",
+  "no_rate_count": 0
  },
  "diya-the-label": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:02:01Z",
+  "last_status": "pay_only",
+  "name": "Diya The Label",
+  "parked_until": "2027-01-18T10:02:01Z"
  },
  "diyanahalik": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:02:32Z",
+  "last_status": "no_rate",
+  "name": "Diyana Halik Singapore",
+  "no_rate_count": 1
  },
  "dji-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:03:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T10:03:03Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:03:03Z",
+  "last_status": "ok",
+  "name": "DJI",
+  "no_rate_count": 0
  },
  "dkny": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:03:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T10:03:34Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:03:34Z",
+  "last_status": "ok",
+  "name": "DKNY",
+  "no_rate_count": 0
  },
  "dmk-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:04:07Z",
+  "last_status": "pay_only",
+  "name": "DMK",
+  "parked_until": "2027-01-18T10:04:07Z"
  },
  "dokodemo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:04:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T10:04:39Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:04:39Z",
+  "last_status": "ok",
+  "name": "DOKODEMO",
+  "no_rate_count": 0
  },
  "donotage": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:05:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T10:05:10Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:05:10Z",
+  "last_status": "ok",
+  "name": "DoNotAge",
+  "no_rate_count": 0
  },
  "dorotheeschumacher": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:05:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T10:05:42Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:05:42Z",
+  "last_status": "ok",
+  "name": "Dorothee Schumacher",
+  "no_rate_count": 0
  },
  "dr-barbara-sturm": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:06:13Z",
+  "last_status": "pay_only",
+  "name": "Dr. Barbara Sturm",
+  "parked_until": "2027-01-18T10:06:13Z"
  },
  "dr-clear-aligners": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:06:44Z",
+  "last_status": "pay_only",
+  "name": "Dr Clear Aligners",
+  "parked_until": "2027-01-18T10:06:44Z"
  },
  "dr-haach": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:07:16Z",
+  "last_status": "pay_only",
+  "name": "Dr Haach",
+  "parked_until": "2027-01-18T10:07:16Z"
  },
  "dr-kong": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:07:47Z",
+  "last_status": "pay_only",
+  "name": "Dr. Kong",
+  "parked_until": "2027-01-18T10:07:47Z"
  },
  "dr-ora": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:08:18Z",
+  "last_status": "pay_only",
+  "name": "Dr Ora",
+  "parked_until": "2027-01-18T10:08:18Z"
  },
  "dreame": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:08:49Z",
+  "last_status": "pay_only",
+  "name": "Dreame",
+  "parked_until": "2027-01-18T10:08:49Z"
  },
  "drinkaid-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:09:20Z",
+  "last_status": "pay_only",
+  "name": "Drinkaid Singapore",
+  "parked_until": "2027-01-18T10:09:20Z"
  },
  "drivebikessingapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:09:51Z",
+  "last_status": "no_rate",
+  "name": "Drive Bikes",
+  "no_rate_count": 1
  },
  "drmartens-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:10:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T10:10:22Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:10:22Z",
+  "last_status": "ok",
+  "name": "Dr Martens",
+  "no_rate_count": 0
  },
  "drscalp": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:10:53Z",
+  "last_status": "pay_only",
+  "name": "DrScalp",
+  "parked_until": "2027-01-18T10:10:53Z"
  },
  "drshiba": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:11:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T10:11:25Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:11:25Z",
+  "last_status": "ok",
+  "name": "Dr. Shiba",
+  "no_rate_count": 0
  },
  "drunken-farmer": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:11:56Z",
+  "last_status": "pay_only",
+  "name": "Drunken Farmer",
+  "parked_until": "2027-01-18T10:11:56Z"
  },
  "dulux": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:12:27Z",
+  "last_status": "pay_only",
+  "name": "Dulux",
+  "parked_until": "2027-01-18T10:12:27Z"
  },
  "dunlopillo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:12:58Z",
+  "last_status": "pay_only",
+  "name": "Dunlopillo",
+  "parked_until": "2027-01-18T10:12:58Z"
  },
  "dusit": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:13:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T10:13:29Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:13:29Z",
+  "last_status": "ok",
+  "name": "Dusit Hotels and Resorts",
+  "no_rate_count": 0
  },
  "dyson": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:14:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T10:14:00Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:14:00Z",
+  "last_status": "ok",
+  "name": "Dyson",
+  "no_rate_count": 0
  },
  "e-e-goods-public": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:14:32Z",
+  "last_status": "pay_only",
+  "name": "E-E Goods Public",
+  "parked_until": "2027-01-18T10:14:32Z"
  },
  "eande-dynamic": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:15:03Z",
+  "last_status": "pay_only",
+  "name": "E&E DYNAMIC",
+  "parked_until": "2027-01-18T10:15:03Z"
  },
  "ease-healthcare": {
   "first_seen": "2026-12-19T03:29:04Z"
