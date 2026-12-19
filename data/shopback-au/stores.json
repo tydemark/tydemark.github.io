@@ -14467,184 +14467,1433 @@
   "no_rate_count": 0
  },
  "holafly": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:45:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T16:45:54Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:45:54Z",
+  "last_status": "ok",
+  "name": "Holafly",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "holiday-inn-au": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:46:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.89
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.89
+   }
+  },
+  "current_since": "2026-12-19T16:46:26Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:46:26Z",
+  "last_status": "ok",
+  "name": "Holiday Inn",
+  "no_rate_count": 0
  },
  "home-living": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:46:58Z",
+  "last_status": "no_rate",
+  "name": "Home & Garden",
+  "no_rate_count": 1
  },
  "honcho": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:47:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T16:47:29Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:47:29Z",
+  "last_status": "ok",
+  "name": "Honcho",
+  "no_rate_count": 0
  },
  "hopegoo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:47:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T16:47:59Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:47:59Z",
+  "last_status": "ok",
+  "name": "HopeGoo",
+  "no_rate_count": 0
  },
  "horizon-fitness": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:48:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T16:48:31Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:48:31Z",
+  "last_status": "ok",
+  "name": "Horizon Fitness",
+  "no_rate_count": 0
  },
  "hoselink": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:49:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T16:49:02Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:49:02Z",
+  "last_status": "ok",
+  "name": "Hoselink",
+  "no_rate_count": 0
  },
  "hostelworld": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:49:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.25
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.25
+   }
+  },
+  "current_since": "2026-12-19T16:49:34Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:49:34Z",
+  "last_status": "ok",
+  "name": "Hostelworld",
+  "no_rate_count": 0
  },
  "hotel-indigo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:50:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.1
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-19T16:50:05Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:50:05Z",
+  "last_status": "ok",
+  "name": "Hotel Indigo",
+  "no_rate_count": 0
  },
  "hotels-com": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:50:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T16:50:36Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:50:36Z",
+  "last_status": "ok",
+  "name": "Hotels.com",
+  "no_rate_count": 0
  },
  "hotels-viva": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:51:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-19T16:51:08Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:51:08Z",
+  "last_status": "ok",
+  "name": "Hotels VIVA",
+  "no_rate_count": 0
  },
  "house": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:51:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T16:51:40Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:51:40Z",
+  "last_status": "ok",
+  "name": "House AU",
+  "no_rate_count": 0
  },
  "house-of-sleep": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:52:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T16:52:11Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:52:11Z",
+  "last_status": "ok",
+  "name": "House of Sleep",
+  "no_rate_count": 0
  },
  "hp-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:52:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T16:52:43Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:52:43Z",
+  "last_status": "ok",
+  "name": "HP Australia",
+  "no_rate_count": 0
  },
  "hualuxe": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:53:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.1
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-19T16:53:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:53:15Z",
+  "last_status": "ok",
+  "name": "HUALUXE Hotels",
+  "no_rate_count": 0
  },
  "hueb": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:53:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T16:53:46Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:53:46Z",
+  "last_status": "ok",
+  "name": "Hueb",
+  "no_rate_count": 0
  },
  "hugo-boss": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:54:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T16:54:17Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:54:17Z",
+  "last_status": "ok",
+  "name": "HUGO BOSS",
+  "no_rate_count": 0
  },
  "hungrypanda": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:54:49Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T16:54:49Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:54:49Z",
+  "last_status": "ok",
+  "name": "HungryPanda",
+  "no_rate_count": 0,
+  "terms": [
+   "How do the HungryPanda new customer and existing customer offers work on ShopBack?",
+   "A new customer is an account placing its first HungryPanda order; later orders from the same account track at the existing customer rate."
+  ]
  },
  "hush-puppies-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:55:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T16:55:20Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:55:20Z",
+  "last_status": "ok",
+  "name": "Hush Puppies Australia",
+  "no_rate_count": 0
  },
  "hype-dc": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:55:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.7
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.7
+   }
+  },
+  "current_since": "2026-12-19T16:55:51Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:55:51Z",
+  "last_status": "ok",
+  "name": "Hype DC",
+  "no_rate_count": 0
  },
  "hypershell": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:56:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T16:56:22Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:56:22Z",
+  "last_status": "ok",
+  "name": "Hypershell",
+  "no_rate_count": 0
  },
  "i-love-linen": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:56:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.7
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.7
+   }
+  },
+  "current_since": "2026-12-19T16:56:55Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:56:55Z",
+  "last_status": "ok",
+  "name": "I Love Linen",
+  "no_rate_count": 0
  },
  "i-prefer-hotel-rewards": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:57:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T16:57:27Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:57:27Z",
+  "last_status": "ok",
+  "name": "I Prefer Hotel Rewards",
+  "no_rate_count": 0
  },
  "icheck-inn-hotels-and-resorts": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:57:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-19T16:57:58Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:57:58Z",
+  "last_status": "ok",
+  "name": "iCheck inn Hotels and Resorts",
+  "no_rate_count": 0
  },
  "ideal-of-sweden": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:58:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T16:58:29Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:58:29Z",
+  "last_status": "ok",
+  "name": "iDeal of Sweden",
+  "no_rate_count": 0
  },
  "ifly-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:59:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T16:59:01Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:59:01Z",
+  "last_status": "ok",
+  "name": "iFLY Australia",
+  "no_rate_count": 0
  },
  "igarden": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T16:59:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T16:59:32Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T16:59:32Z",
+  "last_status": "ok",
+  "name": "iGarden",
+  "no_rate_count": 0
  },
  "ihg-hotels-and-resorts": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:00:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T17:00:04Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:00:04Z",
+  "last_status": "ok",
+  "name": "IHG Hotels & Resorts",
+  "no_rate_count": 0
  },
  "ihoverboard": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:00:35Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 11.9
+  },
+  "category": "Transport",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 11.9
+   }
+  },
+  "current_since": "2026-12-19T17:00:35Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:00:35Z",
+  "last_status": "ok",
+  "name": "iHoverboard",
+  "no_rate_count": 0
  },
  "illesteva": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:01:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T17:01:06Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:01:06Z",
+  "last_status": "ok",
+  "name": "Illesteva",
+  "no_rate_count": 0
  },
  "imbibe": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:01:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-19T17:01:38Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:01:38Z",
+  "last_status": "ok",
+  "name": "IMBIBE",
+  "no_rate_count": 0
  },
  "in-essence": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:02:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T17:02:08Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:02:08Z",
+  "last_status": "ok",
+  "name": "In Essence",
+  "no_rate_count": 0
  },
  "indeed": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:02:40Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-19T17:02:40Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:02:40Z",
+  "last_status": "ok",
+  "name": "Indeed",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "independentreserve": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:03:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T17:03:11Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:03:11Z",
+  "last_status": "ok",
+  "name": "Independent Reserve",
+  "no_rate_count": 0
  },
  "ingenia-holiday-parks": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:03:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T17:03:42Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:03:42Z",
+  "last_status": "ok",
+  "name": "Ingenia Holiday Parks",
+  "no_rate_count": 0
  },
  "inika-organic": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:04:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-19T17:04:13Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:04:13Z",
+  "last_status": "ok",
+  "name": "Inika Organic",
+  "no_rate_count": 0
  },
  "ink-station": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:04:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-19T17:04:44Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:04:44Z",
+  "last_status": "ok",
+  "name": "Ink Station",
+  "no_rate_count": 0
  },
  "inkspot": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:05:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T17:05:16Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:05:16Z",
+  "last_status": "ok",
+  "name": "Inkspot",
+  "no_rate_count": 0
  },
  "inmo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:05:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T17:05:47Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:05:47Z",
+  "last_status": "ok",
+  "name": "INMO",
+  "no_rate_count": 0
  },
  "innoxa": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:06:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T17:06:19Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:06:19Z",
+  "last_status": "ok",
+  "name": "Innoxa",
+  "no_rate_count": 0
  },
  "inspiring-vacations": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:06:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T17:06:50Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:06:50Z",
+  "last_status": "ok",
+  "name": "Inspiring Vacations",
+  "no_rate_count": 0
  },
  "insta360": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:07:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T17:07:21Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:07:21Z",
+  "last_status": "ok",
+  "name": "Insta360",
+  "no_rate_count": 0
  },
  "insureandgo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:07:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-19T17:07:52Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:07:52Z",
+  "last_status": "ok",
+  "name": "InsureandGo Travel Insurance",
+  "no_rate_count": 0
  },
  "interflora": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:08:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.2
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.2
+   }
+  },
+  "current_since": "2026-12-19T17:08:25Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:08:25Z",
+  "last_status": "ok",
+  "name": "Interflora",
+  "no_rate_count": 0
  },
  "interior-secrets": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:08:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T17:08:56Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:08:56Z",
+  "last_status": "ok",
+  "name": "Interior Secrets",
+  "no_rate_count": 0
  },
  "intersport": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:09:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T17:09:27Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:09:27Z",
+  "last_status": "ok",
+  "name": "INTERSPORT",
+  "no_rate_count": 0
  },
  "intimeincense": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:09:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T17:09:58Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:09:58Z",
+  "last_status": "ok",
+  "name": "In Time Incense",
+  "no_rate_count": 0
  },
  "intrepid-travel": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:10:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T17:10:30Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:10:30Z",
+  "last_status": "ok",
+  "name": "Intrepid Travel",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "invideo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:11:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-19T17:11:01Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:11:01Z",
+  "last_status": "ok",
+  "name": "InVideo",
+  "no_rate_count": 0
  },
  "iselect": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:11:33Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 55.0
+  },
+  "category": "Insurance",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 55.0
+   }
+  },
+  "current_since": "2026-12-19T17:11:33Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:11:33Z",
+  "last_status": "ok",
+  "name": "iSelect",
+  "no_rate_count": 0
  },
  "isinwheel": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:12:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T17:12:04Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:12:04Z",
+  "last_status": "ok",
+  "name": "iSinwheel",
+  "no_rate_count": 0
  },
  "isubscribe": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:12:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.75
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.75
+   }
+  },
+  "current_since": "2026-12-19T17:12:36Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:12:36Z",
+  "last_status": "ok",
+  "name": "isubscribe",
+  "no_rate_count": 0
  },
  "jac-jack": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:13:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T17:13:08Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:13:08Z",
+  "last_status": "ok",
+  "name": "Jac + Jack",
+  "no_rate_count": 0
  },
  "jackery": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:13:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T17:13:39Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:13:39Z",
+  "last_status": "ok",
+  "name": "Jackery",
+  "no_rate_count": 0
  },
  "jag": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:14:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T17:14:11Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:14:11Z",
+  "last_status": "ok",
+  "name": "JAG",
+  "no_rate_count": 0
  },
  "james-cosmetics": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:14:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-19T17:14:43Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:14:43Z",
+  "last_status": "ok",
+  "name": "James Cosmetics",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "james-lane": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:15:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-19T17:15:14Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:15:14Z",
+  "last_status": "ok",
+  "name": "James Lane",
+  "no_rate_count": 0
  },
  "jbhifi": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:15:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T17:15:46Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:15:46Z",
+  "last_status": "ok",
+  "name": "JB Hi-Fi",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "jbl-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:16:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T17:16:17Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:16:17Z",
+  "last_status": "ok",
+  "name": "JBL Australia",
+  "no_rate_count": 0,
+  "terms": [
+   "Newsletter welcome 10 to 15% off first order."
+  ]
  },
  "jbtools": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T17:16:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T17:16:48Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T17:16:48Z",
+  "last_status": "ok",
+  "name": "JB Tools",
+  "no_rate_count": 0
  },
  "jd-sports": {
   "first_seen": "2026-12-19T05:43:51Z"
