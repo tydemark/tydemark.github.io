@@ -1100,64 +1100,540 @@
   "no_rate_count": 0
  },
  "base-blu": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T06:57:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T06:57:00Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T06:57:00Z",
+  "last_status": "ok",
+  "name": "Base Blu",
+  "no_rate_count": 0
  },
  "becextech": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T06:57:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.4
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T06:57:30Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T06:57:30Z",
+  "last_status": "ok",
+  "name": "Becextech",
+  "no_rate_count": 0
  },
  "bedding-co": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T06:58:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T06:58:01Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T06:58:01Z",
+  "last_status": "ok",
+  "name": "Bedding Co",
+  "no_rate_count": 0
  },
  "beforeyouspeak-coffee": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T06:58:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T06:58:33Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T06:58:33Z",
+  "last_status": "ok",
+  "name": "Beforeyouspeak Coffee",
+  "no_rate_count": 0
  },
  "beginning-boutique": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T06:59:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T06:59:04Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T06:59:04Z",
+  "last_status": "ok",
+  "name": "Beginning Boutique",
+  "no_rate_count": 0
  },
  "belle-and-bloom": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T06:59:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T06:59:36Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T06:59:36Z",
+  "last_status": "ok",
+  "name": "Belle and Bloom",
+  "no_rate_count": 0
  },
  "berlei": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:00:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T07:00:07Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:00:07Z",
+  "last_status": "ok",
+  "name": "Berlei",
+  "no_rate_count": 0
  },
  "bernardelli": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:00:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T07:00:38Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:00:38Z",
+  "last_status": "ok",
+  "name": "Bernardelli",
+  "no_rate_count": 0
  },
  "bestdeals": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:01:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T07:01:11Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:01:11Z",
+  "last_status": "ok",
+  "name": "BestDeals",
+  "no_rate_count": 0
  },
  "big-little-campers": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:01:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T07:01:42Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:01:42Z",
+  "last_status": "ok",
+  "name": "Big Little Campers",
+  "no_rate_count": 0
  },
  "bissell": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:02:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T07:02:14Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:02:14Z",
+  "last_status": "ok",
+  "name": "Bissell",
+  "no_rate_count": 0
  },
  "bitdefender": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:02:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 25.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 25.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 25.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 98.0
+   }
+  },
+  "current_since": "2026-12-19T07:02:46Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:02:46Z",
+  "last_status": "ok",
+  "name": "Bitdefender",
+  "no_rate_count": 0
  },
  "black-pepper": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:03:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T07:03:17Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:03:17Z",
+  "last_status": "ok",
+  "name": "Black Pepper",
+  "no_rate_count": 0
  },
  "blue-illusion": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:03:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T07:03:48Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:03:48Z",
+  "last_status": "ok",
+  "name": "Blue Illusion",
+  "no_rate_count": 0
  },
  "bluehost": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:04:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 35.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 35.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 98.0
+   }
+  },
+  "current_since": "2026-12-19T07:04:19Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:04:19Z",
+  "last_status": "ok",
+  "name": "Bluehost",
+  "no_rate_count": 0
  },
  "bobbi-brown": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:04:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T07:04:51Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:04:51Z",
+  "last_status": "ok",
+  "name": "Bobbi Brown",
+  "no_rate_count": 0
  },
  "bonds": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:05:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T07:05:22Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:05:22Z",
+  "last_status": "ok",
+  "name": "Bonds",
+  "no_rate_count": 0
  },
  "boody": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:05:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T07:05:54Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:05:54Z",
+  "last_status": "ok",
+  "name": "Boody",
+  "no_rate_count": 0
  },
  "bookabach": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:06:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T07:06:25Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:06:25Z",
+  "last_status": "ok",
+  "name": "Bookabach",
+  "no_rate_count": 0
  },
  "booking-com": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T07:06:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T07:06:56Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T07:06:56Z",
+  "last_status": "ok",
+  "name": "Booking.com",
+  "no_rate_count": 0
  },
  "booktopia": {
   "first_seen": "2026-12-19T04:48:08Z"
