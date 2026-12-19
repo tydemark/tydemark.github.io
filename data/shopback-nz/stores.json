@@ -3548,64 +3548,468 @@
   "no_rate_count": 0
  },
  "everlast": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:41:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T10:41:23Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:41:23Z",
+  "last_status": "ok",
+  "name": "Everlast",
+  "no_rate_count": 0
  },
  "everything-new-zealand": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:41:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.6
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.6
+   }
+  },
+  "current_since": "2026-12-19T10:41:54Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:41:54Z",
+  "last_status": "ok",
+  "name": "Everything New Zealand",
+  "no_rate_count": 0
  },
  "evolve-skateboards": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:42:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T10:42:25Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:42:25Z",
+  "last_status": "ok",
+  "name": "Evolve Skateboards",
+  "no_rate_count": 0
  },
  "expedia": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:42:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-19T10:42:56Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:42:56Z",
+  "last_status": "ok",
+  "name": "Expedia",
+  "no_rate_count": 0
  },
  "express-vpn": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:43:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 25.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-19T10:43:28Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:43:28Z",
+  "last_status": "ok",
+  "name": "Express VPN",
+  "no_rate_count": 0
  },
  "eyewear-index": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:43:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T10:43:59Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:43:59Z",
+  "last_status": "ok",
+  "name": "Eyewear Index",
+  "no_rate_count": 0
  },
  "faithfull-the-brand": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:44:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T10:44:30Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:44:30Z",
+  "last_status": "ok",
+  "name": "Faithfull The Brand",
+  "no_rate_count": 0
  },
  "fever": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:45:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T10:45:00Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:45:00Z",
+  "last_status": "ok",
+  "name": "Fever",
+  "no_rate_count": 0
  },
  "file-viewer-plus": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:45:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T10:45:33Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:45:33Z",
+  "last_status": "ok",
+  "name": "File Viewer Plus",
+  "no_rate_count": 0
  },
  "fleur-collective": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:46:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T10:46:05Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:46:05Z",
+  "last_status": "ok",
+  "name": "Fleur Collective",
+  "no_rate_count": 0
  },
  "flight-centre": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:46:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T10:46:35Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:46:35Z",
+  "last_status": "ok",
+  "name": "Flight Centre",
+  "no_rate_count": 0
  },
  "flora-and-fauna": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:47:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T10:47:07Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:47:07Z",
+  "last_status": "ok",
+  "name": "Flora and Fauna",
+  "no_rate_count": 0
  },
  "foot-locker": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:47:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T10:47:38Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:47:38Z",
+  "last_status": "ok",
+  "name": "Foot Locker",
+  "no_rate_count": 0
  },
  "forever-new": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:48:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T10:48:09Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:48:09Z",
+  "last_status": "ok",
+  "name": "Forever New",
+  "no_rate_count": 0
  },
  "freedom-furniture": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:48:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T10:48:40Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:48:40Z",
+  "last_status": "ok",
+  "name": "Freedom Furniture",
+  "no_rate_count": 0
  },
  "fruugo": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:49:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T10:49:11Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:49:11Z",
+  "last_status": "ok",
+  "name": "Fruugo",
+  "no_rate_count": 0
  },
  "fytoo-optical": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:49:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T10:49:42Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:49:42Z",
+  "last_status": "ok",
+  "name": "Fytoo Optical",
+  "no_rate_count": 0
  },
  "gelous": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:50:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T10:50:13Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:50:13Z",
+  "last_status": "ok",
+  "name": "Gelous",
+  "no_rate_count": 0
  },
  "get-your-guide": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:50:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T10:50:44Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:50:44Z",
+  "last_status": "ok",
+  "name": "GetYourGuide",
+  "no_rate_count": 0
  },
  "ghd-hair": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:51:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 18.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 18.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 18.0
+   }
+  },
+  "current_since": "2026-12-19T10:51:15Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:51:15Z",
+  "last_status": "ok",
+  "name": "GHD Hair",
+  "no_rate_count": 0
  },
  "ginger-me": {
   "first_seen": "2026-12-19T04:48:08Z"
