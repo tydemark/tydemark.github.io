@@ -27,11 +27,11 @@ import sys
 import time
 import urllib.error
 import urllib.request
-import urllib.robotparser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import parse_kiwiwallet  # noqa: E402
+import robots  # noqa: E402
 import parse_shopback  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -177,11 +177,9 @@ def main() -> int:
         run.update(result="blocked", detail=str(e))
         _finish(site_dir, run, meta, meta_path, stores, state_path)
         return 2
-    rp = urllib.robotparser.RobotFileParser()
-    rp.parse(robots_txt.splitlines() if status == 200 else [])
-    delay = rp.crawl_delay(ua) or rp.crawl_delay("*") or 0
-    fetch.delay = max(min_delay, float(delay))
-    allowed = lambda url: rp.can_fetch(ua, url)  # noqa: E731
+    rp = robots.Robots(robots_txt if status == 200 else "", ua)
+    fetch.delay = max(min_delay, float(rp.crawl_delay or 0))
+    allowed = rp.can_fetch
     print(f"Crawl delay {fetch.delay:.0f}s, batch {batch}")
 
     result = "ok"
