@@ -3717,124 +3717,570 @@
   "parked_until": "2027-01-18T10:15:03Z"
  },
  "ease-healthcare": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:41:21Z",
+  "last_status": "pay_only",
+  "name": "Ease Healthcare",
+  "parked_until": "2027-01-18T10:41:21Z"
  },
  "eason-music": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:41:53Z",
+  "last_status": "pay_only",
+  "name": "Eason Music",
+  "parked_until": "2027-01-18T10:41:53Z"
  },
  "east-eight": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:42:24Z",
+  "last_status": "pay_only",
+  "name": "East Eight",
+  "parked_until": "2027-01-18T10:42:24Z"
  },
  "ebay-coupon": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:42:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.96
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.96
+   }
+  },
+  "current_since": "2026-12-19T10:42:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:42:56Z",
+  "last_status": "ok",
+  "name": "eBay US",
+  "no_rate_count": 0
  },
  "ecco": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:43:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T10:43:27Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:43:27Z",
+  "last_status": "ok",
+  "name": "ECCO",
+  "no_rate_count": 0
  },
  "echoinox": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:43:58Z",
+  "last_status": "pay_only",
+  "name": "Echoinox",
+  "parked_until": "2027-01-18T10:43:58Z"
  },
  "ecomodernessentials": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:44:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-19T10:44:30Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:44:30Z",
+  "last_status": "ok",
+  "name": "ECO Modern Essentials",
+  "no_rate_count": 0
  },
  "edureka": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:45:01Z",
+  "last_status": "no_rate",
+  "name": "Edureka",
+  "no_rate_count": 1
  },
  "eko-life": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:45:32Z",
+  "last_status": "pay_only",
+  "name": "Eko Life",
+  "parked_until": "2027-01-18T10:45:32Z"
  },
  "el-nahl-honey": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:46:03Z",
+  "last_status": "pay_only",
+  "name": "EL NAHL HONEY",
+  "parked_until": "2027-01-18T10:46:03Z"
  },
  "electrolux-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:46:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T10:46:34Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:46:34Z",
+  "last_status": "ok",
+  "name": "Electrolux",
+  "no_rate_count": 0
  },
  "electronics": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:47:06Z",
+  "last_status": "no_rate",
+  "name": "Electronics",
+  "no_rate_count": 1
  },
  "elegance-de-shoppe": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:47:37Z",
+  "last_status": "no_rate",
+  "name": "Elegance De Shoppe",
+  "no_rate_count": 1
  },
  "element14": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:48:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-19T10:48:08Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:48:08Z",
+  "last_status": "ok",
+  "name": "element14",
+  "no_rate_count": 0
  },
  "eleven-eyecare": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:48:39Z",
+  "last_status": "pay_only",
+  "name": "Eleven Eyecare",
+  "parked_until": "2027-01-18T10:48:39Z"
  },
  "eleven-optics": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:49:10Z",
+  "last_status": "pay_only",
+  "name": "Eleven-optics",
+  "parked_until": "2027-01-18T10:49:10Z"
  },
  "elf-cosmetics": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:49:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T10:49:42Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:49:42Z",
+  "last_status": "ok",
+  "name": "ELF",
+  "no_rate_count": 0
  },
  "elite-supplements-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:50:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-19T10:50:12Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:50:12Z",
+  "last_status": "ok",
+  "name": "Elite Supplements",
+  "no_rate_count": 0
  },
  "elizabeth-arden": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:50:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T10:50:45Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:50:45Z",
+  "last_status": "ok",
+  "name": "Elizabeth Arden",
+  "no_rate_count": 0
  },
  "ellamar": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:51:16Z",
+  "last_status": "pay_only",
+  "name": "Ellamar",
+  "parked_until": "2027-01-18T10:51:16Z"
  },
  "elverd-designs": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:51:47Z",
+  "last_status": "pay_only",
+  "name": "Elverd Designs",
+  "parked_until": "2027-01-18T10:51:47Z"
  },
  "emergent-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:52:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T10:52:18Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:52:18Z",
+  "last_status": "ok",
+  "name": "Emergent",
+  "no_rate_count": 0
  },
  "emirates": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:52:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T10:52:49Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:52:49Z",
+  "last_status": "ok",
+  "name": "Emirates",
+  "no_rate_count": 0
  },
  "emvy": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:53:20Z",
+  "last_status": "pay_only",
+  "name": "EMVY",
+  "parked_until": "2027-01-18T10:53:20Z"
  },
  "endclothing": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:53:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T10:53:51Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:53:51Z",
+  "last_status": "ok",
+  "name": "END. Clothing",
+  "no_rate_count": 0
  },
  "enjoytravel-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:54:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 22.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 22.5
+   }
+  },
+  "current_since": "2026-12-19T10:54:23Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:54:23Z",
+  "last_status": "ok",
+  "name": "Enjoy Travel",
+  "no_rate_count": 0
  },
  "enso-living": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:54:55Z",
+  "last_status": "pay_only",
+  "name": "Enso Living",
+  "parked_until": "2027-01-18T10:54:55Z"
  },
  "envy-her": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:55:26Z",
+  "last_status": "pay_only",
+  "name": "Envy Her",
+  "parked_until": "2027-01-18T10:55:26Z"
  },
  "epic-gear": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:55:57Z",
+  "last_status": "pay_only",
+  "name": "Epic Gear",
+  "parked_until": "2027-01-18T10:55:57Z"
  },
  "ergohuman": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:56:28Z",
+  "last_status": "pay_only",
+  "name": "Ergohuman",
+  "parked_until": "2027-01-18T10:56:28Z"
  },
  "ergotune": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:56:59Z",
+  "last_status": "pay_only",
+  "name": "ErgoTune",
+  "parked_until": "2027-01-18T10:56:59Z"
  },
  "eri-su-salon": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:57:30Z",
+  "last_status": "pay_only",
+  "name": "Eri Su Salon",
+  "parked_until": "2027-01-18T10:57:30Z"
  },
  "erishoo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:58:01Z",
+  "last_status": "pay_only",
+  "name": "Erishoo",
+  "parked_until": "2027-01-18T10:58:01Z"
  },
  "eset": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:58:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.5
+   }
+  },
+  "current_since": "2026-12-19T10:58:33Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:58:33Z",
+  "last_status": "ok",
+  "name": "ESET",
+  "no_rate_count": 0
  },
  "espa": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:59:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T10:59:04Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:59:04Z",
+  "last_status": "ok",
+  "name": "ESPA",
+  "no_rate_count": 0
  },
  "etihad-airways": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T10:59:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.6
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.6
+   }
+  },
+  "current_since": "2026-12-19T10:59:35Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T10:59:35Z",
+  "last_status": "ok",
+  "name": "Etihad Airways",
+  "no_rate_count": 0
  },
  "etiqa": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:00:07Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 64.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 64.5
+   }
+  },
+  "current_since": "2026-12-19T11:00:07Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:00:07Z",
+  "last_status": "ok",
+  "name": "Etiqa",
+  "no_rate_count": 0
  },
  "etoro-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:00:38Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 100.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-19T11:00:38Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:00:38Z",
+  "last_status": "ok",
+  "name": "eToro",
+  "no_rate_count": 0
  },
  "etravelsim-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T11:01:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T11:01:09Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:01:09Z",
+  "last_status": "ok",
+  "name": "ETravelSim",
+  "no_rate_count": 0
  },
  "euniqyou": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T11:01:40Z",
+  "last_status": "pay_only",
+  "name": "EuniqYou",
+  "parked_until": "2027-01-18T11:01:40Z"
  },
  "euyansang-sg": {
   "first_seen": "2026-12-19T03:29:04Z"
