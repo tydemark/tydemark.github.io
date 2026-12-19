@@ -5462,124 +5462,451 @@
   "no_rate_count": 0
  },
  "good-dog-people": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:54:20Z",
+  "last_status": "no_rate",
+  "name": "Good Dog People",
+  "no_rate_count": 1
  },
  "goodwife": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:54:51Z",
+  "last_status": "pay_only",
+  "name": "GoodLiving",
+  "parked_until": "2027-01-18T12:54:51Z"
  },
  "google-workspace": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:55:23Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 24.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 24.0
+   }
+  },
+  "current_since": "2026-12-19T12:55:23Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:55:23Z",
+  "last_status": "ok",
+  "name": "Google Workspace",
+  "no_rate_count": 0,
+  "terms": [
+   "ShopBack cashback applies to eligible new sign-ups at the current published rate on the Google Workspace merchant page.",
+   "Google Workspace typically offers a 14-day free trial on Business Starter, Standard, and Plus editions for new customers, with the trial requiring a payment method on file."
+  ]
  },
  "gotomeeting": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T12:55:54Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T12:55:54Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:55:54Z",
+  "last_status": "ok",
+  "name": "GoToMeeting",
+  "no_rate_count": 0
  },
  "goya": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:56:24Z",
+  "last_status": "pay_only",
+  "name": "Goya",
+  "parked_until": "2027-01-18T12:56:24Z"
  },
  "grail-skin": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:56:56Z",
+  "last_status": "pay_only",
+  "name": "Grail Skin",
+  "parked_until": "2027-01-18T12:56:56Z"
  },
  "grain": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:57:27Z",
+  "last_status": "no_rate",
+  "name": "Grain",
+  "no_rate_count": 1
  },
  "granjoy": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:57:58Z",
+  "last_status": "pay_only",
+  "name": "Granjoy",
+  "parked_until": "2027-01-18T12:57:58Z"
  },
  "grey-ortenhill": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:58:29Z",
+  "last_status": "pay_only",
+  "name": "Grey Online [Ortenhill]",
+  "parked_until": "2027-01-18T12:58:29Z"
  },
  "groceries": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:59:01Z",
+  "last_status": "no_rate",
+  "name": "Groceries",
+  "no_rate_count": 1
  },
  "ground-zero": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T12:59:32Z",
+  "last_status": "pay_only",
+  "name": "Ground Zero",
+  "parked_until": "2027-01-18T12:59:32Z"
  },
  "guardian": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:00:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T13:00:03Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:00:03Z",
+  "last_status": "ok",
+  "name": "Guardian",
+  "no_rate_count": 0
  },
  "guide": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:00:33Z",
+  "last_status": "no_rate",
+  "name": "ShopBack Guides",
+  "no_rate_count": 1
  },
  "gymsportz": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:01:05Z",
+  "last_status": "pay_only",
+  "name": "GymSportz",
+  "parked_until": "2027-01-18T13:01:05Z"
  },
  "h2-hub": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:01:36Z",
+  "last_status": "pay_only",
+  "name": "H2 Hub",
+  "parked_until": "2027-01-18T13:01:36Z"
  },
  "haach": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:02:07Z",
+  "last_status": "pay_only",
+  "name": "Haach",
+  "parked_until": "2027-01-18T13:02:07Z"
  },
  "halara-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:02:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T13:02:38Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:02:38Z",
+  "last_status": "ok",
+  "name": "Halara",
+  "no_rate_count": 0
  },
  "hale-yoga": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:03:10Z",
+  "last_status": "pay_only",
+  "name": "Hale Yoga",
+  "parked_until": "2027-01-18T13:03:10Z"
  },
  "half-alive": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:03:41Z",
+  "last_status": "pay_only",
+  "name": "HALF/ALIVE",
+  "parked_until": "2027-01-18T13:03:41Z"
  },
  "hammer-house": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:04:12Z",
+  "last_status": "pay_only",
+  "name": "HammerHouse",
+  "parked_until": "2027-01-18T13:04:12Z"
  },
  "hamode": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:04:43Z",
+  "last_status": "pay_only",
+  "name": "Hamode",
+  "parked_until": "2027-01-18T13:04:43Z"
  },
  "handmade-heroes-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:05:14Z",
+  "last_status": "pay_only",
+  "name": "Handmade Heroes Singapore",
+  "parked_until": "2027-01-18T13:05:14Z"
  },
  "happy-hoomans": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:05:46Z",
+  "last_status": "pay_only",
+  "name": "HAPPY HOOMANS",
+  "parked_until": "2027-01-18T13:05:46Z"
  },
  "happy-walker": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:06:17Z",
+  "last_status": "pay_only",
+  "name": "Happy Walker",
+  "parked_until": "2027-01-18T13:06:17Z"
  },
  "happytownpets": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:06:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T13:06:48Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:06:48Z",
+  "last_status": "ok",
+  "name": "Happy Town Pets",
+  "no_rate_count": 0,
+  "terms": [
+   "Referring a friend gives you a $5 voucher and gives them $10 off a first order of $50 or more."
+  ]
  },
  "harmankardon-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:07:19Z",
+  "last_status": "pay_only",
+  "name": "Harman Kardon",
+  "parked_until": "2027-01-18T13:07:19Z"
  },
  "harrods": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:07:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T13:07:50Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:07:50Z",
+  "last_status": "ok",
+  "name": "Harrods",
+  "no_rate_count": 0
  },
  "hasu": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:08:21Z",
+  "last_status": "no_rate",
+  "name": "Hasu",
+  "no_rate_count": 1
  },
  "hausofveil-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:08:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T13:08:52Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:08:52Z",
+  "last_status": "ok",
+  "name": "Haus of Veil",
+  "no_rate_count": 0
  },
  "havaianas": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:09:24Z",
+  "last_status": "pay_only",
+  "name": "Havaianas",
+  "parked_until": "2027-01-18T13:09:24Z"
  },
  "hayclon": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:09:55Z",
+  "last_status": "pay_only",
+  "name": "Hayclon",
+  "parked_until": "2027-01-18T13:09:55Z"
  },
  "hddoor": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:10:26Z",
+  "last_status": "pay_only",
+  "name": "HDDoor",
+  "parked_until": "2027-01-18T13:10:26Z"
  },
  "headout": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:10:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T13:10:57Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:10:57Z",
+  "last_status": "ok",
+  "name": "Headout",
+  "no_rate_count": 0
  },
  "health-personal-care": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_status": "disallowed",
+  "parked_until": "2027-01-18T12:53:08Z"
  },
  "healthkets": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_status": "disallowed",
+  "parked_until": "2027-01-18T12:53:08Z"
  },
  "hellotickets": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:11:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T13:11:28Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:11:28Z",
+  "last_status": "ok",
+  "name": "Hellotickets",
+  "no_rate_count": 0
  },
  "heorshe": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:11:59Z",
+  "last_status": "pay_only",
+  "name": "Heorshe",
+  "parked_until": "2027-01-18T13:11:59Z"
  },
  "heveya": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:12:30Z",
+  "last_status": "pay_only",
+  "name": "Heveya",
+  "parked_until": "2027-01-18T13:12:30Z"
  },
  "hi-buy-mama": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:13:01Z",
+  "last_status": "pay_only",
+  "name": "Hi Buy Mama",
+  "parked_until": "2027-01-18T13:13:01Z"
  },
  "hide-me-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:13:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T13:13:32Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:13:32Z",
+  "last_status": "ok",
+  "name": "Hideme VPN",
+  "no_rate_count": 0
  },
  "hinomi-sg": {
   "first_seen": "2026-12-19T03:29:04Z"
