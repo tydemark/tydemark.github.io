@@ -2168,64 +2168,472 @@
   "no_rate_count": 0
  },
  "clearly": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:48:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T08:48:34Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:48:34Z",
+  "last_status": "ok",
+  "name": "Clearly",
+  "no_rate_count": 0
  },
  "clevguard": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:49:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T08:49:05Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:49:05Z",
+  "last_status": "ok",
+  "name": "ClevGuard",
+  "no_rate_count": 0
  },
  "clinique": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:49:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T08:49:36Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:49:36Z",
+  "last_status": "ok",
+  "name": "Clinique",
+  "no_rate_count": 0
  },
  "club21": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:50:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T08:50:07Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:50:07Z",
+  "last_status": "ok",
+  "name": "Club21",
+  "no_rate_count": 0
  },
  "connor": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:50:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T08:50:38Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:50:38Z",
+  "last_status": "ok",
+  "name": "Connor",
+  "no_rate_count": 0
  },
  "conserving-beauty": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:51:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T08:51:10Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:51:10Z",
+  "last_status": "ok",
+  "name": "Conserving Beauty",
+  "no_rate_count": 0
  },
  "contiki": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:51:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T08:51:42Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:51:42Z",
+  "last_status": "ok",
+  "name": "Contiki",
+  "no_rate_count": 0
  },
  "converse": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:52:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T08:52:13Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:52:13Z",
+  "last_status": "ok",
+  "name": "Converse",
+  "no_rate_count": 0
  },
  "coohom": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:52:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T08:52:44Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:52:44Z",
+  "last_status": "ok",
+  "name": "Coohom",
+  "no_rate_count": 0
  },
  "cordis-hong-kong": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:53:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T08:53:15Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:53:15Z",
+  "last_status": "ok",
+  "name": "Cordis (Hong Kong)",
+  "no_rate_count": 0
  },
  "cordis-hotel-auckland": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:53:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T08:53:47Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:53:47Z",
+  "last_status": "ok",
+  "name": "Cordis Hotel Auckland",
+  "no_rate_count": 0
  },
  "cosmetic-capital": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:54:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T08:54:17Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:54:17Z",
+  "last_status": "ok",
+  "name": "Cosmetic Capital",
+  "no_rate_count": 0
  },
  "cotton-on": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:54:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T08:54:48Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:54:48Z",
+  "last_status": "ok",
+  "name": "Cotton On",
+  "no_rate_count": 0
  },
  "cotton-on-body": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:55:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T08:55:20Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:55:20Z",
+  "last_status": "ok",
+  "name": "Cotton On Body",
+  "no_rate_count": 0
  },
  "cotton-on-kids": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:55:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T08:55:51Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:55:51Z",
+  "last_status": "ok",
+  "name": "Cotton On KIDS",
+  "no_rate_count": 0
  },
  "coursera": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:56:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T08:56:22Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:56:22Z",
+  "last_status": "ok",
+  "name": "Coursera",
+  "no_rate_count": 0
  },
  "cover-more-travel-insurance": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:56:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T08:56:53Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:56:53Z",
+  "last_status": "ok",
+  "name": "Cover-More Travel Insurance",
+  "no_rate_count": 0
  },
  "cracked-soda": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:57:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T08:57:24Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:57:24Z",
+  "last_status": "ok",
+  "name": "Cracked Soda",
+  "no_rate_count": 0
  },
  "crowne-plaza-hotels-resorts": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:57:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T08:57:55Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:57:55Z",
+  "last_status": "ok",
+  "name": "Crowne Plaza Hotels & Resorts",
+  "no_rate_count": 0
  },
  "culture-kings": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T08:58:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.7
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.7
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.7
+   }
+  },
+  "current_since": "2026-12-19T08:58:27Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T08:58:27Z",
+  "last_status": "ok",
+  "name": "Culture Kings",
+  "no_rate_count": 0
  },
  "dangerfield": {
   "first_seen": "2026-12-19T04:48:08Z"
