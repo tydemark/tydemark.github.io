@@ -3092,64 +3092,460 @@
   "no_rate_count": 0
  },
  "edensleep-by-resmed": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T09:54:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T09:54:40Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T09:54:40Z",
+  "last_status": "ok",
+  "name": "Resmed New Zealand",
+  "no_rate_count": 0
  },
  "eleven-oasis": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T09:55:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T09:55:11Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T09:55:11Z",
+  "last_status": "ok",
+  "name": "Eleven Oasis",
+  "no_rate_count": 0
  },
  "elite-eleven": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T09:55:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T09:55:43Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T09:55:43Z",
+  "last_status": "ok",
+  "name": "Elite Eleven",
+  "no_rate_count": 0
  },
  "elite-supps": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T09:56:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T09:56:13Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T09:56:13Z",
+  "last_status": "ok",
+  "name": "Elite Supps",
+  "no_rate_count": 0
  },
  "emergent": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T09:56:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T09:56:45Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T09:56:45Z",
+  "last_status": "ok",
+  "name": "Emergent",
+  "no_rate_count": 0
  },
  "emirates": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T09:57:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T09:57:16Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T09:57:16Z",
+  "last_status": "ok",
+  "name": "Emirates",
+  "no_rate_count": 0
  },
  "end-clothing": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T09:57:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T09:57:49Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T09:57:49Z",
+  "last_status": "ok",
+  "name": "END. Clothing",
+  "no_rate_count": 0
  },
  "envato-market": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T09:58:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T09:58:20Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T09:58:20Z",
+  "last_status": "ok",
+  "name": "Envato Market",
+  "no_rate_count": 0
  },
  "eraldo": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T09:58:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T09:58:52Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T09:58:52Z",
+  "last_status": "ok",
+  "name": "Eraldo",
+  "no_rate_count": 0
  },
  "ergopouch": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T09:59:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T09:59:23Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T09:59:23Z",
+  "last_status": "ok",
+  "name": "ergoPouch",
+  "no_rate_count": 0
  },
  "esimx": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T09:59:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T09:59:54Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T09:59:54Z",
+  "last_status": "ok",
+  "name": "eSIMX",
+  "no_rate_count": 0
  },
  "essaydone": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:00:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 25.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-19T10:00:25Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:00:25Z",
+  "last_status": "ok",
+  "name": "EssayDone",
+  "no_rate_count": 0
  },
  "estee-lauder": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:00:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T10:00:57Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:00:57Z",
+  "last_status": "ok",
+  "name": "Estee Lauder",
+  "no_rate_count": 0
  },
  "etihad-airways": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:01:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.6
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.6
+   }
+  },
+  "current_since": "2026-12-19T10:01:28Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:01:28Z",
+  "last_status": "ok",
+  "name": "Etihad Airways",
+  "no_rate_count": 0
  },
  "etravelsim": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:01:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T10:01:59Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:01:59Z",
+  "last_status": "ok",
+  "name": "ETravelSim",
+  "no_rate_count": 0
  },
  "etsy": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:02:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-19T10:02:30Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:02:30Z",
+  "last_status": "ok",
+  "name": "Etsy",
+  "no_rate_count": 0
  },
  "ettitude": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:03:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T10:03:01Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:03:01Z",
+  "last_status": "ok",
+  "name": "Ettitude",
+  "no_rate_count": 0
  },
  "europcar": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:03:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T10:03:32Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:03:32Z",
+  "last_status": "ok",
+  "name": "Europcar",
+  "no_rate_count": 0
  },
  "eva": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:04:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T10:04:03Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:04:03Z",
+  "last_status": "ok",
+  "name": "Eva",
+  "no_rate_count": 0
  },
  "everform": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T10:04:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 8.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T10:04:34Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T10:04:34Z",
+  "last_status": "ok",
+  "name": "Everform",
+  "no_rate_count": 0
  },
  "everlast": {
   "first_seen": "2026-12-19T04:48:08Z"
