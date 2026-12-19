@@ -8917,124 +8917,526 @@
   "no_rate_count": 0
  },
  "moo-moo-kow": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:43:20Z",
+  "last_status": "pay_only",
+  "name": "Moo Moo Kow",
+  "parked_until": "2027-01-18T19:43:20Z"
  },
  "mori": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:43:51Z",
+  "last_status": "pay_only",
+  "name": "mori",
+  "parked_until": "2027-01-18T19:43:51Z"
  },
  "morning": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:44:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T19:44:22Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:44:22Z",
+  "last_status": "ok",
+  "name": "Morning",
+  "no_rate_count": 0
  },
  "motovation-accessory": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:44:53Z",
+  "last_status": "pay_only",
+  "name": "Motovation Accessory",
+  "parked_until": "2027-01-18T19:44:53Z"
  },
  "motoworld": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:45:24Z",
+  "last_status": "pay_only",
+  "name": "Motoworld",
+  "parked_until": "2027-01-18T19:45:24Z"
  },
  "mozaic": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:45:56Z",
+  "last_status": "pay_only",
+  "name": "Mozaic",
+  "parked_until": "2027-01-18T19:45:56Z"
  },
  "mr-porter": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:46:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-19T19:46:27Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:46:27Z",
+  "last_status": "ok",
+  "name": "MR PORTER",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "msgiggles-kids": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:46:58Z",
+  "last_status": "pay_only",
+  "name": "MsGiggles Kids",
+  "parked_until": "2027-01-18T19:46:58Z"
  },
  "msig-travel-insurance": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:47:29Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T19:47:29Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:47:29Z",
+  "last_status": "ok",
+  "name": "MSIG Travel Insurance",
+  "no_rate_count": 0,
+  "terms": [
+   "Does MSIG have a new customer discount for travel insurance in Singapore?"
+  ]
  },
  "multiplexchoice": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:48:00Z",
+  "last_status": "pay_only",
+  "name": "Multiple X Choice",
+  "parked_until": "2027-01-18T19:48:00Z"
  },
  "mummys-fertility": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:48:31Z",
+  "last_status": "pay_only",
+  "name": "Mummys Fertility",
+  "parked_until": "2027-01-18T19:48:31Z"
  },
  "music-elements": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:49:03Z",
+  "last_status": "pay_only",
+  "name": "Music Elements",
+  "parked_until": "2027-01-18T19:49:03Z"
  },
  "musoka-club": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:49:34Z",
+  "last_status": "pay_only",
+  "name": "Musoka Club",
+  "parked_until": "2027-01-18T19:49:34Z"
  },
  "my-life-store": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:50:05Z",
+  "last_status": "pay_only",
+  "name": "my Life Store",
+  "parked_until": "2027-01-18T19:50:05Z"
  },
  "mychillkitchenette": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:50:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T19:50:36Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:50:36Z",
+  "last_status": "ok",
+  "name": "My Chill Kitchenette",
+  "no_rate_count": 0
  },
  "mydesksg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:51:07Z",
+  "last_status": "pay_only",
+  "name": "Mydesk.sg",
+  "parked_until": "2027-01-18T19:51:07Z"
  },
  "myprotein": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:51:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T19:51:39Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:51:39Z",
+  "last_status": "ok",
+  "name": "Myprotein",
+  "no_rate_count": 0
  },
  "myrepublic-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:52:09Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T19:52:09Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:52:09Z",
+  "last_status": "ok",
+  "name": "MyRepublic",
+  "no_rate_count": 0
  },
  "mytheresa": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:52:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T19:52:41Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:52:41Z",
+  "last_status": "ok",
+  "name": "Mytheresa",
+  "no_rate_count": 0,
+  "terms": [
+   "Full-Price Items (New Customers)",
+   "Sale Items (New Customers)",
+   "Route through ShopBack Singapore on the Mytheresa page above before clicking through and the sale price you pay earns Cashback (the new-customer sale-item tier applies to first orders)."
+  ]
  },
  "mythical-garden-crystals": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:53:12Z",
+  "last_status": "pay_only",
+  "name": "Mythical Garden Crystals",
+  "parked_until": "2027-01-18T19:53:12Z"
  },
  "mz-skin": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:53:43Z",
+  "last_status": "pay_only",
+  "name": "MZ Skin",
+  "parked_until": "2027-01-18T19:53:43Z"
  },
  "natrahea": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:54:14Z",
+  "last_status": "pay_only",
+  "name": "NATRAHEA",
+  "parked_until": "2027-01-18T19:54:14Z"
  },
  "naturalis-historia": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:54:45Z",
+  "last_status": "pay_only",
+  "name": "Naturalis Historia",
+  "parked_until": "2027-01-18T19:54:45Z"
  },
  "naturecan-fitness-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:55:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T19:55:16Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:55:16Z",
+  "last_status": "ok",
+  "name": "Naturecan Fitness",
+  "no_rate_count": 0
  },
  "natures-collection": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:55:47Z",
+  "last_status": "pay_only",
+  "name": "Natures Collection",
+  "parked_until": "2027-01-18T19:55:47Z"
  },
  "nauticadventuresports": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:56:18Z",
+  "last_status": "pay_only",
+  "name": "NAUTIC ADVENTURE SPORTS",
+  "parked_until": "2027-01-18T19:56:18Z"
  },
  "nba-league-pass-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:56:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T19:56:49Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:56:49Z",
+  "last_status": "ok",
+  "name": "NBA League Pass",
+  "no_rate_count": 0
  },
  "neals-yard-remedies": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:57:20Z",
+  "last_status": "pay_only",
+  "name": "Neal's Yard Remedies",
+  "parked_until": "2027-01-18T19:57:20Z"
  },
  "near-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:57:52Z",
+  "last_status": "pay_only",
+  "name": "Near SG",
+  "parked_until": "2027-01-18T19:57:52Z"
  },
  "neon-life": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:58:23Z",
+  "last_status": "pay_only",
+  "name": "Neon Life",
+  "parked_until": "2027-01-18T19:58:23Z"
  },
  "neonmello-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:58:54Z",
+  "last_status": "pay_only",
+  "name": "Neonmello",
+  "parked_until": "2027-01-18T19:58:54Z"
  },
  "net-a-porter": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:59:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.8
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.8
+   }
+  },
+  "current_since": "2026-12-19T19:59:25Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:59:25Z",
+  "last_status": "ok",
+  "name": "NET-A-PORTER",
+  "no_rate_count": 0,
+  "terms": [
+   "Other regular-priced Items - New Customers"
+  ]
  },
  "new-balance-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:59:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 14.0
+   }
+  },
+  "current_since": "2026-12-19T19:59:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:59:56Z",
+  "last_status": "ok",
+  "name": "New Balance",
+  "no_rate_count": 0
  },
  "new-era": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T20:00:27Z",
+  "last_status": "no_rate",
+  "name": "New Era",
+  "no_rate_count": 1
  },
  "newage-fsg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T20:00:59Z",
+  "last_status": "pay_only",
+  "name": "NewAge FSG",
+  "parked_until": "2027-01-18T20:00:59Z"
  },
  "newagegaia": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T20:01:30Z",
+  "last_status": "pay_only",
+  "name": "NewAge Gaia",
+  "parked_until": "2027-01-18T20:01:30Z"
  },
  "nhc-vitamins": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T20:02:01Z",
+  "last_status": "no_rate",
+  "name": "NHC Vitamins",
+  "no_rate_count": 1
  },
  "niccolohotels-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T20:02:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T20:02:33Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T20:02:33Z",
+  "last_status": "ok",
+  "name": "Niccolo Hotels",
+  "no_rate_count": 0
  },
  "nike": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T20:03:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T20:03:05Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T20:03:05Z",
+  "last_status": "ok",
+  "name": "Nike SG",
+  "no_rate_count": 0
  },
  "nine-west": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T20:03:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T20:03:36Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T20:03:36Z",
+  "last_status": "ok",
+  "name": "Nine West",
+  "no_rate_count": 0
  },
  "nine-wicker-ave": {
   "first_seen": "2026-12-19T03:29:04Z"
