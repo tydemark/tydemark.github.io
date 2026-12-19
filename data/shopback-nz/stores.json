@@ -5946,64 +5946,508 @@
   "no_rate_count": 0
  },
  "lululemon": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:42:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T14:42:48Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:42:48Z",
+  "last_status": "ok",
+  "name": "Lululemon",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $17.50 per order"
+  ]
  },
  "luv-lou": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:43:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T14:43:19Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:43:19Z",
+  "last_status": "ok",
+  "name": "Luv Lou",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "lylo": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:43:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T14:43:51Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:43:51Z",
+  "last_status": "ok",
+  "name": "Lylo",
+  "no_rate_count": 0
  },
  "mac-cosmetics": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:44:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T14:44:22Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:44:22Z",
+  "last_status": "ok",
+  "name": "MAC Cosmetics",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "macpaw": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:44:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-19T14:44:54Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:44:54Z",
+  "last_status": "ok",
+  "name": "MacPaw",
+  "no_rate_count": 0
  },
  "magfone": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:45:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T14:45:25Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:45:25Z",
+  "last_status": "ok",
+  "name": "MagFone",
+  "no_rate_count": 0
  },
  "malaysia-airlines": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:45:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T14:45:57Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:45:57Z",
+  "last_status": "ok",
+  "name": "Malaysia Airlines",
+  "no_rate_count": 0
  },
  "mandaiwildlifegroup": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:46:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T14:46:28Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:46:28Z",
+  "last_status": "ok",
+  "name": "Mandai Wildlife Reserve",
+  "no_rate_count": 0
  },
  "maqo-hotels": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:46:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T14:46:59Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:46:59Z",
+  "last_status": "ok",
+  "name": "Maqo Hotels",
+  "no_rate_count": 0
  },
  "marco-polo-hotels": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:47:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T14:47:30Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:47:30Z",
+  "last_status": "ok",
+  "name": "Marco Polo Hotels",
+  "no_rate_count": 0
  },
  "marhabaservices": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:48:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T14:48:01Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:48:01Z",
+  "last_status": "ok",
+  "name": "marhaba Services",
+  "no_rate_count": 0
  },
  "martinic-audio": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:48:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T14:48:31Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:48:31Z",
+  "last_status": "ok",
+  "name": "Martinic Audio",
+  "no_rate_count": 0
  },
  "mcafee": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:49:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 35.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 15.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-19T14:49:02Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:49:02Z",
+  "last_status": "ok",
+  "name": "McAfee",
+  "no_rate_count": 0
  },
  "meta": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:49:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T14:49:33Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:49:33Z",
+  "last_status": "ok",
+  "name": "Meta",
+  "no_rate_count": 0
  },
  "mightyape": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:50:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.25
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.25
+   }
+  },
+  "current_since": "2026-12-19T14:50:05Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:50:05Z",
+  "last_status": "ok",
+  "name": "Mighty Ape",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "mix-match": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:50:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T14:50:36Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:50:36Z",
+  "last_status": "ok",
+  "name": "Mix & Match",
+  "no_rate_count": 0
  },
  "mizuno": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:51:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T14:51:07Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:51:07Z",
+  "last_status": "ok",
+  "name": "Mizuno",
+  "no_rate_count": 0
  },
  "modibodi": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:51:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T14:51:38Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:51:38Z",
+  "last_status": "ok",
+  "name": "Modibodi",
+  "no_rate_count": 0
  },
  "momcozy": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:52:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T14:52:09Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:52:09Z",
+  "last_status": "ok",
+  "name": "Momcozy",
+  "no_rate_count": 0
  },
  "moomoo": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T14:52:40Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-19T14:52:40Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T14:52:40Z",
+  "last_status": "ok",
+  "name": "Moomoo",
+  "no_rate_count": 0,
+  "terms": [
+   "Did not register through ShopBack as a first time new user.",
+   "Avoid repeat registration on other Moomoo new user promotions (e.g."
+  ]
  },
  "muscle-nation": {
   "first_seen": "2026-12-19T04:48:08Z"
