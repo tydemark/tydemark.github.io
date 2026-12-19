@@ -10217,184 +10217,1439 @@
   "no_rate_count": 0
  },
  "ensana-hotels": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:47:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T13:47:11Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:47:11Z",
+  "last_status": "ok",
+  "name": "Ensana hotels",
+  "no_rate_count": 0
  },
  "ergobaby": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:47:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T13:47:42Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:47:42Z",
+  "last_status": "ok",
+  "name": "Ergobaby",
+  "no_rate_count": 0
  },
  "ergoflex": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:48:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.25
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T13:48:13Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:48:13Z",
+  "last_status": "ok",
+  "name": "Ergoflex",
+  "no_rate_count": 0
  },
  "ergopouch": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:48:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T13:48:44Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:48:44Z",
+  "last_status": "ok",
+  "name": "ergoPouch",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "erstwilder": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:49:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T13:49:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:49:15Z",
+  "last_status": "ok",
+  "name": "Erstwilder",
+  "no_rate_count": 0
  },
  "eset": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:49:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 11.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 11.5
+   }
+  },
+  "current_since": "2026-12-19T13:49:45Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:49:45Z",
+  "last_status": "ok",
+  "name": "ESET",
+  "no_rate_count": 0
  },
  "esmio": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:50:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T13:50:16Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:50:16Z",
+  "last_status": "ok",
+  "name": "Esmio",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "espa-skincare": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:50:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T13:50:47Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:50:47Z",
+  "last_status": "ok",
+  "name": "ESPA",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "esrgear": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:51:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T13:51:18Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:51:18Z",
+  "last_status": "ok",
+  "name": "ESR",
+  "no_rate_count": 0
  },
  "essteele": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:51:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.9
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.9
+   }
+  },
+  "current_since": "2026-12-19T13:51:49Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:51:49Z",
+  "last_status": "ok",
+  "name": "Essteele",
+  "no_rate_count": 0
  },
  "estee-lauder": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:52:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-19T13:52:20Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:52:20Z",
+  "last_status": "ok",
+  "name": "Estee Lauder",
+  "no_rate_count": 0
  },
  "esther-formula": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:52:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 16.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 16.0
+   }
+  },
+  "current_since": "2026-12-19T13:52:51Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:52:51Z",
+  "last_status": "ok",
+  "name": "Esther Formula",
+  "no_rate_count": 0
  },
  "etel": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:53:22Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 21.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 21.0
+   }
+  },
+  "current_since": "2026-12-19T13:53:22Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:53:22Z",
+  "last_status": "ok",
+  "name": "E.Tel",
+  "no_rate_count": 0
  },
  "etihad-airways": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:53:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.25
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.25
+   }
+  },
+  "current_since": "2026-12-19T13:53:53Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:53:53Z",
+  "last_status": "ok",
+  "name": "Etihad Airways",
+  "no_rate_count": 0
  },
  "etoro": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:54:24Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 112.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 112.0
+   }
+  },
+  "current_since": "2026-12-19T13:54:24Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:54:24Z",
+  "last_status": "ok",
+  "name": "eToro",
+  "no_rate_count": 0,
+  "terms": [
+   "Sign up and invest $300 on your first transaction",
+   "Sign up and invest $80 on your first transaction",
+   "Cashback is only eligible for New Customer Sign Ups in Australia after clicking through from ShopBack."
+  ]
  },
  "etravelsim": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:54:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T13:54:54Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:54:54Z",
+  "last_status": "ok",
+  "name": "ETravelSim",
+  "no_rate_count": 0
  },
  "etsy": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:55:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T13:55:25Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:55:25Z",
+  "last_status": "ok",
+  "name": "Etsy",
+  "no_rate_count": 0
  },
  "ettitude": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:55:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 16.1
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 16.1
+   }
+  },
+  "current_since": "2026-12-19T13:55:57Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:55:57Z",
+  "last_status": "ok",
+  "name": "Ettitude",
+  "no_rate_count": 0
  },
  "eu-yan-sang": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:56:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T13:56:27Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:56:27Z",
+  "last_status": "ok",
+  "name": "Eu Yan Sang",
+  "no_rate_count": 0
  },
  "eufymake": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:56:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T13:56:58Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:56:58Z",
+  "last_status": "ok",
+  "name": "eufyMake",
+  "no_rate_count": 0
  },
  "europcar": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:57:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T13:57:29Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:57:29Z",
+  "last_status": "ok",
+  "name": "Europcar",
+  "no_rate_count": 0
  },
  "eurostar": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:57:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T13:57:59Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:57:59Z",
+  "last_status": "ok",
+  "name": "Eurostar",
+  "no_rate_count": 0
  },
  "eva": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:58:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T13:58:31Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:58:31Z",
+  "last_status": "ok",
+  "name": "Eva",
+  "no_rate_count": 0
  },
  "even-hotels": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:59:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.1
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-19T13:59:01Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:59:01Z",
+  "last_status": "ok",
+  "name": "EVEN Hotels",
+  "no_rate_count": 0
  },
  "event-tickets-center": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T13:59:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.1
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-19T13:59:32Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T13:59:32Z",
+  "last_status": "ok",
+  "name": "Event Tickets Center",
+  "no_rate_count": 0
  },
  "everform": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:00:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T14:00:03Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:00:03Z",
+  "last_status": "ok",
+  "name": "Everform",
+  "no_rate_count": 0
  },
  "everlast": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:00:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.8
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T14:00:33Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:00:33Z",
+  "last_status": "ok",
+  "name": "Everlast",
+  "no_rate_count": 0
  },
  "everton-direct": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:01:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-19T14:01:05Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:01:05Z",
+  "last_status": "ok",
+  "name": "Everton Direct",
+  "no_rate_count": 0
  },
  "everyplate": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:01:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 70.0
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 70.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 9.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 70.0
+   }
+  },
+  "current_since": "2026-12-19T14:01:35Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:01:35Z",
+  "last_status": "ok",
+  "name": "EveryPlate",
+  "no_rate_count": 0,
+  "terms": [
+   "Cashback is eligible for New Customer Subscriptions Only."
+  ]
  },
  "everything-new-zealand": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:02:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.6
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T14:02:06Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:02:06Z",
+  "last_status": "ok",
+  "name": "Everything New Zealand",
+  "no_rate_count": 0
  },
  "evolve-skateboards": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:02:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T14:02:37Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:02:37Z",
+  "last_status": "ok",
+  "name": "Evolve Skateboards",
+  "no_rate_count": 0
  },
  "exetel-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:03:08Z",
+  "last_status": "no_rate",
+  "name": "Exetel",
+  "no_rate_count": 1
  },
  "expedia-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:03:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T14:03:38Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:03:38Z",
+  "last_status": "ok",
+  "name": "Expedia",
+  "no_rate_count": 0,
+  "terms": [
+   "New members can join free at shopback.com.au/signup."
+  ]
  },
  "experience-oz": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:04:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T14:04:09Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:04:09Z",
+  "last_status": "ok",
+  "name": "Experience Oz",
+  "no_rate_count": 0
  },
  "expressvpn": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:04:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-19T14:04:40Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:04:40Z",
+  "last_status": "ok",
+  "name": "ExpressVPN",
+  "no_rate_count": 0
  },
  "eyewear-index": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:05:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T14:05:11Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:05:11Z",
+  "last_status": "ok",
+  "name": "Eyewear Index",
+  "no_rate_count": 0
  },
  "f1-store": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:05:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T14:05:42Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:05:42Z",
+  "last_status": "ok",
+  "name": "F1 Store",
+  "no_rate_count": 0
  },
  "fabrique": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:06:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T14:06:14Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:06:14Z",
+  "last_status": "ok",
+  "name": "Fabrique",
+  "no_rate_count": 0
  },
  "facial-co": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:06:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T14:06:44Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:06:44Z",
+  "last_status": "ok",
+  "name": "Facial Co",
+  "no_rate_count": 0
  },
  "factorie": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:07:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.25
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.25
+   }
+  },
+  "current_since": "2026-12-19T14:07:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:07:15Z",
+  "last_status": "ok",
+  "name": "Factorie",
+  "no_rate_count": 0
  },
  "faithfull": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:07:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.3
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.3
+   }
+  },
+  "current_since": "2026-12-19T14:07:46Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:07:46Z",
+  "last_status": "ok",
+  "name": "Faithfull",
+  "no_rate_count": 0
  },
  "famous-nutrition": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:08:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T14:08:18Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:08:18Z",
+  "last_status": "ok",
+  "name": "Famous Nutrition",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "fansideas": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:08:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T14:08:48Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:08:48Z",
+  "last_status": "ok",
+  "name": "fansidea",
+  "no_rate_count": 0
  },
  "fantasticfurniture": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:09:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T14:09:19Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:09:19Z",
+  "last_status": "ok",
+  "name": "Fantastic Furniture",
+  "no_rate_count": 0,
+  "terms": [
+   "Newsletter welcome codes ($30 to $50 off first order), spend-and-save tier codes during promotions."
+  ]
  },
  "farfetch": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:09:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T14:09:50Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:09:50Z",
+  "last_status": "ok",
+  "name": "Farfetch",
+  "no_rate_count": 0
  },
  "fashion-promo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:10:21Z",
+  "last_status": "no_rate",
+  "name": "Fashion",
+  "no_rate_count": 1
  },
  "fast-cover": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:10:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Insurance",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T14:10:52Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:10:52Z",
+  "last_status": "ok",
+  "name": "Fast Cover Travel Insurance",
+  "no_rate_count": 0
  },
  "felix-mobile": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:11:23Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-19T14:11:23Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:11:23Z",
+  "last_status": "ok",
+  "name": "felix mobile",
+  "no_rate_count": 0
  },
  "femme-connection": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:11:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T14:11:55Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:11:55Z",
+  "last_status": "ok",
+  "name": "Femme Connection",
+  "no_rate_count": 0
  },
  "fenty-beauty": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:12:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-19T14:12:26Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:12:26Z",
+  "last_status": "ok",
+  "name": "Fenty Beauty",
+  "no_rate_count": 0
  },
  "ferryhopper": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:12:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T14:12:57Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:12:57Z",
+  "last_status": "ok",
+  "name": "Ferryhopper",
+  "no_rate_count": 0
  },
  "fever": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:13:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T14:13:28Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:13:28Z",
+  "last_status": "ok",
+  "name": "Fever",
+  "no_rate_count": 0
  },
  "fgmo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:13:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T14:13:59Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:13:59Z",
+  "last_status": "ok",
+  "name": "FGMO",
+  "no_rate_count": 0
  },
  "fig-n-bloom": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:14:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-19T14:14:29Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:14:29Z",
+  "last_status": "ok",
+  "name": "Fig & Bloom",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "fiitg": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:15:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-19T14:15:01Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:15:01Z",
+  "last_status": "ok",
+  "name": "Fiitg",
+  "no_rate_count": 0
  },
  "fila": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:15:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.25
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.25
+   }
+  },
+  "current_since": "2026-12-19T14:15:33Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:15:33Z",
+  "last_status": "ok",
+  "name": "Fila",
+  "no_rate_count": 0
  },
  "finance": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:16:03Z",
+  "last_status": "no_rate",
+  "name": "Finance & Insurance",
+  "no_rate_count": 1
  },
  "finspo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:16:34Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 500.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 500.0
+   }
+  },
+  "current_since": "2026-12-19T14:16:34Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:16:34Z",
+  "last_status": "ok",
+  "name": "Finspo – Mortgage Broker",
+  "no_rate_count": 0
  },
  "firefly-airlines": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:17:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T14:17:06Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:17:06Z",
+  "last_status": "ok",
+  "name": "Firefly Airlines",
+  "no_rate_count": 0
  },
  "firstbase": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-19T14:17:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T14:17:38Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-19T14:17:38Z",
+  "last_status": "ok",
+  "name": "Firstbase",
+  "no_rate_count": 0
  },
  "fitness": {
   "first_seen": "2026-12-19T05:43:51Z"
