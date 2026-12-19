@@ -22,7 +22,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 HERE = Path(__file__).resolve().parent
 LEARNING_DAYS = 14
-TILE_COLOURS = ["coral", "mint", "sun", "sky", "plum"]
+LOGO = ('<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#0B6E69"/>'
+        '<path d="M6 19c3 0 3-3 6-3s3 3 6 3 3-3 6-3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'
+        '<path d="M6 11h18" stroke="#7FD1C7" stroke-width="2.2" stroke-linecap="round"/></svg>')
 
 try:
     from zoneinfo import ZoneInfo
@@ -91,7 +93,7 @@ def verdict(cur, hist, now):
     return ("high", "Higher than usual") if cur["value"] > usual["value"] else ("low", "Lower than usual")
 
 
-def chart_svg(hist, now, cur_sym):
+def chart_svg(hist, now, cur_sym, usual=None, W=720, H=240):
     pts = [h for h in hist if h["headline"]["unit"] == hist[-1]["headline"]["unit"]]
     if not pts:
         return ""
@@ -99,7 +101,7 @@ def chart_svg(hist, now, cur_sym):
     t1 = max(now, t0 + dt.timedelta(days=1))
     vmax = max(h["headline"]["value"] for h in pts) or 1
     top = vmax * 1.25
-    W, H, L, R, T, B = 720, 240, 48, 12, 16, 30
+    L, R, T, B = 48, 12, 16, 30
 
     def x(t):
         return L + (W - L - R) * (t - t0).total_seconds() / (t1 - t0).total_seconds()
@@ -120,9 +122,13 @@ def chart_svg(hist, now, cur_sym):
         f'<text x="{L - 8}" y="{y(v) + 4:.1f}" text-anchor="end" class="axis">{E(lab(round(v, 1)))}</text>'
         for v in (0, vmax / 2, vmax))
     area = " ".join(d) + f" L{x(now):.1f},{y(0):.1f} L{x(t0):.1f},{y(0):.1f} Z"
+    uline = ""
+    if usual and usual["unit"] == unit:
+        uline = f'<line x1="{L}" x2="{W - R}" y1="{y(usual["value"]):.1f}" y2="{y(usual["value"]):.1f}" class="usual"/>'
+    dot = f'<circle cx="{x(now) - 4:.1f}" cy="{y(pts[-1]["headline"]["value"]):.1f}" r="6" class="dot"/>'
     return (
         f'<svg viewBox="0 0 {W} {H}" class="chart" role="img" aria-label="Cashback rate over time">'
-        f'{grid}<path d="{area}" class="area"/><path d="{" ".join(d)}" class="line"/>'
+        f'{grid}{uline}<path d="{area}" class="area"/><path d="{" ".join(d)}" class="line"/>{dot}'
         f'<text x="{L}" y="{H - 8}" class="axis">{E(nz_date(iso(t0)))}</text>'
         f'<text x="{W - R}" y="{H - 8}" text-anchor="end" class="axis">Today</text></svg>')
 
@@ -138,13 +144,15 @@ def page(brand, portals, title, body, desc, depth=0, canonical=""):
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 {f'<link rel="canonical" href="{E(canonical)}">' if canonical else ''}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="{up}static/style.css">
 <link rel="icon" href="{up}static/favicon.svg" type="image/svg+xml"></head>
-<body><header class="top"><a class="logo" href="{up}index.html"><span class="mark">%</span>{E(brand['name'])}</a>
-<nav><a href="{up}index.html">Cashback sites</a><a href="{up}about.html">About</a></nav></header>
+<body><header class="top"><div class="wrap"><a class="logo" href="{up}index.html">{LOGO}{E(brand['name'])}</a>
+<nav aria-label="Main"><a href="{up}index.html#sites">Cashback sites</a><a href="{up}about.html">How it works</a></nav></div></header>
 <main>{body}</main>
-<footer><p>{E(brand['name'])} is independent and is not affiliated with {E(owners)}. Rates change often, so check the rate on the cashback site before you buy.</p>
-<p><a href="{up}about.html">How it works</a></p></footer></body></html>"""
+<footer><div class="wrap"><p>{E(brand['name'])} is independent and is not affiliated with {E(owners)}. Rates change often, so check the rate on the cashback site before you buy.</p>
+<p><a href="{up}about.html">How it works</a></p></div></footer></body></html>"""
 
 
 def referral_box(site):
@@ -156,6 +164,15 @@ def referral_box(site):
     return (f'<aside class="ref"><h3>New to {E(portal)}?</h3><p>Join with our referral link.{you} '
             f'We get a referral bonus too, which keeps this site running.</p>'
             f'<a class="btn ghost" href="{E(r["url"])}" rel="sponsored nofollow">Join {E(portal)} with our referral link</a></aside>')
+
+
+def verdict_line(vkey, name, portal, best, sym):
+    return {
+        "high": f"{name} is paying more than usual on {portal} right now.",
+        "low": f"{name} is paying less than usual on {portal}. It has paid up to {fmt(best, sym, plain=True)} before.",
+        "usual": f"{name} is paying its usual rate on {portal}.",
+        "learning": f"We started tracking {name} recently, so the usual rate will firm up over the next few weeks.",
+    }.get(vkey, "")
 
 
 def load_site(data_dir, site_id):
@@ -224,11 +241,12 @@ def main():
             name, vkey, vtext = r["name"], r["v"], r["vt"]
             if vkey == "high":
                 boosted.append((cur["value"] / max(usual["value"], 0.1), r))
+            now_cls = "now low" if vkey == "low" else "now"
             tiles = [
-                ("Today", fmt(cur, sym), vtext, "coral" if vkey == "high" else "sky"),
-                ("Usual rate", fmt(usual, sym), "Held for the most days", "mint"),
-                ("Best seen", fmt(best, sym, plain=True), nz_date(best.get("at")), "sun"),
-                ("Changes", str(s.get("changes", 0)), f"Since {nz_date(hist[0]['from'])}", "plum"),
+                ("Today", fmt(cur, sym), vtext, now_cls),
+                ("Usual rate", fmt(usual, sym), "Held for the most days", ""),
+                ("Best seen", fmt(best, sym, plain=True), nz_date(best.get("at")), ""),
+                ("Changes", str(s.get("changes", 0)), f"Since {nz_date(hist[0]['from'])}", ""),
             ]
             tile_html = "".join(f'<div class="tile {c}"><span class="k">{E(k)}</span><span class="n">{E(v)}</span>'
                                 f'<span class="s">{E(sub)}</span></div>' for k, v, sub, c in tiles)
@@ -240,28 +258,31 @@ def main():
             elsewhere = ""
             if others:
                 items = "".join(
-                    f'<a class="tile {TILE_COLOURS[(i + 1) % len(TILE_COLOURS)]}" href="../../{E(o["sid"])}/store/{E(o["slug"])}.html">'
-                    f'<span class="k">{E(sites[o["sid"]]["portal"])}</span><span class="n">{E(fmt(o["cur"], sym))}</span>'
-                    f'<span class="s">{E(o["vt"])}</span></a>' for i, o in enumerate(others))
-                elsewhere = f'<section><h2>{E(name)} on other cashback sites</h2><div class="tiles">{items}</div></section>'
+                    f'<a href="../../{E(o["sid"])}/store/{E(o["slug"])}.html"><span><b>{E(sites[o["sid"]]["portal"])}</b>'
+                    f'<small>{E(o["vt"])}</small></span><strong>{E(fmt(o["cur"], sym))}</strong></a>' for o in others)
+                elsewhere = (f'<section class="wrap"><h2>{E(name)} on other cashback sites</h2>'
+                             f'<div class="elsewhere">{items}</div></section>')
+
+            def cls(h, i):
+                if i == 0:
+                    return "r up" if vkey == "high" else "r down" if vkey == "low" else "r"
+                return "r"
             log = "".join(
-                f'<tr><td>{E(nz_date(h["from"]))}</td><td>{E(nz_date(h["to"]))}</td><td class="r">{E(fmt(h["headline"], sym))}</td></tr>'
-                for h in reversed(hist))
-            sentence = {
-                "high": f"{name} is paying more than usual on {site['portal']} right now.",
-                "low": f"{name} is paying less than usual on {site['portal']}. It has paid up to {fmt(best, sym, plain=True)} before.",
-                "usual": f"{name} is paying its usual rate on {site['portal']}.",
-                "learning": f"We started tracking {name} recently, so the usual rate will firm up over the next few weeks.",
-            }.get(vkey, "")
+                f'<tr><td>{E(nz_date(h["from"]))}</td><td>{E(nz_date(h["to"]))}</td>'
+                f'<td class="{cls(h, i)}">{E(fmt(h["headline"], sym))}</td></tr>'
+                for i, h in enumerate(reversed(hist)))
+            sentence = verdict_line(vkey, name, site["portal"], best, sym)
             store_url = site["base_url"].rstrip("/") + (s.get("path") or "/" + r["slug"])
-            body = f"""<section class="store-head"><p class="crumb"><a href="../index.html">{E(label)}</a></p>
-<h1>{E(name)} cashback history</h1><p class="lede">{E(sentence)}</p></section>
-<section class="tiles">{tile_html}</section>{tiers}
-<section class="card"><h2>Rate over time</h2>{chart_svg(hist, now, sym)}</section>
-<p><a class="btn" href="{E(store_url)}" rel="nofollow">See {E(name)} on {E(site['portal'])}</a></p>
-{elsewhere}{referral_box(site)}
-<section class="card"><h2>Every change</h2><table class="log"><thead><tr><th>From</th><th>Last seen</th><th class="r">Rate</th></tr></thead>
-<tbody>{log}</tbody></table></section>"""
+            chip = f'<span class="chip {vkey}">{E(vtext)}</span>' if vkey in ("high", "low", "usual", "learning") else ""
+            body = f"""<section class="wrap page-head"><p class="crumb"><a href="../../index.html#sites">Cashback sites</a> / <a href="../index.html">{E(label)}</a></p>
+<div class="title-row"><h1>{E(name)} cashback history</h1>{chip}</div><p class="lede">{E(sentence)}</p></section>
+<section class="wrap" style="margin-top:0"><div class="tiles">{tile_html}</div>{tiers}
+<div class="card"><div class="chart-head"><h2>Rate over time</h2><div class="legend"><span><i></i>Cashback rate</span><span><i class="u"></i>Usual rate</span></div></div>
+{chart_svg(hist, now, sym, usual, W=1040, H=300)}</div>
+<div class="cta"><a class="btn" href="{E(store_url)}" rel="nofollow">See {E(name)} on {E(site['portal'])}</a><p>Check the rate and terms on {E(site['portal'])} before you buy.</p></div></section>
+{elsewhere}
+<section class="wrap"><div class="split"><div class="box"><h2>Every change</h2><table><thead><tr><th>From</th><th>Last seen</th><th class="r">Rate</th></tr></thead>
+<tbody>{log}</tbody></table></div>{referral_box(site)}</div></section>"""
             desc = (f"{name} cashback on {label} today is {fmt(cur, sym)}. "
                     f"See the usual rate, the best rate and every change since {nz_date(hist[0]['from'])}.")
             (out / sid / "store" / f"{r['slug']}.html").write_text(
@@ -271,8 +292,8 @@ def main():
 
         table = "".join(
             f'<tr data-n="{E(r["name"].lower())}"><td><a href="store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
-            f'<td class="r">{E(fmt(r["cur"], sym))}</td><td class="r">{E(fmt(r["usual"], sym))}</td>'
-            f'<td class="r">{E(fmt(r["best"], sym, plain=True))}</td>'
+            f'<td class="r"><b>{E(fmt(r["cur"], sym))}</b></td><td class="r dim">{E(fmt(r["usual"], sym))}</td>'
+            f'<td class="r dim">{E(fmt(r["best"], sym, plain=True))}</td>'
             f'<td><span class="chip {r["v"]}">{E(r["vt"])}</span></td></tr>' for r in rows[sid])
         empty = '<tr><td colspan="5">The first rates will appear here after the first check.</td></tr>'
         meta = metas[sid]
@@ -280,14 +301,15 @@ def main():
         last = (meta.get("last_run") or {}).get("finished")
         stamp = (f"Tracking {len(rows[sid])} stores since {E(nz_date(since))}. Last checked {E(nz_date(last))}."
                  if since else "Tracking starts soon.")
-        body = f"""<section class="hero small"><p class="crumb"><a href="../index.html">All cashback sites</a></p>
-<h1>{E(label)} cashback history</h1>
+        ref = referral_box(site)
+        body = f"""<section class="wrap page-head"><p class="crumb"><a href="../index.html#sites">Cashback sites</a></p>
+<div class="title-row"><h1>{E(label)} cashback history</h1></div>
 <p class="stamp">{stamp}</p></section>
-<section class="card"><div class="list-head"><h2>All stores</h2>
+<section class="wrap" style="margin-top:32px"><div class="box"><div class="list-head"><h2>All stores</h2>
 <input id="q" type="search" placeholder="Search stores" aria-label="Search stores"></div>
 <table class="stores"><thead><tr><th>Store</th><th class="r">Today</th><th class="r">Usual</th><th class="r">Best seen</th><th></th></tr></thead>
-<tbody>{table or empty}</tbody></table></section>
-{referral_box(site)}
+<tbody>{table or empty}</tbody></table></div></section>
+{f'<section class="wrap">{ref}</section>' if ref else ''}
 <script>document.getElementById('q').addEventListener('input',function(e){{var q=e.target.value.toLowerCase();
 document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.style.display=r.dataset.n.indexOf(q)>-1?'':'none'}})}});</script>"""
         (out / sid / "index.html").write_text(
@@ -301,34 +323,78 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
     def sym_of(r):
         return sites[r["sid"]].get("currency", "$")
 
-    boost_tiles = "".join(
-        f'<a class="tile {TILE_COLOURS[i % len(TILE_COLOURS)]}" href="{E(r["sid"])}/store/{E(r["slug"])}.html">'
-        f'<span class="k">{E(r["name"])}</span><span class="n">{E(fmt(r["cur"], sym_of(r)))}</span>'
-        f'<span class="s">{E(sites[r["sid"]]["portal"])} {E(sites[r["sid"]]["country"])}, usually '
-        f'{E(fmt(r["usual"], sym_of(r)))}</span></a>' for i, (_, r) in enumerate(boosted[:12]))
-    boost_section = (f'<section><h2>Paying more than usual</h2><div class="tiles">{boost_tiles}</div></section>'
-                     if boost_tiles else "")
-    portal_tiles = "".join(
-        f'<a class="tile {TILE_COLOURS[i % len(TILE_COLOURS)]}" href="{E(sid)}/index.html">'
-        f'<span class="k">{E(s["country_name"])}</span><span class="n">{E(s["portal"])}</span>'
-        f'<span class="s">{len(rows[sid])} stores tracked</span></a>' for i, (sid, s) in enumerate(sites.items()))
+    boost_rows = "".join(
+        f'<tr><td><a href="{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
+        f'<td class="dim">{E(sites[r["sid"]]["portal"])} {E(sites[r["sid"]]["country"])}</td>'
+        f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td>'
+        f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span></td></tr>' for _, r in boosted[:12])
+    boost_section = (f'<section class="wrap"><h2>Paying more than usual</h2>'
+                     f'<p class="sub">Today\'s rate beats the rate each store offers on most days.</p>'
+                     f'<div class="box"><table><thead><tr><th>Store</th><th>Cashback site</th><th class="r">Usually</th>'
+                     f'<th class="r">Today</th></tr></thead><tbody>{boost_rows}</tbody></table></div></section>'
+                     if boost_rows else "")
+    site_cards = "".join(
+        f'<a class="site-card" href="{E(sid)}/index.html"><p class="k">{E(s["country_name"])}</p>'
+        f'<p class="n">{E(s["portal"])}</p><p class="s">{len(rows[sid])} stores tracked</p>'
+        f'<p class="go">Browse stores</p></a>' for sid, s in sites.items())
     total = sum(len(r) for r in rows.values())
     portal_names = " and ".join(sorted(set(portals)))
-    body = f"""<section class="hero"><h1>Is that cashback rate<br>actually any good?</h1>
-<p class="lede">We check cashback sites every day and keep the record. See each store's usual rate, its best rate and whether today's offer beats them.</p>
-<p class="stamp">{total} stores tracked across {len(sites)} cashback sites.</p></section>
+    countries = []
+    for s_ in sites.values():
+        if s_["country_name"] not in countries:
+            countries.append(s_["country_name"])
+    country_text = ", ".join(countries[:-1]) + " and " + countries[-1] if len(countries) > 1 else "".join(countries)
+
+    # hero card: the most boosted store, else the store with the most changes
+    feature = boosted[0][1] if boosted else max((r for rs in rows.values() for r in rs),
+                                                 key=lambda r: r["store"].get("changes", 0), default=None)
+    hero_card = ""
+    if feature:
+        fsym = sym_of(feature)
+        fsite = sites[feature["sid"]]
+        flag = f'<span>{E(feature["vt"])}</span>' if feature["v"] in ("high", "low", "usual") else ""
+        hero_card = (f'<a class="hero-card" href="{E(feature["sid"])}/store/{E(feature["slug"])}.html">'
+                     f'<p class="k">{E(feature["name"])} on {E(fsite["portal"])} {E(fsite["country"])}</p>'
+                     f'<p class="n">{E(fmt(feature["cur"], fsym))}{flag}</p>'
+                     f'{chart_svg(feature["hist"], now, fsym, feature["usual"], W=400, H=190)}</a>')
+    index = [{"n": r["name"], "u": f'{r["sid"]}/store/{r["slug"]}.html',
+              "p": f'{sites[r["sid"]]["portal"]} {sites[r["sid"]]["country"]}'} for rs in rows.values() for r in rs]
+    (out / "search.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    search_js = """<script>(function(){var q=document.getElementById('hero-q'),ul=document.getElementById('hits'),idx=null;
+function show(){var v=q.value.trim().toLowerCase();ul.innerHTML='';if(!v||!idx)return;
+idx.filter(function(s){return s.n.toLowerCase().indexOf(v)>-1}).slice(0,8).forEach(function(s){
+var li=document.createElement('li'),a=document.createElement('a'),sp=document.createElement('span');
+a.href=s.u;a.textContent=s.n;sp.textContent=s.p;a.appendChild(sp);li.appendChild(a);ul.appendChild(li)})}
+q.addEventListener('focus',function(){if(!idx)fetch('search.json').then(function(r){return r.json()}).then(function(d){idx=d;show()})});
+q.addEventListener('input',show)})();</script>"""
+    body = f"""<section class="hero"><div class="wrap"><div class="hero-text">
+<p class="eyebrow">Cashback rate history</p>
+<h1>Is that cashback rate actually any good?</h1>
+<p class="lede">{E(brand['name'])} checks cashback sites around the clock and keeps the record. See each store's usual rate, its best rate and whether today's offer beats them.</p>
+<form class="find" role="search" onsubmit="return false"><label for="hero-q" class="sr">Search stores</label>
+<input id="hero-q" type="search" placeholder="Search a store" autocomplete="off"><ul id="hits"></ul></form></div>
+{hero_card}</div></section>
+<section class="wrap stats"><div class="grid3"><div><b>{total:,}</b><span>stores tracked</span></div>
+<div><b>{len(sites)}</b><span>cashback sites in {E(country_text)}</span></div>
+<div><b>24/7</b><span>rate checks, every change logged</span></div></div></section>
 {boost_section}
-<section><h2>Cashback sites we track</h2><div class="tiles">{portal_tiles}</div></section>"""
+<section class="wrap" id="sites"><h2>Cashback sites we track</h2><div class="cards">{site_cards}</div></section>
+<section class="wrap"><h2>How the record works</h2><div class="steps">
+<div><p class="num">01</p><h3>Checked around the clock</h3><p>We keep reading each store's public page on the cashback site and note the rate.</p></div>
+<div><p class="num">02</p><h3>Every change logged</h3><p>When a rate moves, the new rate and the date go into that store's history.</p></div>
+<div><p class="num">03</p><h3>Judged against the usual</h3><p>The usual rate is the one a store offers on the most days. Today's offer is measured against it.</p></div>
+</div></section>
+{search_js}"""
     (out / "index.html").write_text(page(brand, portals, f"{brand['name']}: {brand['tagline']}", body,
                                          f"Daily cashback rate history for {portal_names} stores. See the usual rate, the best rate and which stores are paying more than usual.",
                                          canonical=f"{site_url}/"), encoding="utf-8")
 
     contact = brand.get("contact_email")
     portal_list = ", ".join(f"{s['portal']} {s['country_name']}" for s in sites.values())
-    about = f"""<section class="hero small"><h1>How {E(brand['name'])} works</h1></section>
-<section class="card prose">
+    about = f"""<section class="wrap page-head"><div class="title-row"><h1>How {E(brand['name'])} works</h1></div></section>
+<section class="wrap" style="margin-top:0"><div class="card prose">
 <h2>What we record</h2>
-<p>Every day we read the public store pages of {E(portal_list)} and note each store's cashback rate. When a rate changes, we log the new rate and the date it changed. Over weeks and months this becomes a record of each store's usual rate, its best rate and how often it gets boosted.</p>
+<p>Around the clock we read the public store pages of {E(portal_list)} and note each store's cashback rate. When a rate changes, we log the new rate and the date it changed. Over weeks and months this becomes a record of each store's usual rate, its best rate and how often it gets boosted.</p>
 <p>The usual rate is the rate a store has offered for the most days since we started tracking it. A store shows as higher than usual when today's rate beats that.</p>
 <h2>How we collect it</h2>
 <p>We only read pages anyone can see without signing in. We follow each site's robots.txt, including any request to wait between pages, and our crawler names itself so each site can see who is visiting.</p>
@@ -339,7 +405,7 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
 <h2>Independent</h2>
 <p>{E(brand['name'])} is not affiliated with, endorsed by or sponsored by any of the cashback sites it tracks. Their names are trademarks of their owners.</p>
 {f'<h2>Contact</h2><p><a href="mailto:{E(contact)}">{E(contact)}</a></p>' if contact else ''}
-</section>"""
+</div></section>"""
     (out / "about.html").write_text(page(brand, portals, f"How it works | {brand['name']}", about,
                                          f"How {brand['name']} records cashback rates.",
                                          canonical=f"{site_url}/about.html"), encoding="utf-8")
