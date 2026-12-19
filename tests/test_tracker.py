@@ -59,6 +59,11 @@ class ParserTests(unittest.TestCase):
         r = p.parse_store_page("<html><head><title>Nike | Temporarily unavailable</title></head><body></body></html>")
         self.assertEqual(r["status"], "no_rate")
 
+    def test_shopback_pay_only(self):
+        r = p.parse_store_page("<html><head><title>100percentpure | Up to $10 with ShopBack Pay Cashback, Promo &amp; Discount Codes</title></head><body></body></html>")
+        self.assertEqual(r["status"], "pay_only")
+        self.assertIsNone(r["headline"])
+
     def test_robots_longest_match(self):
         r = robots.Robots(read("robots.txt"), "TydemarkBot/1.0")
         self.assertTrue(r.can_fetch("https://www.shopback.co.nz/kathmandu"))

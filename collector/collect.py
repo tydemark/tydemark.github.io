@@ -254,6 +254,11 @@ def main() -> int:
             parsed = parse_shopback.parse_store_page(page)
             if parsed.get("name"):
                 store["name"] = parsed["name"]
+            if parsed["status"] == "pay_only":
+                store["last_status"] = "pay_only"
+                store["parked_until"] = iso(t + dt.timedelta(days=NOT_STORE_PARK_DAYS))
+                run["pay_only"] = run.get("pay_only", 0) + 1
+                continue
             if parsed["status"] != "ok":
                 store["last_status"] = "no_rate"
                 store["no_rate_count"] = store.get("no_rate_count", 0) + 1
@@ -284,7 +289,7 @@ def _end(site_dir, run, meta, meta_path, stores, state_path, fetch, result):
     if result == "layout":
         print("The list page had too few readable rates. The page layout has probably changed.")
         return 3
-    fetched_ok = run["checked"] - run["errors"]
+    fetched_ok = run["checked"] - run["errors"] - run.get("pay_only", 0)
     if fetched_ok >= 5 and run["no_rate"] / fetched_ok > 0.6:
         print("Most pages had no readable rate. The page layout has probably changed.")
         return 3

@@ -21,6 +21,7 @@ _N = r"(\$)?(\d+(?:\.\d+)?)\s*(%)?"
 TIER_TABLE_RE = re.compile(r"\bstandard\W+upsized\b\W+[A-Za-z][A-Za-z &'-]{0,40}?\s" + _N + r"\s+" + _N, re.I)
 STANDARD_RE = re.compile(r"\bstandard\b(?![\W]+upsized)[^%$\d]{0,40}?(?P<cur>\$)?(?P<num>\d+(?:\.\d+)?)\s*(?P<pct>%)?", re.I)
 UPSIZED_RE = re.compile(r"\bupsized\b(?![^%$\d]*\bstandard\b)[^%$\d]{0,40}?(?P<cur>\$)?(?P<num>\d+(?:\.\d+)?)\s*(?P<pct>%)?", re.I)
+PAY_ONLY_RE = re.compile(r"with\s+shopback\s+pay\b", re.I)
 WAS_RE = re.compile(r"\b(?:was|prev(?:iously)?\.?)\s*(?:up\s+to\s+)?(?P<cur>\$)?(?P<num>\d+(?:\.\d+)?)\s*(?P<pct>%)?", re.I)
 
 
@@ -110,7 +111,11 @@ def parse_store_page(raw_html: str) -> dict:
         name = tm.group("name").strip() if tm else (title or og or None)
 
     body = " ".join("".join(p.text).split())
-    result = {"name": name, "status": "ok" if headline else "no_rate", "headline": headline}
+    status = "ok" if headline else "no_rate"
+    if not headline and PAY_ONLY_RE.search(title or og):
+        # In-store ShopBack Pay offers (common on ShopBack SG) are not online cashback rates
+        status = "pay_only"
+    result = {"name": name, "status": status, "headline": headline}
 
     tm = TIER_TABLE_RE.search(body)
     if tm:
