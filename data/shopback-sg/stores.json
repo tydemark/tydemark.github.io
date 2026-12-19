@@ -6926,124 +6926,509 @@
   "parked_until": "2027-01-18T15:03:02Z"
  },
  "jyx-shop": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:41:43Z",
+  "last_status": "pay_only",
+  "name": "JYX Shop",
+  "parked_until": "2027-01-18T15:41:43Z"
  },
  "kaadas": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:42:14Z",
+  "last_status": "pay_only",
+  "name": "Kaadas",
+  "parked_until": "2027-01-18T15:42:14Z"
  },
  "kaftan-closet": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:42:45Z",
+  "last_status": "pay_only",
+  "name": "KAFTAN CLOSET",
+  "parked_until": "2027-01-18T15:42:45Z"
  },
  "kai": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:43:17Z",
+  "last_status": "pay_only",
+  "name": "kai",
+  "parked_until": "2027-01-18T15:43:17Z"
  },
  "kak-tart": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:43:48Z",
+  "last_status": "pay_only",
+  "name": "Kak Tart",
+  "parked_until": "2027-01-18T15:43:48Z"
  },
  "kalbj": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:44:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T15:44:20Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:44:20Z",
+  "last_status": "ok",
+  "name": "Kal by J",
+  "no_rate_count": 0,
+  "terms": [
+   "First orders are usually best kept modest to test fit."
+  ]
  },
  "karva": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:44:51Z",
+  "last_status": "pay_only",
+  "name": "Karva",
+  "parked_until": "2027-01-18T15:44:51Z"
  },
  "kaspersky": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:45:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T15:45:22Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:45:22Z",
+  "last_status": "ok",
+  "name": "Kaspersky",
+  "no_rate_count": 0
  },
  "kathys-cove": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:45:53Z",
+  "last_status": "pay_only",
+  "name": "Kathy's Cove",
+  "parked_until": "2027-01-18T15:45:53Z"
  },
  "katt-and-co": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:46:25Z",
+  "last_status": "pay_only",
+  "name": "Katt & Co",
+  "parked_until": "2027-01-18T15:46:25Z"
  },
  "keeper-security": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:46:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 25.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 25.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-19T15:46:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:46:56Z",
+  "last_status": "ok",
+  "name": "Keeper Security",
+  "no_rate_count": 0,
+  "terms": [
+   "New Keeper Plans– New customers purchasing a Keeper personal or family plan for the first time are eligible to receive cashback on their initial qualifying transaction."
+  ]
  },
  "kei": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:47:28Z",
+  "last_status": "pay_only",
+  "name": "KEI",
+  "parked_until": "2027-01-18T15:47:28Z"
  },
  "keith-and-kara": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:47:59Z",
+  "last_status": "pay_only",
+  "name": "Keith & Kara",
+  "parked_until": "2027-01-18T15:47:59Z"
  },
  "kenwood": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:48:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T15:48:30Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:48:30Z",
+  "last_status": "ok",
+  "name": "Kenwood Singapore",
+  "no_rate_count": 0
  },
  "ki-yoga": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:49:02Z",
+  "last_status": "pay_only",
+  "name": "Ki Yoga",
+  "parked_until": "2027-01-18T15:49:02Z"
  },
  "kibbles": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:49:34Z",
+  "last_status": "pay_only",
+  "name": "Kibbles",
+  "parked_until": "2027-01-18T15:49:34Z"
  },
  "kicks-crew": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:50:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T15:50:06Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:50:06Z",
+  "last_status": "ok",
+  "name": "KICKS CREW",
+  "no_rate_count": 0
  },
  "kids": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:50:37Z",
+  "last_status": "no_rate",
+  "name": "Kids",
+  "no_rate_count": 1
  },
  "kiehls": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:51:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T15:51:08Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:51:08Z",
+  "last_status": "ok",
+  "name": "Kiehl's",
+  "no_rate_count": 0,
+  "terms": [
+   "For online buyers in Singapore, kiehls.com.sg direct typically offers first-order promotions, Kiehl's Family Rewards points on every purchase, and free deluxe samples with orders above the published threshold.",
+   "Kiehl's first order deal Singapore",
+   "For a first purchase, enrol in Family Rewards and go through ShopBack Singapore before you pay to earn Cashback."
+  ]
  },
  "kikstart": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:51:39Z",
+  "last_status": "pay_only",
+  "name": "Kikstart",
+  "parked_until": "2027-01-18T15:51:39Z"
  },
  "kimage": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:52:10Z",
+  "last_status": "pay_only",
+  "name": "Kimage",
+  "parked_until": "2027-01-18T15:52:10Z"
  },
  "kimikim-organics": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:52:42Z",
+  "last_status": "pay_only",
+  "name": "Kimikim Organics",
+  "parked_until": "2027-01-18T15:52:42Z"
  },
  "king-koil": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:53:13Z",
+  "last_status": "pay_only",
+  "name": "King Koil",
+  "parked_until": "2027-01-18T15:53:13Z"
  },
  "kingsley-pets": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:53:44Z",
+  "last_status": "pay_only",
+  "name": "Kingsley Pets",
+  "parked_until": "2027-01-18T15:53:44Z"
  },
  "kinohitmitsu": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:54:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T15:54:15Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:54:15Z",
+  "last_status": "ok",
+  "name": "Kinohimitsu",
+  "no_rate_count": 0
  },
  "kinokuniya": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:54:46Z",
+  "last_status": "no_rate",
+  "name": "Kinokuniya",
+  "no_rate_count": 1
  },
  "kit-combat-fitness": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:55:18Z",
+  "last_status": "pay_only",
+  "name": "KIX Combat Fitness",
+  "parked_until": "2027-01-18T15:55:18Z"
  },
  "kitchenary": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:55:49Z",
+  "last_status": "pay_only",
+  "name": "Kitchenary",
+  "parked_until": "2027-01-18T15:55:49Z"
  },
  "kiwicom": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:56:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-19T15:56:20Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:56:20Z",
+  "last_status": "ok",
+  "name": "Kiwi.com",
+  "no_rate_count": 0
  },
  "kkday": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:56:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T15:56:51Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:56:51Z",
+  "last_status": "ok",
+  "name": "KKday",
+  "no_rate_count": 0,
+  "terms": [
+   "New user exclusive: 50% OFF, no min spend capped at SGD 5 with code 'SBSGNEW50'"
+  ]
  },
  "klik-hotel": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:57:22Z",
+  "last_status": "no_rate",
+  "name": "KlikHotel",
+  "no_rate_count": 1
  },
  "klook-promo-code": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:57:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 25.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 25.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-19T15:57:54Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:57:54Z",
+  "last_status": "ok",
+  "name": "Klook SG",
+  "no_rate_count": 0
  },
  "knocknoc": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:58:25Z",
+  "last_status": "pay_only",
+  "name": "Liuxiaomao",
+  "parked_until": "2027-01-18T15:58:25Z"
  },
  "kodak": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:58:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T15:58:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:58:56Z",
+  "last_status": "ok",
+  "name": "Kodak",
+  "no_rate_count": 0,
+  "terms": [
+   "Sign up for the Kodak Moments newsletter to access first-order codes."
+  ]
  },
  "kohepets": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:59:27Z",
+  "last_status": "pay_only",
+  "name": "Kohepets",
+  "parked_until": "2027-01-18T15:59:27Z"
  },
  "kohls": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T15:59:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T15:59:59Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T15:59:59Z",
+  "last_status": "ok",
+  "name": "Kohl's",
+  "no_rate_count": 0
  },
  "komme": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T16:00:30Z",
+  "last_status": "pay_only",
+  "name": "KOMME",
+  "parked_until": "2027-01-18T16:00:30Z"
  },
  "koze": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T16:01:02Z",
+  "last_status": "pay_only",
+  "name": "Koze",
+  "parked_until": "2027-01-18T16:01:02Z"
  },
  "kra-sanctuary": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T16:01:33Z",
+  "last_status": "pay_only",
+  "name": "KRA Sanctuary",
+  "parked_until": "2027-01-18T16:01:33Z"
  },
  "l1vin": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T16:02:04Z",
+  "last_status": "no_rate",
+  "name": "l1vin",
+  "no_rate_count": 1
  },
  "la-peche-swim": {
   "first_seen": "2026-12-19T03:29:04Z"
