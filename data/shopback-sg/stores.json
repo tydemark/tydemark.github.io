@@ -8401,124 +8401,520 @@
   "no_rate_count": 0
  },
  "mae-global-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:49:11Z",
+  "last_status": "pay_only",
+  "name": "Mae Global - Singapore",
+  "parked_until": "2027-01-18T18:49:11Z"
  },
  "malaysia-airlines": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T18:49:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T18:49:42Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:49:42Z",
+  "last_status": "ok",
+  "name": "Malaysia Airlines",
+  "no_rate_count": 0
  },
  "mama-yay": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:50:13Z",
+  "last_status": "pay_only",
+  "name": "MAMA YAY",
+  "parked_until": "2027-01-18T18:50:13Z"
  },
  "mandaiwildlifereserve": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T18:50:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T18:50:44Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:50:44Z",
+  "last_status": "ok",
+  "name": "Mandai Wildlife Reserve",
+  "no_rate_count": 0
  },
  "mandf-coffee": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:51:15Z",
+  "last_status": "pay_only",
+  "name": "M&F Coffee",
+  "parked_until": "2027-01-18T18:51:15Z"
  },
  "maqohotels-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T18:51:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T18:51:47Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:51:47Z",
+  "last_status": "ok",
+  "name": "Maqo Hotels",
+  "no_rate_count": 0
  },
  "marcopolohotels-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T18:52:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T18:52:18Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:52:18Z",
+  "last_status": "ok",
+  "name": "Marco Polo Hotels",
+  "no_rate_count": 0
  },
  "mardec9": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:52:49Z",
+  "last_status": "pay_only",
+  "name": "Mardec9",
+  "parked_until": "2027-01-18T18:52:49Z"
  },
  "marhabaservices": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T18:53:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T18:53:20Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:53:20Z",
+  "last_status": "ok",
+  "name": "marhaba Services",
+  "no_rate_count": 0
  },
  "marketplace": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:53:51Z",
+  "last_status": "no_rate",
+  "name": "Marketplace",
+  "no_rate_count": 1
  },
  "marksspencer-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T18:54:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T18:54:22Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:54:22Z",
+  "last_status": "ok",
+  "name": "Marks & Spencer",
+  "no_rate_count": 0,
+  "terms": [
+   "The fashion shop advertises 10% off your first order and delivery in 2 to 3 working days.",
+   "Pick the fashion or food shop on marksandspencer.sg, add your items and pay; the first-order discount is a Marks & Spencer offer shown at checkout."
+  ]
  },
  "martial-house": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:54:53Z",
+  "last_status": "pay_only",
+  "name": "Martial House",
+  "parked_until": "2027-01-18T18:54:53Z"
  },
  "mashal-abaya": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:55:24Z",
+  "last_status": "pay_only",
+  "name": "Mashal Abaya",
+  "parked_until": "2027-01-18T18:55:24Z"
  },
  "masons-home-decor": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:55:56Z",
+  "last_status": "pay_only",
+  "name": "Masons Home Decor",
+  "parked_until": "2027-01-18T18:55:56Z"
  },
  "mcafee": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T18:56:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T18:56:27Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:56:27Z",
+  "last_status": "ok",
+  "name": "McAfee",
+  "no_rate_count": 0
  },
  "mcbay": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:56:58Z",
+  "last_status": "pay_only",
+  "name": "McBay",
+  "parked_until": "2027-01-18T18:56:58Z"
  },
  "megafurniture": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T18:57:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T18:57:29Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:57:29Z",
+  "last_status": "ok",
+  "name": "Luxeworld by Megafurniture",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer : Furniture",
+   "New Customer : Electronics and Appliances",
+   "The ShopBack page lists separate rates for a New Customer buying furniture, an Existing Customer buying furniture, and a New Customer buying electronics and appliances, with one more line behind View more."
+  ]
  },
  "megzoe": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:58:00Z",
+  "last_status": "pay_only",
+  "name": "Meg & Zoe",
+  "parked_until": "2027-01-18T18:58:00Z"
  },
  "mekerri-wellness": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:58:31Z",
+  "last_status": "pay_only",
+  "name": "Mekerri Wellness",
+  "parked_until": "2027-01-18T18:58:31Z"
  },
  "melcee-artistry": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:59:02Z",
+  "last_status": "no_rate",
+  "name": "Melcee Artistry",
+  "no_rate_count": 1
  },
  "meta": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T18:59:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T18:59:33Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T18:59:33Z",
+  "last_status": "ok",
+  "name": "Meta",
+  "no_rate_count": 0
  },
  "metapod": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:00:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.25
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.25
+   }
+  },
+  "current_since": "2026-12-19T19:00:04Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:00:04Z",
+  "last_status": "ok",
+  "name": "METAPOD",
+  "no_rate_count": 0
  },
  "mi": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:00:35Z",
+  "last_status": "pay_only",
+  "name": "Mi",
+  "parked_until": "2027-01-18T19:00:35Z"
  },
  "mid9ight": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:01:06Z",
+  "last_status": "pay_only",
+  "name": "Mid9ight",
+  "parked_until": "2027-01-18T19:01:06Z"
  },
  "mien-label": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:01:37Z",
+  "last_status": "pay_only",
+  "name": "Mien Label",
+  "parked_until": "2027-01-18T19:01:37Z"
  },
  "mikayla": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:02:09Z",
+  "last_status": "pay_only",
+  "name": "Mikayla & Co.",
+  "parked_until": "2027-01-18T19:02:09Z"
  },
  "millenniumhotelsandresorts": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:02:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T19:02:40Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:02:40Z",
+  "last_status": "ok",
+  "name": "Millennium Hotels and Resorts",
+  "no_rate_count": 0
  },
  "million-factory-club": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:03:11Z",
+  "last_status": "pay_only",
+  "name": "Million Factory Club",
+  "parked_until": "2027-01-18T19:03:11Z"
  },
  "mimimono": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:03:42Z",
+  "last_status": "pay_only",
+  "name": "mimi mono",
+  "parked_until": "2027-01-18T19:03:42Z"
  },
  "mindvalley": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:04:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T19:04:13Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:04:13Z",
+  "last_status": "ok",
+  "name": "Mindvalley",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $30 per order"
+  ]
  },
  "miseico": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:04:44Z",
+  "last_status": "pay_only",
+  "name": "Miseico",
+  "parked_until": "2027-01-18T19:04:44Z"
  },
  "mizah-b": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:05:16Z",
+  "last_status": "pay_only",
+  "name": "Mizah B",
+  "parked_until": "2027-01-18T19:05:16Z"
  },
  "mma-fitness-lab": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:05:47Z",
+  "last_status": "pay_only",
+  "name": "MMA Fitness Lab",
+  "parked_until": "2027-01-18T19:05:47Z"
  },
  "modern-home": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:06:18Z",
+  "last_status": "pay_only",
+  "name": "Modern Home",
+  "parked_until": "2027-01-18T19:06:18Z"
  },
  "modern-space-living": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:06:49Z",
+  "last_status": "pay_only",
+  "name": "Modern Space Living",
+  "parked_until": "2027-01-18T19:06:49Z"
  },
  "modish-us": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:07:20Z",
+  "last_status": "pay_only",
+  "name": "Modish US",
+  "parked_until": "2027-01-18T19:07:20Z"
  },
  "momcozy": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:07:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T19:07:51Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:07:51Z",
+  "last_status": "ok",
+  "name": "Momcozy",
+  "no_rate_count": 0
  },
  "momiji": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:08:22Z",
+  "last_status": "pay_only",
+  "name": "Momiji",
+  "parked_until": "2027-01-18T19:08:22Z"
  },
  "moneymax-jewellery": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:08:53Z",
+  "last_status": "pay_only",
+  "name": "MoneyMax Jewellery",
+  "parked_until": "2027-01-18T19:08:53Z"
  },
  "monoprice": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T19:09:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T19:09:24Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T19:09:24Z",
+  "last_status": "ok",
+  "name": "Monoprice",
+  "no_rate_count": 0
  },
  "moo-moo-kow": {
   "first_seen": "2026-12-19T03:29:04Z"
