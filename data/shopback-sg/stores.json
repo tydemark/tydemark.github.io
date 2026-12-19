@@ -9971,124 +9971,593 @@
   "parked_until": "2027-01-18T21:04:01Z"
  },
  "packalighthouse": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:40:16Z",
+  "last_status": "pay_only",
+  "name": "PACKA LIGHTHOUSE",
+  "parked_until": "2027-01-18T21:40:16Z"
  },
  "palette-box": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:40:47Z",
+  "last_status": "pay_only",
+  "name": "Palette Box",
+  "parked_until": "2027-01-18T21:40:47Z"
  },
  "pan-pacific-hotels": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:41:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T21:41:19Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:41:19Z",
+  "last_status": "ok",
+  "name": "Pan Pacific Hotels Group",
+  "no_rate_count": 0
  },
  "pandahall": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:41:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-19T21:41:51Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:41:51Z",
+  "last_status": "ok",
+  "name": "PandaHall",
+  "no_rate_count": 0
  },
  "paperclip": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:42:22Z",
+  "last_status": "pay_only",
+  "name": "Paperclip",
+  "parked_until": "2027-01-18T21:42:22Z"
  },
  "parallels": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:42:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T21:42:53Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:42:53Z",
+  "last_status": "ok",
+  "name": "Parallels",
+  "no_rate_count": 0,
+  "terms": [
+   "Standard Edition is for home and everyday use, with virtual machines capped at 8 GB of vRAM and 4 vCPUs, and is sold as a yearly subscription or a one-time purchase."
+  ]
  },
  "pass-it-on": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:43:25Z",
+  "last_status": "pay_only",
+  "name": "PASS IT ON",
+  "parked_until": "2027-01-18T21:43:25Z"
  },
  "patpat": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:43:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T21:43:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:43:56Z",
+  "last_status": "ok",
+  "name": "PatPat",
+  "no_rate_count": 0
  },
  "paulaschoice-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:44:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T21:44:27Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:44:27Z",
+  "last_status": "ok",
+  "name": "Paula's Choice",
+  "no_rate_count": 0
  },
  "pazzion": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:44:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T21:44:58Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:44:58Z",
+  "last_status": "ok",
+  "name": "Pazzion",
+  "no_rate_count": 0
  },
  "pdffiller": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:45:30Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-19T21:45:30Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:45:30Z",
+  "last_status": "ok",
+  "name": "pdfFiller",
+  "no_rate_count": 0
  },
  "peacelily-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:46:01Z",
+  "last_status": "pay_only",
+  "name": "Peacelily Singapore",
+  "parked_until": "2027-01-18T21:46:01Z"
  },
  "peachi": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:46:33Z",
+  "last_status": "pay_only",
+  "name": "Peachi",
+  "parked_until": "2027-01-18T21:46:33Z"
  },
  "pedal-werkz": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:47:04Z",
+  "last_status": "pay_only",
+  "name": "Pedal Werkz",
+  "parked_until": "2027-01-18T21:47:04Z"
  },
  "pedro": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:47:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T21:47:36Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:47:36Z",
+  "last_status": "ok",
+  "name": "Pedro",
+  "no_rate_count": 0
  },
  "pelago": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:48:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T21:48:08Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:48:08Z",
+  "last_status": "ok",
+  "name": "Pelago by Singapore Airlines",
+  "no_rate_count": 0,
+  "terms": [
+   "If you are new to Pelago, your first bookings after creating an account also carry a sign-up discount, and Pelago runs seasonal campaigns through the year."
+  ]
  },
  "penpal-whizz": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:48:39Z",
+  "last_status": "pay_only",
+  "name": "Penpal Whizz",
+  "parked_until": "2027-01-18T21:48:39Z"
  },
  "perriconemd": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:49:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T21:49:11Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:49:11Z",
+  "last_status": "ok",
+  "name": "Perricone MD",
+  "no_rate_count": 0
  },
  "perromart": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:49:42Z",
+  "last_status": "pay_only",
+  "name": "Perromart",
+  "parked_until": "2027-01-18T21:49:42Z"
  },
  "petdepartmentsg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:50:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T21:50:13Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:50:13Z",
+  "last_status": "ok",
+  "name": "Pet Department SG",
+  "no_rate_count": 0
  },
  "petssionate": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:50:45Z",
+  "last_status": "pay_only",
+  "name": "Petssionate",
+  "parked_until": "2027-01-18T21:50:45Z"
  },
  "photobook-worldwide": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:51:16Z",
+  "last_status": "no_rate",
+  "name": "Photobook Worldwide",
+  "no_rate_count": 1
  },
  "pierre-cardin": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:51:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T21:51:48Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:51:48Z",
+  "last_status": "ok",
+  "name": "Pierre Cardin",
+  "no_rate_count": 0,
+  "terms": [
+   "Pierre Cardin's regional stores run frequent markdowns, with discounted items visible year-round on the official Malaysia store alongside a first-purchase newsletter discount."
+  ]
  },
  "pink-maison": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:52:19Z",
+  "last_status": "pay_only",
+  "name": "Pink Maison",
+  "parked_until": "2027-01-18T21:52:19Z"
  },
  "plain-supplies": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:52:51Z",
+  "last_status": "pay_only",
+  "name": "Plain Supplies",
+  "parked_until": "2027-01-18T21:52:51Z"
  },
  "plaud": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:53:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T21:53:22Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:53:22Z",
+  "last_status": "ok",
+  "name": "Plaud.Ai",
+  "no_rate_count": 0
  },
  "playand": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:53:53Z",
+  "last_status": "pay_only",
+  "name": "Playand",
+  "parked_until": "2027-01-18T21:53:53Z"
  },
  "playdress": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:54:24Z",
+  "last_status": "pay_only",
+  "name": "Playdress",
+  "parked_until": "2027-01-18T21:54:24Z"
  },
  "plop-apparels": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:54:55Z",
+  "last_status": "pay_only",
+  "name": "PLOP APPARELS",
+  "parked_until": "2027-01-18T21:54:55Z"
  },
  "pocketpig-diary": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:55:26Z",
+  "last_status": "pay_only",
+  "name": "Pocketpig Diary",
+  "parked_until": "2027-01-18T21:55:26Z"
  },
  "polar-puffs-and-cakes": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:55:57Z",
+  "last_status": "pay_only",
+  "name": "Polar Puffs & Cakes",
+  "parked_until": "2027-01-18T21:55:57Z"
  },
  "polwel": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:56:28Z",
+  "last_status": "pay_only",
+  "name": "POLWEL",
+  "parked_until": "2027-01-18T21:56:28Z"
  },
  "poney": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:56:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T21:56:59Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:56:59Z",
+  "last_status": "ok",
+  "name": "PONEY",
+  "no_rate_count": 0
  },
  "pop-mart": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:57:30Z",
+  "last_status": "no_rate",
+  "name": "POP MART",
+  "no_rate_count": 1
  },
  "poplook": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:58:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T21:58:01Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:58:01Z",
+  "last_status": "ok",
+  "name": "Poplook",
+  "no_rate_count": 0
  },
  "porcelainskin": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:58:34Z",
+  "last_status": "no_rate",
+  "name": "Porcelain Spa",
+  "no_rate_count": 1
  },
  "posb": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:59:05Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T21:59:05Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:59:05Z",
+  "last_status": "ok",
+  "name": "POSB Everyday Card",
+  "no_rate_count": 0
  },
  "potico-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T21:59:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T21:59:35Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T21:59:35Z",
+  "last_status": "ok",
+  "name": "Potico.sg",
+  "no_rate_count": 0
  },
  "predator": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:00:06Z",
+  "last_status": "pay_only",
+  "name": "PREDATOR",
+  "parked_until": "2027-01-18T22:00:06Z"
  },
  "preply-learners": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T22:00:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-19T22:00:38Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T22:00:38Z",
+  "last_status": "ok",
+  "name": "Preply Learners",
+  "no_rate_count": 0
  },
  "prettyballerinas": {
   "first_seen": "2026-12-19T03:29:04Z"
