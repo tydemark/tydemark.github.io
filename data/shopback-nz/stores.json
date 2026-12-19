@@ -9442,64 +9442,495 @@
   "no_rate_count": 0
  },
  "tarocash": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:13:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T22:13:59Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:13:59Z",
+  "last_status": "ok",
+  "name": "Tarocash",
+  "no_rate_count": 0
  },
  "temu": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:15:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 45.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 45.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 17.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 45.0
+   }
+  },
+  "current_since": "2026-12-19T22:15:16Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:15:16Z",
+  "last_status": "ok",
+  "name": "Temu",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $130 per order",
+   "New Customer - Purchase via Temu App",
+   "New Customer - Purchase via Temu Website (in ShopBack app)"
+  ]
  },
  "the-collagen-co": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:16:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T22:16:33Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:16:33Z",
+  "last_status": "ok",
+  "name": "The Collagen Co",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "the-doublef": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:17:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T22:17:49Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:17:49Z",
+  "last_status": "ok",
+  "name": "The DoubleF",
+  "no_rate_count": 0
  },
  "the-gut-co": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:19:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T22:19:06Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:19:06Z",
+  "last_status": "ok",
+  "name": "The Gut Cø",
+  "no_rate_count": 0
  },
  "the-iconic": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:20:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.4
+   }
+  },
+  "current_since": "2026-12-19T22:20:22Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:20:22Z",
+  "last_status": "ok",
+  "name": "THE ICONIC",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer - Purchases via THE ICONIC App",
+   "New Customer - Purchases via All Other Devices"
+  ]
  },
  "the-lady-shake": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:21:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T22:21:39Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:21:39Z",
+  "last_status": "ok",
+  "name": "The Lady Shake",
+  "no_rate_count": 0
  },
  "the-man-shake": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:22:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T22:22:55Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:22:55Z",
+  "last_status": "ok",
+  "name": "The Man Shake",
+  "no_rate_count": 0
  },
  "the-meat-box": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:24:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T22:24:12Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:24:12Z",
+  "last_status": "ok",
+  "name": "The Meat Box",
+  "no_rate_count": 0
  },
  "thin-lizzy": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:25:29Z",
+  "last_status": "no_rate",
+  "name": "Thin Lizzy",
+  "no_rate_count": 1
  },
  "ticketek": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:26:45Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 0.7
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 0.7
+   }
+  },
+  "current_since": "2026-12-19T22:26:45Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:26:45Z",
+  "last_status": "ok",
+  "name": "Ticketek",
+  "no_rate_count": 0
  },
  "tidio": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:28:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T22:28:02Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:28:02Z",
+  "last_status": "ok",
+  "name": "Tidio",
+  "no_rate_count": 0,
+  "terms": [
+   "First Time Subscription & Resubscription Only"
+  ]
  },
  "tineco": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:29:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T22:29:18Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:29:18Z",
+  "last_status": "ok",
+  "name": "Tineco",
+  "no_rate_count": 0
  },
  "tms-wordpress": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:30:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T22:30:35Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:30:35Z",
+  "last_status": "ok",
+  "name": "TMS WordPress",
+  "no_rate_count": 0
  },
  "tokyo-tiger": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:31:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-19T22:31:52Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:31:52Z",
+  "last_status": "ok",
+  "name": "Tokyo Tiger",
+  "no_rate_count": 0
  },
  "tommy-hilfiger": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:33:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-19T22:33:08Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:33:08Z",
+  "last_status": "ok",
+  "name": "Tommy Hilfiger",
+  "no_rate_count": 0
  },
  "tony-bianco": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:34:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T22:34:25Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:34:25Z",
+  "last_status": "ok",
+  "name": "Tony Bianco",
+  "no_rate_count": 0
  },
  "trafft": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:35:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-19T22:35:42Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:35:42Z",
+  "last_status": "ok",
+  "name": "Trafft",
+  "no_rate_count": 0
  },
  "traveloka": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:36:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T22:36:59Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:36:59Z",
+  "last_status": "ok",
+  "name": "Traveloka",
+  "no_rate_count": 0
  },
  "trend-micro": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T22:38:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.5
+   }
+  },
+  "current_since": "2026-12-19T22:38:16Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T22:38:16Z",
+  "last_status": "ok",
+  "name": "Trend Micro",
+  "no_rate_count": 0
  },
  "trip-com": {
   "first_seen": "2026-12-19T04:48:08Z"
