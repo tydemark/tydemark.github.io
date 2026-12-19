@@ -5909,124 +5909,576 @@
   "no_rate_count": 0
  },
  "hinomi-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:46:58Z",
+  "last_status": "pay_only",
+  "name": "Hinomi",
+  "parked_until": "2027-01-18T13:46:58Z"
  },
  "hippomart": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:47:29Z",
+  "last_status": "pay_only",
+  "name": "HippoMart",
+  "parked_until": "2027-01-18T13:47:29Z"
  },
  "hipvan": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:48:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T13:48:00Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:48:00Z",
+  "last_status": "ok",
+  "name": "HipVan",
+  "no_rate_count": 0,
+  "terms": [
+   "HipVan Singapore typically issues its own promo codes around newsletter signup (a first-order welcome offer of up to 16 percent off is commonly advertised on hipvan.com), festive sale windows, and clearance events.",
+   "HipVan first order deal",
+   "First-time HipVan Singapore shoppers can typically unlock a newsletter welcome offer at signup, commonly advertised on hipvan.com as up to 16 percent off the first order."
+  ]
  },
  "hitlifestyle": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:48:31Z",
+  "last_status": "pay_only",
+  "name": "Hit Lifestyle",
+  "parked_until": "2027-01-18T13:48:31Z"
  },
  "hlas-travelprotect360": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:49:02Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T13:49:02Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:49:02Z",
+  "last_status": "ok",
+  "name": "HLAS Travel Protect360",
+  "no_rate_count": 0
  },
  "hm": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:49:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T13:49:33Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:49:33Z",
+  "last_status": "ok",
+  "name": "H&M",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "holistic-way": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:50:04Z",
+  "last_status": "pay_only",
+  "name": "Holistic Way",
+  "parked_until": "2027-01-18T13:50:04Z"
  },
  "home-living": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:50:35Z",
+  "last_status": "no_rate",
+  "name": "Home & Living",
+  "no_rate_count": 1
  },
  "homeseek": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:51:06Z",
+  "last_status": "pay_only",
+  "name": "Homeseek",
+  "parked_until": "2027-01-18T13:51:06Z"
  },
  "hone-aroma": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:51:37Z",
+  "last_status": "pay_only",
+  "name": "Hone Aroma",
+  "parked_until": "2027-01-18T13:51:37Z"
  },
  "honest-and-gentle": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:52:09Z",
+  "last_status": "pay_only",
+  "name": "honest & gentle",
+  "parked_until": "2027-01-18T13:52:09Z"
  },
  "hopegoo-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:52:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T13:52:40Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:52:40Z",
+  "last_status": "ok",
+  "name": "HopeGoo",
+  "no_rate_count": 0
  },
  "hoseiki": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:53:11Z",
+  "last_status": "pay_only",
+  "name": "Hoseiki",
+  "parked_until": "2027-01-18T13:53:11Z"
  },
  "hostelworld": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:53:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T13:53:42Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:53:42Z",
+  "last_status": "ok",
+  "name": "Hostelworld",
+  "no_rate_count": 0
  },
  "hostinger": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:54:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 30.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-19T13:54:13Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:54:13Z",
+  "last_status": "ok",
+  "name": "Hostinger",
+  "no_rate_count": 0
  },
  "hotels-com": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:54:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T13:54:44Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:54:44Z",
+  "last_status": "ok",
+  "name": "Hotels.com",
+  "no_rate_count": 0
  },
  "hotter-shoes": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:55:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T13:55:16Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:55:16Z",
+  "last_status": "ok",
+  "name": "Hotter shoes",
+  "no_rate_count": 0
  },
  "hour-boutique": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:55:47Z",
+  "last_status": "pay_only",
+  "name": "Hour Boutique",
+  "parked_until": "2027-01-18T13:55:47Z"
  },
  "house-of-pumpkin": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:56:18Z",
+  "last_status": "pay_only",
+  "name": "House Of Pumpkin",
+  "parked_until": "2027-01-18T13:56:18Z"
  },
  "hoz": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:56:49Z",
+  "last_status": "pay_only",
+  "name": "Hoz",
+  "parked_until": "2027-01-18T13:56:49Z"
  },
  "hp": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:57:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T13:57:20Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:57:20Z",
+  "last_status": "ok",
+  "name": "HP",
+  "no_rate_count": 0
  },
  "hsbc-advance": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:57:51Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T13:57:51Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:57:51Z",
+  "last_status": "ok",
+  "name": "HSBC Advance Credit Card",
+  "no_rate_count": 0
  },
  "hsbc-live": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:58:22Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T13:58:22Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:58:22Z",
+  "last_status": "ok",
+  "name": "HSBC Live+ Card",
+  "no_rate_count": 0
  },
  "hsbc-revolution": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:58:54Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T13:58:54Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:58:54Z",
+  "last_status": "ok",
+  "name": "HSBC Revolution Credit Card",
+  "no_rate_count": 0
  },
  "hsbc-travelone": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T13:59:25Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T13:59:25Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:59:25Z",
+  "last_status": "ok",
+  "name": "HSBC TravelOne Credit Card",
+  "no_rate_count": 0
  },
  "humming-flowers-and-gifts": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T13:59:56Z",
+  "last_status": "no_rate",
+  "name": "Humming Flowers & Gifts",
+  "no_rate_count": 1
  },
  "hurom": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:00:27Z",
+  "last_status": "pay_only",
+  "name": "Hurom",
+  "parked_until": "2027-01-18T14:00:27Z"
  },
  "hush-puppies-apparel": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:00:58Z",
+  "last_status": "pay_only",
+  "name": "Hush Puppies Apparel",
+  "parked_until": "2027-01-18T14:00:58Z"
  },
  "hybe-fit": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:01:30Z",
+  "last_status": "pay_only",
+  "name": "HYBE Fit",
+  "parked_until": "2027-01-18T14:01:30Z"
  },
  "hydra": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:02:01Z",
+  "last_status": "pay_only",
+  "name": "Hydra",
+  "parked_until": "2027-01-18T14:02:01Z"
  },
  "hydragun": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:02:32Z",
+  "last_status": "pay_only",
+  "name": "HYDRAGUN",
+  "parked_until": "2027-01-18T14:02:32Z"
  },
  "hydroflask": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:03:04Z",
+  "last_status": "pay_only",
+  "name": "Hydroflask",
+  "parked_until": "2027-01-18T14:03:04Z"
  },
  "hydroflux": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:03:35Z",
+  "last_status": "pay_only",
+  "name": "Hydroflux",
+  "parked_until": "2027-01-18T14:03:35Z"
  },
  "hyggerium": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:04:07Z",
+  "last_status": "pay_only",
+  "name": "Hyggerium",
+  "parked_until": "2027-01-18T14:04:07Z"
  },
  "hyped": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:04:38Z",
+  "last_status": "pay_only",
+  "name": "HYPED",
+  "parked_until": "2027-01-18T14:04:38Z"
  },
  "hypershell": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:05:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T14:05:09Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:05:09Z",
+  "last_status": "ok",
+  "name": "Hypershell",
+  "no_rate_count": 0
  },
  "i-prefer": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:05:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T14:05:40Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:05:40Z",
+  "last_status": "ok",
+  "name": "I Prefer Hotel Rewards",
+  "no_rate_count": 0
  },
  "i-running": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:06:11Z",
+  "last_status": "pay_only",
+  "name": "I-Running",
+  "parked_until": "2027-01-18T14:06:11Z"
  },
  "iherb": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:06:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T14:06:42Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:06:42Z",
+  "last_status": "ok",
+  "name": "iHerb",
+  "no_rate_count": 0,
+  "terms": [
+   "Larger tubs deliver a lower per-serve cost, and Trial Prices on newer brands can undercut everyday pricing on a first purchase.",
+   "iHerb Rewards is iHerb's own loyalty mechanic: a share of order value comes back as credit, and new customers can apply a referral code at signup for a first-order credit."
+  ]
  },
  "ihg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T14:07:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T14:07:13Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T14:07:13Z",
+  "last_status": "ok",
+  "name": "IHG Hotels & Resorts",
+  "no_rate_count": 0
  },
  "ilash-singapore": {
   "first_seen": "2026-12-19T03:29:04Z"
