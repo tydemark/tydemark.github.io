@@ -6,6 +6,41 @@
    "up_to": false,
    "value": 34.0
   },
-  "to": "2026-12-19T09:24:48Z"
+  "tiers": [
+   {
+    "label": "Annual Disney+ Premium Subscription",
+    "rate": {
+     "unit": "$",
+     "value": 34.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 16.0
+    }
+   },
+   {
+    "label": "Annual Disney+ Standard Subscription",
+    "rate": {
+     "unit": "$",
+     "value": 27.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 13.0
+    }
+   },
+   {
+    "label": "Monthly Disney+ Premium Subscription",
+    "rate": {
+     "unit": "$",
+     "value": 4.6
+    },
+    "standard": {
+     "unit": "$",
+     "value": 1.75
+    }
+   }
+  ],
+  "to": "2026-12-20T11:09:23Z"
  }
 ]

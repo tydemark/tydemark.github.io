@@ -10,7 +10,31 @@
    "unit": "%",
    "value": 3.5
   },
-  "to": "2026-12-19T08:58:27Z",
+  "tiers": [
+   {
+    "label": "New Customer",
+    "rate": {
+     "unit": "%",
+     "value": 7.7
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "Existing Customer",
+    "rate": {
+     "unit": "%",
+     "value": 6.3
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-20T10:57:55Z",
   "upsized": {
    "unit": "%",
    "value": 7.7
