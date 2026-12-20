@@ -1,31 +1,34 @@
 {
  "100percentpure": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:30:39Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T08:57:33Z",
+  "last_status": "pay_only",
   "name": "100percentpure",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T08:57:33Z"
  },
  "2xu-singapore": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:31:10Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T08:58:12Z",
+  "last_status": "pay_only",
   "name": "2XU Singapore",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T08:58:12Z"
  },
  "360activ": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:31:40Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T08:58:50Z",
+  "last_status": "pay_only",
   "name": "360Activ",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T08:58:50Z"
  },
  "3inute-sg": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:32:11Z",
+  "last_checked": "2026-12-20T08:59:28Z",
   "last_status": "no_rate",
   "name": "3inute",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "4sesim": {
   "best": {
@@ -34,73 +37,84 @@
    "up_to": false,
    "value": 12.0
   },
-  "changes": 0,
+  "category": "Tools & Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 12.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 25.0
    }
   },
-  "current_since": "2026-12-19T03:26:57Z",
+  "current_since": "2026-12-20T09:00:07Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:32:43Z",
+  "last_checked": "2026-12-20T09:00:07Z",
   "last_status": "ok",
   "name": "4S eSim",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Take note",
+    "text": "Use promo code 4SLIPOL to enjoy 15% off on your first order."
+   }
+  ]
  },
  "5-luxe-scents-singapore": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:33:14Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:00:45Z",
+  "last_status": "pay_only",
   "name": "5 luxe scents Singapore",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:00:45Z"
  },
  "6ixty8ight": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:33:45Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:01:24Z",
+  "last_status": "pay_only",
   "name": "6IXTY8IGHT",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:01:24Z"
  },
  "808-cycles": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:34:16Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:02:02Z",
+  "last_status": "pay_only",
   "name": "808 CYCLES",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:02:02Z"
  },
  "a-cup-of-dee": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:34:47Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:02:41Z",
+  "last_status": "pay_only",
   "name": "A CUP OF DEE",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:02:41Z"
  },
  "a-jewellers-catalogue": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:35:18Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:03:19Z",
+  "last_status": "pay_only",
   "name": "A JEWELLER'S CATALOGUE",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:03:19Z"
  },
  "a-kind-ooof": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:35:49Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:03:58Z",
+  "last_status": "pay_only",
   "name": "A KIND OOOF",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:03:58Z"
  },
  "a-pet-story": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:36:20Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:04:37Z",
+  "last_status": "pay_only",
   "name": "A Pet Story",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:04:37Z"
  },
  "abrand-jeans-sg": {
   "best": {
@@ -109,21 +123,19 @@
    "up_to": false,
    "value": 5.0
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 5.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
-  "current_since": "2026-12-19T03:36:51Z",
+  "current_since": "2026-12-20T09:05:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:36:51Z",
+  "last_checked": "2026-12-20T09:05:15Z",
   "last_status": "ok",
   "name": "Abrand Jeans",
   "no_rate_count": 0
@@ -135,6 +147,7 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -144,8 +157,9 @@
    }
   },
   "current_since": "2026-12-19T03:37:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:37:22Z",
+  "last_checked": "2026-12-20T09:05:54Z",
   "last_status": "ok",
   "name": "Accor Live Limitless",
   "no_rate_count": 0
@@ -157,6 +171,7 @@
    "up_to": false,
    "value": 4.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -166,39 +181,49 @@
    }
   },
   "current_since": "2026-12-19T03:37:53Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:37:53Z",
+  "last_checked": "2026-12-20T09:06:32Z",
   "last_status": "ok",
   "name": "ALL Accor+",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Apply via accorplus.com/sg and activate ShopBack through the ShopBack Accor Plus merchant page to earn Cashback on eligible new signups.",
+   "New members joining after 30 September 2026 pay the S$329 rate.",
+   "Signup often bundles a promotional dining voucher for new members.",
+   "Accor Plus signup promotions run throughout the year with recurring dining-voucher bundle offers (recent example: S$40 dining voucher for new members signing up by 7 September 2026)."
+  ]
  },
  "acryan": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:38:24Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:07:11Z",
+  "last_status": "pay_only",
   "name": "Ac Ryan",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:07:11Z"
  },
  "actioncity": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:38:55Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:07:49Z",
+  "last_status": "pay_only",
   "name": "ActionCity",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:07:49Z"
  },
  "activities": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:39:26Z",
+  "last_checked": "2026-12-20T09:08:28Z",
   "last_status": "no_rate",
   "name": "Activities",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "actually": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:39:56Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:09:06Z",
+  "last_status": "pay_only",
   "name": "Actually",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:09:06Z"
  },
  "adaptabledesk": {
   "best": {
@@ -207,6 +232,7 @@
    "up_to": false,
    "value": 2.5
   },
+  "category": "Furniture & Decor",
   "changes": 0,
   "current": {
    "headline": {
@@ -216,11 +242,16 @@
    }
   },
   "current_since": "2026-12-19T03:40:28Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:40:28Z",
+  "last_checked": "2026-12-20T09:09:45Z",
   "last_status": "ok",
   "name": "Adaptabledesk",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Exchanges are allowed if you request within 7 days of delivery or collection and the product is unused, unassembled and in undamaged original packaging with all parts and manuals.",
+   "Defective items are exchanged one for one, and cosmetic defects must be raised within 7 days."
+  ]
  },
  "adidas": {
   "best": {
@@ -229,31 +260,34 @@
    "up_to": false,
    "value": 2.0
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 2.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
-  "current_since": "2026-12-19T03:40:59Z",
+  "current_since": "2026-12-20T09:10:23Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:40:59Z",
+  "last_checked": "2026-12-20T09:10:23Z",
   "last_status": "ok",
   "name": "Adidas",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $30 per order",
+   "Adidas Singapore accepts online-order returns within 30 days of delivery for change-of-mind, with the 30-day window starting on the day the final parcel is received for multi-parcel orders."
+  ]
  },
  "adlina-anis": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:41:30Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:11:02Z",
+  "last_status": "pay_only",
   "name": "Adlina Anis",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:11:02Z"
  },
  "adobe": {
   "best": {
@@ -262,59 +296,65 @@
    "up_to": false,
    "value": 30.0
   },
-  "changes": 0,
+  "category": "Tools & Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 30.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 25.0
    }
   },
-  "current_since": "2026-12-19T03:42:01Z",
+  "current_since": "2026-12-20T09:11:41Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:42:01Z",
+  "last_checked": "2026-12-20T09:11:41Z",
   "last_status": "ok",
   "name": "Adobe",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Discounts typically hit Creative Cloud All Apps annual plans for both new subscribers and lapsed users returning, with student pricing sometimes discounted further for verified users."
+  ]
  },
  "adonis-beauty": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:42:32Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:12:19Z",
+  "last_status": "pay_only",
   "name": "Adonis Beauty",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:12:19Z"
  },
  "adrianna-yariqa": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:43:03Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:12:58Z",
+  "last_status": "pay_only",
   "name": "Adrianna Yariqa",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:12:58Z"
  },
  "advance-lap-watches": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:43:34Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:13:37Z",
+  "last_status": "pay_only",
   "name": "Advance Lap Watches",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:13:37Z"
  },
  "aerial-arts-collective": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:44:05Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:14:15Z",
+  "last_status": "pay_only",
   "name": "Aerial Arts Collective",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:14:15Z"
  },
  "aether-athletics": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:44:36Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:14:54Z",
+  "last_status": "pay_only",
   "name": "Aether Athletics",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:14:54Z"
  },
  "agoda": {
   "best": {
@@ -323,6 +363,7 @@
    "up_to": false,
    "value": 20.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -336,18 +377,20 @@
    }
   },
   "current_since": "2026-12-19T03:45:07Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:45:07Z",
+  "last_checked": "2026-12-20T09:15:32Z",
   "last_status": "ok",
   "name": "Agoda",
   "no_rate_count": 0
  },
  "aigner": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:45:38Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T09:16:11Z",
+  "last_status": "pay_only",
   "name": "Aigner",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T09:16:11Z"
  },
  "air-india-sg": {
   "best": {
@@ -356,6 +399,7 @@
    "up_to": false,
    "value": 0.4
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -365,8 +409,9 @@
    }
   },
   "current_since": "2026-12-19T03:46:09Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:46:09Z",
+  "last_checked": "2026-12-20T09:16:49Z",
   "last_status": "ok",
   "name": "Air India",
   "no_rate_count": 0
@@ -378,6 +423,7 @@
    "up_to": false,
    "value": 17.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -391,11 +437,19 @@
    }
   },
   "current_since": "2026-12-19T03:46:40Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:46:40Z",
+  "last_checked": "2026-12-20T09:17:28Z",
   "last_status": "ok",
   "name": "Airalo",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Airalo's own first-order discount, headline Black Friday and Cyber Monday windows, and Airmoney credit rebates are the primary savings levers.",
+   "Airalo issues its own promo codes around newsletter signup, first-order welcome offers, Black Friday and Cyber Monday windows and seasonal travel promos.",
+   "Users earn Airmoney through Airalo Referrals (referring a new sign-up who buys their first eSIM), and Airmoney can then be redeemed against future eSIM plan purchases inside the Airalo app or web checkout.",
+   "Airalo also runs a first-order welcome offer and Black Friday and Cyber Monday deals.",
+   "Airalo Referrals credit both the referrer and the new sign-up with Airmoney in their Airalo accounts once the referred user buys their first eSIM."
+  ]
  },
  "airasia-travel": {
   "best": {
@@ -404,6 +458,7 @@
    "up_to": false,
    "value": 0.1
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -413,8 +468,9 @@
    }
   },
   "current_since": "2026-12-19T03:47:11Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:47:11Z",
+  "last_checked": "2026-12-20T09:18:06Z",
   "last_status": "ok",
   "name": "AirAsia Travel",
   "no_rate_count": 0
@@ -426,6 +482,7 @@
    "up_to": false,
    "value": 4.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -435,8 +492,9 @@
    }
   },
   "current_since": "2026-12-19T03:47:42Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T03:47:42Z",
+  "last_checked": "2026-12-20T09:18:45Z",
   "last_status": "ok",
   "name": "Airbnb",
   "no_rate_count": 0
@@ -15630,21 +15688,104 @@
   "parked_until": "2027-01-19T08:24:48Z"
  },
  "yu-xiang-yan-sgg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:53:41Z",
+  "last_status": "pay_only",
+  "name": "YU XIANG YAN",
+  "parked_until": "2027-01-19T08:53:41Z"
  },
  "yuniverse-speaks": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:54:20Z",
+  "last_status": "pay_only",
+  "name": "Yuniverse Speaks",
+  "parked_until": "2027-01-19T08:54:20Z"
  },
  "yves-rocher-us-ca": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:54:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-20T08:54:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:54:58Z",
+  "last_status": "ok",
+  "name": "Yves Rocher US & CA",
+  "no_rate_count": 0
  },
  "zalora": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:55:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-20T08:55:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:55:37Z",
+  "last_status": "ok",
+  "name": "ZALORA",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $15.74 per order",
+   "If an item arrives defective, wrong or incomplete, contact ZALORA customer service within 7 days of delivery with an unboxing video and your order number."
+  ]
  },
  "zchocolat": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:56:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-20T08:56:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:56:16Z",
+  "last_status": "ok",
+  "name": "zChocolat",
+  "no_rate_count": 0
  },
  "zero-healthcare": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:56:54Z",
+  "last_status": "pay_only",
+  "name": "Zero Healthcare",
+  "parked_until": "2027-01-19T08:56:54Z"
  }
 }
