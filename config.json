@@ -17,7 +17,7 @@
       "base_url": "https://www.shopback.co.nz",
       "sitemap_path": "/sitemap.xml",
       "listing_paths": ["/upsizes-today", "/all-stores"],
-      "batch_size": 20,
+      "batch_size": 40,
       "min_delay_seconds": 30,
       "sitemap_refresh_days": 7,
       "skip_slugs": ["travel", "all-stores", "raf-content-system", "deals", "luxury-escapes"],

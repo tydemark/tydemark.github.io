@@ -29,6 +29,7 @@ def read(name):
 
 sys.path.insert(0, str(ROOT / "site"))
 import build  # noqa: E402
+import logos  # noqa: E402
 
 
 def run(frm, value, unit="%", to=None):
@@ -196,6 +197,46 @@ class FeatureTests(unittest.TestCase):
         self.assertIn(">K<", build.avatar("Kathmandu"))
         self.assertEqual(build.avatar("Kathmandu"), build.avatar("Kathmandu"))
         self.assertEqual(build.nz_when("2026-12-20T09:08:00Z"), "20 Dec, 10:08 pm")
+
+    def test_store_logo(self):
+        build.LOGOS["kathmandu"] = "kathmandu.png"
+        try:
+            a = build.avatar("Kathmandu", "lg")
+            self.assertIn('src="/logos/kathmandu.png"', a)
+            self.assertIn("av logo lg", a)
+            self.assertIn(">BC<", build.avatar("Booking.com"))
+        finally:
+            build.LOGOS.clear()
+
+
+class LogoTests(unittest.TestCase):
+    def test_candidates(self):
+        self.assertEqual(logos.candidates("Dr Martens", "NZ"),
+                         ["drmartens.co.nz", "drmartens.com", "drmartens.nz", "dr-martens.co.nz", "dr-martens.com", "dr-martens.nz"])
+        self.assertEqual(logos.candidates("Booking.com", "AU")[0], "booking.com")
+        self.assertEqual(logos.candidates("Amazon SG", "SG"), ["amazon.com.sg", "amazon.sg", "amazon.com"])
+        self.assertEqual(logos.candidates("Shopee Official Store", "SG")[0], "shopee.com.sg")
+        self.assertEqual(logos.name_label("H&M"), "handm")
+
+    def test_page_must_name_store(self):
+        page = ('<html><head><title>Dr. Martens Official NZ Site</title>'
+                '<link rel="icon" href="/fav-32.png" sizes="32x32"><link rel="icon" href="/fav-192.png" sizes="192x192">'
+                '<link rel="apple-touch-icon" href="https://cdn.example.com/touch.png"></head></html>')
+        head = logos.read_head(page)
+        self.assertTrue(logos.names_store(head, "drmartens"))
+        self.assertFalse(logos.names_store(head, "kathmandu"))
+        self.assertEqual(logos.pick_icon(head, "https://www.drmartens.co.nz/"),
+                         ["https://cdn.example.com/touch.png", "https://www.drmartens.co.nz/fav-192.png",
+                          "https://www.drmartens.co.nz/fav-32.png", "https://www.drmartens.co.nz/favicon.ico"])
+        sale = logos.read_head("<title>drmartens.nz is for sale</title>")
+        self.assertFalse(logos.names_store(sale, "drmartens"))
+
+    def test_image_types(self):
+        self.assertEqual(logos.image_ext(b"\x89PNG\r\n\x1a\n" + b"0" * 200), "png")
+        self.assertEqual(logos.image_ext(b"\x00\x00\x01\x00" + b"0" * 200), "ico")
+        self.assertEqual(logos.image_ext(b'<svg xmlns="http://www.w3.org/2000/svg"></svg>'), "svg")
+        self.assertIsNone(logos.image_ext(b"<svg><script>alert(1)</script></svg>"))
+        self.assertIsNone(logos.image_ext(b"<html>not an image</html>"))
 
 
 class ParserTests(unittest.TestCase):

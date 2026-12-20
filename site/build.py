@@ -305,8 +305,19 @@ def chips(r):
 AVATAR_TONES = 6
 
 
+LOGOS: dict[str, str] = {}  # logo key -> file name in /logos/, filled in main()
+
+
+def logo_key(name):
+    return re.sub(r"[^a-z0-9]", "", (name or "").lower())
+
+
 def avatar(name, size=""):
-    """A coloured initials badge standing in for a store's logo."""
+    """The store's logo from its own website, or a coloured initials badge where there is none."""
+    f = LOGOS.get(logo_key(name))
+    if f:
+        return (f'<span class="av logo{" " + size if size else ""}" aria-hidden="true">'
+                f'<img src="/logos/{E(f)}" alt="" loading="lazy" decoding="async"></span>')
     words = re.findall(r"[A-Za-z0-9]+", name or "")
     if not words:
         letters = "?"
@@ -495,7 +506,7 @@ def page(brand, portals, title, body, desc, depth=0, canonical="", feed="", acti
 <div><h2>Browse</h2><ul>{browse}</ul></div>
 <div><h2>Cashback sites</h2><ul>{site_links}</ul></div>
 <div><h2>About</h2><ul><li><a href="{up}about.html">How it works</a></li><li><a href="{up}weekly.xml">Weekly RSS feed</a></li></ul></div>
-</div><div class="foot-base"><p>{E(brand['name'])} is independent and not affiliated with {E(owners)}. Confirm rates and terms on the cashback site before you buy.</p>
+</div><div class="foot-base"><p>{E(brand['name'])} is independent and not affiliated with {E(owners)}. Confirm rates and terms on the cashback site before you buy. Store names and logos belong to their owners. To have a logo removed, <a href="https://github.com/tydemark/tydemark.github.io/issues">open an issue on GitHub</a>.</p>
 <p>&copy; {year} {E(brand['name'])}</p></div></div></footer>
 {REGION_JS % (json.dumps([c for c, _ in REGIONS]), json.dumps(FALLBACK_REGION)) if len(REGIONS) > 1 else ""}</body></html>"""
 
@@ -561,6 +572,14 @@ def main():
         shutil.rmtree(out)
     out.mkdir(parents=True)
     shutil.copytree(HERE / "static", out / "static")
+    logo_index = data_dir / "logos" / "index.json"
+    if logo_index.exists():
+        (out / "logos").mkdir()
+        for rec in json.loads(logo_index.read_text(encoding="utf-8")).values():
+            f = rec.get("file")
+            if f and rec.get("status") != "removed" and re.fullmatch(r"[a-z0-9]+\.(png|ico|jpg|webp|gif|svg)", f) and (data_dir / "logos" / f).exists():
+                shutil.copy2(data_dir / "logos" / f, out / "logos" / f)
+                LOGOS[logo_key(rec.get("name"))] = f
 
     rows: dict[str, list] = {}
     metas = {}

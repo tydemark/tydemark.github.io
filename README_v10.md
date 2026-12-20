@@ -6,7 +6,7 @@ Tydemark records cashback rates and turns them into a rate history site. The cod
 
 | Site | Checked |
 |---|---|
-| ShopBack New Zealand | Every store, in hourly batches |
+| ShopBack New Zealand | Every store, 40 an hour |
 | ShopBack Australia | Every store, in hourly batches (ShopBack asks for 30 seconds between pages) |
 | ShopBack Singapore | Every store, in hourly batches. Stores that only offer ShopBack Pay in-store deals are set aside for 30 days |
 | Kiwiwallet New Zealand | Every store, once a day, from one page |
@@ -14,6 +14,10 @@ Tydemark records cashback rates and turns them into a rate history site. The cod
 ## The design
 
 The site uses the Tideline look, version 5: navy and sea green, Space Grotesk headings, Inter text with even-width figures, and a wave logo. Version 5 adds a sticky header that marks the page you are on, a line icon for every category (`site/icons.py`), initials badges for stores, a stats strip, side-by-side lists of the highest rates and the latest rate changes, designed empty states and a full footer. Numbers on the home page and category pages follow the region selector. The look lives in `site/build.py`, `site/icons.py` and `site/static/style.css`.
+
+## Store logos
+
+`collector/logos.py` runs as its own job each hour and looks up about 150 stores a run. For each store it guesses the store's own domain from its name and the cashback site's country (drmartens.co.nz, then drmartens.com), keeps the guess only when that home page's title names the store and is not a domain sale page, and saves the icon the home page declares: the Apple touch icon first, then the largest icon, then /favicon.ico. Every domain's robots.txt is honoured. Nothing is taken from ShopBack or Kiwiwallet. Logos are saved in `data/logos/` with `index.json`, looked up again after 30 days, and copied into the site at build time. Stores with no logo keep their lettermark. The footer says that names and logos belong to their owners and how to ask for a logo to be removed; to remove one, delete its file and set its `status` to `removed` in `index.json`.
 
 ## Deal features
 
@@ -79,7 +83,7 @@ Set `"enabled": false` for that site in `config.json` and remove it from the `si
 | `site/build.py`, `site/static/` | Build the static site from the data |
 | `data/{site}/` | `stores.json` (latest per store), `history/` (every change per store), `runs.jsonl` (one line per run) |
 | `.github/workflows/collect.yml` | Hourly schedule, one job per site, saves data, publishes when `PUBLISH_SITE` is on |
-| `tests/` | `python3 -m unittest discover -s tests` (35 tests) |
+| `tests/` | `python3 -m unittest discover -s tests` (39 tests) |
 | `docs/copy_v7.md` | Current site copy for review |
 | `docs/plan_v2.md` | Sites, rules, costs and the earnings estimate |
 
