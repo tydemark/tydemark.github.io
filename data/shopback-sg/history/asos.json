@@ -6,14 +6,29 @@
    "up_to": false,
    "value": 3.0
   },
-  "standard": {
-   "unit": "%",
-   "value": 3.0
-  },
-  "to": "2026-12-19T05:09:30Z",
-  "upsized": {
-   "unit": "%",
-   "value": 8.4
-  }
+  "tiers": [
+   {
+    "label": "New ASOS Customers",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "New ASOS Customers: Purchase through ASOS App",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "Existing ASOS Customers",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-20T10:46:51Z"
  }
 ]
