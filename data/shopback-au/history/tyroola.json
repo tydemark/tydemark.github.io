@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-20T07:30:56Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "tiers": [
+   {
+    "label": "Pirelli",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 7.0
+    }
+   },
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 1.95
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.2
+    }
+   }
+  ],
+  "to": "2026-12-20T07:30:56Z"
+ }
+]

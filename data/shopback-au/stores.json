@@ -31852,184 +31852,1529 @@
   "no_rate_count": 0
  },
  "the-ticket-merchant": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:05:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.4
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.4
+   }
+  },
+  "current_since": "2026-12-20T07:05:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:05:33Z",
+  "last_status": "ok",
+  "name": "Ticket Merchant",
+  "no_rate_count": 0
  },
  "the-trybe": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:06:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-20T07:06:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:06:04Z",
+  "last_status": "ok",
+  "name": "The Trybe",
+  "no_rate_count": 0
  },
  "the-ugg-shop": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:06:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.3
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.3
+   }
+  },
+  "current_since": "2026-12-20T07:06:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:06:35Z",
+  "last_status": "ok",
+  "name": "The UGG Shop",
+  "no_rate_count": 0
  },
  "the-webster": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:07:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-20T07:07:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:07:07Z",
+  "last_status": "ok",
+  "name": "The Webster",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "the-well-store": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:07:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T07:07:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:07:38Z",
+  "last_status": "ok",
+  "name": "The Well Store",
+  "no_rate_count": 0
  },
  "the-whisky-club": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:08:09Z",
+  "last_status": "no_rate",
+  "name": "The Whisky Club",
+  "no_rate_count": 1
  },
  "the-wine-collective": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:08:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Alcohol",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T07:08:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:08:41Z",
+  "last_status": "ok",
+  "name": "The Wine Collective",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer",
+   "ShopBack Cashback tracks on the payment made in the session you clicked through, so the first subscription order earns Cashback while later automatic renewals do not."
+  ]
  },
  "theatre-tickets-direct": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:09:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.45
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.45
+   }
+  },
+  "current_since": "2026-12-20T07:09:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:09:11Z",
+  "last_status": "ok",
+  "name": "Theatre Tickets Direct",
+  "no_rate_count": 0
  },
  "thenewtrend": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:09:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T07:09:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:09:42Z",
+  "last_status": "ok",
+  "name": "The New Trend",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer (Full Priced Items)",
+   "New Customer (Sale Items)"
+  ]
  },
  "therabody": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:10:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T07:10:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:10:13Z",
+  "last_status": "ok",
+  "name": "Therabody",
+  "no_rate_count": 0
  },
  "thinkgeek": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:10:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.8
+  },
+  "category": "Games",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.8
+   }
+  },
+  "current_since": "2026-12-20T07:10:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:10:43Z",
+  "last_status": "ok",
+  "name": "ThinkGeek",
+  "no_rate_count": 0
  },
  "thomas-sabo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:11:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T07:11:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:11:14Z",
+  "last_status": "ok",
+  "name": "Thomas Sabo",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "thrill-experiences": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:11:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T07:11:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:11:45Z",
+  "last_status": "ok",
+  "name": "Thrill Experiences",
+  "no_rate_count": 0
  },
  "tick-travel-insurance": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:12:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-20T07:12:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:12:16Z",
+  "last_status": "ok",
+  "name": "Tick Travel Insurance",
+  "no_rate_count": 0
  },
  "ticketek": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:12:47Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-20T07:12:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:12:47Z",
+  "last_status": "ok",
+  "name": "Ticketek",
+  "no_rate_count": 0
  },
  "ticombo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:13:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T07:13:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:13:18Z",
+  "last_status": "ok",
+  "name": "Ticombo",
+  "no_rate_count": 0
  },
  "tiger-brokers": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:13:49Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-20T07:13:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:13:49Z",
+  "last_status": "ok",
+  "name": "Tiger Brokers",
+  "no_rate_count": 0,
+  "terms": [
+   "New Sign Ups with the Initial Deposit of $50 or more",
+   {
+    "lead": "Tiger Brokers terms and conditions",
+    "text": "Cashback will only track after a deposit has been made within 90 days of Sign up"
+   }
+  ]
  },
  "timberland": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:14:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T07:14:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:14:19Z",
+  "last_status": "ok",
+  "name": "Timberland",
+  "no_rate_count": 0
  },
  "tineco": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:14:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T07:14:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:14:51Z",
+  "last_status": "ok",
+  "name": "Tineco",
+  "no_rate_count": 0
  },
  "tiqets": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:15:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T07:15:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:15:22Z",
+  "last_status": "ok",
+  "name": "Tiqets",
+  "no_rate_count": 0
  },
  "tkees": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:15:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.8
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.8
+   }
+  },
+  "current_since": "2026-12-20T07:15:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:15:54Z",
+  "last_status": "ok",
+  "name": "TKEES",
+  "no_rate_count": 0
  },
  "tmall": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:16:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.8
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.8
+   }
+  },
+  "current_since": "2026-12-20T07:16:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:16:25Z",
+  "last_status": "ok",
+  "name": "Tmall",
+  "no_rate_count": 0
  },
  "toff-london": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:16:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-20T07:16:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:16:56Z",
+  "last_status": "ok",
+  "name": "Toff London",
+  "no_rate_count": 0
  },
  "toke-n-dab": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:17:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T07:17:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:17:27Z",
+  "last_status": "ok",
+  "name": "Toke n Dab",
+  "no_rate_count": 0
  },
  "tommy-hilfiger": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:17:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T07:17:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:17:58Z",
+  "last_status": "ok",
+  "name": "Tommy Hilfiger",
+  "no_rate_count": 0
  },
  "tony-bianco": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:18:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T07:18:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:18:29Z",
+  "last_status": "ok",
+  "name": "Tony Bianco",
+  "no_rate_count": 0
  },
  "tools-warehouse": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:19:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T07:19:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:19:01Z",
+  "last_status": "ok",
+  "name": "Tools Warehouse",
+  "no_rate_count": 0
  },
  "tottenham-hotspur": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:19:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-20T07:19:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:19:32Z",
+  "last_status": "ok",
+  "name": "Tottenham Hotspur",
+  "no_rate_count": 0
  },
  "toymate": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:20:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.9
+  },
+  "category": "Games",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.9
+   }
+  },
+  "current_since": "2026-12-20T07:20:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:20:03Z",
+  "last_status": "ok",
+  "name": "Toymate",
+  "no_rate_count": 0
  },
  "trainline": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:20:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "category": "Transport",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 14.0
+   }
+  },
+  "current_since": "2026-12-20T07:20:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:20:34Z",
+  "last_status": "ok",
+  "name": "Trainline",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers - EU / UK Railcard [https://www.thetrainline.com/trains/great-britain/railcards]",
+   "New Customers (London <> York | London <> Edinburgh | London <> Newcastle)"
+  ]
  },
  "travala": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:21:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.3
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.3
+   }
+  },
+  "current_since": "2026-12-20T07:21:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:21:05Z",
+  "last_status": "ok",
+  "name": "Travala.com",
+  "no_rate_count": 0
  },
  "travel-protect": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:21:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 16.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 16.0
+   }
+  },
+  "current_since": "2026-12-20T07:21:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:21:36Z",
+  "last_status": "ok",
+  "name": "Travel Protect (Travel Insurance)",
+  "no_rate_count": 0
  },
  "traveloka": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:22:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-20T07:22:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:22:07Z",
+  "last_status": "ok",
+  "name": "Traveloka",
+  "no_rate_count": 0,
+  "terms": [
+   "New users can typically apply the app first-order coupon at checkout for a discount on the first flight, hotel or Xperience booking.",
+   "Traveloka first order discount Australia",
+   "Traveloka AU typically offers a first-user in-app coupon that discounts the first flight, hotel and Xperience booking for new users.",
+   "The current welcome offer is usually reusable across product types for the first purchase in each category on the app."
+  ]
  },
  "travels": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:22:38Z",
+  "last_status": "no_rate",
+  "name": "ShopBack Travel: Cashback on Hotels, Flights, Activities and Car Rentals",
+  "no_rate_count": 1
  },
  "travlr": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:23:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-20T07:23:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:23:09Z",
+  "last_status": "ok",
+  "name": "TRAVLR",
+  "no_rate_count": 0
  },
  "trend-micro": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:23:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 18.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 18.0
+   }
+  },
+  "current_since": "2026-12-20T07:23:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:23:41Z",
+  "last_status": "ok",
+  "name": "Trend Micro",
+  "no_rate_count": 0
  },
  "trident-hotels": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:24:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T07:24:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:24:12Z",
+  "last_status": "ok",
+  "name": "Trident Hotels",
+  "no_rate_count": 0
  },
  "trip-com": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:24:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T07:24:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:24:42Z",
+  "last_status": "ok",
+  "name": "Trip.com",
+  "no_rate_count": 0,
+  "terms": [
+   "Is there a Trip.com coupon for a first booking from Australia?",
+   "Whether Trip.com has a first-booking coupon depends on what it is running when you sign up, so check Trip.com's own site or app rather than coupon sites.",
+   "For a first booking, start from ShopBack's Trip.com page before you pay and Cashback comes back at the live rate shown there."
+  ]
  },
  "tripadvisor": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:25:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T07:25:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:25:14Z",
+  "last_status": "ok",
+  "name": "TripAdvisor",
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "TripAdvisor terms and conditions",
+    "text": "Booking must be consumed within 90 days starting from the purchase date in order to be eligible for Cashback."
+   }
+  ]
  },
  "tripo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:25:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 40.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 40.0
+   }
+  },
+  "current_since": "2026-12-20T07:25:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:25:45Z",
+  "last_status": "ok",
+  "name": "Tripo",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "triumph": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:26:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T07:26:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:26:16Z",
+  "last_status": "ok",
+  "name": "Triumph",
+  "no_rate_count": 0,
+  "terms": [
+   "Triumph's site offers a $10 welcome voucher for newsletter sign-ups on a first order with a minimum spend, applied with a code at checkout.",
+   "Triumph accepts returns within 30 days of purchase, and briefs and underwear cannot be returned or exchanged for hygiene reasons."
+  ]
  },
  "tropeaka": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:26:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T07:26:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:26:47Z",
+  "last_status": "ok",
+  "name": "Tropeaka",
+  "no_rate_count": 0
  },
  "tuiss-brand-online": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:27:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-20T07:27:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:27:19Z",
+  "last_status": "ok",
+  "name": "Tuiss Blinds Online",
+  "no_rate_count": 0
  },
  "tulio": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:27:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T07:27:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:27:49Z",
+  "last_status": "ok",
+  "name": "Tulio",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers Cashback"
+  ]
  },
  "tumi": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:28:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.3
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.3
+   }
+  },
+  "current_since": "2026-12-20T07:28:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:28:20Z",
+  "last_status": "ok",
+  "name": "Tumi",
+  "no_rate_count": 0
  },
  "turkish-airlines": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:28:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.4
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.4
+   }
+  },
+  "current_since": "2026-12-20T07:28:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:28:51Z",
+  "last_status": "ok",
+  "name": "Turkish Airlines",
+  "no_rate_count": 0
  },
  "twl": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:29:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.8
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T07:29:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:29:22Z",
+  "last_status": "ok",
+  "name": "TWL",
+  "no_rate_count": 0
  },
  "twyg-skincare": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:29:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-20T07:29:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:29:54Z",
+  "last_status": "ok",
+  "name": "TWYG Skincare",
+  "no_rate_count": 0
  },
  "typo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:30:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "category": "Books & Stationery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-20T07:30:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:30:25Z",
+  "last_status": "ok",
+  "name": "Typo",
+  "no_rate_count": 0
  },
  "tyroola": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:30:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "tiers": [
+    {
+     "label": "Pirelli",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 7.0
+     }
+    },
+    {
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 1.95
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.2
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-20T07:30:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:30:56Z",
+  "last_status": "ok",
+  "name": "Tyroola",
+  "no_rate_count": 0
  },
  "ubereats": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:31:27Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 25.0
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 25.0
+   },
+   "upsized": {
+    "unit": "$",
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-20T07:31:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:31:27Z",
+  "last_status": "ok",
+  "name": "Uber Eats",
+  "no_rate_count": 0
  },
  "ubigi": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:31:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T07:31:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:31:58Z",
+  "last_status": "ok",
+  "name": "Ubigi",
+  "no_rate_count": 0
  },
  "udemy": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:32:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-20T07:32:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:32:29Z",
+  "last_status": "ok",
+  "name": "Udemy",
+  "no_rate_count": 0
  },
  "ufc-store": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:33:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-20T07:33:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:33:00Z",
+  "last_status": "ok",
+  "name": "UFC Store",
+  "no_rate_count": 0
  },
  "ugg": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:33:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "tiers": [
+    {
+     "label": "Full Price Item",
+     "rate": {
+      "unit": "%",
+      "value": 5.6
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Sale Item",
+     "rate": {
+      "unit": "%",
+      "value": 2.8
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-20T07:33:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:33:31Z",
+  "last_status": "ok",
+  "name": "UGG",
+  "no_rate_count": 0
  },
  "ugg-express": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:34:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T07:34:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:34:01Z",
+  "last_status": "ok",
+  "name": "UGG Express",
+  "no_rate_count": 0
  },
  "ugreen": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:34:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T07:34:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:34:33Z",
+  "last_status": "ok",
+  "name": "UGREEN",
+  "no_rate_count": 0
  },
  "ulleo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:35:04Z",
+  "last_status": "no_rate",
+  "name": "Ulleo",
+  "no_rate_count": 1
  },
  "ultra-violette": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:35:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T07:35:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:35:35Z",
+  "last_status": "ok",
+  "name": "Ultra Violette",
+  "no_rate_count": 0
  },
  "ultraceuticals": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T07:36:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T07:36:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T07:36:07Z",
+  "last_status": "ok",
+  "name": "Ultraceuticals",
+  "no_rate_count": 0
  },
  "umall": {
   "first_seen": "2026-12-19T05:43:51Z"
