@@ -14,7 +14,7 @@ a{color:var(--sea)}a:hover{color:var(--sea-dark)}
 h1,h2,h3{font-family:var(--head);letter-spacing:-.015em;line-height:1.15;margin:0}
 h2{font-size:26px}h3{font-size:19px}
 .ic{flex:none;display:inline-block;vertical-align:middle}
-.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.wrap{max-width:1180px;margin-left:auto;margin-right:auto;padding:0 32px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:absolute;left:16px;top:-48px;z-index:30;padding:10px 16px;border-radius:var(--r-sm);background:#fff;color:var(--ink);font-weight:600}
 .skip:focus{top:12px}
@@ -89,6 +89,7 @@ main section.stats{margin-top:-64px;position:relative}
 .stat-ic{grid-row:span 2;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--sea-soft);color:var(--sea)}
 .stat b{font-family:var(--head);font-size:26px;line-height:1.15}
 .stat .unit,.stat>span:last-child{font-size:14px;color:var(--muted)}
+.stat time{font-size:20px;white-space:nowrap}
 
 /* free band */
 main section[data-only],main section.band-wrap{margin-top:32px}

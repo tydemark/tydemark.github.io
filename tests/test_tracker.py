@@ -193,7 +193,7 @@ class FeatureTests(unittest.TestCase):
 
     def test_store_avatar(self):
         self.assertIn(">BC<", build.avatar("Booking.com"))
-        self.assertIn(">Ka<", build.avatar("Kathmandu"))
+        self.assertIn(">K<", build.avatar("Kathmandu"))
         self.assertEqual(build.avatar("Kathmandu"), build.avatar("Kathmandu"))
         self.assertEqual(build.nz_when("2026-12-20T09:08:00Z"), "20 Dec, 10:08 pm")
 

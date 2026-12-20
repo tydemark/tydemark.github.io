@@ -79,7 +79,7 @@ Set `"enabled": false` for that site in `config.json` and remove it from the `si
 | `site/build.py`, `site/static/` | Build the static site from the data |
 | `data/{site}/` | `stores.json` (latest per store), `history/` (every change per store), `runs.jsonl` (one line per run) |
 | `.github/workflows/collect.yml` | Hourly schedule, one job per site, saves data, publishes when `PUBLISH_SITE` is on |
-| `tests/` | `python3 -m unittest discover -s tests` (33 tests) |
+| `tests/` | `python3 -m unittest discover -s tests` (34 tests) |
 | `docs/copy_v7.md` | Current site copy for review |
 | `docs/plan_v2.md` | Sites, rules, costs and the earnings estimate |
 

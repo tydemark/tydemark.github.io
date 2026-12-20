@@ -315,7 +315,7 @@ def avatar(name, size=""):
     else:
         letters = words[0][0] + words[1][0]
     tone = sum(ord(ch) for ch in (name or "").lower()) % AVATAR_TONES
-    letters = letters[:1].upper() + letters[1:].lower() if len(words) == 1 else letters.upper()
+    letters = letters[:1].upper() if len(words) == 1 else letters.upper()
     return f'<span class="av t{tone}{" " + size if size else ""}" aria-hidden="true">{E(letters)}</span>'
 
 
