@@ -432,7 +432,12 @@ def main() -> int:
             if px is not None:
                 rec["px"] = px
 
+    commons_path = logo_dir / "commons.json"
+    from_commons = json.loads(commons_path.read_text(encoding="utf-8")) if commons_path.exists() else {}
+
     def due(k):
+        if k in from_commons:
+            return False  # a public domain logo from Wikimedia Commons is saved for this store
         rec = index.get(k)
         if not rec:
             return True

@@ -30,6 +30,7 @@ def read(name):
 sys.path.insert(0, str(ROOT / "site"))
 import build  # noqa: E402
 import logos  # noqa: E402
+import commons_logos  # noqa: E402
 
 
 def run(frm, value, unit="%", to=None):
@@ -311,6 +312,27 @@ class LogoTests(unittest.TestCase):
         res = logos.find_logo(W(), "Platypus", "NZ", ["www.platypusshoes.co.nz"])
         self.assertEqual((res["status"], res["px"]), ("ok", 192))
         self.assertIn("platypus", logos.load_domains())
+
+    def test_commons_item_must_be_the_store(self):
+        def ent(label, desc, site=None, logo="X logo.svg"):
+            claims = {}
+            if logo:
+                claims["P154"] = [{"mainsnak": {"datavalue": {"value": logo}}}]
+            if site:
+                claims["P856"] = [{"mainsnak": {"datavalue": {"value": site}}}]
+            return {"labels": {"en": {"value": label}}, "descriptions": {"en": {"value": desc}}, "claims": claims}
+
+        labels = {"adidas"}
+        self.assertEqual(commons_logos.accepts(ent("Adidas AG", "German sportswear maker", "https://www.adidas.com/"), "Adidas", labels), "website")
+        self.assertEqual(commons_logos.accepts(ent("Adidas", "German multinational corporation"), "Adidas", labels), "name")
+        self.assertIsNone(commons_logos.accepts(ent("Adidas", "family name"), "Adidas", labels))
+        self.assertIsNone(commons_logos.accepts(ent("Adidas", "company", logo=None), "Adidas", labels))
+        self.assertTrue(commons_logos.public_domain({"license": "pd", "license_name": "Public domain"}))
+        self.assertFalse(commons_logos.public_domain({"license": "cc-by-sa-4.0", "license_name": "CC BY-SA 4.0"}))
+        self.assertEqual(commons_logos.search_terms("Viator \u2013 A Tripadvisor Company"), ["Viator"])
+        idx = {"a": {"file": "a.png", "px": 180}, "b": {"status": "none"}, "c": {"file": "c.ico", "px": 16}, "d": {"status": "removed"}}
+        stores = {k: (k.upper() + "store", "NZ", 1) for k in "abcde"}
+        self.assertEqual(commons_logos.wanted(idx, {"e": {}}, stores), ["b", "c"])
 
     def test_refused_com_reported(self):
         class W:

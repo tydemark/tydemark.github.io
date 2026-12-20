@@ -306,6 +306,7 @@ AVATAR_TONES = 6
 
 
 LOGOS: dict[str, str] = {}  # logo key -> file name in /logos/, filled in main()
+WIDE_LOGOS: set[str] = set()  # wordmarks at least twice as wide as tall
 
 
 def logo_key(name):
@@ -316,7 +317,7 @@ def avatar(name, size=""):
     """The store's logo from its own website, or a coloured initials badge where there is none."""
     f = LOGOS.get(logo_key(name))
     if f:
-        return (f'<span class="av logo{" " + size if size else ""}" aria-hidden="true">'
+        return (f'<span class="av logo{" wide" if logo_key(name) in WIDE_LOGOS else ""}{" " + size if size else ""}" aria-hidden="true">'
                 f'<img src="/logos/{E(f)}" alt="" loading="lazy" decoding="async"></span>')
     words = re.findall(r"[A-Za-z0-9]+", name or "")
     if not words:
@@ -611,6 +612,22 @@ def main():
             if f and rec.get("status") != "removed" and re.fullmatch(r"[a-z0-9]+\.(png|ico|jpg|webp|gif|svg)", f) and (data_dir / "logos" / f).exists():
                 shutil.copy2(data_dir / "logos" / f, out / "logos" / f)
                 LOGOS[logo_key(rec.get("name"))] = f
+        commons_index = data_dir / "logos" / "commons.json"
+        if commons_index.exists():  # public domain logos saved from Wikimedia Commons win over small site icons
+            removed = {k for k, r in json.loads(logo_index.read_text(encoding="utf-8")).items() if r.get("status") == "removed"}
+            for k, rec in json.loads(commons_index.read_text(encoding="utf-8")).items():
+                f = rec.get("file", "")
+                if k in removed:
+                    continue
+                src = data_dir / "logos" / "commons" / f
+                if re.fullmatch(r"[a-z0-9]+\.png", f) and src.exists():
+                    old = LOGOS.get(k)
+                    if old and old != f and (out / "logos" / old).exists():
+                        (out / "logos" / old).unlink()
+                    shutil.copy2(src, out / "logos" / f)
+                    LOGOS[k] = f
+                    if (rec.get("width") or 0) >= 2 * (rec.get("height") or 1):
+                        WIDE_LOGOS.add(k)
 
     rows: dict[str, list] = {}
     metas = {}
