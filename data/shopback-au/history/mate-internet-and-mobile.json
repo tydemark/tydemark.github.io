@@ -10,7 +10,31 @@
    "unit": "$",
    "value": 15.0
   },
-  "to": "2026-12-19T20:01:06Z",
+  "tiers": [
+   {
+    "label": "Internet Plan",
+    "rate": {
+     "unit": "$",
+     "value": 35.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 15.0
+    }
+   },
+   {
+    "label": "Mobile Plan",
+    "rate": {
+     "unit": "$",
+     "value": 17.5
+    },
+    "standard": {
+     "unit": "$",
+     "value": 9.0
+    }
+   }
+  ],
+  "to": "2026-12-20T22:04:38Z",
   "upsized": {
    "unit": "$",
    "value": 35.0

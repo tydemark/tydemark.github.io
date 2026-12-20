@@ -6,6 +6,30 @@
    "up_to": false,
    "value": 70.0
   },
-  "to": "2026-12-19T21:03:11Z"
+  "tiers": [
+   {
+    "label": "Pay Now referrals on MYOB Business Lite, MYOB Business Pro, MYOB Business Plus, MYOB Business Premier",
+    "rate": {
+     "unit": "$",
+     "value": 70.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 48.0
+    }
+   },
+   {
+    "label": "Pay Now referrals on Solo by MYOB & Payroll Only",
+    "rate": {
+     "unit": "$",
+     "value": 35.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 18.0
+    }
+   }
+  ],
+  "to": "2026-12-20T22:33:57Z"
  }
 ]

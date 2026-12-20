@@ -6,6 +6,29 @@
    "up_to": false,
    "value": 2.7
   },
-  "to": "2026-12-19T21:01:07Z"
+  "tiers": [
+   {
+    "label": "Fashion",
+    "rate": {
+     "unit": "%",
+     "value": 2.7
+    }
+   },
+   {
+    "label": "Lingerie & Sleepwear",
+    "rate": {
+     "unit": "%",
+     "value": 2.7
+    }
+   },
+   {
+    "label": "Accessories & Watches",
+    "rate": {
+     "unit": "%",
+     "value": 2.7
+    }
+   }
+  ],
+  "to": "2026-12-20T22:31:50Z"
  }
 ]

@@ -10,7 +10,42 @@
    "unit": "$",
    "value": 262.0
   },
-  "to": "2026-12-19T20:46:56Z",
+  "tiers": [
+   {
+    "label": "New Gas & Electricity Signups",
+    "rate": {
+     "unit": "$",
+     "value": 305.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 262.0
+    }
+   },
+   {
+    "label": "New Electricity Signups",
+    "rate": {
+     "unit": "$",
+     "value": 185.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 157.0
+    }
+   },
+   {
+    "label": "New Gas Signups",
+    "rate": {
+     "unit": "$",
+     "value": 120.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 105.0
+    }
+   }
+  ],
+  "to": "2026-12-20T22:19:46Z",
   "upsized": {
    "unit": "$",
    "value": 305.0

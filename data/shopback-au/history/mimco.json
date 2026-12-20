@@ -6,6 +6,30 @@
    "up_to": false,
    "value": 8.4
   },
-  "to": "2026-12-19T20:09:20Z"
+  "tiers": [
+   {
+    "label": "Orders $150 and above",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Orders below $150",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-20T22:12:27Z"
  }
 ]
