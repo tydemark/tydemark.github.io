@@ -10,7 +10,31 @@
    "unit": "%",
    "value": 5.0
   },
-  "to": "2026-12-19T11:40:52Z",
+  "tiers": [
+   {
+    "label": "New DECJUBA Customer",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Existing DECJUBA Customer",
+    "rate": {
+     "unit": "%",
+     "value": 1.6
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-20T15:15:09Z",
   "upsized": {
    "unit": "%",
    "value": 8.0

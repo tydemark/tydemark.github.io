@@ -8114,8 +8114,9 @@
    }
   },
   "current_since": "2026-12-19T11:24:51Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:24:51Z",
+  "last_checked": "2026-12-20T15:03:45Z",
   "last_status": "ok",
   "name": "Cordis Hotels & Resorts (Pacific)",
   "no_rate_count": 0
@@ -8164,8 +8165,9 @@
    }
   },
   "current_since": "2026-12-19T11:25:53Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:25:53Z",
+  "last_checked": "2026-12-20T15:04:17Z",
   "last_status": "ok",
   "name": "Cosmetic Capital",
   "no_rate_count": 0
@@ -8195,8 +8197,9 @@
    }
   },
   "current_since": "2026-12-19T11:26:24Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:26:24Z",
+  "last_checked": "2026-12-20T15:04:47Z",
   "last_status": "ok",
   "name": "Costway",
   "no_rate_count": 0
@@ -8218,8 +8221,9 @@
    }
   },
   "current_since": "2026-12-19T11:26:55Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:26:55Z",
+  "last_checked": "2026-12-20T15:05:19Z",
   "last_status": "ok",
   "name": "Cosy Camp",
   "no_rate_count": 0
@@ -8241,8 +8245,9 @@
    }
   },
   "current_since": "2026-12-19T11:27:25Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:27:25Z",
+  "last_checked": "2026-12-20T15:05:49Z",
   "last_status": "ok",
   "name": "Cotton On BODY",
   "no_rate_count": 0
@@ -8289,11 +8294,28 @@
     "unit": "%",
     "up_to": false,
     "value": 4.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "New Cotton On Customer",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     }
+    },
+    {
+     "label": "Existing Cotton On Customer",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T11:28:27Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:28:27Z",
+  "last_checked": "2026-12-20T15:06:20Z",
   "last_status": "ok",
   "name": "Cotton On KIDS",
   "no_rate_count": 0
@@ -8323,8 +8345,9 @@
    }
   },
   "current_since": "2026-12-19T11:28:58Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:28:58Z",
+  "last_checked": "2026-12-20T15:06:51Z",
   "last_status": "ok",
   "name": "Country Road",
   "no_rate_count": 0
@@ -8354,8 +8377,9 @@
    }
   },
   "current_since": "2026-12-19T11:29:29Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:29:29Z",
+  "last_checked": "2026-12-20T15:07:22Z",
   "last_status": "ok",
   "name": "Coursera",
   "no_rate_count": 0
@@ -8377,8 +8401,9 @@
    }
   },
   "current_since": "2026-12-19T11:30:00Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:30:00Z",
+  "last_checked": "2026-12-20T15:07:54Z",
   "last_status": "ok",
   "name": "Cover-More Travel Insurance",
   "no_rate_count": 0
@@ -8400,8 +8425,9 @@
    }
   },
   "current_since": "2026-12-19T11:30:30Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:30:30Z",
+  "last_checked": "2026-12-20T15:08:24Z",
   "last_status": "ok",
   "name": "Crazy Sales",
   "no_rate_count": 0
@@ -8423,8 +8449,9 @@
    }
   },
   "current_since": "2026-12-19T11:31:01Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:31:01Z",
+  "last_checked": "2026-12-20T15:08:55Z",
   "last_status": "ok",
   "name": "Cremm",
   "no_rate_count": 0
@@ -8503,8 +8530,9 @@
    }
   },
   "current_since": "2026-12-19T11:32:34Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:32:34Z",
+  "last_checked": "2026-12-20T15:09:26Z",
   "last_status": "ok",
   "name": "Crowne Plaza",
   "no_rate_count": 0
@@ -8553,31 +8581,65 @@
    }
   },
   "current_since": "2026-12-19T11:33:37Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:33:37Z",
+  "last_checked": "2026-12-20T15:09:57Z",
   "last_status": "ok",
   "name": "Cult Beauty",
   "no_rate_count": 0
  },
  "culturekings": {
   "best": {
-   "at": "2026-12-19T11:34:08Z",
+   "at": "2026-12-20T15:10:28Z",
    "unit": "%",
    "up_to": false,
-   "value": 3.0
+   "value": 9.1
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 9.1
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.0
+   },
+   "tiers": [
+    {
+     "label": "New Culture Kings Customers",
+     "rate": {
+      "unit": "%",
+      "value": 9.1
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "Existing Culture Kings Customers",
+     "rate": {
+      "unit": "%",
+      "value": 7.7
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.2
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 9.1
    }
   },
-  "current_since": "2026-12-19T11:34:08Z",
+  "current_since": "2026-12-20T15:10:28Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:34:08Z",
+  "last_checked": "2026-12-20T15:10:28Z",
   "last_status": "ok",
   "name": "Culture Kings",
   "no_rate_count": 0
@@ -8599,8 +8661,9 @@
    }
   },
   "current_since": "2026-12-19T11:34:39Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:34:39Z",
+  "last_checked": "2026-12-20T15:10:59Z",
   "last_status": "ok",
   "name": "CUPSHE",
   "no_rate_count": 0
@@ -8622,8 +8685,9 @@
    }
   },
   "current_since": "2026-12-19T11:35:10Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:35:10Z",
+  "last_checked": "2026-12-20T15:11:30Z",
   "last_status": "ok",
   "name": "Curtain Wonderland",
   "no_rate_count": 0
@@ -8682,8 +8746,9 @@
    }
   },
   "current_since": "2026-12-19T11:36:12Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:36:12Z",
+  "last_checked": "2026-12-20T15:12:02Z",
   "last_status": "ok",
   "name": "DAMAC Hotels and Resorts",
   "no_rate_count": 0
@@ -8740,8 +8805,9 @@
    }
   },
   "current_since": "2026-12-19T11:37:13Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:37:13Z",
+  "last_checked": "2026-12-20T15:12:33Z",
   "last_status": "ok",
   "name": "Daniel Wellington",
   "no_rate_count": 0
@@ -8787,8 +8853,9 @@
    }
   },
   "current_since": "2026-12-19T11:38:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:38:15Z",
+  "last_checked": "2026-12-20T15:13:04Z",
   "last_status": "ok",
   "name": "David Lawrence",
   "no_rate_count": 0
@@ -8837,8 +8904,9 @@
    }
   },
   "current_since": "2026-12-19T11:39:18Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:39:18Z",
+  "last_checked": "2026-12-20T15:13:36Z",
   "last_status": "ok",
   "name": "DC Shoes",
   "no_rate_count": 0
@@ -8860,8 +8928,9 @@
    }
   },
   "current_since": "2026-12-19T11:39:50Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:39:50Z",
+  "last_checked": "2026-12-20T15:14:07Z",
   "last_status": "ok",
   "name": "Deadly Ponies",
   "no_rate_count": 0
@@ -8883,8 +8952,9 @@
    }
   },
   "current_since": "2026-12-19T11:40:21Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:40:21Z",
+  "last_checked": "2026-12-20T15:14:38Z",
   "last_status": "ok",
   "name": "Deaf Lottery",
   "no_rate_count": 0
@@ -8908,24 +8978,49 @@
     "unit": "%",
     "value": 5.0
    },
+   "tiers": [
+    {
+     "label": "New DECJUBA Customer",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Existing DECJUBA Customer",
+     "rate": {
+      "unit": "%",
+      "value": 1.6
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 8.0
    }
   },
   "current_since": "2026-12-19T11:40:52Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:40:52Z",
+  "last_checked": "2026-12-20T15:15:09Z",
   "last_status": "ok",
   "name": "DECJUBA",
   "no_rate_count": 0
  },
  "decorug": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:41:23Z",
+  "last_checked": "2026-12-20T15:15:40Z",
   "last_status": "no_rate",
   "name": "DecoRug",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "delonghi": {
   "best": {
@@ -8944,8 +9039,9 @@
    }
   },
   "current_since": "2026-12-19T11:41:54Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:41:54Z",
+  "last_checked": "2026-12-20T15:16:11Z",
   "last_status": "ok",
   "name": "De'Longhi",
   "no_rate_count": 0
@@ -9022,10 +9118,10 @@
  },
  "designer-appliances": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:42:55Z",
+  "last_checked": "2026-12-20T15:16:42Z",
   "last_status": "no_rate",
   "name": "Designer Appliances",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "designer-plants": {
   "best": {
@@ -9044,8 +9140,9 @@
    }
   },
   "current_since": "2026-12-19T11:43:26Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:43:26Z",
+  "last_checked": "2026-12-20T15:17:13Z",
   "last_status": "ok",
   "name": "Designer Plants",
   "no_rate_count": 0
@@ -9067,8 +9164,9 @@
    }
   },
   "current_since": "2026-12-19T11:43:58Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:43:58Z",
+  "last_checked": "2026-12-20T15:17:44Z",
   "last_status": "ok",
   "name": "Designer Vertical Gardens",
   "no_rate_count": 0
@@ -9090,8 +9188,9 @@
    }
   },
   "current_since": "2026-12-19T11:44:29Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:44:29Z",
+  "last_checked": "2026-12-20T15:18:16Z",
   "last_status": "ok",
   "name": "DFB-Fanshop",
   "no_rate_count": 0
@@ -9121,8 +9220,9 @@
    }
   },
   "current_since": "2026-12-19T11:45:01Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:45:01Z",
+  "last_checked": "2026-12-20T15:18:46Z",
   "last_status": "ok",
   "name": "Diesel",
   "no_rate_count": 0
@@ -9135,35 +9235,28 @@
    "value": 3.0
   },
   "category": "Tech",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 3.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 3.0
+    "value": 1.0
    }
   },
-  "current_since": "2026-12-19T11:45:32Z",
+  "current_since": "2026-12-20T15:19:17Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:45:32Z",
+  "last_checked": "2026-12-20T15:19:17Z",
   "last_status": "ok",
   "name": "digiDirect",
   "no_rate_count": 0
  },
  "digital-goods": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:46:03Z",
+  "last_checked": "2026-12-20T15:19:48Z",
   "last_status": "no_rate",
   "name": "Digital & VPNs",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "direct-ferries": {
   "best": {
@@ -9182,8 +9275,9 @@
    }
   },
   "current_since": "2026-12-19T11:46:34Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:46:34Z",
+  "last_checked": "2026-12-20T15:20:19Z",
   "last_status": "ok",
   "name": "Direct Ferries",
   "no_rate_count": 0
@@ -9205,8 +9299,9 @@
    }
   },
   "current_since": "2026-12-19T11:47:05Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:47:05Z",
+  "last_checked": "2026-12-20T15:20:50Z",
   "last_status": "ok",
   "name": "Discover Cars",
   "no_rate_count": 0
@@ -9300,8 +9395,9 @@
    }
   },
   "current_since": "2026-12-19T11:48:07Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:48:07Z",
+  "last_checked": "2026-12-20T15:21:21Z",
   "last_status": "ok",
   "name": "Divano",
   "no_rate_count": 0
@@ -9323,8 +9419,9 @@
    }
   },
   "current_since": "2026-12-19T11:48:37Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:48:37Z",
+  "last_checked": "2026-12-20T15:21:52Z",
   "last_status": "ok",
   "name": "DJI",
   "no_rate_count": 0
@@ -9346,8 +9443,9 @@
    }
   },
   "current_since": "2026-12-19T11:49:08Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:49:08Z",
+  "last_checked": "2026-12-20T15:22:23Z",
   "last_status": "ok",
   "name": "DL Chic",
   "no_rate_count": 0
@@ -9369,8 +9467,9 @@
    }
   },
   "current_since": "2026-12-19T11:49:39Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T11:49:39Z",
+  "last_checked": "2026-12-20T15:22:55Z",
   "last_status": "ok",
   "name": "DoNotAge",
   "no_rate_count": 0
@@ -9420,8 +9519,9 @@
    }
   },
   "current_since": "2026-12-19T12:54:44Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T12:54:44Z",
+  "last_checked": "2026-12-20T15:23:26Z",
   "last_status": "ok",
   "name": "Dog Friendly Co",
   "no_rate_count": 0
@@ -9443,8 +9543,9 @@
    }
   },
   "current_since": "2026-12-19T12:55:16Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T12:55:16Z",
+  "last_checked": "2026-12-20T15:23:56Z",
   "last_status": "ok",
   "name": "DOKODEMO",
   "no_rate_count": 0
@@ -9497,8 +9598,9 @@
    }
   },
   "current_since": "2026-12-19T12:56:18Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T12:56:18Z",
+  "last_checked": "2026-12-20T15:24:28Z",
   "last_status": "ok",
   "name": "Dooxi",
   "no_rate_count": 0
@@ -9520,8 +9622,9 @@
    }
   },
   "current_since": "2026-12-19T12:56:50Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T12:56:50Z",
+  "last_checked": "2026-12-20T15:24:59Z",
   "last_status": "ok",
   "name": "Doughnut",
   "no_rate_count": 0
@@ -9543,8 +9646,9 @@
    }
   },
   "current_since": "2026-12-19T12:57:21Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T12:57:21Z",
+  "last_checked": "2026-12-20T15:25:30Z",
   "last_status": "ok",
   "name": "Dozen Deals",
   "no_rate_count": 0
@@ -9568,14 +9672,39 @@
     "unit": "%",
     "value": 2.8
    },
+   "tiers": [
+    {
+     "label": "Full Priced Items",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.8
+     }
+    },
+    {
+     "label": "Sale Items",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.4
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 10.0
    }
   },
   "current_since": "2026-12-19T12:57:53Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T12:57:53Z",
+  "last_checked": "2026-12-20T15:26:02Z",
   "last_status": "ok",
   "name": "Dr Martens",
   "no_rate_count": 0
@@ -9597,8 +9726,9 @@
    }
   },
   "current_since": "2026-12-19T12:58:25Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T12:58:25Z",
+  "last_checked": "2026-12-20T15:26:33Z",
   "last_status": "ok",
   "name": "Dreame",
   "no_rate_count": 0
@@ -9620,8 +9750,9 @@
    }
   },
   "current_since": "2026-12-19T12:58:57Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T12:58:57Z",
+  "last_checked": "2026-12-20T15:27:03Z",
   "last_status": "ok",
   "name": "Dreamworld",
   "no_rate_count": 0
@@ -9643,8 +9774,9 @@
    }
   },
   "current_since": "2026-12-19T12:59:28Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T12:59:28Z",
+  "last_checked": "2026-12-20T15:27:35Z",
   "last_status": "ok",
   "name": "Drink Hyro",
   "no_rate_count": 0
@@ -9666,8 +9798,9 @@
    }
   },
   "current_since": "2026-12-19T12:59:59Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T12:59:59Z",
+  "last_checked": "2026-12-20T15:28:06Z",
   "last_status": "ok",
   "name": "Duca del Cosma",
   "no_rate_count": 0
@@ -9689,8 +9822,9 @@
    }
   },
   "current_since": "2026-12-19T13:00:30Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:00:30Z",
+  "last_checked": "2026-12-20T15:28:37Z",
   "last_status": "ok",
   "name": "Dusit International",
   "no_rate_count": 0
@@ -9712,8 +9846,9 @@
    }
   },
   "current_since": "2026-12-19T13:01:01Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:01:01Z",
+  "last_checked": "2026-12-20T15:29:09Z",
   "last_status": "ok",
   "name": "Dusk",
   "no_rate_count": 0
@@ -9771,10 +9906,10 @@
  },
  "dyson-beauty": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:02:34Z",
+  "last_checked": "2026-12-20T15:29:40Z",
   "last_status": "no_rate",
   "name": "Dyson Beauty",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "eands": {
   "best": {
@@ -9793,8 +9928,9 @@
    }
   },
   "current_since": "2026-12-19T13:03:05Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:03:05Z",
+  "last_checked": "2026-12-20T15:30:10Z",
   "last_status": "ok",
   "name": "E&S Australia",
   "no_rate_count": 0
@@ -9816,8 +9952,9 @@
    }
   },
   "current_since": "2026-12-19T13:03:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:03:36Z",
+  "last_checked": "2026-12-20T15:30:42Z",
   "last_status": "ok",
   "name": "Early Settler",
   "no_rate_count": 0
@@ -9839,8 +9976,9 @@
    }
   },
   "current_since": "2026-12-19T13:04:07Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:04:07Z",
+  "last_checked": "2026-12-20T15:31:12Z",
   "last_status": "ok",
   "name": "East Coast Car Rentals",
   "no_rate_count": 0
@@ -9870,8 +10008,9 @@
    }
   },
   "current_since": "2026-12-19T13:04:38Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:04:38Z",
+  "last_checked": "2026-12-20T15:31:43Z",
   "last_status": "ok",
   "name": "Easyflowers",
   "no_rate_count": 0
@@ -9893,8 +10032,9 @@
    }
   },
   "current_since": "2026-12-19T13:05:08Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:05:08Z",
+  "last_checked": "2026-12-20T15:32:15Z",
   "last_status": "ok",
   "name": "Eaton (Hong Kong)",
   "no_rate_count": 0
@@ -9952,8 +10092,9 @@
    }
   },
   "current_since": "2026-12-19T13:06:11Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:06:11Z",
+  "last_checked": "2026-12-20T15:32:45Z",
   "last_status": "ok",
   "name": "ECCO",
   "no_rate_count": 0
@@ -9975,8 +10116,9 @@
    }
   },
   "current_since": "2026-12-19T13:06:42Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:06:42Z",
+  "last_checked": "2026-12-20T15:33:16Z",
   "last_status": "ok",
   "name": "Eco Kids",
   "no_rate_count": 0
@@ -9998,8 +10140,9 @@
    }
   },
   "current_since": "2026-12-19T13:07:14Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:07:14Z",
+  "last_checked": "2026-12-20T15:33:48Z",
   "last_status": "ok",
   "name": "Eco Modern Essentials",
   "no_rate_count": 0
@@ -10029,8 +10172,9 @@
    }
   },
   "current_since": "2026-12-19T13:07:45Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T13:07:45Z",
+  "last_checked": "2026-12-20T15:34:19Z",
   "last_status": "ok",
   "name": "Ecosa",
   "no_rate_count": 0

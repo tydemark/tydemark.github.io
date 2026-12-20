@@ -10,7 +10,31 @@
    "unit": "%",
    "value": 2.8
   },
-  "to": "2026-12-19T12:57:53Z",
+  "tiers": [
+   {
+    "label": "Full Priced Items",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.8
+    }
+   },
+   {
+    "label": "Sale Items",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.4
+    }
+   }
+  ],
+  "to": "2026-12-20T15:26:02Z",
   "upsized": {
    "unit": "%",
    "value": 10.0
