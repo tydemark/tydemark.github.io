@@ -6793,8 +6793,9 @@
    }
   },
   "current_since": "2026-12-19T15:47:02Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T15:47:02Z",
+  "last_checked": "2026-12-20T04:51:04Z",
   "last_status": "ok",
   "name": "Nomad eSIM",
   "no_rate_count": 0,
@@ -7165,8 +7166,9 @@
    }
   },
   "current_since": "2026-12-19T16:48:41Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T16:48:41Z",
+  "last_checked": "2026-12-20T04:52:20Z",
   "last_status": "ok",
   "name": "Oz Hair and Beauty",
   "no_rate_count": 0,
@@ -7799,8 +7801,9 @@
    }
   },
   "current_since": "2026-12-19T18:54:20Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:54:20Z",
+  "last_checked": "2026-12-20T04:53:37Z",
   "last_status": "ok",
   "name": "Quicklens",
   "no_rate_count": 0,
@@ -8378,8 +8381,9 @@
    }
   },
   "current_since": "2026-12-19T19:50:32Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T19:50:32Z",
+  "last_checked": "2026-12-20T04:54:53Z",
   "last_status": "ok",
   "name": "Sasa",
   "no_rate_count": 0,
@@ -8427,8 +8431,9 @@
    }
   },
   "current_since": "2026-12-19T19:51:33Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T19:51:33Z",
+  "last_checked": "2026-12-20T04:56:10Z",
   "last_status": "ok",
   "name": "SentryPC",
   "no_rate_count": 0,
@@ -8453,14 +8458,22 @@
    }
   },
   "current_since": "2026-12-19T19:52:04Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T19:52:04Z",
+  "last_checked": "2026-12-20T04:57:26Z",
   "last_status": "ok",
   "name": "Sephora",
   "no_rate_count": 0,
   "terms": [
    "New Customers",
-   "New Customer means you haven't made any purchase with Sephora online AND offline."
+   {
+    "lead": "Sephora terms and conditions",
+    "text": "New Customer means you haven't made any purchase with Sephora online AND offline."
+   },
+   {
+    "lead": "Sephora terms and conditions",
+    "text": "T&Cs and Exclusions apply. Minimum spend requirements. Selected products excluded. Limited time. Online only."
+   }
   ]
  },
  "shark-ninja": {
@@ -8480,8 +8493,9 @@
    }
   },
   "current_since": "2026-12-19T19:52:35Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T19:52:35Z",
+  "last_checked": "2026-12-20T04:58:42Z",
   "last_status": "ok",
   "name": "Shark Ninja",
   "no_rate_count": 0,
@@ -8506,8 +8520,9 @@
    }
   },
   "current_since": "2026-12-19T19:53:06Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T19:53:06Z",
+  "last_checked": "2026-12-20T04:59:59Z",
   "last_status": "ok",
   "name": "Shaver Shop",
   "no_rate_count": 0,
@@ -8532,8 +8547,9 @@
    }
   },
   "current_since": "2026-12-19T20:43:50Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T20:43:50Z",
+  "last_checked": "2026-12-20T05:01:16Z",
   "last_status": "ok",
   "name": "SHEIKE",
   "no_rate_count": 0,
@@ -8558,8 +8574,9 @@
    }
   },
   "current_since": "2026-12-19T20:44:21Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T20:44:21Z",
+  "last_checked": "2026-12-20T05:02:32Z",
   "last_status": "ok",
   "name": "Shein",
   "no_rate_count": 0,
@@ -8676,8 +8693,9 @@
    }
   },
   "current_since": "2026-12-19T20:46:57Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T20:46:57Z",
+  "last_checked": "2026-12-20T05:03:49Z",
   "last_status": "ok",
   "name": "Simify",
   "no_rate_count": 0,
@@ -8725,8 +8743,9 @@
    }
   },
   "current_since": "2026-12-19T20:47:59Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T20:47:59Z",
+  "last_checked": "2026-12-20T05:05:05Z",
   "last_status": "ok",
   "name": "Sin Eyewear",
   "no_rate_count": 0,
@@ -8805,8 +8824,9 @@
    }
   },
   "current_since": "2026-12-19T20:49:31Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T20:49:31Z",
+  "last_checked": "2026-12-20T05:06:21Z",
   "last_status": "ok",
   "name": "Skyscanner",
   "no_rate_count": 0,
@@ -8939,8 +8959,9 @@
    }
   },
   "current_since": "2026-12-19T20:52:05Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T20:52:05Z",
+  "last_checked": "2026-12-20T05:07:38Z",
   "last_status": "ok",
   "name": "Sony",
   "no_rate_count": 0,
@@ -9011,8 +9032,9 @@
    }
   },
   "current_since": "2026-12-19T20:53:38Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T20:53:38Z",
+  "last_checked": "2026-12-20T05:08:55Z",
   "last_status": "ok",
   "name": "Specsavers",
   "no_rate_count": 0,
@@ -9083,8 +9105,9 @@
    }
   },
   "current_since": "2026-12-19T21:41:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T21:41:22Z",
+  "last_checked": "2026-12-20T05:10:11Z",
   "last_status": "ok",
   "name": "SSENSE",
   "no_rate_count": 0,
@@ -9201,8 +9224,9 @@
    }
   },
   "current_since": "2026-12-19T21:43:56Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T21:43:56Z",
+  "last_checked": "2026-12-20T05:11:28Z",
   "last_status": "ok",
   "name": "Strawberrynet",
   "no_rate_count": 0,
@@ -9473,8 +9497,9 @@
    }
   },
   "current_since": "2026-12-19T21:49:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T21:49:36Z",
+  "last_checked": "2026-12-20T05:12:44Z",
   "last_status": "ok",
   "name": "T2 Tea",
   "no_rate_count": 0,
@@ -9555,21 +9580,65 @@
     "unit": "%",
     "value": 17.5
    },
+   "tiers": [
+    {
+     "label": "New Customer - Purchase via Temu App",
+     "rate": {
+      "unit": "%",
+      "value": 45.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 17.5
+     }
+    },
+    {
+     "label": "New Customer - Purchase via Temu Website (in ShopBack app)",
+     "rate": {
+      "unit": "%",
+      "value": 28.63
+     },
+     "standard": {
+      "unit": "%",
+      "value": 17.5
+     }
+    },
+    {
+     "label": "Existing Customer - Purchase via Temu App",
+     "rate": {
+      "unit": "%",
+      "value": 8.18
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 45.0
    }
   },
   "current_since": "2026-12-19T22:15:16Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T22:15:16Z",
+  "last_checked": "2026-12-20T05:14:01Z",
   "last_status": "ok",
   "name": "Temu",
   "no_rate_count": 0,
   "terms": [
    "Capped at $130 per order",
    "New Customer - Purchase via Temu App",
-   "New Customer - Purchase via Temu Website (in ShopBack app)"
+   "New Customer - Purchase via Temu Website (in ShopBack app)",
+   {
+    "lead": "Temu terms and conditions",
+    "text": "New App Customer refers to Temu user who downloads and registers with Temu for the first time on the Temu application."
+   },
+   {
+    "lead": "Temu terms and conditions",
+    "text": "New Web Customer refers to a Temu Web user who registers with Temu for the first time on the Temu website and has never place an order on the Temu website."
+   }
   ]
  },
  "the-collagen-co": {
@@ -9589,8 +9658,9 @@
    }
   },
   "current_since": "2026-12-19T22:16:33Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T22:16:33Z",
+  "last_checked": "2026-12-20T05:15:17Z",
   "last_status": "ok",
   "name": "The Collagen Co",
   "no_rate_count": 0,
