@@ -2083,6 +2083,7 @@
    "up_to": false,
    "value": 8.4
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -2094,17 +2095,45 @@
     "unit": "%",
     "value": 3.0
    },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 8.4
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 8.4
    }
   },
   "current_since": "2026-12-19T08:00:00Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:00:00Z",
+  "last_checked": "2026-12-20T09:46:27Z",
   "last_status": "ok",
   "name": "Charles Tyrwhitt",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "chemist-warehouse": {
   "best": {
@@ -2113,28 +2142,28 @@
    "up_to": false,
    "value": 1.0
   },
-  "changes": 0,
+  "category": "Health",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 1.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 1.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.5
    }
   },
-  "current_since": "2026-12-19T08:00:31Z",
+  "current_since": "2026-12-20T09:47:44Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:00:31Z",
+  "last_checked": "2026-12-20T09:47:44Z",
   "last_status": "ok",
   "name": "Chemist Warehouse",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Chemist Warehouse terms and conditions",
+    "text": "For upsizes with a defined cashback cap, the cashback is capped at $10 per user per day. Any subsequent orders exceeding this $10 daily cashback limit on capped upsizes will be ineligible for cashback."
+   }
+  ]
  },
  "chief-nutrition": {
   "best": {
@@ -2143,24 +2172,25 @@
    "up_to": false,
    "value": 4.0
   },
-  "changes": 0,
+  "category": "Health",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 4.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.5
    }
   },
-  "current_since": "2026-12-19T08:01:02Z",
+  "current_since": "2026-12-20T09:49:00Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:01:02Z",
+  "last_checked": "2026-12-20T09:49:00Z",
   "last_status": "ok",
   "name": "Chief Nutrition",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "circa-nz": {
   "best": {
@@ -2169,25 +2199,19 @@
    "up_to": false,
    "value": 3.5
   },
-  "changes": 0,
+  "category": "Lifestyle",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.5
-   },
-   "standard": {
-    "unit": "%",
-    "value": 3.5
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 15.0
    }
   },
-  "current_since": "2026-12-19T08:01:33Z",
+  "current_since": "2026-12-20T09:50:16Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:01:33Z",
+  "last_checked": "2026-12-20T09:50:16Z",
   "last_status": "ok",
   "name": "CIRCA NZ",
   "no_rate_count": 0
@@ -2199,6 +2223,7 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -2208,8 +2233,9 @@
    }
   },
   "current_since": "2026-12-19T08:02:04Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:02:04Z",
+  "last_checked": "2026-12-20T09:51:32Z",
   "last_status": "ok",
   "name": "City Beach",
   "no_rate_count": 0
@@ -2221,21 +2247,19 @@
    "up_to": false,
    "value": 2.0
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 2.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 2.0
    }
   },
-  "current_since": "2026-12-19T08:02:35Z",
+  "current_since": "2026-12-20T09:52:49Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:02:35Z",
+  "last_checked": "2026-12-20T09:52:49Z",
   "last_status": "ok",
   "name": "City Chic",
   "no_rate_count": 0
@@ -2247,25 +2271,19 @@
    "up_to": false,
    "value": 15.0
   },
-  "changes": 0,
+  "category": "Tools & Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 15.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 15.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 98.0
    }
   },
-  "current_since": "2026-12-19T08:03:06Z",
+  "current_since": "2026-12-20T09:54:05Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:03:06Z",
+  "last_checked": "2026-12-20T09:54:05Z",
   "last_status": "ok",
   "name": "Clean Email",
   "no_rate_count": 0
@@ -2277,6 +2295,7 @@
    "up_to": false,
    "value": 10.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -2288,14 +2307,39 @@
     "unit": "%",
     "value": 4.0
    },
+   "tiers": [
+    {
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
+    },
+    {
+     "label": "Contact Lenses",
+     "rate": {
+      "unit": "%",
+      "value": 4.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 10.0
    }
   },
   "current_since": "2026-12-19T08:48:34Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:48:34Z",
+  "last_checked": "2026-12-20T09:55:22Z",
   "last_status": "ok",
   "name": "Clearly",
   "no_rate_count": 0
@@ -2307,6 +2351,7 @@
    "up_to": false,
    "value": 15.0
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
@@ -2316,8 +2361,9 @@
    }
   },
   "current_since": "2026-12-19T08:49:05Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:49:05Z",
+  "last_checked": "2026-12-20T09:56:38Z",
   "last_status": "ok",
   "name": "ClevGuard",
   "no_rate_count": 0
@@ -2329,6 +2375,7 @@
    "up_to": false,
    "value": 10.5
   },
+  "category": "Cosmetics",
   "changes": 0,
   "current": {
    "headline": {
@@ -2346,8 +2393,9 @@
    }
   },
   "current_since": "2026-12-19T08:49:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:49:36Z",
+  "last_checked": "2026-12-20T09:57:53Z",
   "last_status": "ok",
   "name": "Clinique",
   "no_rate_count": 0
@@ -2359,6 +2407,7 @@
    "up_to": false,
    "value": 7.5
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -2368,8 +2417,9 @@
    }
   },
   "current_since": "2026-12-19T08:50:07Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:50:07Z",
+  "last_checked": "2026-12-20T09:59:09Z",
   "last_status": "ok",
   "name": "Club21",
   "no_rate_count": 0
@@ -2381,6 +2431,7 @@
    "up_to": false,
    "value": 1.5
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -2390,8 +2441,9 @@
    }
   },
   "current_since": "2026-12-19T08:50:38Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:50:38Z",
+  "last_checked": "2026-12-20T10:00:26Z",
   "last_status": "ok",
   "name": "Connor",
   "no_rate_count": 0
@@ -2403,6 +2455,7 @@
    "up_to": false,
    "value": 5.0
   },
+  "category": "Beauty Services",
   "changes": 0,
   "current": {
    "headline": {
@@ -2412,8 +2465,9 @@
    }
   },
   "current_since": "2026-12-19T08:51:10Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:51:10Z",
+  "last_checked": "2026-12-20T10:01:42Z",
   "last_status": "ok",
   "name": "Conserving Beauty",
   "no_rate_count": 0
@@ -2425,6 +2479,7 @@
    "up_to": false,
    "value": 2.5
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -2434,8 +2489,9 @@
    }
   },
   "current_since": "2026-12-19T08:51:42Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:51:42Z",
+  "last_checked": "2026-12-20T10:02:58Z",
   "last_status": "ok",
   "name": "Contiki",
   "no_rate_count": 0
@@ -2447,6 +2503,7 @@
    "up_to": false,
    "value": 2.5
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -2456,8 +2513,9 @@
    }
   },
   "current_since": "2026-12-19T08:52:13Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:52:13Z",
+  "last_checked": "2026-12-20T10:04:15Z",
   "last_status": "ok",
   "name": "Converse",
   "no_rate_count": 0
@@ -2469,6 +2527,7 @@
    "up_to": false,
    "value": 15.0
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
@@ -2478,8 +2537,9 @@
    }
   },
   "current_since": "2026-12-19T08:52:44Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:52:44Z",
+  "last_checked": "2026-12-20T10:05:31Z",
   "last_status": "ok",
   "name": "Coohom",
   "no_rate_count": 0
@@ -2491,6 +2551,7 @@
    "up_to": false,
    "value": 2.5
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -2500,8 +2561,9 @@
    }
   },
   "current_since": "2026-12-19T08:53:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:53:15Z",
+  "last_checked": "2026-12-20T10:06:47Z",
   "last_status": "ok",
   "name": "Cordis (Hong Kong)",
   "no_rate_count": 0
@@ -2513,6 +2575,7 @@
    "up_to": false,
    "value": 2.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -2522,8 +2585,9 @@
    }
   },
   "current_since": "2026-12-19T08:53:47Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:53:47Z",
+  "last_checked": "2026-12-20T10:08:04Z",
   "last_status": "ok",
   "name": "Cordis Hotel Auckland",
   "no_rate_count": 0
@@ -2535,6 +2599,7 @@
    "up_to": false,
    "value": 2.5
   },
+  "category": "Cosmetics",
   "changes": 0,
   "current": {
    "headline": {
@@ -2544,8 +2609,9 @@
    }
   },
   "current_since": "2026-12-19T08:54:17Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:54:17Z",
+  "last_checked": "2026-12-20T10:09:20Z",
   "last_status": "ok",
   "name": "Cosmetic Capital",
   "no_rate_count": 0
@@ -2557,6 +2623,7 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -2566,11 +2633,15 @@
    }
   },
   "current_since": "2026-12-19T08:54:48Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T08:54:48Z",
+  "last_checked": "2026-12-20T10:10:36Z",
   "last_status": "ok",
   "name": "Cotton On",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "cotton-on-body": {
   "best": {
