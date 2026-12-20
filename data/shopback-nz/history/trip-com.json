@@ -7,5 +7,57 @@
    "value": 6.0
   },
   "to": "2026-12-19T22:46:39Z"
+ },
+ {
+  "from": "2026-12-20T13:03:11Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 18.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 6.0
+  },
+  "tiers": [
+   {
+    "label": "Airport Transfers",
+    "rate": {
+     "unit": "%",
+     "value": 18.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 16.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Car Rentals",
+    "rate": {
+     "unit": "%",
+     "value": 13.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   }
+  ],
+  "to": "2026-12-20T13:03:11Z",
+  "upsized": {
+   "unit": "%",
+   "value": 18.0
+  }
  }
 ]

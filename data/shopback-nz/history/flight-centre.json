@@ -8,9 +8,46 @@
   },
   "standard": {
    "unit": "%",
-   "value": 3.0
+   "value": 2.5
   },
-  "to": "2026-12-19T10:46:35Z",
+  "tiers": [
+   {
+    "label": "Care Hire",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Stays",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "cap": "Capped at $100 per item",
+    "cap_amount": 100.0,
+    "label": "Flights",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-20T13:16:36Z",
   "upsized": {
    "unit": "%",
    "value": 9.0
