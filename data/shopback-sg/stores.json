@@ -11599,124 +11599,572 @@
   "parked_until": "2027-01-18T23:20:44Z"
  },
  "sears": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T23:44:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-19T23:44:29Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:44:29Z",
+  "last_status": "ok",
+  "name": "Sears",
+  "no_rate_count": 0
  },
  "second-edit": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T23:45:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T23:45:08Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:45:08Z",
+  "last_status": "ok",
+  "name": "Second Edit",
+  "no_rate_count": 0
  },
  "second-wind": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:45:47Z",
+  "last_status": "pay_only",
+  "name": "Second Wind",
+  "parked_until": "2027-01-18T23:45:47Z"
  },
  "secretlab": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:46:26Z",
+  "last_status": "pay_only",
+  "name": "Secretlab",
+  "parked_until": "2027-01-18T23:46:26Z"
  },
  "selfridges": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T23:47:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-19T23:47:05Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:47:05Z",
+  "last_status": "ok",
+  "name": "Selfridges",
+  "no_rate_count": 0
  },
  "sennheiser": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T23:47:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T23:47:44Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:47:44Z",
+  "last_status": "ok",
+  "name": "Sennheiser",
+  "no_rate_count": 0,
+  "terms": [
+   "The store also shows a welcome discount code for first purchases."
+  ]
  },
  "sephora": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T23:48:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T23:48:23Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:48:23Z",
+  "last_status": "ok",
+  "name": "Sephora",
+  "no_rate_count": 0,
+  "terms": [
+   "Sephora Singapore typically issues its own promo codes around newsletter and app signup, first-order welcome offers, gift-with-purchase minimums, headline 9.9, 11.11, 12.12 events, and Beauty Pass Weekend previews."
+  ]
  },
  "sg-homemade": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:49:01Z",
+  "last_status": "pay_only",
+  "name": "SG Homemade",
+  "parked_until": "2027-01-18T23:49:01Z"
  },
  "sg-mattress": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:49:40Z",
+  "last_status": "pay_only",
+  "name": "SG Mattress",
+  "parked_until": "2027-01-18T23:49:40Z"
  },
  "sg-organic": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:50:18Z",
+  "last_status": "pay_only",
+  "name": "SG Organic",
+  "parked_until": "2027-01-18T23:50:18Z"
  },
  "sg-pilates": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:50:58Z",
+  "last_status": "pay_only",
+  "name": "SG PILATES",
+  "parked_until": "2027-01-18T23:50:58Z"
  },
  "sgtoydisplay": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:51:36Z",
+  "last_status": "no_rate",
+  "name": "Sgtoydisplay",
+  "no_rate_count": 1
  },
  "sharp-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T23:52:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.4
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.4
+   }
+  },
+  "current_since": "2026-12-19T23:52:15Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:52:15Z",
+  "last_status": "ok",
+  "name": "Sharp",
+  "no_rate_count": 0
  },
  "shein": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T23:52:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T23:52:54Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:52:54Z",
+  "last_status": "ok",
+  "name": "SHEIN",
+  "no_rate_count": 0,
+  "terms": [
+   "SHEIN first order deal SG",
+   "First-time SHEIN SG shoppers can typically unlock a welcome discount at signup on the SHEIN app or sg.shein.com, applied at checkout via a promo code or auto-applied on the first order."
+  ]
  },
  "shimmer-and-light": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:53:32Z",
+  "last_status": "pay_only",
+  "name": "Shimmer & Light",
+  "parked_until": "2027-01-18T23:53:32Z"
  },
  "shinno-tea": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:54:11Z",
+  "last_status": "pay_only",
+  "name": "Shinno Tea",
+  "parked_until": "2027-01-18T23:54:11Z"
  },
  "shiroi": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:54:50Z",
+  "last_status": "pay_only",
+  "name": "Shiroi",
+  "parked_until": "2027-01-18T23:54:50Z"
  },
  "shop-the-paw": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:55:30Z",
+  "last_status": "pay_only",
+  "name": "Shop The Paw",
+  "parked_until": "2027-01-18T23:55:30Z"
  },
  "shopbop": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T23:56:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-19T23:56:09Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:56:09Z",
+  "last_status": "ok",
+  "name": "Shopbop",
+  "no_rate_count": 0
  },
  "shopee-official-store": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T23:56:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.8
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.8
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.8
+   }
+  },
+  "current_since": "2026-12-19T23:56:47Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:56:47Z",
+  "last_status": "ok",
+  "name": "Shopee Official Store",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers",
+   "Capped at $1.27 per item",
+   "Capped at $3 per item"
+  ]
  },
  "shopee-supermarket": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T23:57:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T23:57:26Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:57:26Z",
+  "last_status": "ok",
+  "name": "Shopee Supermarket",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers (Capped at $5)",
+   "Capped at $5 per item",
+   "Existing Customers (Capped at $3)"
+  ]
  },
  "shopify-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-19T23:58:05Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 25.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-19T23:58:05Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:58:05Z",
+  "last_status": "ok",
+  "name": "Shopify",
+  "no_rate_count": 0,
+  "terms": [
+   "ShopBack cashback applies to eligible new sign-ups at the current published rate on the Shopify SG merchant page.",
+   "Shopify typically offers a 3-day free trial with a follow-on introductory month at a nominal fee (historically $1 for the first month) for new customers on paid plans."
+  ]
  },
  "shopsassydream": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:58:45Z",
+  "last_status": "no_rate",
+  "name": "SHOP SASSY DREAM",
+  "no_rate_count": 1
  },
  "shunji-matsuo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-19T23:59:23Z",
+  "last_status": "pay_only",
+  "name": "Shunji Matsuo",
+  "parked_until": "2027-01-18T23:59:23Z"
  },
  "shure": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T00:00:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T00:00:03Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:00:03Z",
+  "last_status": "ok",
+  "name": "Shure",
+  "no_rate_count": 0
  },
  "sierra-trading-post": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T00:00:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-20T00:00:42Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:00:42Z",
+  "last_status": "ok",
+  "name": "Sierra Trading Post",
+  "no_rate_count": 0
  },
  "silk-stories": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:01:20Z",
+  "last_status": "pay_only",
+  "name": "Silk Stories",
+  "parked_until": "2027-01-19T00:01:20Z"
  },
  "silkn": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:01:59Z",
+  "last_status": "pay_only",
+  "name": "Silk'n",
+  "parked_until": "2027-01-19T00:01:59Z"
  },
  "simmons": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T00:02:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T00:02:38Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:02:38Z",
+  "last_status": "ok",
+  "name": "Simmons",
+  "no_rate_count": 0
  },
  "simple-human": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:03:17Z",
+  "last_status": "pay_only",
+  "name": "Simple human",
+  "parked_until": "2027-01-19T00:03:17Z"
  },
  "simple-wellness": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:03:55Z",
+  "last_status": "pay_only",
+  "name": "Simple Wellness",
+  "parked_until": "2027-01-19T00:03:55Z"
  },
  "simply-dreams": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:04:34Z",
+  "last_status": "pay_only",
+  "name": "Simply Dreams",
+  "parked_until": "2027-01-19T00:04:34Z"
  },
  "simply-rays": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:05:12Z",
+  "last_status": "pay_only",
+  "name": "SIMPLY RAYS",
+  "parked_until": "2027-01-19T00:05:12Z"
  },
  "simscities-store": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:05:52Z",
+  "last_status": "pay_only",
+  "name": "SIMSCITIES.STORE",
+  "parked_until": "2027-01-19T00:05:52Z"
  },
  "simzwerkz": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:06:31Z",
+  "last_status": "pay_only",
+  "name": "Simz Werkz",
+  "parked_until": "2027-01-19T00:06:31Z"
  },
  "sin-tat-toys": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:07:09Z",
+  "last_status": "pay_only",
+  "name": "Sin Tat Toys",
+  "parked_until": "2027-01-19T00:07:09Z"
  },
  "sinfulcakes": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:07:48Z",
+  "last_status": "pay_only",
+  "name": "Sinful Cakes",
+  "parked_until": "2027-01-19T00:07:48Z"
  },
  "singapore-home-skincare": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:08:26Z",
+  "last_status": "pay_only",
+  "name": "Singapore Home Skincare",
+  "parked_until": "2027-01-19T00:08:26Z"
  },
  "singlife": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T00:09:06Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "Insurance",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-20T00:09:06Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:09:06Z",
+  "last_status": "ok",
+  "name": "Singlife",
+  "no_rate_count": 0,
+  "terms": [
+   "Does Singlife have a new customer discount in Singapore?",
+   "Some Singlife offers are for new customers only: Singlife sets eligibility for each promotion, and its car insurance promo code terms, for example, have stated that the code applies to new customers only."
+  ]
  },
  "siong-door": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T00:09:45Z",
+  "last_status": "pay_only",
+  "name": "Siong Door",
+  "parked_until": "2027-01-19T00:09:45Z"
  },
  "sk-ii": {
   "first_seen": "2026-12-19T03:29:04Z"
