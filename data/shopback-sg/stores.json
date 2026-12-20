@@ -7146,11 +7146,36 @@
     "unit": "%",
     "up_to": false,
     "value": 4.2
-   }
+   },
+   "tiers": [
+    {
+     "label": "New iShopChangi customers (Beauty & Alcohol only)",
+     "rate": {
+      "unit": "%",
+      "value": 4.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Existing iShopChangi customers (Beauty & Alcohol only)",
+     "rate": {
+      "unit": "%",
+      "value": 1.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T14:51:35Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T14:51:35Z",
+  "last_checked": "2026-12-20T18:06:52Z",
   "last_status": "ok",
   "name": "iShopChangi",
   "no_rate_count": 0
@@ -7200,8 +7225,9 @@
    }
   },
   "current_since": "2026-12-19T14:54:11Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T14:54:11Z",
+  "last_checked": "2026-12-20T18:07:33Z",
   "last_status": "ok",
   "name": "Jabra",
   "no_rate_count": 0
@@ -7448,8 +7474,9 @@
    }
   },
   "current_since": "2026-12-19T15:45:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T15:45:22Z",
+  "last_checked": "2026-12-20T18:08:13Z",
   "last_status": "ok",
   "name": "Kaspersky",
   "no_rate_count": 0
@@ -7569,8 +7596,9 @@
    }
   },
   "current_since": "2026-12-19T15:48:30Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T15:48:30Z",
+  "last_checked": "2026-12-20T18:08:54Z",
   "last_status": "ok",
   "name": "Kenwood Singapore",
   "no_rate_count": 0
@@ -7606,18 +7634,19 @@
    }
   },
   "current_since": "2026-12-19T15:50:06Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T15:50:06Z",
+  "last_checked": "2026-12-20T18:09:35Z",
   "last_status": "ok",
   "name": "KICKS CREW",
   "no_rate_count": 0
  },
  "kids": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T15:50:37Z",
+  "last_checked": "2026-12-20T18:10:16Z",
   "last_status": "no_rate",
   "name": "Kids",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "kiehls": {
   "best": {
@@ -7695,18 +7724,19 @@
    }
   },
   "current_since": "2026-12-19T15:54:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T15:54:15Z",
+  "last_checked": "2026-12-20T18:10:57Z",
   "last_status": "ok",
   "name": "Kinohimitsu",
   "no_rate_count": 0
  },
  "kinokuniya": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T15:54:46Z",
+  "last_checked": "2026-12-20T18:11:38Z",
   "last_status": "no_rate",
   "name": "Kinokuniya",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "kit-combat-fitness": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -7739,8 +7769,9 @@
    }
   },
   "current_since": "2026-12-19T15:56:20Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T15:56:20Z",
+  "last_checked": "2026-12-20T18:12:19Z",
   "last_status": "ok",
   "name": "Kiwi.com",
   "no_rate_count": 0
@@ -7777,10 +7808,10 @@
  },
  "klik-hotel": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T15:57:22Z",
+  "last_checked": "2026-12-20T18:13:00Z",
   "last_status": "no_rate",
   "name": "KlikHotel",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "klook-promo-code": {
   "best": {
@@ -7803,8 +7834,9 @@
    }
   },
   "current_since": "2026-12-19T15:57:54Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T15:57:54Z",
+  "last_checked": "2026-12-20T18:13:41Z",
   "last_status": "ok",
   "name": "Klook SG",
   "no_rate_count": 0
@@ -7867,8 +7899,9 @@
    }
   },
   "current_since": "2026-12-19T15:59:59Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T15:59:59Z",
+  "last_checked": "2026-12-20T18:14:21Z",
   "last_status": "ok",
   "name": "Kohl's",
   "no_rate_count": 0
@@ -7896,10 +7929,10 @@
  },
  "l1vin": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T16:02:04Z",
+  "last_checked": "2026-12-20T18:15:02Z",
   "last_status": "no_rate",
   "name": "l1vin",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "la-peche-swim": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -7976,8 +8009,9 @@
    }
   },
   "current_since": "2026-12-19T16:48:06Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T16:48:06Z",
+  "last_checked": "2026-12-20T18:15:43Z",
   "last_status": "ok",
   "name": "Lane Crawford",
   "no_rate_count": 0
@@ -8006,8 +8040,9 @@
    }
   },
   "current_since": "2026-12-19T16:49:08Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T16:49:08Z",
+  "last_checked": "2026-12-20T18:16:24Z",
   "last_status": "ok",
   "name": "LastPass",
   "no_rate_count": 0
@@ -8029,8 +8064,9 @@
    }
   },
   "current_since": "2026-12-19T16:49:39Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T16:49:39Z",
+  "last_checked": "2026-12-20T18:17:05Z",
   "last_status": "ok",
   "name": "Laters.com",
   "no_rate_count": 0
@@ -8052,8 +8088,9 @@
    }
   },
   "current_since": "2026-12-19T16:50:10Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T16:50:10Z",
+  "last_checked": "2026-12-20T18:17:45Z",
   "last_status": "ok",
   "name": "LatestBuy",
   "no_rate_count": 0
@@ -8145,8 +8182,9 @@
    }
   },
   "current_since": "2026-12-19T16:51:43Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T16:51:43Z",
+  "last_checked": "2026-12-20T18:18:26Z",
   "last_status": "ok",
   "name": "Lazada Official Store",
   "no_rate_count": 0
@@ -8234,8 +8272,9 @@
    }
   },
   "current_since": "2026-12-19T16:55:19Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T16:55:19Z",
+  "last_checked": "2026-12-20T18:19:07Z",
   "last_status": "ok",
   "name": "LEGO.com",
   "no_rate_count": 0
@@ -8264,11 +8303,18 @@
    }
   },
   "current_since": "2026-12-19T16:56:21Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T16:56:21Z",
+  "last_checked": "2026-12-20T18:19:48Z",
   "last_status": "ok",
   "name": "Lendela",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "You won't get Cashback on:",
+    "text": "Loans that are not disbursed within 14 days from the date of application"
+   }
+  ]
  },
  "lenovo": {
   "best": {
@@ -8287,8 +8333,9 @@
    }
   },
   "current_since": "2026-12-19T16:56:52Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T16:56:52Z",
+  "last_checked": "2026-12-20T18:20:29Z",
   "last_status": "ok",
   "name": "Lenovo",
   "no_rate_count": 0
@@ -8345,8 +8392,9 @@
    }
   },
   "current_since": "2026-12-19T16:59:58Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T16:59:58Z",
+  "last_checked": "2026-12-20T18:21:09Z",
   "last_status": "ok",
   "name": "LG",
   "no_rate_count": 0
@@ -8375,8 +8423,9 @@
    }
   },
   "current_since": "2026-12-19T17:01:01Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:01:01Z",
+  "last_checked": "2026-12-20T18:21:50Z",
   "last_status": "ok",
   "name": "Liforme",
   "no_rate_count": 0
@@ -8431,10 +8480,10 @@
  },
  "limited-offers": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:03:35Z",
+  "last_checked": "2026-12-20T18:22:31Z",
   "last_status": "no_rate",
   "name": "Limited Offers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "limwoodgourmet": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -8530,18 +8579,19 @@
    }
   },
   "current_since": "2026-12-19T17:41:52Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:41:52Z",
+  "last_checked": "2026-12-20T18:23:12Z",
   "last_status": "ok",
   "name": "LN-CC",
   "no_rate_count": 0
  },
  "loccitane-canada": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:42:23Z",
+  "last_checked": "2026-12-20T18:23:53Z",
   "last_status": "no_rate",
   "name": "L'occitane Canada",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "loft-home-furniture": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -8574,8 +8624,9 @@
    }
   },
   "current_since": "2026-12-19T17:43:56Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:43:56Z",
+  "last_checked": "2026-12-20T18:24:33Z",
   "last_status": "ok",
   "name": "Lookfantastic Singapore",
   "no_rate_count": 0
@@ -8596,17 +8647,17 @@
  },
  "lorna-jane": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:45:28Z",
+  "last_checked": "2026-12-20T18:25:14Z",
   "last_status": "no_rate",
   "name": "Lorna Jane",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "love-and-co": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:46:00Z",
+  "last_checked": "2026-12-20T18:25:55Z",
   "last_status": "no_rate",
   "name": "Cashback, Promo Codes + Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "love-bonito": {
   "best": {
@@ -8669,8 +8720,9 @@
    }
   },
   "current_since": "2026-12-19T17:48:04Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:48:04Z",
+  "last_checked": "2026-12-20T18:26:36Z",
   "last_status": "ok",
   "name": "Lovehoney",
   "no_rate_count": 0
@@ -8776,8 +8828,9 @@
    }
   },
   "current_since": "2026-12-19T17:51:10Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:51:10Z",
+  "last_checked": "2026-12-20T18:27:17Z",
   "last_status": "ok",
   "name": "lululemon",
   "no_rate_count": 0
@@ -8831,11 +8884,28 @@
     "unit": "%",
     "up_to": false,
     "value": 3.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "Hotels, Cruise, Experience, Insurance, Tours, Car",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "All other activities",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T17:54:17Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:54:17Z",
+  "last_checked": "2026-12-20T18:27:58Z",
   "last_status": "ok",
   "name": "Luxury Escapes",
   "no_rate_count": 0
@@ -8871,8 +8941,9 @@
    }
   },
   "current_since": "2026-12-19T17:55:50Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:55:50Z",
+  "last_checked": "2026-12-20T18:28:38Z",
   "last_status": "ok",
   "name": "LyLo",
   "no_rate_count": 0
@@ -8901,8 +8972,9 @@
    }
   },
   "current_since": "2026-12-19T17:56:52Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:56:52Z",
+  "last_checked": "2026-12-20T18:29:19Z",
   "last_status": "ok",
   "name": "MAC Cosmetics",
   "no_rate_count": 0
@@ -8924,8 +8996,9 @@
    }
   },
   "current_since": "2026-12-19T17:57:24Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:57:24Z",
+  "last_checked": "2026-12-20T18:30:00Z",
   "last_status": "ok",
   "name": "MacPaw",
   "no_rate_count": 0
@@ -8947,18 +9020,19 @@
    }
   },
   "current_since": "2026-12-19T17:57:55Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:57:55Z",
+  "last_checked": "2026-12-20T18:30:41Z",
   "last_status": "ok",
   "name": "Macy's Singapore",
   "no_rate_count": 0
  },
  "madam-partum": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:58:26Z",
+  "last_checked": "2026-12-20T18:31:22Z",
   "last_status": "no_rate",
   "name": "Madam Partum",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "madametussauds": {
   "best": {
@@ -8977,8 +9051,9 @@
    }
   },
   "current_since": "2026-12-19T17:58:56Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:58:56Z",
+  "last_checked": "2026-12-20T18:32:03Z",
   "last_status": "ok",
   "name": "Madame Tussauds Singapore",
   "no_rate_count": 0
