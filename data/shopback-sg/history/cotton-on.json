@@ -11,5 +11,30 @@
    "unit": "%",
    "value": 10.0
   }
+ },
+ {
+  "from": "2026-12-20T17:19:13Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "tiers": [
+   {
+    "label": "Cotton On new customer",
+    "rate": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "Cotton On existing customer",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    }
+   }
+  ],
+  "to": "2026-12-20T17:19:13Z"
  }
 ]

@@ -7,5 +7,46 @@
    "value": 1.0
   },
   "to": "2026-12-19T17:50:08Z"
+ },
+ {
+  "from": "2026-12-20T17:09:31Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "standard": {
+   "unit": "%",
+   "value": 1.0
+  },
+  "tiers": [
+   {
+    "label": "Flights",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   },
+   {
+    "label": "Others",
+    "rate": {
+     "unit": "%",
+     "value": 0.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-20T17:09:31Z",
+  "upsized": {
+   "unit": "%",
+   "value": 2.5
+  }
  }
 ]

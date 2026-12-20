@@ -661,18 +661,18 @@
    "value": 55.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
-    "value": 55.0
+    "value": 52.0
    }
   },
-  "current_since": "2026-12-20T09:54:16Z",
+  "current_since": "2026-12-20T17:15:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:54:16Z",
+  "last_checked": "2026-12-20T17:15:59Z",
   "last_status": "ok",
   "name": "Allianz Travel Insurance",
   "no_rate_count": 0
@@ -1964,47 +1964,28 @@
  },
  "booking-com": {
   "best": {
-   "at": "2026-12-19T07:06:54Z",
+   "at": "2026-12-20T17:08:52Z",
    "unit": "%",
    "up_to": false,
-   "value": 5.5
+   "value": 8.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 5.5
+    "value": 8.0
    },
-   "tiers": [
-    {
-     "label": "Stays",
-     "rate": {
-      "unit": "%",
-      "value": 5.5
-     }
-    },
-    {
-     "label": "Car Rental",
-     "rate": {
-      "unit": "%",
-      "value": 5.0
-     }
-    },
-    {
-     "label": "Attractions",
-     "rate": {
-      "unit": "%",
-      "value": 4.5
-     }
-    }
-   ]
+   "upsized": {
+    "unit": "%",
+    "value": 8.0
+   }
   },
-  "current_since": "2026-12-19T07:06:54Z",
+  "current_since": "2026-12-20T17:08:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T12:00:26Z",
+  "last_checked": "2026-12-20T17:08:52Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -2647,12 +2628,12 @@
    "value": 100.0
   },
   "category": "Electronics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 100.0
+    "value": 60.0
    },
    "standard": {
     "unit": "%",
@@ -2660,12 +2641,12 @@
    },
    "tiers": [
     {
-     "cap": "Capped at $38.46 per order",
-     "cap_amount": 38.46,
+     "cap": "Capped at $33.33 per order",
+     "cap_amount": 33.33,
      "label": "All Customers",
      "rate": {
       "unit": "%",
-      "value": 100.0
+      "value": 60.0
      },
      "standard": {
       "unit": "%",
@@ -2675,18 +2656,18 @@
    ],
    "upsized": {
     "unit": "%",
-    "value": 100.0
+    "value": 60.0
    }
   },
-  "current_since": "2026-12-19T08:08:20Z",
+  "current_since": "2026-12-20T17:12:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T14:09:48Z",
+  "last_checked": "2026-12-20T17:12:05Z",
   "last_status": "ok",
   "name": "Cinch",
   "no_rate_count": 0,
   "terms": [
-   "Capped at $38.46 per order"
+   "Capped at $33.33 per order"
   ]
  },
  "circle-dna": {
@@ -3158,22 +3139,34 @@
    "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
+    "value": 6.0
    },
-   "upsized": {
-    "unit": "%",
-    "value": 10.0
-   }
+   "tiers": [
+    {
+     "label": "Cotton On new customer",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Cotton On existing customer",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-19T08:58:11Z",
+  "current_since": "2026-12-20T17:19:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T14:22:07Z",
+  "last_checked": "2026-12-20T17:19:13Z",
   "last_status": "ok",
   "name": "Cotton On",
   "no_rate_count": 0
@@ -3232,26 +3225,18 @@
    "value": 15.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 15.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 6.6
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 15.0
+    "value": 3.5
    }
   },
-  "current_since": "2026-12-19T09:00:15Z",
+  "current_since": "2026-12-20T17:17:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T14:23:25Z",
+  "last_checked": "2026-12-20T17:17:17Z",
   "last_status": "ok",
   "name": "Crocs",
   "no_rate_count": 0
@@ -4374,24 +4359,32 @@
  },
  "emirates": {
   "best": {
-   "at": "2026-12-19T10:52:49Z",
+   "at": "2026-12-20T17:10:48Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.0
+   "value": 3.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 3.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.0
    }
   },
-  "current_since": "2026-12-19T10:52:49Z",
+  "current_since": "2026-12-20T17:10:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T15:17:20Z",
+  "last_checked": "2026-12-20T17:10:48Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -4742,22 +4735,41 @@
    "value": 10.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
+    "value": 6.0
    },
-   "upsized": {
-    "unit": "%",
-    "value": 10.0
-   }
+   "tiers": [
+    {
+     "label": "Activities",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Car Rental",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Hotels",
+     "rate": {
+      "unit": "%",
+      "value": 5.5
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-20T13:04:18Z",
+  "current_since": "2026-12-20T17:14:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T13:04:18Z",
+  "last_checked": "2026-12-20T17:14:41Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -6280,8 +6292,9 @@
    }
   },
   "current_since": "2026-12-19T13:11:28Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:11:28Z",
+  "last_checked": "2026-12-20T17:20:31Z",
   "last_status": "ok",
   "name": "Hellotickets",
   "no_rate_count": 0
@@ -6324,8 +6337,9 @@
    }
   },
   "current_since": "2026-12-19T13:13:32Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:13:32Z",
+  "last_checked": "2026-12-20T17:21:09Z",
   "last_status": "ok",
   "name": "Hideme VPN",
   "no_rate_count": 0
@@ -6397,8 +6411,9 @@
    }
   },
   "current_since": "2026-12-19T13:49:02Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:49:02Z",
+  "last_checked": "2026-12-20T17:21:48Z",
   "last_status": "ok",
   "name": "HLAS Travel Protect360",
   "no_rate_count": 0
@@ -6411,22 +6426,22 @@
    "value": 8.4
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.0
+    "value": 7.0
    },
    "upsized": {
     "unit": "%",
-    "value": 8.0
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-20T04:13:51Z",
+  "current_since": "2026-12-20T17:10:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:13:51Z",
+  "last_checked": "2026-12-20T17:10:09Z",
   "last_status": "ok",
   "name": "H&M",
   "no_rate_count": 0
@@ -6440,10 +6455,10 @@
  },
  "home-living": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:50:35Z",
+  "last_checked": "2026-12-20T17:22:27Z",
   "last_status": "no_rate",
   "name": "Home & Living",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "homeseek": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -6483,8 +6498,9 @@
    }
   },
   "current_since": "2026-12-19T13:52:40Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:52:40Z",
+  "last_checked": "2026-12-20T17:23:06Z",
   "last_status": "ok",
   "name": "HopeGoo",
   "no_rate_count": 0
@@ -6513,8 +6529,9 @@
    }
   },
   "current_since": "2026-12-19T13:53:42Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:53:42Z",
+  "last_checked": "2026-12-20T17:23:45Z",
   "last_status": "ok",
   "name": "Hostelworld",
   "no_rate_count": 0
@@ -6536,8 +6553,9 @@
    }
   },
   "current_since": "2026-12-19T13:54:13Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:54:13Z",
+  "last_checked": "2026-12-20T17:24:24Z",
   "last_status": "ok",
   "name": "Hostinger",
   "no_rate_count": 0
@@ -6559,8 +6577,9 @@
    }
   },
   "current_since": "2026-12-19T13:54:44Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:54:44Z",
+  "last_checked": "2026-12-20T17:25:03Z",
   "last_status": "ok",
   "name": "Hotels.com",
   "no_rate_count": 0
@@ -6582,8 +6601,9 @@
    }
   },
   "current_since": "2026-12-19T13:55:16Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:55:16Z",
+  "last_checked": "2026-12-20T17:25:42Z",
   "last_status": "ok",
   "name": "Hotter shoes",
   "no_rate_count": 0
@@ -6626,8 +6646,9 @@
    }
   },
   "current_since": "2026-12-19T13:57:20Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:57:20Z",
+  "last_checked": "2026-12-20T17:26:20Z",
   "last_status": "ok",
   "name": "HP",
   "no_rate_count": 0
@@ -6649,8 +6670,9 @@
    }
   },
   "current_since": "2026-12-19T13:57:51Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:57:51Z",
+  "last_checked": "2026-12-20T17:26:59Z",
   "last_status": "ok",
   "name": "HSBC Advance Credit Card",
   "no_rate_count": 0
@@ -6672,8 +6694,9 @@
    }
   },
   "current_since": "2026-12-19T13:58:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:58:22Z",
+  "last_checked": "2026-12-20T17:27:38Z",
   "last_status": "ok",
   "name": "HSBC Live+ Card",
   "no_rate_count": 0
@@ -6695,8 +6718,9 @@
    }
   },
   "current_since": "2026-12-19T13:58:54Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:58:54Z",
+  "last_checked": "2026-12-20T17:28:17Z",
   "last_status": "ok",
   "name": "HSBC Revolution Credit Card",
   "no_rate_count": 0
@@ -6718,18 +6742,19 @@
    }
   },
   "current_since": "2026-12-19T13:59:25Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:59:25Z",
+  "last_checked": "2026-12-20T17:28:55Z",
   "last_status": "ok",
   "name": "HSBC TravelOne Credit Card",
   "no_rate_count": 0
  },
  "humming-flowers-and-gifts": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T13:59:56Z",
+  "last_checked": "2026-12-20T17:29:33Z",
   "last_status": "no_rate",
   "name": "Humming Flowers & Gifts",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "hurom": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -6811,8 +6836,9 @@
    }
   },
   "current_since": "2026-12-19T14:05:09Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T14:05:09Z",
+  "last_checked": "2026-12-20T17:30:12Z",
   "last_status": "ok",
   "name": "Hypershell",
   "no_rate_count": 0
@@ -6834,8 +6860,9 @@
    }
   },
   "current_since": "2026-12-19T14:05:40Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T14:05:40Z",
+  "last_checked": "2026-12-20T17:30:52Z",
   "last_status": "ok",
   "name": "I Prefer Hotel Rewards",
   "no_rate_count": 0
@@ -6855,36 +6882,21 @@
    "value": 12.0
   },
   "category": "Health",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 12.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 0.5
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 12.0
    }
   },
-  "current_since": "2026-12-20T04:14:30Z",
+  "current_since": "2026-12-20T17:14:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:14:30Z",
+  "last_checked": "2026-12-20T17:14:01Z",
   "last_status": "ok",
   "name": "iHerb",
-  "no_rate_count": 0,
-  "terms": [
-   "iHerb collects Singapore's 9% GST when you pay, so no courier bill follows, and when iHerb runs free shipping it applies above a minimum spend.",
-   "iHerb's Trial Prices (also referred to as Trial Products) are limited-time first-time discounted prices on selected brands or SKUs, designed to let shoppers try a new product at a lower entry price.",
-   "Larger tubs deliver a lower per-serve cost, and Trial Prices on newer brands can undercut everyday pricing on a first purchase.",
-   "Trial Prices on a first-time SKU can lower the entry price further, and adding a sitewide iHerb-issued code above its qualifying spend threshold reduces the checkout total on regular-price items.",
-   "Between headline events, Weekly Specials refresh brand and SKU discounts on rotation, and Trial Prices offer first-time entry pricing on selected products throughout the year."
-  ]
+  "no_rate_count": 0
  },
  "ihg": {
   "best": {
@@ -6903,8 +6915,9 @@
    }
   },
   "current_since": "2026-12-19T14:07:13Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T14:07:13Z",
+  "last_checked": "2026-12-20T17:31:30Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -7009,8 +7022,9 @@
    }
   },
   "current_since": "2026-12-19T14:47:27Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T14:47:27Z",
+  "last_checked": "2026-12-20T17:32:09Z",
   "last_status": "ok",
   "name": "Insta360",
   "no_rate_count": 0
@@ -7032,8 +7046,9 @@
    }
   },
   "current_since": "2026-12-19T14:47:59Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T14:47:59Z",
+  "last_checked": "2026-12-20T17:32:48Z",
   "last_status": "ok",
   "name": "Instant Pot",
   "no_rate_count": 0
@@ -7069,8 +7084,9 @@
    }
   },
   "current_since": "2026-12-19T14:49:31Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T14:49:31Z",
+  "last_checked": "2026-12-20T17:33:26Z",
   "last_status": "ok",
   "name": "In Time Incense",
   "no_rate_count": 0
@@ -7240,34 +7256,21 @@
    "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 1.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.0
+    "value": 3.5
    }
   },
-  "current_since": "2026-12-19T14:57:50Z",
+  "current_since": "2026-12-20T17:18:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:16:26Z",
+  "last_checked": "2026-12-20T17:18:35Z",
   "last_status": "ok",
   "name": "JD Sports",
-  "no_rate_count": 0,
-  "terms": [
-   "JD Sports Singapore typically issues its own promo codes around newsletter sign-up, first-order welcome offers, app-only campaigns and headline sale windows (9.9, 11.11, 12.12, GSS, Black Friday).",
-   "Yes, JD Sports publishes its own promo codes on its site and in its email newsletter, usually tied to sign-up, first orders and sale windows.",
-   "The site states its products are 100% authentic, and its returns policy accepts unworn items in original condition and packaging within 30 days of receiving them, with refunds made to the original payment method."
-  ]
+  "no_rate_count": 0
  },
  "jeep-sing-fashion": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -7624,30 +7627,21 @@
    "value": 8.4
   },
   "category": "Cosmetics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.4
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-19T15:51:08Z",
+  "current_since": "2026-12-20T17:19:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:19:02Z",
+  "last_checked": "2026-12-20T17:19:52Z",
   "last_status": "ok",
   "name": "Kiehl's",
-  "no_rate_count": 0,
-  "terms": [
-   "For online buyers in Singapore, kiehls.com.sg direct typically offers first-order promotions, Kiehl's Family Rewards points on every purchase, and free deluxe samples with orders above the published threshold.",
-   "Kiehl's first order deal Singapore",
-   "For a first purchase, enrol in Family Rewards and go through ShopBack Singapore before you pay to earn Cashback."
-  ]
+  "no_rate_count": 0
  },
  "kikstart": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -8704,23 +8698,56 @@
  },
  "lufthansa": {
   "best": {
-   "at": "2026-12-19T17:50:08Z",
+   "at": "2026-12-20T17:09:31Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.0
+   "value": 2.5
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 2.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.0
+   },
+   "tiers": [
+    {
+     "label": "Flights",
+     "rate": {
+      "unit": "%",
+      "value": 2.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    },
+    {
+     "label": "Others",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 2.5
    }
   },
-  "current_since": "2026-12-19T17:50:08Z",
+  "current_since": "2026-12-20T17:09:31Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T17:50:08Z",
+  "last_checked": "2026-12-20T17:09:31Z",
   "last_status": "ok",
   "name": "Lufthansa",
   "no_rate_count": 0
@@ -9919,17 +9946,34 @@
    "value": 14.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 14.0
-   }
+    "value": 3.5
+   },
+   "tiers": [
+    {
+     "label": "Others",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Excluded Styles & Welcome code",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-19T19:59:56Z",
+  "current_since": "2026-12-20T17:17:56Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T19:59:56Z",
+  "last_checked": "2026-12-20T17:17:56Z",
   "last_status": "ok",
   "name": "New Balance",
   "no_rate_count": 0
@@ -11329,12 +11373,12 @@
    "value": 15.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 15.0
+    "value": 5.0
    },
    "standard": {
     "unit": "%",
@@ -11342,12 +11386,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 15.0
+    "value": 5.0
    }
   },
-  "current_since": "2026-12-19T22:21:04Z",
+  "current_since": "2026-12-20T17:11:27Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:21:04Z",
+  "last_checked": "2026-12-20T17:11:27Z",
   "last_status": "ok",
   "name": "Puma SG",
   "no_rate_count": 0
@@ -12295,25 +12340,18 @@
    "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 4.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.0
+    "value": 2.0
    }
   },
-  "current_since": "2026-12-19T23:47:05Z",
+  "current_since": "2026-12-20T17:15:19Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T23:47:05Z",
+  "last_checked": "2026-12-20T17:15:19Z",
   "last_status": "ok",
   "name": "Selfridges",
   "no_rate_count": 0
@@ -13554,30 +13592,31 @@
  },
  "surfshark-vpn-sg": {
   "best": {
-   "at": "2026-12-20T02:09:00Z",
+   "at": "2026-12-20T17:12:44Z",
    "unit": "%",
    "up_to": false,
-   "value": 35.0
+   "value": 95.0
   },
   "category": "Tools & Services",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 35.0
+    "value": 95.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 95.0
    }
   },
-  "current_since": "2026-12-20T02:09:00Z",
+  "current_since": "2026-12-20T17:12:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:55:56Z",
+  "last_checked": "2026-12-20T17:12:44Z",
   "last_status": "ok",
   "name": "Surfshark VPN",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customer"
-  ]
+  "no_rate_count": 0
  },
  "surveywall": {
   "best": {
@@ -14746,32 +14785,70 @@
  },
  "trip-com-promo-code": {
   "best": {
-   "at": "2026-12-20T05:55:03Z",
+   "at": "2026-12-20T17:08:13Z",
    "unit": "%",
    "up_to": false,
-   "value": 6.0
+   "value": 18.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 18.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 6.0
+   },
+   "tiers": [
+    {
+     "label": "Airport Transfers",
+     "rate": {
+      "unit": "%",
+      "value": 18.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 16.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Car Rentals",
+     "rate": {
+      "unit": "%",
+      "value": 13.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 18.0
    }
   },
-  "current_since": "2026-12-20T05:55:03Z",
+  "current_since": "2026-12-20T17:08:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T05:55:03Z",
+  "last_checked": "2026-12-20T17:08:13Z",
   "last_status": "ok",
   "name": "Trip.com",
-  "no_rate_count": 0,
-  "terms": [
-   "Site-wide and category-specific codes appear during sales, usually with their own minimum spend or product limits.",
-   "New users can get a discount on their first flight booking and on a first booking made in the Trip.com app, and other codes arrive with sale campaigns in limited numbers.",
-   "No single card suits every booking, because Trip.com Singapore runs card promotions with several partner banks and each has its own discount, cap, minimum spend, booking types and release time."
-  ]
+  "no_rate_count": 0
  },
  "tripadvisor-sg": {
   "best": {
@@ -15132,59 +15209,21 @@
    "value": 7.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 2.5
-   },
-   "tiers": [
-    {
-     "label": "Regular Price & Sales Items",
-     "rate": {
-      "unit": "%",
-      "value": 7.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.5
-     }
-    },
-    {
-     "label": "Limited Offer Item & APP Member Exclusive Price items",
-     "rate": {
-      "unit": "%",
-      "value": 2.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.5
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 7.0
    }
   },
-  "current_since": "2026-12-20T06:09:54Z",
+  "current_since": "2026-12-20T17:13:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T06:09:54Z",
+  "last_checked": "2026-12-20T17:13:23Z",
   "last_status": "ok",
   "name": "Uniqlo",
-  "no_rate_count": 0,
-  "terms": [
-   "Refunds are typically processed within 30 days from when items are received back at the warehouse.",
-   "Uniqlo's own coupons include a welcome coupon for new accounts, a welcome coupon for new Uniqlo App users and a birthday coupon, each with its own minimum spend and validity.",
-   "Choose Click & Collect at checkout: Uniqlo Singapore delivers to any Uniqlo store except Changi Airport Terminal 1 for free, with no minimum spend.",
-   "Home delivery within Singapore is free once your order reaches Uniqlo's minimum spend, which is counted after coupons and discounts, and a flat fee applies below it."
-  ]
+  "no_rate_count": 0
  },
  "unix": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -16250,29 +16289,21 @@
    "value": 8.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.0
+    "value": 4.5
    }
   },
-  "current_since": "2026-12-20T08:55:37Z",
+  "current_since": "2026-12-20T17:16:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:55:37Z",
+  "last_checked": "2026-12-20T17:16:38Z",
   "last_status": "ok",
   "name": "ZALORA",
-  "no_rate_count": 0,
-  "terms": [
-   "Capped at $15.74 per order",
-   "If an item arrives defective, wrong or incomplete, contact ZALORA customer service within 7 days of delivery with an unboxing video and your order number."
-  ]
+  "no_rate_count": 0
  },
  "zchocolat": {
   "best": {
