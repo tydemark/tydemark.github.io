@@ -2582,6 +2582,7 @@
    "up_to": false,
    "value": 6.0
   },
+  "category": "Beauty Services",
   "changes": 0,
   "current": {
    "headline": {
@@ -2591,18 +2592,20 @@
    }
   },
   "current_since": "2026-12-19T08:06:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:06:15Z",
+  "last_checked": "2026-12-20T14:07:13Z",
   "last_status": "ok",
   "name": "Christophe Robin",
   "no_rate_count": 0
  },
  "christy-activewear": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:06:46Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T14:07:51Z",
+  "last_status": "pay_only",
   "name": "Christy Activewear",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T14:07:51Z"
  },
  "christy-ng": {
   "best": {
@@ -2611,31 +2614,30 @@
    "up_to": false,
    "value": 5.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 5.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
   "current_since": "2026-12-19T08:07:17Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:07:17Z",
+  "last_checked": "2026-12-20T14:08:30Z",
   "last_status": "ok",
   "name": "Christy Ng SG",
   "no_rate_count": 0
  },
  "chubbyco": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:07:48Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T14:09:09Z",
+  "last_status": "pay_only",
   "name": "ChubbyCo.",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T14:09:09Z"
  },
  "cinch": {
   "best": {
@@ -2644,6 +2646,7 @@
    "up_to": false,
    "value": 100.0
   },
+  "category": "Electronics",
   "changes": 0,
   "current": {
    "headline": {
@@ -2655,17 +2658,36 @@
     "unit": "%",
     "value": 30.0
    },
+   "tiers": [
+    {
+     "cap": "Capped at $38.46 per order",
+     "cap_amount": 38.46,
+     "label": "All Customers",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 30.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 100.0
    }
   },
   "current_since": "2026-12-19T08:08:20Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:08:20Z",
+  "last_checked": "2026-12-20T14:09:48Z",
   "last_status": "ok",
   "name": "Cinch",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $38.46 per order"
+  ]
  },
  "circle-dna": {
   "best": {
@@ -2674,25 +2696,19 @@
    "up_to": false,
    "value": 2.4
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 2.4
-   },
-   "standard": {
-    "unit": "%",
-    "value": 9.9
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 25.0
    }
   },
   "current_since": "2026-12-19T08:08:51Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:08:51Z",
+  "last_checked": "2026-12-20T14:10:26Z",
   "last_status": "ok",
   "name": "Circle DNA",
   "no_rate_count": 0
@@ -2704,6 +2720,7 @@
    "up_to": false,
    "value": 5.0
   },
+  "category": "Telco",
   "changes": 0,
   "current": {
    "headline": {
@@ -2713,8 +2730,9 @@
    }
   },
   "current_since": "2026-12-19T08:09:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:09:22Z",
+  "last_checked": "2026-12-20T14:11:05Z",
   "last_status": "ok",
   "name": "Circles.Life",
   "no_rate_count": 0
@@ -2726,21 +2744,19 @@
    "up_to": false,
    "value": 10.0
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
     "value": 10.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 25.0
    }
   },
   "current_since": "2026-12-19T08:09:53Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:09:53Z",
+  "last_checked": "2026-12-20T14:11:44Z",
   "last_status": "ok",
   "name": "Citi Cash Back+ Card",
   "no_rate_count": 0
@@ -2752,21 +2768,19 @@
    "up_to": false,
    "value": 0.5
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 0.5
-   },
-   "standard": {
-    "unit": "%",
-    "value": 7.0
    }
   },
   "current_since": "2026-12-19T08:10:24Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:10:24Z",
+  "last_checked": "2026-12-20T14:12:23Z",
   "last_status": "ok",
   "name": "Citilink",
   "no_rate_count": 0
@@ -2778,21 +2792,19 @@
    "up_to": false,
    "value": 10.0
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
     "value": 10.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 25.0
    }
   },
   "current_since": "2026-12-19T08:10:55Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:10:55Z",
+  "last_checked": "2026-12-20T14:13:03Z",
   "last_status": "ok",
   "name": "Citi PremierMiles Card",
   "no_rate_count": 0
@@ -2804,45 +2816,46 @@
    "up_to": false,
    "value": 10.0
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
     "value": 10.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 25.0
    }
   },
   "current_since": "2026-12-19T08:11:27Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:11:27Z",
+  "last_checked": "2026-12-20T14:13:41Z",
   "last_status": "ok",
   "name": "Citi Rewards Card",
   "no_rate_count": 0
  },
  "city-music": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:11:58Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T14:14:20Z",
+  "last_status": "pay_only",
   "name": "CITY MUSIC",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T14:14:20Z"
  },
  "citychain": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:12:29Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T14:14:58Z",
+  "last_status": "pay_only",
   "name": "City Chain",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T14:14:58Z"
  },
  "cityluxe": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:13:00Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T14:15:37Z",
+  "last_status": "pay_only",
   "name": "Cityluxe",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T14:15:37Z"
  },
  "citysmrt": {
   "best": {
@@ -2851,21 +2864,19 @@
    "up_to": false,
    "value": 10.0
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
     "value": 10.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 25.0
    }
   },
   "current_since": "2026-12-19T08:13:32Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:13:32Z",
+  "last_checked": "2026-12-20T14:16:16Z",
   "last_status": "ok",
   "name": "Citi SMRT Card",
   "no_rate_count": 0
@@ -2877,6 +2888,7 @@
    "up_to": false,
    "value": 20.0
   },
+  "category": "Lifestyle",
   "changes": 0,
   "current": {
    "headline": {
@@ -2886,8 +2898,9 @@
    }
   },
   "current_since": "2026-12-19T08:48:23Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:48:23Z",
+  "last_checked": "2026-12-20T14:16:55Z",
   "last_status": "ok",
   "name": "CJ ONSTYLE",
   "no_rate_count": 0
@@ -2899,6 +2912,7 @@
    "up_to": false,
    "value": 7.5
   },
+  "category": "Furniture & Decor",
   "changes": 0,
   "current": {
    "headline": {
@@ -2908,8 +2922,9 @@
    }
   },
   "current_since": "2026-12-19T08:48:54Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:48:54Z",
+  "last_checked": "2026-12-20T14:17:34Z",
   "last_status": "ok",
   "name": "Click & Grow",
   "no_rate_count": 0
@@ -2921,6 +2936,7 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Lifestyle",
   "changes": 0,
   "current": {
    "headline": {
@@ -2930,8 +2946,9 @@
    }
   },
   "current_since": "2026-12-19T08:49:25Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:49:25Z",
+  "last_checked": "2026-12-20T14:18:13Z",
   "last_status": "ok",
   "name": "Click&Boat",
   "no_rate_count": 0
@@ -2964,6 +2981,7 @@
    "up_to": false,
    "value": 5.0
   },
+  "category": "Cosmetics",
   "changes": 0,
   "current": {
    "headline": {
@@ -2973,8 +2991,9 @@
    }
   },
   "current_since": "2026-12-19T08:51:28Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:51:28Z",
+  "last_checked": "2026-12-20T14:18:52Z",
   "last_status": "ok",
   "name": "Coco & Eve",
   "no_rate_count": 0
@@ -2993,6 +3012,7 @@
    "up_to": false,
    "value": 1.0
   },
+  "category": "Games",
   "changes": 0,
   "current": {
    "headline": {
@@ -3002,8 +3022,9 @@
    }
   },
   "current_since": "2026-12-19T08:52:30Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:52:30Z",
+  "last_checked": "2026-12-20T14:19:31Z",
   "last_status": "ok",
   "name": "Codashop",
   "no_rate_count": 0
@@ -3029,6 +3050,7 @@
    "up_to": false,
    "value": 2.0
   },
+  "category": "Cosmetics",
   "changes": 0,
   "current": {
    "headline": {
@@ -3038,8 +3060,9 @@
    }
   },
   "current_since": "2026-12-19T08:54:03Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:54:03Z",
+  "last_checked": "2026-12-20T14:20:11Z",
   "last_status": "ok",
   "name": "ColourPop",
   "no_rate_count": 0
@@ -3065,6 +3088,7 @@
    "up_to": false,
    "value": 35.0
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
@@ -3074,8 +3098,9 @@
    }
   },
   "current_since": "2026-12-19T08:55:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:55:36Z",
+  "last_checked": "2026-12-20T14:20:49Z",
   "last_status": "ok",
   "name": "Coohom",
   "no_rate_count": 0
@@ -3087,6 +3112,7 @@
    "up_to": false,
    "value": 2.3
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -3096,8 +3122,9 @@
    }
   },
   "current_since": "2026-12-19T08:56:07Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:56:07Z",
+  "last_checked": "2026-12-20T14:21:28Z",
   "last_status": "ok",
   "name": "COS",
   "no_rate_count": 0
@@ -3130,6 +3157,7 @@
    "up_to": false,
    "value": 10.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -3143,8 +3171,9 @@
    }
   },
   "current_since": "2026-12-19T08:58:11Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:58:11Z",
+  "last_checked": "2026-12-20T14:22:07Z",
   "last_status": "ok",
   "name": "Cotton On",
   "no_rate_count": 0
@@ -3156,6 +3185,7 @@
    "up_to": false,
    "value": 18.0
   },
+  "category": "Online Learning",
   "changes": 0,
   "current": {
    "headline": {
@@ -3173,8 +3203,9 @@
    }
   },
   "current_since": "2026-12-19T08:58:42Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:58:42Z",
+  "last_checked": "2026-12-20T14:22:46Z",
   "last_status": "ok",
   "name": "Coursera",
   "no_rate_count": 0
@@ -3200,6 +3231,7 @@
    "up_to": false,
    "value": 15.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -3217,8 +3249,9 @@
    }
   },
   "current_since": "2026-12-19T09:00:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:00:15Z",
+  "last_checked": "2026-12-20T14:23:25Z",
   "last_status": "ok",
   "name": "Crocs",
   "no_rate_count": 0
@@ -3244,6 +3277,7 @@
    "up_to": false,
    "value": 2.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -3253,8 +3287,9 @@
    }
   },
   "current_since": "2026-12-19T09:01:48Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:01:48Z",
+  "last_checked": "2026-12-20T14:24:03Z",
   "last_status": "ok",
   "name": "Cruise Direct",
   "no_rate_count": 0
@@ -3266,6 +3301,7 @@
    "up_to": false,
    "value": 2.5
   },
+  "category": "Cosmetics",
   "changes": 0,
   "current": {
    "headline": {
@@ -3275,8 +3311,9 @@
    }
   },
   "current_since": "2026-12-19T09:02:19Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:02:19Z",
+  "last_checked": "2026-12-20T14:24:42Z",
   "last_status": "ok",
   "name": "Cult Beauty",
   "no_rate_count": 0
@@ -3288,6 +3325,7 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -3297,8 +3335,9 @@
    }
   },
   "current_since": "2026-12-19T09:02:51Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:02:51Z",
+  "last_checked": "2026-12-20T14:25:21Z",
   "last_status": "ok",
   "name": "Culture Kings",
   "no_rate_count": 0
@@ -3324,17 +3363,43 @@
    "up_to": false,
    "value": 100.0
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 100.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "New purchase (monthly)",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 30.0
+     }
+    },
+    {
+     "label": "New purchase (1 year and above)",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 30.0
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T09:04:25Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:04:25Z",
+  "last_checked": "2026-12-20T14:26:00Z",
   "last_status": "ok",
   "name": "Cyberghost VPN",
   "no_rate_count": 0
@@ -3346,6 +3411,7 @@
    "up_to": false,
    "value": 7.5
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
@@ -3355,8 +3421,9 @@
    }
   },
   "current_since": "2026-12-19T09:04:56Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:04:56Z",
+  "last_checked": "2026-12-20T14:26:38Z",
   "last_status": "ok",
   "name": "CyberLink",
   "no_rate_count": 0
@@ -3396,6 +3463,7 @@
    "up_to": false,
    "value": 10.0
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
@@ -3405,8 +3473,9 @@
    }
   },
   "current_since": "2026-12-19T09:07:31Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:07:31Z",
+  "last_checked": "2026-12-20T14:27:17Z",
   "last_status": "ok",
   "name": "DBS Altitude Visa Signature Card",
   "no_rate_count": 0
@@ -3418,6 +3487,7 @@
    "up_to": false,
    "value": 10.0
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
@@ -3427,8 +3497,9 @@
    }
   },
   "current_since": "2026-12-19T09:08:03Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:08:03Z",
+  "last_checked": "2026-12-20T14:27:56Z",
   "last_status": "ok",
   "name": "DBS yuu Visa Card",
   "no_rate_count": 0
@@ -3456,10 +3527,10 @@
  },
  "define-pc": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:55:47Z",
+  "last_checked": "2026-12-20T14:28:34Z",
   "last_status": "no_rate",
   "name": "Define PC",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "delegance": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -3475,6 +3546,7 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Electronics",
   "changes": 0,
   "current": {
    "headline": {
@@ -3484,8 +3556,9 @@
    }
   },
   "current_since": "2026-12-19T09:56:49Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:56:49Z",
+  "last_checked": "2026-12-20T14:29:13Z",
   "last_status": "ok",
   "name": "De'Longhi",
   "no_rate_count": 0
@@ -3513,10 +3586,10 @@
  },
  "digital-services": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:58:53Z",
+  "last_checked": "2026-12-20T14:29:52Z",
   "last_status": "no_rate",
   "name": "Digital Services",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "directasia": {
   "best": {
@@ -3525,6 +3598,7 @@
    "up_to": false,
    "value": 90.0
   },
+  "category": "Insurance",
   "changes": 0,
   "current": {
    "headline": {
@@ -3534,8 +3608,9 @@
    }
   },
   "current_since": "2026-12-19T09:59:25Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:59:25Z",
+  "last_checked": "2026-12-20T14:30:31Z",
   "last_status": "ok",
   "name": "DirectAsia Insurance",
   "no_rate_count": 0
@@ -3547,6 +3622,7 @@
    "up_to": false,
    "value": 2.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -3556,8 +3632,9 @@
    }
   },
   "current_since": "2026-12-19T09:59:56Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T09:59:56Z",
+  "last_checked": "2026-12-20T14:31:09Z",
   "last_status": "ok",
   "name": "Direct Ferries",
   "no_rate_count": 0
@@ -3569,6 +3646,7 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -3578,8 +3656,9 @@
    }
   },
   "current_since": "2026-12-19T10:00:27Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T10:00:27Z",
+  "last_checked": "2026-12-20T14:31:48Z",
   "last_status": "ok",
   "name": "Discover Cars",
   "no_rate_count": 0
@@ -3591,6 +3670,7 @@
    "up_to": false,
    "value": 15.0
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
@@ -3600,8 +3680,9 @@
    }
   },
   "current_since": "2026-12-19T10:00:58Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T10:00:58Z",
+  "last_checked": "2026-12-20T14:32:26Z",
   "last_status": "ok",
   "name": "Disney+",
   "no_rate_count": 0

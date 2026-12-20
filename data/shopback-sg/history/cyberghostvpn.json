@@ -6,6 +6,30 @@
    "up_to": false,
    "value": 100.0
   },
-  "to": "2026-12-19T09:04:25Z"
+  "tiers": [
+   {
+    "label": "New purchase (monthly)",
+    "rate": {
+     "unit": "%",
+     "value": 100.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 30.0
+    }
+   },
+   {
+    "label": "New purchase (1 year and above)",
+    "rate": {
+     "unit": "%",
+     "value": 100.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 30.0
+    }
+   }
+  ],
+  "to": "2026-12-20T14:26:00Z"
  }
 ]
