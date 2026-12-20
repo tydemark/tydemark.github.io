@@ -6,10 +6,29 @@
    "up_to": false,
    "value": 5.5
   },
-  "standard": {
-   "unit": "%",
-   "value": 5.5
-  },
-  "to": "2026-12-19T07:06:54Z"
+  "tiers": [
+   {
+    "label": "Stays",
+    "rate": {
+     "unit": "%",
+     "value": 5.5
+    }
+   },
+   {
+    "label": "Car Rental",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Attractions",
+    "rate": {
+     "unit": "%",
+     "value": 4.5
+    }
+   }
+  ],
+  "to": "2026-12-20T12:00:26Z"
  }
 ]

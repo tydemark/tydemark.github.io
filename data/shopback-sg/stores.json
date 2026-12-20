@@ -1634,17 +1634,19 @@
  },
  "bedding-affairs": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:02:38Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:44:15Z",
+  "last_status": "pay_only",
   "name": "Affairs Living",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:44:15Z"
  },
  "bedding-sg": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:03:10Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:44:54Z",
+  "last_status": "pay_only",
   "name": "Bedding SG",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:44:54Z"
  },
  "beddinginn": {
   "best": {
@@ -1653,6 +1655,7 @@
    "up_to": false,
    "value": 7.0
   },
+  "category": "Furniture & Decor",
   "changes": 0,
   "current": {
    "headline": {
@@ -1662,25 +1665,28 @@
    }
   },
   "current_since": "2026-12-19T06:03:41Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:03:41Z",
+  "last_checked": "2026-12-20T11:45:32Z",
   "last_status": "ok",
   "name": "Beddinginn",
   "no_rate_count": 0
  },
  "bedtribe": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:04:12Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:46:11Z",
+  "last_status": "pay_only",
   "name": "Bedtribe",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:46:11Z"
  },
  "belviore": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:04:43Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:46:49Z",
+  "last_status": "pay_only",
   "name": "Belviore",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:46:49Z"
  },
  "berjaya-hotels-and-resorts": {
   "best": {
@@ -1689,6 +1695,7 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -1698,8 +1705,9 @@
    }
   },
   "current_since": "2026-12-19T06:05:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:05:15Z",
+  "last_checked": "2026-12-20T11:47:28Z",
   "last_status": "ok",
   "name": "Berjaya Hotels and Resorts",
   "no_rate_count": 0
@@ -1711,6 +1719,7 @@
    "up_to": false,
    "value": 7.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -1720,12 +1729,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 8.4
+    "value": 7.0
    }
   },
   "current_since": "2026-12-19T06:57:00Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:57:00Z",
+  "last_checked": "2026-12-20T11:48:07Z",
   "last_status": "ok",
   "name": "Berrylook",
   "no_rate_count": 0
@@ -1737,6 +1747,7 @@
    "up_to": false,
    "value": 1.5
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -1746,8 +1757,9 @@
    }
   },
   "current_since": "2026-12-19T06:57:31Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:57:31Z",
+  "last_checked": "2026-12-20T11:48:46Z",
   "last_status": "ok",
   "name": "Best of Orlando",
   "no_rate_count": 0
@@ -1759,6 +1771,7 @@
    "up_to": false,
    "value": 2.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -1768,8 +1781,9 @@
    }
   },
   "current_since": "2026-12-19T06:58:02Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:58:02Z",
+  "last_checked": "2026-12-20T11:49:25Z",
   "last_status": "ok",
   "name": "Best Western Hotels",
   "no_rate_count": 0
@@ -1781,6 +1795,7 @@
    "up_to": false,
    "value": 7.0
   },
+  "category": "Lifestyle",
   "changes": 0,
   "current": {
    "headline": {
@@ -1790,95 +1805,106 @@
    }
   },
   "current_since": "2026-12-19T06:58:34Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:58:34Z",
+  "last_checked": "2026-12-20T11:50:03Z",
   "last_status": "ok",
   "name": "Best Vet Care",
   "no_rate_count": 0
  },
  "beyond-the-vines": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:59:05Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:50:42Z",
+  "last_status": "pay_only",
   "name": "beyond the vines",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:50:42Z"
  },
  "bhg": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T06:59:37Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:51:21Z",
+  "last_status": "pay_only",
   "name": "BHG",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:51:21Z"
  },
  "big-head": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:00:08Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:52:00Z",
+  "last_status": "pay_only",
   "name": "Big Head",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:52:00Z"
  },
  "biskut-disco": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:00:39Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:52:38Z",
+  "last_status": "pay_only",
   "name": "Biskut Disco",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:52:38Z"
  },
  "blackout-training-ground": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:01:10Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:53:17Z",
+  "last_status": "pay_only",
   "name": "Blackout Training Ground",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:53:17Z"
  },
  "blair-wears": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:01:42Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:53:56Z",
+  "last_status": "pay_only",
   "name": "Blair Wears",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:53:56Z"
  },
  "bless-brothers": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:02:13Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:54:36Z",
+  "last_status": "pay_only",
   "name": "Bless Brothers",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:54:36Z"
  },
  "bliss-nest-capsules": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:02:44Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:55:15Z",
+  "last_status": "pay_only",
   "name": "Bliss Nest Capsules",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:55:15Z"
  },
  "bliss-shala": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:03:15Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:55:54Z",
+  "last_status": "pay_only",
   "name": "Bliss Shala",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:55:54Z"
  },
  "blog": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:03:47Z",
+  "last_checked": "2026-12-20T11:56:32Z",
   "last_status": "no_rate",
   "name": "ShopBack Blog",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "blum-and-co": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:04:18Z",
+  "last_checked": "2026-12-20T11:57:10Z",
   "last_status": "no_rate",
   "name": "Blum & Co",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "boarding-gate": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:04:49Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:57:49Z",
+  "last_status": "pay_only",
   "name": "Boarding Gate",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:57:49Z"
  },
  "bonds": {
   "best": {
@@ -1887,35 +1913,30 @@
    "up_to": false,
    "value": 3.5
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.5
-   },
-   "standard": {
-    "unit": "$",
-    "value": 20.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
   "current_since": "2026-12-19T07:05:20Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:05:20Z",
+  "last_checked": "2026-12-20T11:58:27Z",
   "last_status": "ok",
   "name": "Bonds",
   "no_rate_count": 0
  },
  "bonia": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:05:51Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T11:59:07Z",
+  "last_status": "pay_only",
   "name": "Bonia",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T11:59:07Z"
  },
  "bookbinders-design": {
   "best": {
@@ -1924,6 +1945,7 @@
    "up_to": false,
    "value": 8.0
   },
+  "category": "Lifestyle",
   "changes": 0,
   "current": {
    "headline": {
@@ -1933,8 +1955,9 @@
    }
   },
   "current_since": "2026-12-19T07:06:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:06:22Z",
+  "last_checked": "2026-12-20T11:59:47Z",
   "last_status": "ok",
   "name": "Bookbinders Design",
   "no_rate_count": 0
@@ -1946,6 +1969,7 @@
    "up_to": false,
    "value": 5.5
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -1953,24 +1977,45 @@
     "up_to": false,
     "value": 5.5
    },
-   "standard": {
-    "unit": "%",
-    "value": 5.5
-   }
+   "tiers": [
+    {
+     "label": "Stays",
+     "rate": {
+      "unit": "%",
+      "value": 5.5
+     }
+    },
+    {
+     "label": "Car Rental",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Attractions",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T07:06:54Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:06:54Z",
+  "last_checked": "2026-12-20T12:00:26Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
  },
  "borderless-butter": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:07:25Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T12:01:05Z",
+  "last_status": "pay_only",
   "name": "Borderless Butter",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T12:01:05Z"
  },
  "boscovs": {
   "best": {
@@ -1979,21 +2024,19 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Marketplace",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.5
    }
   },
   "current_since": "2026-12-19T07:07:56Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:07:56Z",
+  "last_checked": "2026-12-20T12:01:44Z",
   "last_status": "ok",
   "name": "Boscov's Department Store",
   "no_rate_count": 0
@@ -2005,6 +2048,7 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Lifestyle",
   "changes": 0,
   "current": {
    "headline": {
@@ -2014,25 +2058,28 @@
    }
   },
   "current_since": "2026-12-19T07:08:27Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:08:27Z",
+  "last_checked": "2026-12-20T12:02:22Z",
   "last_status": "ok",
   "name": "BoundbyWine",
   "no_rate_count": 0
  },
  "box-o-clock": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:08:59Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T12:03:01Z",
+  "last_status": "pay_only",
   "name": "Box O' Clock",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T12:03:01Z"
  },
  "bratpack": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:09:30Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T12:03:40Z",
+  "last_status": "pay_only",
   "name": "Bratpack",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T12:03:40Z"
  },
  "braunhousehold": {
   "best": {
@@ -2041,45 +2088,46 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Electronics",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 6.0
    }
   },
   "current_since": "2026-12-19T07:10:01Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:10:01Z",
+  "last_checked": "2026-12-20T12:04:19Z",
   "last_status": "ok",
   "name": "Braun Household",
   "no_rate_count": 0
  },
  "breathelab": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:10:32Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T12:04:58Z",
+  "last_status": "pay_only",
   "name": "BreatheLab",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T12:04:58Z"
  },
  "brielle-flower-studio": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:11:04Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T12:05:37Z",
+  "last_status": "pay_only",
   "name": "Brielle Flower Studio",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T12:05:37Z"
  },
  "britax-sg": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:11:36Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T12:06:15Z",
+  "last_status": "pay_only",
   "name": "BRITAX SG",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T12:06:15Z"
  },
  "brooks-brothers": {
   "best": {
@@ -2088,38 +2136,38 @@
    "up_to": false,
    "value": 2.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 2.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
   "current_since": "2026-12-19T07:12:08Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:12:08Z",
+  "last_checked": "2026-12-20T12:06:54Z",
   "last_status": "ok",
   "name": "Brooks Brothers",
   "no_rate_count": 0
  },
  "brothers-boxing-academy": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:12:39Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T12:07:33Z",
+  "last_status": "pay_only",
   "name": "Brothers Boxing Academy",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T12:07:33Z"
  },
  "bruno-co": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:13:10Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T12:08:12Z",
+  "last_status": "pay_only",
   "name": "Bruno & Co.",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T12:08:12Z"
  },
  "bstn": {
   "best": {
@@ -2128,21 +2176,19 @@
    "up_to": false,
    "value": 3.5
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.5
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
   "current_since": "2026-12-19T07:13:41Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:13:41Z",
+  "last_checked": "2026-12-20T12:08:51Z",
   "last_status": "ok",
   "name": "BSTN",
   "no_rate_count": 0
@@ -2154,6 +2200,7 @@
    "up_to": false,
    "value": 7.0
   },
+  "category": "Fitness",
   "changes": 0,
   "current": {
    "headline": {
@@ -2163,8 +2210,9 @@
    }
   },
   "current_since": "2026-12-19T07:14:12Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:14:12Z",
+  "last_checked": "2026-12-20T12:09:30Z",
   "last_status": "ok",
   "name": "Budget Pet Care",
   "no_rate_count": 0
