@@ -1,0 +1,137 @@
+diff --git a/README_v10.md b/README_v10.md
+index dc7ee67..19882dd 100644
+--- a/README_v10.md
++++ b/README_v10.md
+@@ -17,7 +17,7 @@ The site uses the Tideline look, version 5: navy and sea green, Space Grotesk he
+ 
+ ## Store logos
+ 
+-`collector/logos.py` runs as its own job each hour and looks up about 150 stores a run. For each store it guesses the store's own domain from its name and the cashback site's country (drmartens.co.nz, then drmartens.com), keeps the guess only when that home page's title names the store and is not a domain sale page, and saves the icon the home page declares: the Apple touch icon first, then the largest icon, then /favicon.ico. Every domain's robots.txt is honoured. Nothing is taken from ShopBack or Kiwiwallet. Logos are saved in `data/logos/` with `index.json`, looked up again after 30 days, and copied into the site at build time. Stores with no logo keep their lettermark. The footer says that names and logos belong to their owners and how to ask for a logo to be removed; to remove one, delete its file and set its `status` to `removed` in `index.json`.
++`collector/logos.py` runs as its own job each hour and looks up about 150 stores a run. For each store it guesses the store's own domain from its name and the cashback site's country (drmartens.co.nz, then drmartens.com), keeps the guess only when that home page's title names the store and is not a domain sale page, and saves the icon the home page declares: the Apple touch icon first, then the largest icon, then /favicon.ico. Every domain's robots.txt is honoured. If the store's country domain (such as bonds.com.au) exists but refuses the request or is closed to robots, the lookup stops there instead of trying a .com of the same name, which may belong to another business. Logos found before this rule on a domain outside the store's country are looked up again first, and a logo is dropped if the store's country site now refuses the lookup. Nothing is taken from ShopBack or Kiwiwallet. Logos are saved in `data/logos/` with `index.json`, looked up again after 30 days, and copied into the site at build time. Stores with no logo keep their lettermark. The footer says that names and logos belong to their owners and how to ask for a logo to be removed; to remove one, delete its file and set its `status` to `removed` in `index.json`.
+ 
+ ## Deal features
+ 
+@@ -83,7 +83,7 @@ Set `"enabled": false` for that site in `config.json` and remove it from the `si
+ | `site/build.py`, `site/static/` | Build the static site from the data |
+ | `data/{site}/` | `stores.json` (latest per store), `history/` (every change per store), `runs.jsonl` (one line per run) |
+ | `.github/workflows/collect.yml` | Hourly schedule, one job per site, saves data, publishes when `PUBLISH_SITE` is on |
+-| `tests/` | `python3 -m unittest discover -s tests` (39 tests) |
++| `tests/` | `python3 -m unittest discover -s tests` (41 tests) |
+ | `docs/copy_v7.md` | Current site copy for review |
+ | `docs/plan_v2.md` | Sites, rules, costs and the earnings estimate |
+ 
+diff --git a/collector/logos.py b/collector/logos.py
+index 0d98328..f6cd89c 100644
+--- a/collector/logos.py
++++ b/collector/logos.py
+@@ -36,6 +36,8 @@ sys.path.insert(0, str(HERE))
+ import robots  # noqa: E402
+ 
+ LOOKUP_DAYS = 30
++RULE = 2  # lookups made before rule 2 could take a .com logo when the store's country site refused us
++LOCAL_TLDS = (".co.nz", ".nz", ".com.au", ".com.sg", ".sg")
+ MAX_ICON_BYTES = 200_000
+ MAX_PAGE_BYTES = 1_500_000
+ TLDS = {"NZ": ["co.nz", "com", "nz"], "AU": ["com.au", "com"], "SG": ["com.sg", "sg", "com"]}
+@@ -228,10 +230,17 @@ def find_logo(web: Web, name: str, country: str) -> dict:
+         return {"status": "none", "why": "short name"}
+     for domain in candidates(name, country):
+         home = f"https://www.{domain}/"
++        local = not domain.endswith(".com")
+         if not web.allowed(home):
++            if local:
++                # the store's own country site exists but is closed to us: stop here rather
++                # than take a logo from a .com of the same name that may be another business
++                return {"status": "none", "why": "store site closed to robots"}
+             continue
+         st, final, body, _ = web.get(home, MAX_PAGE_BYTES)
+         if st != 200 or not body:
++            if local and st:
++                return {"status": "none", "why": f"store site answered {st}"}
+             continue
+         head = read_head(body[:MAX_PAGE_BYTES].decode("utf-8", "replace"))
+         if not names_store(head, label):
+@@ -250,6 +259,11 @@ def find_logo(web: Web, name: str, country: str) -> dict:
+     return {"status": "none", "why": "no site found"}
+ 
+ 
++def needs_recheck(rec: dict) -> bool:
++    """A logo found under the old rule on a non-country domain, looked up again under the current rule."""
++    return bool(rec.get("file")) and rec.get("rule", 1) < RULE and not rec.get("domain", "").endswith(LOCAL_TLDS)
++
++
+ def store_names(data_dir: Path, config: dict) -> dict[str, tuple[str, str, int]]:
+     """{key: (name, country, sites carrying it)} for every store with a name."""
+     out: dict[str, list] = {}
+@@ -296,10 +310,13 @@ def main() -> int:
+             return True
+         if rec.get("status") == "removed":
+             return False  # taken down on request: never looked up again
++        if needs_recheck(rec):
++            return True
+         checked = dt.datetime.strptime(rec["checked"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+         return (t0 - checked).days >= LOOKUP_DAYS
+ 
+-    queue = sorted((k for k in stores if due(k)), key=lambda k: (k in index, -stores[k][2], k))[: a.max_stores]
++    queue = sorted((k for k in stores if due(k)),
++                   key=lambda k: (not needs_recheck(index.get(k, {})), k in index, -stores[k][2], k))[: a.max_stores]
+     web = Web(ua)
+     start = time.monotonic()
+     found = tried = 0
+@@ -309,7 +326,7 @@ def main() -> int:
+         name, country, _ = stores[k]
+         res = find_logo(web, name, country)
+         tried += 1
+-        rec = {"name": name, "checked": iso(now()), "status": res["status"]}
++        rec = {"name": name, "checked": iso(now()), "status": res["status"], "rule": RULE}
+         if res.get("domain"):
+             rec["domain"] = res["domain"]
+         old = index.get(k, {}).get("file")
+@@ -320,9 +337,11 @@ def main() -> int:
+             found += 1
+             if old and old != fname and (logo_dir / old).exists():
+                 (logo_dir / old).unlink()
+-        elif old and (logo_dir / old).exists():
++        elif old and (logo_dir / old).exists() and not res.get("why", "").startswith("store site"):
+             rec["file"] = old  # keep last month's logo when this lookup failed
+             rec["status"] = "ok"
++        elif old and (logo_dir / old).exists():
++            (logo_dir / old).unlink()  # the store's own country site refused us: the old logo may be another business's
+         index[k] = rec
+         index_path.write_text(json.dumps(index, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+     have = sum(1 for r in index.values() if r.get("file"))
+diff --git a/tests/test_tracker.py b/tests/test_tracker.py
+index a9b8af6..8173f02 100644
+--- a/tests/test_tracker.py
++++ b/tests/test_tracker.py
+@@ -231,6 +231,30 @@ class LogoTests(unittest.TestCase):
+         sale = logos.read_head("<title>drmartens.nz is for sale</title>")
+         self.assertFalse(logos.names_store(sale, "drmartens"))
+ 
++    def test_country_site_refusal_stops_search(self):
++        class W:
++            def __init__(self):
++                self.got = []
++
++            def allowed(self, url):
++                return True
++
++            def get(self, url, limit):
++                self.got.append(url)
++                if "bonds.com.au" in url:
++                    return 403, url, b"", ""
++                return 200, url, b"<title>Bonds trading platform</title>", "text/html"
++
++        w = W()
++        self.assertEqual(logos.find_logo(w, "Bonds", "AU")["status"], "none")
++        self.assertEqual(w.got, ["https://www.bonds.com.au/"])
++
++    def test_old_com_logos_rechecked(self):
++        self.assertTrue(logos.needs_recheck({"file": "bonds.png", "domain": "bonds.com"}))
++        self.assertFalse(logos.needs_recheck({"file": "dyson.png", "domain": "www.dyson.co.nz"}))
++        self.assertFalse(logos.needs_recheck({"file": "temu.ico", "domain": "www.temu.com", "rule": 2}))
++        self.assertFalse(logos.needs_recheck({"status": "none"}))
++
+     def test_image_types(self):
+         self.assertEqual(logos.image_ext(b"\x89PNG\r\n\x1a\n" + b"0" * 200), "png")
+         self.assertEqual(logos.image_ext(b"\x00\x00\x01\x00" + b"0" * 200), "ico")
