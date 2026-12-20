@@ -4422,7 +4422,7 @@
   "current_since": "2026-12-20T13:21:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T17:11:58Z",
+  "last_checked": "2026-12-20T19:05:55Z",
   "last_status": "ok",
   "name": "GetYourGuide",
   "no_rate_count": 0
@@ -8159,8 +8159,9 @@
    }
   },
   "current_since": "2026-12-19T18:49:10Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:49:10Z",
+  "last_checked": "2026-12-20T19:07:07Z",
   "last_status": "ok",
   "name": "Princess Highway",
   "no_rate_count": 0
@@ -8182,8 +8183,9 @@
    }
   },
   "current_since": "2026-12-19T18:49:41Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:49:41Z",
+  "last_checked": "2026-12-20T19:08:20Z",
   "last_status": "ok",
   "name": "Princess Polly",
   "no_rate_count": 0
@@ -8213,8 +8215,9 @@
    }
   },
   "current_since": "2026-12-19T18:50:12Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:50:12Z",
+  "last_checked": "2026-12-20T19:09:32Z",
   "last_status": "ok",
   "name": "Private Internet Access",
   "no_rate_count": 0
@@ -8236,8 +8239,9 @@
    }
   },
   "current_since": "2026-12-19T18:50:43Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:50:43Z",
+  "last_checked": "2026-12-20T19:10:45Z",
   "last_status": "ok",
   "name": "Proton",
   "no_rate_count": 0
@@ -8267,8 +8271,9 @@
    }
   },
   "current_since": "2026-12-19T18:51:14Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:51:14Z",
+  "last_checked": "2026-12-20T19:11:57Z",
   "last_status": "ok",
   "name": "Proviz",
   "no_rate_count": 0
@@ -8298,8 +8303,9 @@
    }
   },
   "current_since": "2026-12-19T18:51:45Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:51:45Z",
+  "last_checked": "2026-12-20T19:13:09Z",
   "last_status": "ok",
   "name": "Puma",
   "no_rate_count": 0
@@ -8321,8 +8327,9 @@
    }
   },
   "current_since": "2026-12-19T18:52:16Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:52:16Z",
+  "last_checked": "2026-12-20T19:14:22Z",
   "last_status": "ok",
   "name": "Pure Milford",
   "no_rate_count": 0
@@ -8344,8 +8351,9 @@
    }
   },
   "current_since": "2026-12-19T18:52:47Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:52:47Z",
+  "last_checked": "2026-12-20T19:15:34Z",
   "last_status": "ok",
   "name": "PureVPN",
   "no_rate_count": 0
@@ -8375,8 +8383,9 @@
    }
   },
   "current_since": "2026-12-19T18:53:18Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:53:18Z",
+  "last_checked": "2026-12-20T19:16:47Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
@@ -8406,8 +8415,9 @@
    }
   },
   "current_since": "2026-12-19T18:53:49Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:53:49Z",
+  "last_checked": "2026-12-20T19:18:00Z",
   "last_status": "ok",
   "name": "QT Hotels & Resorts",
   "no_rate_count": 0
@@ -8456,8 +8466,9 @@
    }
   },
   "current_since": "2026-12-19T18:54:51Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:54:51Z",
+  "last_checked": "2026-12-20T19:19:12Z",
   "last_status": "ok",
   "name": "Radisson",
   "no_rate_count": 0
@@ -8481,14 +8492,50 @@
     "unit": "%",
     "value": 0.0
    },
+   "tiers": [
+    {
+     "label": "Car Rental",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Japan Hotel",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Non-Japan Hotel Only",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 9.0
    }
   },
   "current_since": "2026-12-19T18:55:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:55:22Z",
+  "last_checked": "2026-12-20T19:20:24Z",
   "last_status": "ok",
   "name": "Rakuten Travel",
   "no_rate_count": 0
@@ -8510,8 +8557,9 @@
    }
   },
   "current_since": "2026-12-19T18:55:53Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:55:53Z",
+  "last_checked": "2026-12-20T19:21:37Z",
   "last_status": "ok",
   "name": "Ray-Ban",
   "no_rate_count": 0
@@ -8533,8 +8581,9 @@
    }
   },
   "current_since": "2026-12-19T18:56:25Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:56:25Z",
+  "last_checked": "2026-12-20T19:22:49Z",
   "last_status": "ok",
   "name": "RBoutique",
   "no_rate_count": 0
@@ -8556,8 +8605,9 @@
    }
   },
   "current_since": "2026-12-19T18:56:56Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:56:56Z",
+  "last_checked": "2026-12-20T19:24:02Z",
   "last_status": "ok",
   "name": "RC & CO",
   "no_rate_count": 0
@@ -8579,8 +8629,9 @@
    }
   },
   "current_since": "2026-12-19T18:57:27Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:57:27Z",
+  "last_checked": "2026-12-20T19:25:14Z",
   "last_status": "ok",
   "name": "ReadySet Travel Insurance",
   "no_rate_count": 0
@@ -8602,8 +8653,9 @@
    }
   },
   "current_since": "2026-12-19T18:57:58Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:57:58Z",
+  "last_checked": "2026-12-20T19:26:27Z",
   "last_status": "ok",
   "name": "Red Rat Clothing",
   "no_rate_count": 0
@@ -8633,8 +8685,9 @@
    }
   },
   "current_since": "2026-12-19T18:58:29Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:58:29Z",
+  "last_checked": "2026-12-20T19:27:39Z",
   "last_status": "ok",
   "name": "RedBalloon",
   "no_rate_count": 0
@@ -8656,8 +8709,9 @@
    }
   },
   "current_since": "2026-12-19T18:59:00Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T18:59:00Z",
+  "last_checked": "2026-12-20T19:28:51Z",
   "last_status": "ok",
   "name": "Reebok",
   "no_rate_count": 0
@@ -10720,7 +10774,7 @@
   "current_since": "2026-12-20T13:03:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:03:11Z",
+  "last_checked": "2026-12-20T19:30:03Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
