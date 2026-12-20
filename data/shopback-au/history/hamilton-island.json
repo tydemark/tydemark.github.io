@@ -6,6 +6,30 @@
    "up_to": false,
    "value": 5.6
   },
-  "to": "2026-12-19T15:54:53Z"
+  "tiers": [
+   {
+    "label": "Reef, Beach, Palm, Sundays, Qualia",
+    "rate": {
+     "unit": "%",
+     "value": 5.6
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.6
+    }
+   },
+   {
+    "label": "Homes",
+    "rate": {
+     "unit": "%",
+     "value": 2.8
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.4
+    }
+   }
+  ],
+  "to": "2026-12-20T18:18:04Z"
  }
 ]

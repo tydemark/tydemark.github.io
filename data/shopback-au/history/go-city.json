@@ -10,7 +10,31 @@
    "unit": "%",
    "value": 4.0
   },
-  "to": "2026-12-19T15:11:50Z",
+  "tiers": [
+   {
+    "label": "All Inclusive Pass",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "Explorer Pass",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   }
+  ],
+  "to": "2026-12-20T18:04:10Z",
   "upsized": {
    "unit": "%",
    "value": 8.4

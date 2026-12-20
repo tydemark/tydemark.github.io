@@ -10,7 +10,42 @@
    "unit": "$",
    "value": 16.0
   },
-  "to": "2026-12-19T15:42:54Z",
+  "tiers": [
+   {
+    "label": "Plus Plan",
+    "rate": {
+     "unit": "$",
+     "value": 26.33
+    },
+    "standard": {
+     "unit": "$",
+     "value": 16.0
+    }
+   },
+   {
+    "label": "Standard Plan",
+    "rate": {
+     "unit": "$",
+     "value": 17.08
+    },
+    "standard": {
+     "unit": "$",
+     "value": 10.5
+    }
+   },
+   {
+    "label": "Starter Plan",
+    "rate": {
+     "unit": "$",
+     "value": 9.31
+    },
+    "standard": {
+     "unit": "$",
+     "value": 5.5
+    }
+   }
+  ],
+  "to": "2026-12-20T18:07:15Z",
   "upsized": {
    "unit": "$",
    "value": 26.33

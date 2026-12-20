@@ -10,7 +10,42 @@
    "unit": "%",
    "value": 3.0
   },
-  "to": "2026-12-19T15:59:34Z",
+  "tiers": [
+   {
+    "label": "Fashion & Shoes",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "Others",
+    "rate": {
+     "unit": "%",
+     "value": 4.9
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "FJW",
+    "rate": {
+     "unit": "%",
+     "value": 4.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.5
+    }
+   }
+  ],
+  "to": "2026-12-20T18:21:42Z",
   "upsized": {
    "unit": "%",
    "value": 7.0
