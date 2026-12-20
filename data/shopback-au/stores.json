@@ -29090,184 +29090,1566 @@
   "no_rate_count": 0
  },
  "summi-summi": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T02:57:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T02:57:32Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T02:57:32Z",
+  "last_status": "ok",
+  "name": "Summi Summi",
+  "no_rate_count": 0
  },
  "sun-siyam-resorts": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T02:58:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.6
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.6
+   }
+  },
+  "current_since": "2026-12-20T02:58:03Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T02:58:03Z",
+  "last_status": "ok",
+  "name": "Sun Siyam Resorts",
+  "no_rate_count": 0
  },
  "sunbar-hair": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T02:58:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T02:58:34Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T02:58:34Z",
+  "last_status": "ok",
+  "name": "Sunber Hair",
+  "no_rate_count": 0
  },
  "sunglass-hut": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T02:59:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.1
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.1
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.6
+   },
+   "tiers": [
+    {
+     "label": "All Products except Meta",
+     "rate": {
+      "unit": "%",
+      "value": 9.1
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.6
+     }
+    },
+    {
+     "label": "Meta Products",
+     "rate": {
+      "unit": "%",
+      "value": 7.7
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.2
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 9.1
+   }
+  },
+  "current_since": "2026-12-20T02:59:05Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T02:59:05Z",
+  "last_status": "ok",
+  "name": "Sunglass Hut",
+  "no_rate_count": 0
  },
  "sunny-life": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T02:59:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 14.0
+   },
+   "tiers": [
+    {
+     "label": "Orders over $150",
+     "rate": {
+      "unit": "%",
+      "value": 14.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 10.0
+     }
+    },
+    {
+     "label": "Orders under $150",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-20T02:59:35Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T02:59:35Z",
+  "last_status": "ok",
+  "name": "SUNNYLiFE",
+  "no_rate_count": 0
  },
  "sunwarrior": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:00:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.6
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.6
+   }
+  },
+  "current_since": "2026-12-20T03:00:06Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:00:06Z",
+  "last_status": "ok",
+  "name": "Sunwarrior",
+  "no_rate_count": 0
  },
  "super-sleeper-pro": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:00:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T03:00:37Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:00:37Z",
+  "last_status": "ok",
+  "name": "Super Sleeper Pro",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "superalink": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:01:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 14.0
+   }
+  },
+  "current_since": "2026-12-20T03:01:08Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:01:08Z",
+  "last_status": "ok",
+  "name": "Superalink",
+  "no_rate_count": 0
  },
  "supercheap-auto": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:01:39Z",
+  "last_status": "no_rate",
+  "name": "Supercheap Auto",
+  "no_rate_count": 1
  },
  "superdry": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:02:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-20T03:02:10Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:02:10Z",
+  "last_status": "ok",
+  "name": "Superdry",
+  "no_rate_count": 0
  },
  "superhuman-mail": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:02:41Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 21.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 21.0
+   }
+  },
+  "current_since": "2026-12-20T03:02:41Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:02:41Z",
+  "last_status": "ok",
+  "name": "Superhuman Mail",
+  "no_rate_count": 0
  },
  "superspares": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:03:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T03:03:12Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:03:12Z",
+  "last_status": "ok",
+  "name": "Superspares",
+  "no_rate_count": 0
  },
  "supplement-mart": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:03:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T03:03:42Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:03:42Z",
+  "last_status": "ok",
+  "name": "Supplement Mart",
+  "no_rate_count": 0
  },
  "supre": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:04:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.25
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.25
+   }
+  },
+  "current_since": "2026-12-20T03:04:13Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:04:13Z",
+  "last_status": "ok",
+  "name": "Supre",
+  "no_rate_count": 0
  },
  "surf-dive-n-ski": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:04:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T03:04:44Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:04:44Z",
+  "last_status": "ok",
+  "name": "Surf Dive 'n Ski",
+  "no_rate_count": 0
  },
  "surfshark": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:05:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 25.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-20T03:05:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:05:15Z",
+  "last_status": "ok",
+  "name": "Surfshark VPN",
+  "no_rate_count": 0,
+  "terms": [
+   "The ShopBack Surfshark page lists a rate for new Surfshark customers, so the Cashback offer is for a first-time subscription rather than a renewal or upgrade on an existing account."
+  ]
  },
  "survey": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:05:45Z",
+  "last_status": "no_rate",
+  "name": "Survey",
+  "no_rate_count": 1
  },
  "survey-wall": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:06:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "Games",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-20T03:06:16Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:06:16Z",
+  "last_status": "ok",
+  "name": "Survey Wall",
+  "no_rate_count": 0
  },
  "sussan": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:06:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-20T03:06:47Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:06:47Z",
+  "last_status": "ok",
+  "name": "Sussan",
+  "no_rate_count": 0
  },
  "suunto": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:07:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T03:07:19Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:07:19Z",
+  "last_status": "ok",
+  "name": "SUUNTO",
+  "no_rate_count": 0
  },
  "suzanne-grae": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:07:49Z",
+  "last_status": "no_rate",
+  "name": "Suzanne Grae",
+  "no_rate_count": 1
  },
  "swann-communications": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:08:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T03:08:20Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:08:20Z",
+  "last_status": "ok",
+  "name": "Swann Communications",
+  "no_rate_count": 0
  },
  "swarovski": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:08:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T03:08:51Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:08:51Z",
+  "last_status": "ok",
+  "name": "Swarovski",
+  "no_rate_count": 0
  },
  "sweat": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:09:22Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-20T03:09:22Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:09:22Z",
+  "last_status": "ok",
+  "name": "SWEAT",
+  "no_rate_count": 0
  },
  "swisse": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:09:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T03:09:53Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:09:53Z",
+  "last_status": "ok",
+  "name": "Swisse",
+  "no_rate_count": 0
  },
  "sydney-airport-parking": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:10:24Z",
+  "last_status": "no_rate",
+  "name": "Sydney Airport Parking",
+  "no_rate_count": 1
  },
  "sydney-tower-eye": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:10:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T03:10:55Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:10:55Z",
+  "last_status": "ok",
+  "name": "Sydney Tower Eye",
+  "no_rate_count": 0
  },
  "sydney-zoo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:11:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T03:11:26Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:11:26Z",
+  "last_status": "ok",
+  "name": "Sydney Zoo",
+  "no_rate_count": 0
  },
  "t2-tea": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:11:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Grocery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T03:11:57Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:11:57Z",
+  "last_status": "ok",
+  "name": "T2 Tea",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers",
+   "T2 also runs a free Tea Society membership with a first order offer.",
+   "Does T2 Tea have a first order discount?"
+  ]
  },
  "tableworx": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:12:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-20T03:12:28Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:12:28Z",
+  "last_status": "ok",
+  "name": "Tableworx",
+  "no_rate_count": 0
  },
  "tafer-hotel-resorts": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:12:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-20T03:12:59Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:12:59Z",
+  "last_status": "ok",
+  "name": "TAFER Hotels & Resorts",
+  "no_rate_count": 0
  },
  "taking-shape": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:13:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "tiers": [
+    {
+     "label": "New Customers",
+     "rate": {
+      "unit": "%",
+      "value": 8.4
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "Existing Customers",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-20T03:13:30Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:13:30Z",
+  "last_status": "ok",
+  "name": "Taking Shape",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "tangerine-telecom": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:14:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T03:14:00Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:14:00Z",
+  "last_status": "ok",
+  "name": "Tangerine Telecom",
+  "no_rate_count": 0
  },
  "taobao": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:14:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T03:14:31Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:14:31Z",
+  "last_status": "ok",
+  "name": "Taobao",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "target-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:15:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.75
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.75
+   }
+  },
+  "current_since": "2026-12-20T03:15:02Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:15:02Z",
+  "last_status": "ok",
+  "name": "Target",
+  "no_rate_count": 0,
+  "terms": [
+   "Clearance items are excluded from Target's new subscriber eVoucher."
+  ]
  },
  "tarocash": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:15:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T03:15:33Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:15:33Z",
+  "last_status": "ok",
+  "name": "Tarocash",
+  "no_rate_count": 0
  },
  "taylor-hart": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:16:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-20T03:16:05Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:16:05Z",
+  "last_status": "ok",
+  "name": "Taylor & Hart",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $500 per order",
+   "Cashback is capped at $840 per order."
+  ]
  },
  "taylor-morris-eyewear": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:16:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T03:16:36Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:16:36Z",
+  "last_status": "ok",
+  "name": "Taylor Morris Eyewear",
+  "no_rate_count": 0
  },
  "tech-and-gadgets": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:17:07Z",
+  "last_status": "no_rate",
+  "name": "Tech & Gadgets Discount Codes Australia - Up to 50% OFF",
+  "no_rate_count": 1
  },
  "techware-club": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:17:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-20T03:17:39Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:17:39Z",
+  "last_status": "ok",
+  "name": "Techwear Club",
+  "no_rate_count": 0
  },
  "tefal": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:18:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.4
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.4
+   }
+  },
+  "current_since": "2026-12-20T03:18:10Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:18:10Z",
+  "last_status": "ok",
+  "name": "Tefal",
+  "no_rate_count": 0
  },
  "temple-and-webster": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:18:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.75
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.75
+   }
+  },
+  "current_since": "2026-12-20T03:18:41Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:18:41Z",
+  "last_status": "ok",
+  "name": "Temple & Webster",
+  "no_rate_count": 0,
+  "terms": [
+   "The Temple & Webster page on ShopBack shows the live rate, and where the ShopBack page shows a higher new-customer rate, more comes back on a first order.",
+   "New customers can check the new-customer rate shown on this page before a first order.",
+   "$25 off your first order ($199 min."
+  ]
  },
  "temu": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:19:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 45.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 45.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 45.0
+   }
+  },
+  "current_since": "2026-12-20T03:19:12Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:19:12Z",
+  "last_status": "ok",
+  "name": "Temu",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $106 per order",
+   "New Customer (Purchase via Temu App)",
+   "New Customer (Purchase via Web)"
+  ]
  },
  "teva": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:19:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.4
+   },
+   "tiers": [
+    {
+     "label": "Full Price",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.4
+     }
+    },
+    {
+     "label": "Sale Items",
+     "rate": {
+      "unit": "%",
+      "value": 4.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T03:19:43Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:19:43Z",
+  "last_status": "ok",
+  "name": "Teva",
+  "no_rate_count": 0
  },
  "thats-so-fetch": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:20:15Z",
+  "last_status": "no_rate",
+  "name": "That's So Fetch",
+  "no_rate_count": 1
  },
  "the-athletes-foot": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:20:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.9
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.9
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   },
+   "tiers": [
+    {
+     "label": "Full Priced Items",
+     "rate": {
+      "unit": "%",
+      "value": 4.9
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    },
+    {
+     "label": "Sales Items",
+     "rate": {
+      "unit": "%",
+      "value": 2.8
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 4.9
+   }
+  },
+  "current_since": "2026-12-20T03:20:46Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:20:46Z",
+  "last_status": "ok",
+  "name": "The Athlete's Foot",
+  "no_rate_count": 0
  },
  "the-aussie-man": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:21:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-20T03:21:16Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:21:16Z",
+  "last_status": "ok",
+  "name": "The Aussie Man",
+  "no_rate_count": 0
  },
  "the-australian-organic": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:21:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T03:21:47Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:21:47Z",
+  "last_status": "ok",
+  "name": "The Australian Organic",
+  "no_rate_count": 0
  },
  "the-australian-wine": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:22:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 11.2
+  },
+  "category": "Alcohol",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 11.2
+   }
+  },
+  "current_since": "2026-12-20T03:22:19Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:22:19Z",
+  "last_status": "ok",
+  "name": "The Australian Wine",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "the-beauty-chef": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:22:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T03:22:51Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:22:51Z",
+  "last_status": "ok",
+  "name": "The Beauty Chef",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "the-body-shop": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:23:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-20T03:23:22Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:23:22Z",
+  "last_status": "ok",
+  "name": "The Body Shop",
+  "no_rate_count": 0,
+  "terms": [
+   "Joining online currently gives 20% off a first order plus 50 points.",
+   "For ShopBack, start the first subscription order from the ShopBack The Body Shop page before you pay."
+  ]
  },
  "the-collagen-co": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:23:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T03:23:53Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:23:53Z",
+  "last_status": "ok",
+  "name": "The Collagen Co.",
+  "no_rate_count": 0
  },
  "the-curiosity-box": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:24:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-20T03:24:24Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:24:24Z",
+  "last_status": "ok",
+  "name": "The Curiosity Box",
+  "no_rate_count": 0
  },
  "the-dom": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:24:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.8
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T03:24:55Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:24:55Z",
+  "last_status": "ok",
+  "name": "The DOM",
+  "no_rate_count": 0
  },
  "the-doublef": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:25:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.4
+   }
+  },
+  "current_since": "2026-12-20T03:25:27Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:25:27Z",
+  "last_status": "ok",
+  "name": "The DoubleF",
+  "no_rate_count": 0
  },
  "the-fast-800": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:25:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T03:25:59Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:25:59Z",
+  "last_status": "ok",
+  "name": "The Fast 800",
+  "no_rate_count": 0
  },
  "the-good-guys": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:26:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   },
+   "tiers": [
+    {
+     "label": "Heating & Cooling",
+     "rate": {
+      "unit": "%",
+      "value": 1.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    },
+    {
+     "label": "Smart Home",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    },
+    {
+     "label": "BBQs & Outdoor Cooking",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-20T03:26:30Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:26:30Z",
+  "last_status": "ok",
+  "name": "The Good Guys",
+  "no_rate_count": 0
  },
  "the-gut": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:27:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T03:27:01Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:27:01Z",
+  "last_status": "ok",
+  "name": "The Gut",
+  "no_rate_count": 0
  },
  "the-hamper-emporium": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:27:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T03:27:33Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:27:33Z",
+  "last_status": "ok",
+  "name": "The Hamper Emporium",
+  "no_rate_count": 0
  },
  "the-healthy-man": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T03:28:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.2
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.2
+   }
+  },
+  "current_since": "2026-12-20T03:28:03Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T03:28:03Z",
+  "last_status": "ok",
+  "name": "The Healthy Man",
+  "no_rate_count": 0
  },
  "the-healthy-mummy": {
   "first_seen": "2026-12-19T05:43:51Z"
