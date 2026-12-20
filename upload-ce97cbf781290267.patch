@@ -1,0 +1,640 @@
+diff --git a/README_v11.md b/README_v11.md
+new file mode 100644
+index 0000000..64de1bf
+--- /dev/null
++++ b/README_v11.md
+@@ -0,0 +1,105 @@
++# Tydemark v10
++
++Tydemark records cashback rates and turns them into a rate history site. The code lives in the GitHub repository `tydemark/tydemark.github.io` (account: tydemark), which runs collection every hour on free GitHub Actions.
++
++## What's running
++
++| Site | Checked |
++|---|---|
++| ShopBack New Zealand | Every store, 40 an hour |
++| ShopBack Australia | Every store, in hourly batches (ShopBack asks for 30 seconds between pages) |
++| ShopBack Singapore | Every store, in hourly batches. Stores that only offer ShopBack Pay in-store deals are set aside for 30 days |
++| Kiwiwallet New Zealand | Every store, once a day, from one page |
++
++## The design
++
++The site uses the Tideline look, version 5: navy and sea green, Space Grotesk headings, Inter text with even-width figures, and a wave logo. Version 5 adds a sticky header that marks the page you are on, a line icon for every category (`site/icons.py`), initials badges for stores, a stats strip, side-by-side lists of the highest rates and the latest rate changes, designed empty states and a full footer. Numbers on the home page and category pages follow the region selector. The look lives in `site/build.py`, `site/icons.py` and `site/static/style.css`.
++
++## Store logos
++
++`collector/logos.py` runs as its own job each hour and looks up about 150 stores a run. For each store it guesses the store's own domain from its name and the cashback site's country (drmartens.co.nz, then drmartens.com), keeps the guess only when that home page's title names the store and is not a domain sale page, and saves the icon the home page declares: the Apple touch icon first, then the largest icon, then /favicon.ico. Every domain's robots.txt is honoured. If the store's country domain (such as bonds.com.au) exists but refuses the request or is closed to robots, the lookup stops there instead of trying a .com of the same name, which may belong to another business. Logos found before this rule on a domain outside the store's country are looked up again first, and a logo is dropped if the store's country site now refuses the lookup. Nothing is taken from ShopBack or Kiwiwallet. Logos are saved in `data/logos/` with `index.json`, looked up again after 30 days, and copied into the site at build time. Stores with no logo keep their lettermark.
++
++Since version 11 a lookup also tries a store's name without its last word (Surfshark VPN, surfshark.com), drops text after a dash, colon or "by" (Pelago by Singapore Airlines), tries the bare domain when the www address does not answer, reads icons of 96 pixels or more from the site's web app manifest, and tries the hand-checked addresses in `collector/logo_domains.json` first for stores whose name differs from their address (Platypus, platypusshoes.co.nz). Each lookup records why it found nothing (`why`) and what each address answered (`tried`), so a store whose site refuses automated requests shows as "store site refused". Logos under 32 pixels wide are not shown, because they blur at badge size; the store keeps its lettermark until a larger icon is found. Stores with no logo and small logos are looked up again first. To add an address, put the store's key (its name in lower-case letters and digits) and the address in `logo_domains.json`; it is still checked against robots.txt and for domain sale pages. The footer says that names and logos belong to their owners and how to ask for a logo to be removed; to remove one, delete its file and set its `status` to `removed` in `index.json`.
++
++## Deal features
++
++| Page | What it shows |
++|---|---|
++| `free.html` | Stores paying 100% or more right now, highest first, with the offer conditions read from each ShopBack store page (who qualifies, stated caps). Kiwiwallet gives no conditions, so those rows point people to Kiwiwallet's terms. |
++| Store pages and lists | A "Free after cashback" badge at 100% or more, and a "Best on record" badge when today's rate beats every earlier rate for that store. After four weeks of history, a store page notes the weekday it usually goes above its usual rate, once that has happened at least three times and one weekday accounts for 60% or more. |
++| `weekly.html` | The highest rate each store reached this week and last week, top 15 each. Weeks run Monday to Sunday, New Zealand time. |
++| `weekly.xml` | The same list as an RSS feed, one item per week for the last four weeks. |
++| `movers.html` | The largest rate increases and drops in the last 24 hours, top 15 each, ranked by relative change, with the old and new rate and the time of the change. |
++| `categories.html`, `category/{name}.html` | Stores grouped by the category ShopBack shows above each store's name. Kiwiwallet stores take the category of the same store on ShopBack. Categories fill in as each store is rechecked, so the first day or two is sparse. |
++| `{site}/store/{store}.xml` | An RSS feed for each store with its last 20 rate changes, linked from the store page. Readers can follow one store. |
++| `weekly.txt` | The latest full week's top 10 as plain text, ready to paste into a post. Before the first full week ends it holds this week so far. Nothing is posted anywhere automatically. |
++
++## Offers with more than one rate
++
++Some ShopBack offers pay different rates to different customers, for example HelloFresh at 100% for new customers capped at $40 and 25% for existing customers capped at $20. The collector reads each row of the store's rate table, with its standard rate and cap, and keeps them as `tiers` in the store's current rate and history. A change to any row's rate or cap counts as a rate change. Where the table has a Standard column and an unlabelled members' column (ShopBack Plus, as at FairPrice Online SG), the standard rate is today's rate and the members' rate is ignored.
++
++- **Store page:** a Rate breakdown table lists each group with its rate, standard rate and cap.
++- **Store lists and category pages:** a short line under today's rate, such as "New customers 100%, existing customers 25%".
++- **Free after cashback:** the badge names who qualifies and the cap ("Free for new customers up to $40"), and the conditions say how much of an order is paid back.
++
++Every store with saved conditions is checked again at the next run, so breakdowns such as HelloFresh's appear within a few hours; other stores pick it up at their next regular check.
++
++## Offer conditions
++
++Conditions shown on store pages and the free list come from the store's ShopBack page. Each bullet point is kept whole, with the sentence that introduces its list, so an item such as "Did not register through ShopBack as a first time new user" appears under "ShopBack pays no cashback if any of these apply:". Text is never split at abbreviations such as "e.g.", and a condition that would be cut short is left out. Up to five conditions are shown per store.
++
++Only the terms area of the page is read. Store guides, FAQs and deal round-ups further down the page are editorial and are left out, and inside the rate table only cap lines count, because the table's labels already appear as the rate breakdown. Lines saved earlier from those parts are hidden at build time and replaced at each store's next check.
++
++## Region
++
++Every page has a region menu in the header: New Zealand, Australia, Singapore or All regions. On each visit the site picks the visitor's own country from the browser's time zone, then its language setting (for example en-NZ), with no lookup service and nothing sent anywhere. Visitors outside New Zealand, Australia and Singapore start on All regions. A choice made in the menu holds until the browser tab closes, so the next visit starts on the visitor's own country again.
++
++The region filters the home page (featured store, free after cashback count, Paying more than usual, Cashback sites), Free after cashback, Movers, Top this week and each category page. Search shows the visitor's region first. Without JavaScript every region shows. `weekly.txt` and the RSS feeds cover all regions.
++
++## Publish the site
++
++The site is public at https://tydemark.github.io. These are the settings that publish it:
++
++1. Settings, then Pages. Under Build and deployment, keep Source on **GitHub Actions**.
++2. Settings, then Secrets and variables, then Actions, then Variables. Add `PUBLISH_SITE` with the value `true`.
++3. Each hourly run rebuilds and republishes it.
++
++Kiwiwallet's rates are on the public site while Tydemark earns nothing. Its terms limit use of its site to personal, non-commercial use, so get Kiwiwallet's written permission before adding any referral link, advert or other income to the site. To take Kiwiwallet off the public site but keep collecting its rates, add `"publish": false` to its entry in `config.json`.
++
++## Referral links
++
++Each site in `config.json` has a `referral` entry. Fill in `url` with your refer-a-friend link and `you_get` with the new-member bonus, for example `$10`. The labelled referral box then appears on that site's pages. Left empty, it stays hidden.
++
++## Turn a site on or off
++
++Set `"enabled": false` for that site in `config.json` and remove it from the `site:` list in `.github/workflows/collect.yml`. Another ShopBack country takes a copy of the `shopback-sg` entry with the new address and currency, plus its name in that list.
++
++## What's in the folder
++
++| Path | Purpose |
++|---|---|
++| `collector/collect.py` | Picks the stores due for a check, fetches them at each site's pace, records changes |
++| `collector/health.py` | Checks each site's last good run and writes the alert text |
++| `collector/robots.py` | Reads robots.txt the standard way (longest matching rule wins) |
++| `collector/parse_shopback.py`, `collector/parse_kiwiwallet.py` | Read the rates from each site's pages |
++| `site/build.py`, `site/static/` | Build the static site from the data |
++| `data/{site}/` | `stores.json` (latest per store), `history/` (every change per store), `runs.jsonl` (one line per run) |
++| `.github/workflows/collect.yml` | Hourly schedule, one job per site, saves data, publishes when `PUBLISH_SITE` is on |
++| `tests/` | `python3 -m unittest discover -s tests` (45 tests) |
++| `docs/copy_v7.md` | Current site copy for review |
++| `docs/plan_v2.md` | Sites, rules, costs and the earnings estimate |
++
++## Collection pace
++
++- **Each store has its own interval.** A store whose rate has changed in the last 14 days is checked every 6 hours. Every other store is checked once a day. New stores are checked first.
++- **Requests are spread out.** Each hourly run starts each site at a random minute in the first ten, then spaces its requests over about 25 minutes, never closer than the site's robots.txt crawl delay or 30 seconds.
++- **Listing pages set the order.** Each run first reads two listing pages per ShopBack site: the upsize page and the store list in NZ, the home page carousel and the store list in AU and SG. Stores whose listed rate differs from the one on record, upsized ones first, take up to three quarters of that run's batch. The listed rate is only used to choose the order; a rate is recorded only from the store's own page. Each run's log line shows how many tiles were read (`listed`) and how many differed (`listed_moved`).
++- **Refusals pause the site.** If a site refuses a request (401, 403, 429 or 503), collection for that site stops and waits 1 hour, then 2, 4 and up to 12 hours for refusals in a row, or longer if the site sends a Retry-After time. One good run resets it.
++- **Runs never overlap.** A run that starts while another is still going waits for it, then begins from the data that run saved. Each site's save retries up to five times, and a save that still fails marks the run as failed.
++- **Honest identity.** The collector names itself as TydemarkBot with a link to the How it works page, and follows robots.txt. It uses no proxies or disguised browser details.
++
++## Alerts
++
++A refusal or layout change no longer fails the workflow, so GitHub's per-run failure emails stop. After each run, `collector/health.py` checks every site. If a site has had no good run for 24 hours, the workflow opens one GitHub issue labelled `collector-alert` in this repository and mentions @tydemark, so GitHub emails the tydemark account once. While the problem lasts, the same issue is kept up to date without new emails. When every site is collecting again, the workflow closes the issue with a short comment.
++
++To pause everything, open Actions, then Collect rates, then the three dots menu, and choose Disable workflow.
+diff --git a/collector/logo_domains.json b/collector/logo_domains.json
+new file mode 100644
+index 0000000..d4f9e75
+--- /dev/null
++++ b/collector/logo_domains.json
+@@ -0,0 +1,20 @@
++{
++ "_note": "Store web addresses for names that differ from the address. Each is checked at lookup time: the page must load, must not be a domain sale page, and its robots.txt must allow the request.",
++ "platypus": ["www.platypusshoes.co.nz", "www.platypusshoes.com.au"],
++ "hallensteinbrothers": ["www.hallensteins.com"],
++ "southerncrosstravelinsurance": ["www.scti.co.nz"],
++ "covermoretravelinsurance": ["www.covermore.co.nz", "www.covermore.com.au"],
++ "sealifekellytarltons": ["www.kellytarltons.co.nz"],
++ "googleworkspace": ["workspace.google.com"],
++ "amazonprimevideo": ["www.primevideo.com"],
++ "accorlivelimitless": ["all.accor.com"],
++ "allaccor": ["all.accor.com"],
++ "ihghotelsresorts": ["www.ihg.com"],
++ "cottononbody": ["cottonon.com"],
++ "cottononkids": ["cottonon.com"],
++ "avgtechnologies": ["www.avg.com"],
++ "avastsoftware": ["www.avast.com"],
++ "millenniumhotelsandresorts": ["www.millenniumhotels.com"],
++ "panpacifichotelsgroup": ["www.panpacific.com"],
++ "ipreferhotelrewards": ["www.iprefer.com"]
++}
+diff --git a/collector/logos.py b/collector/logos.py
+index f6cd89c..83f07aa 100644
+--- a/collector/logos.py
++++ b/collector/logos.py
+@@ -36,7 +36,9 @@ sys.path.insert(0, str(HERE))
+ import robots  # noqa: E402
+ 
+ LOOKUP_DAYS = 30
+-RULE = 2  # lookups made before rule 2 could take a .com logo when the store's country site refused us
++RULE = 3  # rule 2: stop at a refusing country site. rule 3: shorter names, bare domains, manifest icons, domain list
++MIN_PX = 32  # icons smaller than this look blurred at the size the site shows them
++LOCAL_REFUSALS = ("store site closed to robots", "store site answered")
+ LOCAL_TLDS = (".co.nz", ".nz", ".com.au", ".com.sg", ".sg")
+ MAX_ICON_BYTES = 200_000
+ MAX_PAGE_BYTES = 1_500_000
+@@ -67,21 +69,29 @@ def name_label(name: str) -> str:
+     return re.sub(r"[^a-z0-9]", "", s)
+ 
+ 
++def _words(name: str) -> list[str]:
++    s = (name or "").lower()
++    s = re.split(r"\s[\u2013\u2014|-]\s|:|\sby\s", s)[0]  # "Viator \u2013 A Tripadvisor Company", "Pelago by ..."
++    s = s.replace("&", " and ").replace("+", " ")
++    s = re.sub(r"\(.*?\)", " ", s)
++    s = re.sub(DROP_WORDS, " ", s)
++    return re.findall(r"[a-z0-9]+", s)
++
++
+ def candidates(name: str, country: str) -> list[str]:
+-    """Domains to try for a store, most likely first."""
++    """Domains to try for a store, most likely first: its full name, then shorter forms of it."""
+     out: list[str] = []
+     m = DOMAIN_IN_NAME.search(name or "")
+     if m:
+         out.append(m.group(1).lower())
+-    s = (name or "").lower().replace("&", " and ").replace("+", " ")
+-    s = re.sub(r"\(.*?\)", " ", s)
+-    s = re.sub(DROP_WORDS, " ", s)
+-    words = re.findall(r"[a-z0-9]+", s)
++    words = _words(name)
+     labels = []
+     if words:
+         labels.append("".join(words))
+         if len(words) > 1:
+             labels.append("-".join(words))
++        if len(words) > 1 and len("".join(words[:-1])) >= 5:  # "Surfshark VPN" -> surfshark
++            labels.append("".join(words[:-1]))
+     for label in labels:
+         if len(label) < 3:
+             continue
+@@ -89,7 +99,15 @@ def candidates(name: str, country: str) -> list[str]:
+             d = f"{label}.{tld}"
+             if d not in out:
+                 out.append(d)
+-    return out
++    return out[:12]
++
++
++def load_domains() -> dict[str, list[str]]:
++    """Hand-checked store domains for names that differ from the store's web address."""
++    p = HERE / "logo_domains.json"
++    if not p.exists():
++        return {}
++    return {k: v for k, v in json.loads(p.read_text(encoding="utf-8")).items() if not k.startswith("_")}
+ 
+ 
+ class _Head(HTMLParser):
+@@ -100,6 +118,7 @@ class _Head(HTMLParser):
+         self.title = ""
+         self.names: list[str] = []
+         self.icons: list[dict] = []
++        self.manifest = ""
+         self._in_title = False
+ 
+     def handle_starttag(self, tag, attrs):
+@@ -111,6 +130,8 @@ class _Head(HTMLParser):
+                 self.names.append(a.get("content", ""))
+         elif tag == "link" and a.get("href"):
+             rel = a.get("rel", "").lower().split()
++            if "manifest" in rel and not self.manifest:
++                self.manifest = a["href"]
+             if "apple-touch-icon" in rel or "apple-touch-icon-precomposed" in rel or "icon" in rel:
+                 self.icons.append({"href": a["href"], "rel": rel, "sizes": a.get("sizes", ""), "type": a.get("type", "")})
+ 
+@@ -149,11 +170,31 @@ def _size(icon: dict) -> int:
+     return best
+ 
+ 
+-def pick_icon(head: _Head, page_url: str) -> list[str]:
+-    """Icon addresses to try, best first: Apple touch icon, largest icon, then /favicon.ico."""
++def manifest_icons(data: bytes, manifest_url: str) -> list[dict]:
++    """Icons of 96 pixels or more from a web app manifest, as icon records."""
++    try:
++        m = json.loads(data.decode("utf-8", "replace"))
++    except ValueError:
++        return []
++    out = []
++    for i in (m.get("icons") or []) if isinstance(m, dict) else []:
++        if not isinstance(i, dict) or not isinstance(i.get("src"), str):
++            continue
++        if str(i.get("purpose", "any")).strip() == "maskable":
++            continue  # padded for phone home screens
++        rec = {"href": urllib.parse.urljoin(manifest_url, i["src"]), "rel": ["manifest"],
++               "sizes": str(i.get("sizes", "")), "type": str(i.get("type", ""))}
++        if _size(rec) >= 96:
++            out.append(rec)
++    return out
++
++
++def pick_icon(head: _Head, page_url: str, extra: list[dict] | None = None) -> list[str]:
++    """Icon addresses to try, best first: Apple touch icon, app manifest icons, largest icon, then /favicon.ico."""
+     touch = [i for i in head.icons if any(r.startswith("apple-touch-icon") for r in i["rel"])]
+     plain = [i for i in head.icons if "icon" in i["rel"]]
+-    ordered = sorted(touch, key=lambda i: -(_size(i) or 180)) + sorted(plain, key=lambda i: -_size(i))
++    ordered = (sorted(touch, key=lambda i: -(_size(i) or 180)) + sorted(extra or [], key=lambda i: -_size(i))
++               + sorted(plain, key=lambda i: -_size(i)))
+     out = [urllib.parse.urljoin(page_url, i["href"]) for i in ordered if not i["href"].startswith("data:")]
+     out.append(urllib.parse.urljoin(page_url, "/favicon.ico"))
+     seen, uniq = set(), []
+@@ -183,6 +224,31 @@ def image_ext(data: bytes) -> str | None:
+     return None
+ 
+ 
++def image_px(data: bytes, ext: str) -> int | None:
++    """Width of an icon in pixels where the file says, None for SVG and unknown layouts."""
++    import struct
++    try:
++        if ext == "png":
++            return struct.unpack(">I", data[16:20])[0]
++        if ext == "ico":
++            n = struct.unpack("<H", data[4:6])[0]
++            return max((data[6 + 16 * i] or 256) for i in range(n)) if n else None
++        if ext == "gif":
++            return struct.unpack("<H", data[6:8])[0]
++        if ext == "jpg":
++            i = 2
++            while i + 9 < len(data):
++                if data[i] != 0xFF:
++                    return None
++                mk, ln = data[i + 1], struct.unpack(">H", data[i + 2:i + 4])[0]
++                if mk in (0xC0, 0xC1, 0xC2):
++                    return struct.unpack(">H", data[i + 7:i + 9])[0]
++                i += 2 + ln
++    except (struct.error, IndexError, ValueError):
++        return None
++    return None
++
++
+ class Web:
+     """Plain GET requests with the collector's name, one second apart, robots.txt checked per host."""
+ 
+@@ -224,44 +290,100 @@ class Web:
+         return rp is not None and rp.can_fetch(url)
+ 
+ 
+-def find_logo(web: Web, name: str, country: str) -> dict:
++def _icon_from(web, head: _Head, final: str, host: str) -> dict:
++    """The best icon a matched home page declares, or a none result."""
++    extra = []
++    if head.manifest:
++        murl = urllib.parse.urljoin(final, head.manifest)
++        if murl.startswith("https://") and web.allowed(murl):
++            mst, mfinal, mdata, _ = web.get(murl, MAX_PAGE_BYTES)
++            if mst == 200:
++                extra = manifest_icons(mdata, mfinal)
++    small = None
++    for icon_url in pick_icon(head, final, extra):
++        if not web.allowed(icon_url):
++            continue
++        ist, _, data, _ = web.get(icon_url, MAX_ICON_BYTES)
++        if ist != 200 or len(data) > MAX_ICON_BYTES or len(data) < 100:
++            continue
++        ext = image_ext(data)
++        if not ext:
++            continue
++        px = image_px(data, ext)
++        res = {"status": "ok", "domain": host, "ext": ext, "data": data, "px": px}
++        if px is None or px >= MIN_PX:
++            return res
++        if small is None:
++            small = res  # keep the first small icon in case nothing bigger turns up
++    return small or {"status": "none", "why": "no icon", "domain": host}
++
++
++def find_logo(web: Web, name: str, country: str, domains: list[str] | None = None) -> dict:
++    """Look a store's logo up on its own site. domains, when given, are hand-checked addresses tried first."""
+     label = name_label(name)
+-    if len(label) < 3:
+-        return {"status": "none", "why": "short name"}
+-    for domain in candidates(name, country):
+-        home = f"https://www.{domain}/"
+-        local = not domain.endswith(".com")
++    tried: list[str] = []
++
++    def done(res):
++        res["tried"] = tried[:12]
++        return res
++
++    for host in domains or []:
++        home = f"https://{host}/"
+         if not web.allowed(home):
+-            if local:
+-                # the store's own country site exists but is closed to us: stop here rather
+-                # than take a logo from a .com of the same name that may be another business
+-                return {"status": "none", "why": "store site closed to robots"}
++            tried.append(f"{host} robots")
+             continue
+         st, final, body, _ = web.get(home, MAX_PAGE_BYTES)
++        tried.append(f"{host} {st}")
+         if st != 200 or not body:
+-            if local and st:
+-                return {"status": "none", "why": f"store site answered {st}"}
+             continue
+         head = read_head(body[:MAX_PAGE_BYTES].decode("utf-8", "replace"))
+-        if not names_store(head, label):
++        if any(SALE_PAGE.search(t or "") for t in [head.title] + head.names):
+             continue
+-        for icon_url in pick_icon(head, final):
+-            if not web.allowed(icon_url):
+-                continue
+-            ist, _, data, _ = web.get(icon_url, MAX_ICON_BYTES)
+-            if ist != 200 or len(data) > MAX_ICON_BYTES or len(data) < 100:
+-                continue
+-            ext = image_ext(data)
+-            if ext:
+-                return {"status": "ok", "domain": urllib.parse.urlsplit(final).netloc.lower(),
+-                        "ext": ext, "data": data}
+-        return {"status": "none", "why": "no icon", "domain": urllib.parse.urlsplit(final).netloc.lower()}
+-    return {"status": "none", "why": "no site found"}
++        return done(_icon_from(web, head, final, urllib.parse.urlsplit(final).netloc.lower()))
++    if len(label) < 3:
++        return done({"status": "none", "why": "short name"})
++    for domain in candidates(name, country):
++        local = not domain.endswith(".com")
++        dlabel = re.sub(r"[^a-z0-9]", "", domain.split(".")[0])
++        st = 0
++        for home in (f"https://www.{domain}/", f"https://{domain}/"):
++            host = urllib.parse.urlsplit(home).netloc
++            if not web.allowed(home):
++                tried.append(f"{host} robots")
++                if local:
++                    # the store's own country site exists but is closed to us: stop here rather
++                    # than take a logo from a .com of the same name that may be another business
++                    return done({"status": "none", "why": "store site closed to robots"})
++                st = -1
++                break
++            st, final, body, _ = web.get(home, MAX_PAGE_BYTES)
++            tried.append(f"{host} {st}")
++            if st != 0:
++                break  # the www address answered; the bare domain is only for addresses with no www
++        if st != 200 or not body:
++            if local and st > 0:
++                return done({"status": "none", "why": f"store site answered {st}"})
++            continue
++        head = read_head(body[:MAX_PAGE_BYTES].decode("utf-8", "replace"))
++        in_name = DOMAIN_IN_NAME.search(name or "")
++        if not names_store(head, label if in_name and in_name.group(1).lower() == domain else dlabel):
++            tried[-1] += " other"
++            continue
++        return done(_icon_from(web, head, final, urllib.parse.urlsplit(final).netloc.lower()))
++    blocked = [t for t in tried if t.endswith((" 401", " 403", " 429", " 503", " robots"))]
++    return done({"status": "none", "why": "store site refused" if blocked else "no site found"})
+ 
+ 
+ def needs_recheck(rec: dict) -> bool:
+-    """A logo found under the old rule on a non-country domain, looked up again under the current rule."""
+-    return bool(rec.get("file")) and rec.get("rule", 1) < RULE and not rec.get("domain", "").endswith(LOCAL_TLDS)
++    """A lookup made under an older rule that the current rule may do better on: a logo found on a
++    non-country domain, a store with no logo, or a logo too small to show."""
++    if rec.get("status") == "removed" or rec.get("rule", 1) >= RULE:
++        return False
++    if not rec.get("file"):
++        return rec.get("status") == "none"
++    if rec.get("rule", 1) < 2 and not rec.get("domain", "").endswith(LOCAL_TLDS):
++        return True
++    return rec.get("px") is not None and rec["px"] < MIN_PX
+ 
+ 
+ def store_names(data_dir: Path, config: dict) -> dict[str, tuple[str, str, int]]:
+@@ -303,6 +425,12 @@ def main() -> int:
+ 
+     t0 = now()
+     stores = store_names(data_dir, config)
++    for rec in index.values():  # sizes for logos saved before sizes were recorded
++        f = rec.get("file")
++        if f and "px" not in rec and (logo_dir / f).exists():
++            px = image_px((logo_dir / f).read_bytes(), f.rsplit(".", 1)[-1])
++            if px is not None:
++                rec["px"] = px
+ 
+     def due(k):
+         rec = index.get(k)
+@@ -317,6 +445,7 @@ def main() -> int:
+ 
+     queue = sorted((k for k in stores if due(k)),
+                    key=lambda k: (not needs_recheck(index.get(k, {})), k in index, -stores[k][2], k))[: a.max_stores]
++    known = load_domains()
+     web = Web(ua)
+     start = time.monotonic()
+     found = tried = 0
+@@ -324,11 +453,12 @@ def main() -> int:
+         if time.monotonic() - start > a.max_seconds:
+             break
+         name, country, _ = stores[k]
+-        res = find_logo(web, name, country)
++        res = find_logo(web, name, country, known.get(k))
+         tried += 1
+         rec = {"name": name, "checked": iso(now()), "status": res["status"], "rule": RULE}
+-        if res.get("domain"):
+-            rec["domain"] = res["domain"]
++        for f in ("domain", "why", "tried", "px"):
++            if res.get(f) is not None:
++                rec[f] = res[f]
+         old = index.get(k, {}).get("file")
+         if res["status"] == "ok":
+             fname = f"{k}.{res['ext']}"
+@@ -337,9 +467,11 @@ def main() -> int:
+             found += 1
+             if old and old != fname and (logo_dir / old).exists():
+                 (logo_dir / old).unlink()
+-        elif old and (logo_dir / old).exists() and not res.get("why", "").startswith("store site"):
++        elif old and (logo_dir / old).exists() and not res.get("why", "").startswith(LOCAL_REFUSALS):
+             rec["file"] = old  # keep last month's logo when this lookup failed
+             rec["status"] = "ok"
++            if index.get(k, {}).get("px") is not None:
++                rec["px"] = index[k]["px"]
+         elif old and (logo_dir / old).exists():
+             (logo_dir / old).unlink()  # the store's own country site refused us: the old logo may be another business's
+         index[k] = rec
+diff --git a/site/build.py b/site/build.py
+index a946f6a..8f9a97b 100644
+--- a/site/build.py
++++ b/site/build.py
+@@ -351,9 +351,32 @@ def nz_when(s):
+     return f"{d.day} {d:%b}, {d.hour % 12 or 12}:{d:%M} {'am' if d.hour < 12 else 'pm'}"
+ 
+ 
++def nz_full(s):
++    """21 Dec 2026, 9:08 pm NZ time, for hover text."""
++    d = parse_iso(s).astimezone(NZ)
++    return f"{d.day} {d:%b %Y}, {d.hour % 12 or 12}:{d:%M} {'am' if d.hour < 12 else 'pm'} NZ time"
++
++
++def ago(s, now):
++    """How long ago, kept short: 40m ago, 5h ago, then 21 Dec."""
++    t = parse_iso(s)
++    mins = int((now - t).total_seconds() // 60)
++    if mins < 60:
++        return f"{max(mins, 1)}m ago"
++    if mins < 24 * 60:
++        return f"{mins // 60}h ago"
++    d = t.astimezone(NZ)
++    return f"{d.day} {d:%b}"
++
++
++def when_cell(s, now):
++    """A short changed time that the page keeps current, with the full time on hover."""
++    return f'<time data-ago datetime="{E(s)}" title="{E(nz_full(s))}">{E(ago(s, now))}</time>'
++
++
+ def store_cell(r, href):
+     """Store name with its initials badge, for tables."""
+-    return f'<a class="store" href="{E(href)}">{avatar(r["name"])}<span>{E(r["name"])}</span></a>'
++    return f'<a class="store" href="{E(href)}">{avatar(r["name"])}<span class="nm" title="{E(r["name"])}">{E(r["name"])}</span></a>'
+ 
+ 
+ def chart_svg(hist, now, cur_sym, usual=None, W=720, H=240):
+@@ -508,7 +531,13 @@ def page(brand, portals, title, body, desc, depth=0, canonical="", feed="", acti
+ <div><h2>About</h2><ul><li><a href="{up}about.html">How it works</a></li><li><a href="{up}weekly.xml">Weekly RSS feed</a></li></ul></div>
+ </div><div class="foot-base"><p>{E(brand['name'])} is independent and not affiliated with {E(owners)}. Confirm rates and terms on the cashback site before you buy. Store names and logos belong to their owners. To have a logo removed, <a href="https://github.com/tydemark/tydemark.github.io/issues">open an issue on GitHub</a>.</p>
+ <p>&copy; {year} {E(brand['name'])}</p></div></div></footer>
+-{REGION_JS % (json.dumps([c for c, _ in REGIONS]), json.dumps(FALLBACK_REGION)) if len(REGIONS) > 1 else ""}</body></html>"""
++{REGION_JS % (json.dumps([c for c, _ in REGIONS]), json.dumps(FALLBACK_REGION)) if len(REGIONS) > 1 else ""}{AGO_JS}</body></html>"""
++
++
++AGO_JS = """<script>(function(){var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
++t=document.querySelectorAll('time[data-ago]'),n=Date.now();for(var i=0;i<t.length;i++){var d=new Date(t[i].getAttribute('datetime'));
++if(isNaN(d))continue;var m=Math.floor((n-d)/60000);if(m<0)continue;if(m<60)t[i].textContent=Math.max(m,1)+'m ago';
++else if(m<1440)t[i].textContent=Math.floor(m/60)+'h ago'}})();</script>"""
+ 
+ 
+ def referral_box(site):
+@@ -577,6 +606,8 @@ def main():
+         (out / "logos").mkdir()
+         for rec in json.loads(logo_index.read_text(encoding="utf-8")).values():
+             f = rec.get("file")
++            if (rec.get("px") or 99) < 32:
++                continue  # a 16-pixel favicon looks blurred at badge size: the initials read better
+             if f and rec.get("status") != "removed" and re.fullmatch(r"[a-z0-9]+\.(png|ico|jpg|webp|gif|svg)", f) and (data_dir / "logos" / f).exists():
+                 shutil.copy2(data_dir / "logos" / f, out / "logos" / f)
+                 LOGOS[logo_key(rec.get("name"))] = f
+@@ -849,7 +880,7 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
+             f'<tr><td>{store_cell(r, store_href(r, up))}<small class="site">{E(site_name(r))}</small></td>'
+             f'<td class="r nowrap"><span class="was">{E(fmt(prev["headline"], sym_of(r)))}</span>{icon("arrow", 14, "ic to")}'
+             f'<b class="{"up" if h["headline"]["value"] > prev["headline"]["value"] else "down"}">{E(fmt(h["headline"], sym_of(r)))}</b></td>'
+-            f'<td class="r dim nowrap">{E(nz_when(h["from"]))}</td></tr>' for _, prev, h, r in ms)
++            f'<td class="r dim nowrap when">{when_cell(h["from"], now)}</td></tr>' for _, prev, h, r in ms)
+     seen_ids: dict[str, int] = {}
+     recent_shown = []
+     for m in recent:
+diff --git a/site/static/style.css b/site/static/style.css
+index 14bf72d..ab3808c 100644
+--- a/site/static/style.css
++++ b/site/static/style.css
+@@ -117,7 +117,8 @@ section>.empty{background:var(--card);border:1px solid var(--line);border-radius
+ /* store names */
+ .store{display:inline-flex;align-items:center;gap:12px;color:var(--ink);font-weight:600;text-decoration:none;min-width:0}
+ .store:hover{color:var(--sea)}
+-.store span:last-child{overflow-wrap:anywhere}
++.store .nm{min-width:0;overflow:hidden;overflow-wrap:normal;word-break:normal;hyphens:none;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
++td.when{width:1%}
+ td small.site{display:block;margin:2px 0 0 48px;font-size:13px;color:var(--muted);font-weight:400}
+ .av{flex:none;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;font:600 13px var(--sans);letter-spacing:.02em}
+ .av.logo{background:#fff;box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}.av.logo img{width:72%;height:72%;object-fit:contain}
+diff --git a/tests/test_tracker.py b/tests/test_tracker.py
+index 8173f02..074d597 100644
+--- a/tests/test_tracker.py
++++ b/tests/test_tracker.py
+@@ -198,6 +198,15 @@ class FeatureTests(unittest.TestCase):
+         self.assertEqual(build.avatar("Kathmandu"), build.avatar("Kathmandu"))
+         self.assertEqual(build.nz_when("2026-12-20T09:08:00Z"), "20 Dec, 10:08 pm")
+ 
++    def test_short_change_times(self):
++        now = build.parse_iso("2026-12-20T12:00:00Z")
++        self.assertEqual(build.ago("2026-12-20T11:20:00Z", now), "40m ago")
++        self.assertEqual(build.ago("2026-12-20T07:00:00Z", now), "5h ago")
++        self.assertEqual(build.ago("2026-12-18T07:00:00Z", now), "18 Dec")
++        cell = build.when_cell("2026-12-20T09:08:00Z", now)
++        self.assertIn('title="20 Dec 2026, 10:08 pm NZ time"', cell)
++        self.assertIn(">2h ago<", cell)
++
+     def test_store_logo(self):
+         build.LOGOS["kathmandu"] = "kathmandu.png"
+         try:
+@@ -253,7 +262,67 @@ class LogoTests(unittest.TestCase):
+         self.assertTrue(logos.needs_recheck({"file": "bonds.png", "domain": "bonds.com"}))
+         self.assertFalse(logos.needs_recheck({"file": "dyson.png", "domain": "www.dyson.co.nz"}))
+         self.assertFalse(logos.needs_recheck({"file": "temu.ico", "domain": "www.temu.com", "rule": 2}))
+-        self.assertFalse(logos.needs_recheck({"status": "none"}))
++        self.assertTrue(logos.needs_recheck({"status": "none"}))
++        self.assertFalse(logos.needs_recheck({"status": "none", "rule": 3}))
++        self.assertTrue(logos.needs_recheck({"file": "kathmandu.png", "domain": "www.kathmandu.co.nz", "rule": 2, "px": 16}))
++        self.assertFalse(logos.needs_recheck({"file": "dyson.png", "domain": "www.dyson.co.nz", "rule": 2, "px": 180}))
++        self.assertFalse(logos.needs_recheck({"status": "removed"}))
++
++    def test_shorter_names_and_bare_domains(self):
++        self.assertEqual(logos.candidates("Surfshark VPN", "NZ")[-3:], ["surfshark.co.nz", "surfshark.com", "surfshark.nz"])
++        self.assertEqual(logos.candidates("Viator \u2013 A Tripadvisor Company", "NZ"), ["viator.co.nz", "viator.com", "viator.nz"])
++        self.assertEqual(logos.candidates("Pelago by Singapore Airlines", "SG")[0], "pelago.com.sg")
++        png = b"\x89PNG\r\n\x1a\n" + b"\x00\x00\x00\rIHDR" + (180).to_bytes(4, "big") * 2 + b"0" * 200
++
++        class W:
++            def __init__(self):
++                self.got = []
++
++            def allowed(self, url):
++                return True
++
++            def get(self, url, limit):
++                self.got.append(url)
++                if url == "https://www.surfshark.com/":
++                    return 0, url, b"", ""
++                if url == "https://surfshark.com/":
++                    return 200, url, b'<title>Surfshark</title><link rel="apple-touch-icon" href="/t.png">', "text/html"
++                if url == "https://surfshark.com/t.png":
++                    return 200, url, png, "image/png"
++                return 0, url, b"", ""
++
++        res = logos.find_logo(W(), "Surfshark VPN", "NZ")
++        self.assertEqual((res["status"], res["domain"], res["px"]), ("ok", "surfshark.com", 180))
++
++    def test_listed_domain_tried_first(self):
++        class W:
++            def allowed(self, url):
++                return True
++
++            def get(self, url, limit):
++                if url == "https://www.platypusshoes.co.nz/":
++                    return 200, url, b'<title>Platypus Shoes NZ</title><link rel="manifest" href="/m.json">', "text/html"
++                if url == "https://www.platypusshoes.co.nz/m.json":
++                    return 200, url, b'{"icons":[{"src":"/i512.png","sizes":"512x512","purpose":"maskable"},{"src":"/i192.png","sizes":"192x192"}]}', ""
++                if url.endswith("/i192.png"):
++                    return 200, url, b"\x89PNG\r\n\x1a\n" + b"\x00\x00\x00\rIHDR" + (192).to_bytes(4, "big") * 2 + b"0" * 200, ""
++                return 404, url, b"", ""
++
++        res = logos.find_logo(W(), "Platypus", "NZ", ["www.platypusshoes.co.nz"])
++        self.assertEqual((res["status"], res["px"]), ("ok", 192))
++        self.assertIn("platypus", logos.load_domains())
++
++    def test_refused_com_reported(self):
++        class W:
++            def allowed(self, url):
++                return True
++
++            def get(self, url, limit):
++                return (403 if ".com/" in url else 0), url, b"", ""
++
++        res = logos.find_logo(W(), "GetYourGuide", "NZ")
++        self.assertEqual(res["why"], "store site refused")
++        self.assertIn("www.getyourguide.com 403", res["tried"])
+ 
+     def test_image_types(self):
+         self.assertEqual(logos.image_ext(b"\x89PNG\r\n\x1a\n" + b"0" * 200), "png")
