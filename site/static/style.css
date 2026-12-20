@@ -117,7 +117,8 @@ section>.empty{background:var(--card);border:1px solid var(--line);border-radius
 /* store names */
 .store{display:inline-flex;align-items:center;gap:12px;color:var(--ink);font-weight:600;text-decoration:none;min-width:0}
 .store:hover{color:var(--sea)}
-.store span:last-child{overflow-wrap:anywhere}
+.store .nm{min-width:0;overflow:hidden;overflow-wrap:normal;word-break:normal;hyphens:none;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+td.when{width:1%}
 td small.site{display:block;margin:2px 0 0 48px;font-size:13px;color:var(--muted);font-weight:400}
 .av{flex:none;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;font:600 13px var(--sans);letter-spacing:.02em}
 .av.logo{background:#fff;box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}.av.logo img{width:72%;height:72%;object-fit:contain}

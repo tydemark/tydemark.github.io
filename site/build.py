@@ -351,9 +351,32 @@ def nz_when(s):
     return f"{d.day} {d:%b}, {d.hour % 12 or 12}:{d:%M} {'am' if d.hour < 12 else 'pm'}"
 
 
+def nz_full(s):
+    """21 Dec 2026, 9:08 pm NZ time, for hover text."""
+    d = parse_iso(s).astimezone(NZ)
+    return f"{d.day} {d:%b %Y}, {d.hour % 12 or 12}:{d:%M} {'am' if d.hour < 12 else 'pm'} NZ time"
+
+
+def ago(s, now):
+    """How long ago, kept short: 40m ago, 5h ago, then 21 Dec."""
+    t = parse_iso(s)
+    mins = int((now - t).total_seconds() // 60)
+    if mins < 60:
+        return f"{max(mins, 1)}m ago"
+    if mins < 24 * 60:
+        return f"{mins // 60}h ago"
+    d = t.astimezone(NZ)
+    return f"{d.day} {d:%b}"
+
+
+def when_cell(s, now):
+    """A short changed time that the page keeps current, with the full time on hover."""
+    return f'<time data-ago datetime="{E(s)}" title="{E(nz_full(s))}">{E(ago(s, now))}</time>'
+
+
 def store_cell(r, href):
     """Store name with its initials badge, for tables."""
-    return f'<a class="store" href="{E(href)}">{avatar(r["name"])}<span>{E(r["name"])}</span></a>'
+    return f'<a class="store" href="{E(href)}">{avatar(r["name"])}<span class="nm" title="{E(r["name"])}">{E(r["name"])}</span></a>'
 
 
 def chart_svg(hist, now, cur_sym, usual=None, W=720, H=240):
@@ -508,7 +531,13 @@ def page(brand, portals, title, body, desc, depth=0, canonical="", feed="", acti
 <div><h2>About</h2><ul><li><a href="{up}about.html">How it works</a></li><li><a href="{up}weekly.xml">Weekly RSS feed</a></li></ul></div>
 </div><div class="foot-base"><p>{E(brand['name'])} is independent and not affiliated with {E(owners)}. Confirm rates and terms on the cashback site before you buy. Store names and logos belong to their owners. To have a logo removed, <a href="https://github.com/tydemark/tydemark.github.io/issues">open an issue on GitHub</a>.</p>
 <p>&copy; {year} {E(brand['name'])}</p></div></div></footer>
-{REGION_JS % (json.dumps([c for c, _ in REGIONS]), json.dumps(FALLBACK_REGION)) if len(REGIONS) > 1 else ""}</body></html>"""
+{REGION_JS % (json.dumps([c for c, _ in REGIONS]), json.dumps(FALLBACK_REGION)) if len(REGIONS) > 1 else ""}{AGO_JS}</body></html>"""
+
+
+AGO_JS = """<script>(function(){var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
+t=document.querySelectorAll('time[data-ago]'),n=Date.now();for(var i=0;i<t.length;i++){var d=new Date(t[i].getAttribute('datetime'));
+if(isNaN(d))continue;var m=Math.floor((n-d)/60000);if(m<0)continue;if(m<60)t[i].textContent=Math.max(m,1)+'m ago';
+else if(m<1440)t[i].textContent=Math.floor(m/60)+'h ago'}})();</script>"""
 
 
 def referral_box(site):
@@ -577,6 +606,8 @@ def main():
         (out / "logos").mkdir()
         for rec in json.loads(logo_index.read_text(encoding="utf-8")).values():
             f = rec.get("file")
+            if (rec.get("px") or 99) < 32:
+                continue  # a 16-pixel favicon looks blurred at badge size: the initials read better
             if f and rec.get("status") != "removed" and re.fullmatch(r"[a-z0-9]+\.(png|ico|jpg|webp|gif|svg)", f) and (data_dir / "logos" / f).exists():
                 shutil.copy2(data_dir / "logos" / f, out / "logos" / f)
                 LOGOS[logo_key(rec.get("name"))] = f
@@ -849,7 +880,7 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
             f'<tr><td>{store_cell(r, store_href(r, up))}<small class="site">{E(site_name(r))}</small></td>'
             f'<td class="r nowrap"><span class="was">{E(fmt(prev["headline"], sym_of(r)))}</span>{icon("arrow", 14, "ic to")}'
             f'<b class="{"up" if h["headline"]["value"] > prev["headline"]["value"] else "down"}">{E(fmt(h["headline"], sym_of(r)))}</b></td>'
-            f'<td class="r dim nowrap">{E(nz_when(h["from"]))}</td></tr>' for _, prev, h, r in ms)
+            f'<td class="r dim nowrap when">{when_cell(h["from"], now)}</td></tr>' for _, prev, h, r in ms)
     seen_ids: dict[str, int] = {}
     recent_shown = []
     for m in recent:

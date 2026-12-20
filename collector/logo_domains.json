@@ -1,0 +1,20 @@
+{
+ "_note": "Store web addresses for names that differ from the address. Each is checked at lookup time: the page must load, must not be a domain sale page, and its robots.txt must allow the request.",
+ "platypus": ["www.platypusshoes.co.nz", "www.platypusshoes.com.au"],
+ "hallensteinbrothers": ["www.hallensteins.com"],
+ "southerncrosstravelinsurance": ["www.scti.co.nz"],
+ "covermoretravelinsurance": ["www.covermore.co.nz", "www.covermore.com.au"],
+ "sealifekellytarltons": ["www.kellytarltons.co.nz"],
+ "googleworkspace": ["workspace.google.com"],
+ "amazonprimevideo": ["www.primevideo.com"],
+ "accorlivelimitless": ["all.accor.com"],
+ "allaccor": ["all.accor.com"],
+ "ihghotelsresorts": ["www.ihg.com"],
+ "cottononbody": ["cottonon.com"],
+ "cottononkids": ["cottonon.com"],
+ "avgtechnologies": ["www.avg.com"],
+ "avastsoftware": ["www.avast.com"],
+ "millenniumhotelsandresorts": ["www.millenniumhotels.com"],
+ "panpacifichotelsgroup": ["www.panpacific.com"],
+ "ipreferhotelrewards": ["www.iprefer.com"]
+}

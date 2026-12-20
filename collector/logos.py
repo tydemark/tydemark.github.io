@@ -36,7 +36,9 @@ sys.path.insert(0, str(HERE))
 import robots  # noqa: E402
 
 LOOKUP_DAYS = 30
-RULE = 2  # lookups made before rule 2 could take a .com logo when the store's country site refused us
+RULE = 3  # rule 2: stop at a refusing country site. rule 3: shorter names, bare domains, manifest icons, domain list
+MIN_PX = 32  # icons smaller than this look blurred at the size the site shows them
+LOCAL_REFUSALS = ("store site closed to robots", "store site answered")
 LOCAL_TLDS = (".co.nz", ".nz", ".com.au", ".com.sg", ".sg")
 MAX_ICON_BYTES = 200_000
 MAX_PAGE_BYTES = 1_500_000
@@ -67,21 +69,29 @@ def name_label(name: str) -> str:
     return re.sub(r"[^a-z0-9]", "", s)
 
 
+def _words(name: str) -> list[str]:
+    s = (name or "").lower()
+    s = re.split(r"\s[\u2013\u2014|-]\s|:|\sby\s", s)[0]  # "Viator \u2013 A Tripadvisor Company", "Pelago by ..."
+    s = s.replace("&", " and ").replace("+", " ")
+    s = re.sub(r"\(.*?\)", " ", s)
+    s = re.sub(DROP_WORDS, " ", s)
+    return re.findall(r"[a-z0-9]+", s)
+
+
 def candidates(name: str, country: str) -> list[str]:
-    """Domains to try for a store, most likely first."""
+    """Domains to try for a store, most likely first: its full name, then shorter forms of it."""
     out: list[str] = []
     m = DOMAIN_IN_NAME.search(name or "")
     if m:
         out.append(m.group(1).lower())
-    s = (name or "").lower().replace("&", " and ").replace("+", " ")
-    s = re.sub(r"\(.*?\)", " ", s)
-    s = re.sub(DROP_WORDS, " ", s)
-    words = re.findall(r"[a-z0-9]+", s)
+    words = _words(name)
     labels = []
     if words:
         labels.append("".join(words))
         if len(words) > 1:
             labels.append("-".join(words))
+        if len(words) > 1 and len("".join(words[:-1])) >= 5:  # "Surfshark VPN" -> surfshark
+            labels.append("".join(words[:-1]))
     for label in labels:
         if len(label) < 3:
             continue
@@ -89,7 +99,15 @@ def candidates(name: str, country: str) -> list[str]:
             d = f"{label}.{tld}"
             if d not in out:
                 out.append(d)
-    return out
+    return out[:12]
+
+
+def load_domains() -> dict[str, list[str]]:
+    """Hand-checked store domains for names that differ from the store's web address."""
+    p = HERE / "logo_domains.json"
+    if not p.exists():
+        return {}
+    return {k: v for k, v in json.loads(p.read_text(encoding="utf-8")).items() if not k.startswith("_")}
 
 
 class _Head(HTMLParser):
@@ -100,6 +118,7 @@ class _Head(HTMLParser):
         self.title = ""
         self.names: list[str] = []
         self.icons: list[dict] = []
+        self.manifest = ""
         self._in_title = False
 
     def handle_starttag(self, tag, attrs):
@@ -111,6 +130,8 @@ class _Head(HTMLParser):
                 self.names.append(a.get("content", ""))
         elif tag == "link" and a.get("href"):
             rel = a.get("rel", "").lower().split()
+            if "manifest" in rel and not self.manifest:
+                self.manifest = a["href"]
             if "apple-touch-icon" in rel or "apple-touch-icon-precomposed" in rel or "icon" in rel:
                 self.icons.append({"href": a["href"], "rel": rel, "sizes": a.get("sizes", ""), "type": a.get("type", "")})
 
@@ -149,11 +170,31 @@ def _size(icon: dict) -> int:
     return best
 
 
-def pick_icon(head: _Head, page_url: str) -> list[str]:
-    """Icon addresses to try, best first: Apple touch icon, largest icon, then /favicon.ico."""
+def manifest_icons(data: bytes, manifest_url: str) -> list[dict]:
+    """Icons of 96 pixels or more from a web app manifest, as icon records."""
+    try:
+        m = json.loads(data.decode("utf-8", "replace"))
+    except ValueError:
+        return []
+    out = []
+    for i in (m.get("icons") or []) if isinstance(m, dict) else []:
+        if not isinstance(i, dict) or not isinstance(i.get("src"), str):
+            continue
+        if str(i.get("purpose", "any")).strip() == "maskable":
+            continue  # padded for phone home screens
+        rec = {"href": urllib.parse.urljoin(manifest_url, i["src"]), "rel": ["manifest"],
+               "sizes": str(i.get("sizes", "")), "type": str(i.get("type", ""))}
+        if _size(rec) >= 96:
+            out.append(rec)
+    return out
+
+
+def pick_icon(head: _Head, page_url: str, extra: list[dict] | None = None) -> list[str]:
+    """Icon addresses to try, best first: Apple touch icon, app manifest icons, largest icon, then /favicon.ico."""
     touch = [i for i in head.icons if any(r.startswith("apple-touch-icon") for r in i["rel"])]
     plain = [i for i in head.icons if "icon" in i["rel"]]
-    ordered = sorted(touch, key=lambda i: -(_size(i) or 180)) + sorted(plain, key=lambda i: -_size(i))
+    ordered = (sorted(touch, key=lambda i: -(_size(i) or 180)) + sorted(extra or [], key=lambda i: -_size(i))
+               + sorted(plain, key=lambda i: -_size(i)))
     out = [urllib.parse.urljoin(page_url, i["href"]) for i in ordered if not i["href"].startswith("data:")]
     out.append(urllib.parse.urljoin(page_url, "/favicon.ico"))
     seen, uniq = set(), []
@@ -180,6 +221,31 @@ def image_ext(data: bytes) -> str | None:
     if (head.startswith(b"<svg") or (head.startswith(b"<?xml") and b"<svg" in head)) \
             and b"<script" not in data.lower() and b"javascript:" not in data.lower():
         return "svg"
+    return None
+
+
+def image_px(data: bytes, ext: str) -> int | None:
+    """Width of an icon in pixels where the file says, None for SVG and unknown layouts."""
+    import struct
+    try:
+        if ext == "png":
+            return struct.unpack(">I", data[16:20])[0]
+        if ext == "ico":
+            n = struct.unpack("<H", data[4:6])[0]
+            return max((data[6 + 16 * i] or 256) for i in range(n)) if n else None
+        if ext == "gif":
+            return struct.unpack("<H", data[6:8])[0]
+        if ext == "jpg":
+            i = 2
+            while i + 9 < len(data):
+                if data[i] != 0xFF:
+                    return None
+                mk, ln = data[i + 1], struct.unpack(">H", data[i + 2:i + 4])[0]
+                if mk in (0xC0, 0xC1, 0xC2):
+                    return struct.unpack(">H", data[i + 7:i + 9])[0]
+                i += 2 + ln
+    except (struct.error, IndexError, ValueError):
+        return None
     return None
 
 
@@ -224,44 +290,100 @@ class Web:
         return rp is not None and rp.can_fetch(url)
 
 
-def find_logo(web: Web, name: str, country: str) -> dict:
+def _icon_from(web, head: _Head, final: str, host: str) -> dict:
+    """The best icon a matched home page declares, or a none result."""
+    extra = []
+    if head.manifest:
+        murl = urllib.parse.urljoin(final, head.manifest)
+        if murl.startswith("https://") and web.allowed(murl):
+            mst, mfinal, mdata, _ = web.get(murl, MAX_PAGE_BYTES)
+            if mst == 200:
+                extra = manifest_icons(mdata, mfinal)
+    small = None
+    for icon_url in pick_icon(head, final, extra):
+        if not web.allowed(icon_url):
+            continue
+        ist, _, data, _ = web.get(icon_url, MAX_ICON_BYTES)
+        if ist != 200 or len(data) > MAX_ICON_BYTES or len(data) < 100:
+            continue
+        ext = image_ext(data)
+        if not ext:
+            continue
+        px = image_px(data, ext)
+        res = {"status": "ok", "domain": host, "ext": ext, "data": data, "px": px}
+        if px is None or px >= MIN_PX:
+            return res
+        if small is None:
+            small = res  # keep the first small icon in case nothing bigger turns up
+    return small or {"status": "none", "why": "no icon", "domain": host}
+
+
+def find_logo(web: Web, name: str, country: str, domains: list[str] | None = None) -> dict:
+    """Look a store's logo up on its own site. domains, when given, are hand-checked addresses tried first."""
     label = name_label(name)
-    if len(label) < 3:
-        return {"status": "none", "why": "short name"}
-    for domain in candidates(name, country):
-        home = f"https://www.{domain}/"
-        local = not domain.endswith(".com")
+    tried: list[str] = []
+
+    def done(res):
+        res["tried"] = tried[:12]
+        return res
+
+    for host in domains or []:
+        home = f"https://{host}/"
         if not web.allowed(home):
-            if local:
-                # the store's own country site exists but is closed to us: stop here rather
-                # than take a logo from a .com of the same name that may be another business
-                return {"status": "none", "why": "store site closed to robots"}
+            tried.append(f"{host} robots")
             continue
         st, final, body, _ = web.get(home, MAX_PAGE_BYTES)
+        tried.append(f"{host} {st}")
         if st != 200 or not body:
-            if local and st:
-                return {"status": "none", "why": f"store site answered {st}"}
             continue
         head = read_head(body[:MAX_PAGE_BYTES].decode("utf-8", "replace"))
-        if not names_store(head, label):
+        if any(SALE_PAGE.search(t or "") for t in [head.title] + head.names):
             continue
-        for icon_url in pick_icon(head, final):
-            if not web.allowed(icon_url):
-                continue
-            ist, _, data, _ = web.get(icon_url, MAX_ICON_BYTES)
-            if ist != 200 or len(data) > MAX_ICON_BYTES or len(data) < 100:
-                continue
-            ext = image_ext(data)
-            if ext:
-                return {"status": "ok", "domain": urllib.parse.urlsplit(final).netloc.lower(),
-                        "ext": ext, "data": data}
-        return {"status": "none", "why": "no icon", "domain": urllib.parse.urlsplit(final).netloc.lower()}
-    return {"status": "none", "why": "no site found"}
+        return done(_icon_from(web, head, final, urllib.parse.urlsplit(final).netloc.lower()))
+    if len(label) < 3:
+        return done({"status": "none", "why": "short name"})
+    for domain in candidates(name, country):
+        local = not domain.endswith(".com")
+        dlabel = re.sub(r"[^a-z0-9]", "", domain.split(".")[0])
+        st = 0
+        for home in (f"https://www.{domain}/", f"https://{domain}/"):
+            host = urllib.parse.urlsplit(home).netloc
+            if not web.allowed(home):
+                tried.append(f"{host} robots")
+                if local:
+                    # the store's own country site exists but is closed to us: stop here rather
+                    # than take a logo from a .com of the same name that may be another business
+                    return done({"status": "none", "why": "store site closed to robots"})
+                st = -1
+                break
+            st, final, body, _ = web.get(home, MAX_PAGE_BYTES)
+            tried.append(f"{host} {st}")
+            if st != 0:
+                break  # the www address answered; the bare domain is only for addresses with no www
+        if st != 200 or not body:
+            if local and st > 0:
+                return done({"status": "none", "why": f"store site answered {st}"})
+            continue
+        head = read_head(body[:MAX_PAGE_BYTES].decode("utf-8", "replace"))
+        in_name = DOMAIN_IN_NAME.search(name or "")
+        if not names_store(head, label if in_name and in_name.group(1).lower() == domain else dlabel):
+            tried[-1] += " other"
+            continue
+        return done(_icon_from(web, head, final, urllib.parse.urlsplit(final).netloc.lower()))
+    blocked = [t for t in tried if t.endswith((" 401", " 403", " 429", " 503", " robots"))]
+    return done({"status": "none", "why": "store site refused" if blocked else "no site found"})
 
 
 def needs_recheck(rec: dict) -> bool:
-    """A logo found under the old rule on a non-country domain, looked up again under the current rule."""
-    return bool(rec.get("file")) and rec.get("rule", 1) < RULE and not rec.get("domain", "").endswith(LOCAL_TLDS)
+    """A lookup made under an older rule that the current rule may do better on: a logo found on a
+    non-country domain, a store with no logo, or a logo too small to show."""
+    if rec.get("status") == "removed" or rec.get("rule", 1) >= RULE:
+        return False
+    if not rec.get("file"):
+        return rec.get("status") == "none"
+    if rec.get("rule", 1) < 2 and not rec.get("domain", "").endswith(LOCAL_TLDS):
+        return True
+    return rec.get("px") is not None and rec["px"] < MIN_PX
 
 
 def store_names(data_dir: Path, config: dict) -> dict[str, tuple[str, str, int]]:
@@ -303,6 +425,12 @@ def main() -> int:
 
     t0 = now()
     stores = store_names(data_dir, config)
+    for rec in index.values():  # sizes for logos saved before sizes were recorded
+        f = rec.get("file")
+        if f and "px" not in rec and (logo_dir / f).exists():
+            px = image_px((logo_dir / f).read_bytes(), f.rsplit(".", 1)[-1])
+            if px is not None:
+                rec["px"] = px
 
     def due(k):
         rec = index.get(k)
@@ -317,6 +445,7 @@ def main() -> int:
 
     queue = sorted((k for k in stores if due(k)),
                    key=lambda k: (not needs_recheck(index.get(k, {})), k in index, -stores[k][2], k))[: a.max_stores]
+    known = load_domains()
     web = Web(ua)
     start = time.monotonic()
     found = tried = 0
@@ -324,11 +453,12 @@ def main() -> int:
         if time.monotonic() - start > a.max_seconds:
             break
         name, country, _ = stores[k]
-        res = find_logo(web, name, country)
+        res = find_logo(web, name, country, known.get(k))
         tried += 1
         rec = {"name": name, "checked": iso(now()), "status": res["status"], "rule": RULE}
-        if res.get("domain"):
-            rec["domain"] = res["domain"]
+        for f in ("domain", "why", "tried", "px"):
+            if res.get(f) is not None:
+                rec[f] = res[f]
         old = index.get(k, {}).get("file")
         if res["status"] == "ok":
             fname = f"{k}.{res['ext']}"
@@ -337,9 +467,11 @@ def main() -> int:
             found += 1
             if old and old != fname and (logo_dir / old).exists():
                 (logo_dir / old).unlink()
-        elif old and (logo_dir / old).exists() and not res.get("why", "").startswith("store site"):
+        elif old and (logo_dir / old).exists() and not res.get("why", "").startswith(LOCAL_REFUSALS):
             rec["file"] = old  # keep last month's logo when this lookup failed
             rec["status"] = "ok"
+            if index.get(k, {}).get("px") is not None:
+                rec["px"] = index[k]["px"]
         elif old and (logo_dir / old).exists():
             (logo_dir / old).unlink()  # the store's own country site refused us: the old logo may be another business's
         index[k] = rec

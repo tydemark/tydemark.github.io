@@ -198,6 +198,15 @@ class FeatureTests(unittest.TestCase):
         self.assertEqual(build.avatar("Kathmandu"), build.avatar("Kathmandu"))
         self.assertEqual(build.nz_when("2026-12-20T09:08:00Z"), "20 Dec, 10:08 pm")
 
+    def test_short_change_times(self):
+        now = build.parse_iso("2026-12-20T12:00:00Z")
+        self.assertEqual(build.ago("2026-12-20T11:20:00Z", now), "40m ago")
+        self.assertEqual(build.ago("2026-12-20T07:00:00Z", now), "5h ago")
+        self.assertEqual(build.ago("2026-12-18T07:00:00Z", now), "18 Dec")
+        cell = build.when_cell("2026-12-20T09:08:00Z", now)
+        self.assertIn('title="20 Dec 2026, 10:08 pm NZ time"', cell)
+        self.assertIn(">2h ago<", cell)
+
     def test_store_logo(self):
         build.LOGOS["kathmandu"] = "kathmandu.png"
         try:
@@ -253,7 +262,67 @@ class LogoTests(unittest.TestCase):
         self.assertTrue(logos.needs_recheck({"file": "bonds.png", "domain": "bonds.com"}))
         self.assertFalse(logos.needs_recheck({"file": "dyson.png", "domain": "www.dyson.co.nz"}))
         self.assertFalse(logos.needs_recheck({"file": "temu.ico", "domain": "www.temu.com", "rule": 2}))
-        self.assertFalse(logos.needs_recheck({"status": "none"}))
+        self.assertTrue(logos.needs_recheck({"status": "none"}))
+        self.assertFalse(logos.needs_recheck({"status": "none", "rule": 3}))
+        self.assertTrue(logos.needs_recheck({"file": "kathmandu.png", "domain": "www.kathmandu.co.nz", "rule": 2, "px": 16}))
+        self.assertFalse(logos.needs_recheck({"file": "dyson.png", "domain": "www.dyson.co.nz", "rule": 2, "px": 180}))
+        self.assertFalse(logos.needs_recheck({"status": "removed"}))
+
+    def test_shorter_names_and_bare_domains(self):
+        self.assertEqual(logos.candidates("Surfshark VPN", "NZ")[-3:], ["surfshark.co.nz", "surfshark.com", "surfshark.nz"])
+        self.assertEqual(logos.candidates("Viator \u2013 A Tripadvisor Company", "NZ"), ["viator.co.nz", "viator.com", "viator.nz"])
+        self.assertEqual(logos.candidates("Pelago by Singapore Airlines", "SG")[0], "pelago.com.sg")
+        png = b"\x89PNG\r\n\x1a\n" + b"\x00\x00\x00\rIHDR" + (180).to_bytes(4, "big") * 2 + b"0" * 200
+
+        class W:
+            def __init__(self):
+                self.got = []
+
+            def allowed(self, url):
+                return True
+
+            def get(self, url, limit):
+                self.got.append(url)
+                if url == "https://www.surfshark.com/":
+                    return 0, url, b"", ""
+                if url == "https://surfshark.com/":
+                    return 200, url, b'<title>Surfshark</title><link rel="apple-touch-icon" href="/t.png">', "text/html"
+                if url == "https://surfshark.com/t.png":
+                    return 200, url, png, "image/png"
+                return 0, url, b"", ""
+
+        res = logos.find_logo(W(), "Surfshark VPN", "NZ")
+        self.assertEqual((res["status"], res["domain"], res["px"]), ("ok", "surfshark.com", 180))
+
+    def test_listed_domain_tried_first(self):
+        class W:
+            def allowed(self, url):
+                return True
+
+            def get(self, url, limit):
+                if url == "https://www.platypusshoes.co.nz/":
+                    return 200, url, b'<title>Platypus Shoes NZ</title><link rel="manifest" href="/m.json">', "text/html"
+                if url == "https://www.platypusshoes.co.nz/m.json":
+                    return 200, url, b'{"icons":[{"src":"/i512.png","sizes":"512x512","purpose":"maskable"},{"src":"/i192.png","sizes":"192x192"}]}', ""
+                if url.endswith("/i192.png"):
+                    return 200, url, b"\x89PNG\r\n\x1a\n" + b"\x00\x00\x00\rIHDR" + (192).to_bytes(4, "big") * 2 + b"0" * 200, ""
+                return 404, url, b"", ""
+
+        res = logos.find_logo(W(), "Platypus", "NZ", ["www.platypusshoes.co.nz"])
+        self.assertEqual((res["status"], res["px"]), ("ok", 192))
+        self.assertIn("platypus", logos.load_domains())
+
+    def test_refused_com_reported(self):
+        class W:
+            def allowed(self, url):
+                return True
+
+            def get(self, url, limit):
+                return (403 if ".com/" in url else 0), url, b"", ""
+
+        res = logos.find_logo(W(), "GetYourGuide", "NZ")
+        self.assertEqual(res["why"], "store site refused")
+        self.assertIn("www.getyourguide.com 403", res["tried"])
 
     def test_image_types(self):
         self.assertEqual(logos.image_ext(b"\x89PNG\r\n\x1a\n" + b"0" * 200), "png")
