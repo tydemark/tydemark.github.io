@@ -1,0 +1,60 @@
+diff --git a/README_v9.md b/README_v9.md
+index 7e28444..5faf996 100644
+--- a/README_v9.md
++++ b/README_v9.md
+@@ -79,7 +79,7 @@ Set `"enabled": false` for that site in `config.json` and remove it from the `si
+ | `site/build.py`, `site/static/` | Build the static site from the data |
+ | `data/{site}/` | `stores.json` (latest per store), `history/` (every change per store), `runs.jsonl` (one line per run) |
+ | `.github/workflows/collect.yml` | Hourly schedule, one job per site, saves data, publishes when `PUBLISH_SITE` is on |
+-| `tests/` | `python3 -m unittest discover -s tests` (33 tests) |
++| `tests/` | `python3 -m unittest discover -s tests` (34 tests) |
+ | `docs/copy_v7.md` | Current site copy for review |
+ | `docs/plan_v2.md` | Sites, rules, costs and the earnings estimate |
+ 
+diff --git a/site/build.py b/site/build.py
+index 4784aea..dde9a93 100644
+--- a/site/build.py
++++ b/site/build.py
+@@ -315,7 +315,7 @@ def avatar(name, size=""):
+     else:
+         letters = words[0][0] + words[1][0]
+     tone = sum(ord(ch) for ch in (name or "").lower()) % AVATAR_TONES
+-    letters = letters[:1].upper() + letters[1:].lower() if len(words) == 1 else letters.upper()
++    letters = letters[:1].upper() if len(words) == 1 else letters.upper()
+     return f'<span class="av t{tone}{" " + size if size else ""}" aria-hidden="true">{E(letters)}</span>'
+ 
+ 
+diff --git a/site/static/style.css b/site/static/style.css
+index b83c4b3..326cf20 100644
+--- a/site/static/style.css
++++ b/site/static/style.css
+@@ -14,7 +14,7 @@ a{color:var(--sea)}a:hover{color:var(--sea-dark)}
+ h1,h2,h3{font-family:var(--head);letter-spacing:-.015em;line-height:1.15;margin:0}
+ h2{font-size:26px}h3{font-size:19px}
+ .ic{flex:none;display:inline-block;vertical-align:middle}
+-.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
++.wrap{max-width:1180px;margin-left:auto;margin-right:auto;padding:0 32px}
+ .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ .skip{position:absolute;left:16px;top:-48px;z-index:30;padding:10px 16px;border-radius:var(--r-sm);background:#fff;color:var(--ink);font-weight:600}
+ .skip:focus{top:12px}
+@@ -89,6 +89,7 @@ main section.stats{margin-top:-64px;position:relative}
+ .stat-ic{grid-row:span 2;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--sea-soft);color:var(--sea)}
+ .stat b{font-family:var(--head);font-size:26px;line-height:1.15}
+ .stat .unit,.stat>span:last-child{font-size:14px;color:var(--muted)}
++.stat time{font-size:20px;white-space:nowrap}
+ 
+ /* free band */
+ main section[data-only],main section.band-wrap{margin-top:32px}
+diff --git a/tests/test_tracker.py b/tests/test_tracker.py
+index ffb1702..035424f 100644
+--- a/tests/test_tracker.py
++++ b/tests/test_tracker.py
+@@ -193,7 +193,7 @@ class FeatureTests(unittest.TestCase):
+ 
+     def test_store_avatar(self):
+         self.assertIn(">BC<", build.avatar("Booking.com"))
+-        self.assertIn(">Ka<", build.avatar("Kathmandu"))
++        self.assertIn(">K<", build.avatar("Kathmandu"))
+         self.assertEqual(build.avatar("Kathmandu"), build.avatar("Kathmandu"))
+         self.assertEqual(build.nz_when("2026-12-20T09:08:00Z"), "20 Dec, 10:08 pm")
+ 
