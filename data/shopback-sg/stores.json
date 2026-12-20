@@ -12626,124 +12626,474 @@
   "no_rate_count": 0
  },
  "storeroom-rack-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:56:06Z",
+  "last_status": "pay_only",
+  "name": "STOREROOM RACK SG",
+  "parked_until": "2027-01-19T01:56:06Z"
  },
  "strabellas": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:56:45Z",
+  "last_status": "pay_only",
+  "name": "Strabellas",
+  "parked_until": "2027-01-19T01:56:45Z"
  },
  "strawberrynet-com": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:57:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T01:57:24Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:57:24Z",
+  "last_status": "ok",
+  "name": "Strawberrynet SG",
+  "no_rate_count": 0
  },
  "stressfreecarrental-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:58:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 30.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-20T01:58:02Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:58:02Z",
+  "last_status": "ok",
+  "name": "Stress Free Car Rental",
+  "no_rate_count": 0
  },
  "studio-j-by-jinders": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:58:41Z",
+  "last_status": "pay_only",
+  "name": "Studio J by Jinder's",
+  "parked_until": "2027-01-19T01:58:41Z"
  },
  "style-palace": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:59:20Z",
+  "last_status": "pay_only",
+  "name": "Style Palace",
+  "parked_until": "2027-01-19T01:59:20Z"
  },
  "sugar-boxing": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:59:58Z",
+  "last_status": "pay_only",
+  "name": "Sugar Boxing",
+  "parked_until": "2027-01-19T01:59:58Z"
  },
  "sugardoll": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:00:37Z",
+  "last_status": "pay_only",
+  "name": "Sugardoll (@mahqota_sg)",
+  "parked_until": "2027-01-19T02:00:37Z"
  },
  "sun-phuquoc-airways-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:01:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.45
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.45
+   }
+  },
+  "current_since": "2026-12-20T02:01:15Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:01:15Z",
+  "last_status": "ok",
+  "name": "Sun PhuQuoc Airways",
+  "no_rate_count": 0
  },
  "sun-siyam-resort": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:01:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T02:01:54Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:01:54Z",
+  "last_status": "ok",
+  "name": "Sun Siyam Resorts (GLOBAL)",
+  "no_rate_count": 0
  },
  "sunday-bedding": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:02:32Z",
+  "last_status": "pay_only",
+  "name": "Sunday Bedding",
+  "parked_until": "2027-01-19T02:02:32Z"
  },
  "sunday-shades": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:03:11Z",
+  "last_status": "pay_only",
+  "name": "Sunday Shades",
+  "parked_until": "2027-01-19T02:03:11Z"
  },
  "sunjimise": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:03:50Z",
+  "last_status": "pay_only",
+  "name": "SUNJIMISE",
+  "parked_until": "2027-01-19T02:03:50Z"
  },
  "super-paws": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:04:28Z",
+  "last_status": "pay_only",
+  "name": "Super Paws",
+  "parked_until": "2027-01-19T02:04:28Z"
  },
  "superalink-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:05:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 14.0
+   }
+  },
+  "current_since": "2026-12-20T02:05:07Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:05:07Z",
+  "last_status": "ok",
+  "name": "Superalink",
+  "no_rate_count": 0
  },
  "superdry-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:05:46Z",
+  "last_status": "pay_only",
+  "name": "Superdry",
+  "parked_until": "2027-01-19T02:05:46Z"
  },
  "superga": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:06:25Z",
+  "last_status": "pay_only",
+  "name": "Superga",
+  "parked_until": "2027-01-19T02:06:25Z"
  },
  "supergurl-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:07:04Z",
+  "last_status": "pay_only",
+  "name": "SuperGurl",
+  "parked_until": "2027-01-19T02:07:04Z"
  },
  "superpets": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:07:43Z",
+  "last_status": "pay_only",
+  "name": "Superpets",
+  "parked_until": "2027-01-19T02:07:43Z"
  },
  "supertone": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:08:22Z",
+  "last_status": "pay_only",
+  "name": "SUPERTONE",
+  "parked_until": "2027-01-19T02:08:22Z"
  },
  "surfshark-vpn-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:09:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-20T02:09:00Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:09:00Z",
+  "last_status": "ok",
+  "name": "Surfshark VPN",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "surveywall": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:09:39Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-20T02:09:39Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:09:39Z",
+  "last_status": "ok",
+  "name": "Survey Wall",
+  "no_rate_count": 0
  },
  "susenji": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:10:18Z",
+  "last_status": "no_rate",
+  "name": "Susenji SG",
+  "no_rate_count": 1
  },
  "suunto": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:10:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-20T02:10:57Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:10:57Z",
+  "last_status": "ok",
+  "name": "SUUNTO",
+  "no_rate_count": 0
  },
  "suzy-ameer-group": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:11:35Z",
+  "last_status": "pay_only",
+  "name": "SuzyAmeer Group",
+  "parked_until": "2027-01-19T02:11:35Z"
  },
  "swarovski": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:12:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-20T02:12:14Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:12:14Z",
+  "last_status": "ok",
+  "name": "Swarovski",
+  "no_rate_count": 0
  },
  "sweat-inc": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:12:53Z",
+  "last_status": "pay_only",
+  "name": "SWEAT INC",
+  "parked_until": "2027-01-19T02:12:53Z"
  },
  "sweat-science-studio": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:13:31Z",
+  "last_status": "pay_only",
+  "name": "Sweat Science Studio",
+  "parked_until": "2027-01-19T02:13:31Z"
  },
  "swee-heng": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:14:09Z",
+  "last_status": "pay_only",
+  "name": "Swee Heng Bakery",
+  "parked_until": "2027-01-19T02:14:09Z"
  },
  "swee-heng-1989-classic": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:14:48Z",
+  "last_status": "pay_only",
+  "name": "Swee Heng 1989 Classic",
+  "parked_until": "2027-01-19T02:14:48Z"
  },
  "swee-heng-bakery": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:15:27Z",
+  "last_status": "pay_only",
+  "name": "Swee Heng Bakery Group",
+  "parked_until": "2027-01-19T02:15:27Z"
  },
  "swee-heng-classic": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:16:05Z",
+  "last_status": "pay_only",
+  "name": "Swee Heng",
+  "parked_until": "2027-01-19T02:16:05Z"
  },
  "swee-lee-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:16:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T02:16:45Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:16:45Z",
+  "last_status": "ok",
+  "name": "Swee Lee",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "swisotelhotel": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:17:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T02:17:23Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:17:23Z",
+  "last_status": "ok",
+  "name": "Swissotel Hotels & Resort",
+  "no_rate_count": 0
  },
  "swiss-belhotel": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:18:02Z",
+  "last_status": "no_rate",
+  "name": "Swiss Belhotel Hotels and Resorts",
+  "no_rate_count": 1
  },
  "swiss-butchery": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:18:42Z",
+  "last_status": "pay_only",
+  "name": "Swiss Butchery",
+  "parked_until": "2027-01-19T02:18:42Z"
  },
  "syamail-madinah": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:19:20Z",
+  "last_status": "pay_only",
+  "name": "SYAMAIL MADINAH",
+  "parked_until": "2027-01-19T02:19:20Z"
  },
  "sync-cycle": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:19:59Z",
+  "last_status": "pay_only",
+  "name": "Sync Cycle",
+  "parked_until": "2027-01-19T02:19:59Z"
  },
  "tadavouchers": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:20:37Z",
+  "last_status": "pay_only",
+  "name": "TADA",
+  "parked_until": "2027-01-19T02:20:37Z"
  },
  "taizjo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:21:16Z",
+  "last_status": "pay_only",
+  "name": "Taizjo",
+  "parked_until": "2027-01-19T02:21:16Z"
  },
  "take-a-seat": {
   "first_seen": "2026-12-19T03:29:04Z"
