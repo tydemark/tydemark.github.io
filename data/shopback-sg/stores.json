@@ -10779,8 +10779,9 @@
    }
   },
   "current_since": "2026-12-19T21:41:19Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:41:19Z",
+  "last_checked": "2026-12-20T22:04:32Z",
   "last_status": "ok",
   "name": "Pan Pacific Hotels Group",
   "no_rate_count": 0
@@ -10802,8 +10803,9 @@
    }
   },
   "current_since": "2026-12-19T21:41:51Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:41:51Z",
+  "last_checked": "2026-12-20T22:05:56Z",
   "last_status": "ok",
   "name": "PandaHall",
   "no_rate_count": 0
@@ -10867,8 +10869,9 @@
    }
   },
   "current_since": "2026-12-19T21:43:56Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:43:56Z",
+  "last_checked": "2026-12-20T22:07:21Z",
   "last_status": "ok",
   "name": "PatPat",
   "no_rate_count": 0
@@ -10890,8 +10893,9 @@
    }
   },
   "current_since": "2026-12-19T21:44:27Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:44:27Z",
+  "last_checked": "2026-12-20T22:08:46Z",
   "last_status": "ok",
   "name": "Paula's Choice",
   "no_rate_count": 0
@@ -10913,8 +10917,9 @@
    }
   },
   "current_since": "2026-12-19T21:44:58Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:44:58Z",
+  "last_checked": "2026-12-20T22:10:10Z",
   "last_status": "ok",
   "name": "Pazzion",
   "no_rate_count": 0
@@ -10936,8 +10941,9 @@
    }
   },
   "current_since": "2026-12-19T21:45:30Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:45:30Z",
+  "last_checked": "2026-12-20T22:11:35Z",
   "last_status": "ok",
   "name": "pdfFiller",
   "no_rate_count": 0
@@ -10982,14 +10988,39 @@
     "unit": "%",
     "value": 3.0
    },
+   "tiers": [
+    {
+     "label": "New Pedro customer",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "Existing Pedro customer",
+     "rate": {
+      "unit": "%",
+      "value": 2.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 5.0
    }
   },
   "current_since": "2026-12-19T21:47:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:47:36Z",
+  "last_checked": "2026-12-20T22:13:01Z",
   "last_status": "ok",
   "name": "Pedro",
   "no_rate_count": 0
@@ -11046,8 +11077,9 @@
    }
   },
   "current_since": "2026-12-19T21:49:11Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:49:11Z",
+  "last_checked": "2026-12-20T22:14:26Z",
   "last_status": "ok",
   "name": "Perricone MD",
   "no_rate_count": 0
@@ -11076,8 +11108,9 @@
    }
   },
   "current_since": "2026-12-19T21:50:13Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:50:13Z",
+  "last_checked": "2026-12-20T22:15:51Z",
   "last_status": "ok",
   "name": "Pet Department SG",
   "no_rate_count": 0
@@ -11091,10 +11124,10 @@
  },
  "photobook-worldwide": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:51:16Z",
+  "last_checked": "2026-12-20T22:17:15Z",
   "last_status": "no_rate",
   "name": "Photobook Worldwide",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "pierre-cardin": {
   "best": {
@@ -11158,8 +11191,9 @@
    }
   },
   "current_since": "2026-12-19T21:53:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:53:22Z",
+  "last_checked": "2026-12-20T22:18:40Z",
   "last_status": "ok",
   "name": "Plaud.Ai",
   "no_rate_count": 0
@@ -11223,18 +11257,19 @@
    }
   },
   "current_since": "2026-12-19T21:56:59Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:56:59Z",
+  "last_checked": "2026-12-20T22:20:05Z",
   "last_status": "ok",
   "name": "PONEY",
   "no_rate_count": 0
  },
  "pop-mart": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:57:30Z",
+  "last_checked": "2026-12-20T22:21:30Z",
   "last_status": "no_rate",
   "name": "POP MART",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "poplook": {
   "best": {
@@ -11253,18 +11288,19 @@
    }
   },
   "current_since": "2026-12-19T21:58:01Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:58:01Z",
+  "last_checked": "2026-12-20T22:22:55Z",
   "last_status": "ok",
   "name": "Poplook",
   "no_rate_count": 0
  },
  "porcelainskin": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:58:34Z",
+  "last_checked": "2026-12-20T22:24:20Z",
   "last_status": "no_rate",
   "name": "Porcelain Spa",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "posb": {
   "best": {
@@ -11283,8 +11319,9 @@
    }
   },
   "current_since": "2026-12-19T21:59:05Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:59:05Z",
+  "last_checked": "2026-12-20T22:25:45Z",
   "last_status": "ok",
   "name": "POSB Everyday Card",
   "no_rate_count": 0
@@ -11306,8 +11343,9 @@
    }
   },
   "current_since": "2026-12-19T21:59:35Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T21:59:35Z",
+  "last_checked": "2026-12-20T22:27:09Z",
   "last_status": "ok",
   "name": "Potico.sg",
   "no_rate_count": 0
@@ -11336,8 +11374,9 @@
    }
   },
   "current_since": "2026-12-19T22:00:38Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:00:38Z",
+  "last_checked": "2026-12-20T22:28:34Z",
   "last_status": "ok",
   "name": "Preply Learners",
   "no_rate_count": 0
