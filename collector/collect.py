@@ -356,21 +356,8 @@ def main() -> int:
                             run["new_stores"] += 1
                     meta["sitemap_fetched"] = iso(t0)
 
-        # hot list: stores whose listed rate differs from what we hold go first
-        priority: list[str] = []
-        hot_url = base + cfg.get("hot_list_path", "")
-        if cfg.get("hot_list_path") and allowed(hot_url):
-            st, page = fetch.get(hot_url)
-            if st == 200:
-                for slug, rate in parse_shopback.parse_hot_list(page, base).items():
-                    if is_skipped(slug, cfg):
-                        continue
-                    if slug not in stores:
-                        stores[slug] = {"first_seen": iso(t0)}
-                        run["new_stores"] += 1
-                    cur = (stores[slug].get("current") or {}).get("headline")
-                    if cur != rate:
-                        priority.append(slug)
+        # listing pages: stores whose listed rate differs from what we hold go first
+        priority = read_listings(cfg, base, fetch, allowed, stores, run, t0)
 
         # queue: stores whose listed rate moved first, then never-checked, then the most overdue
         def not_parked(slug):
@@ -379,7 +366,8 @@ def main() -> int:
 
         rest = sorted((s for s in stores if s not in priority and is_due(stores[s], t0)),
                       key=lambda s: (not needs_details(stores[s]), stores[s].get("last_checked") or ""))
-        queue = [s for s in priority[:HOT_LIST_MAX] if not_parked(s)] + rest
+        cap = max(HOT_LIST_MAX, batch * 3 // 4)
+        queue = [s for s in priority if not_parked(s)][:cap] + rest
         queue = queue[:batch]
         if args.spread > 0 and queue:
             fetch.delay = max(fetch.delay, min(args.spread / len(queue), 300.0))
@@ -432,6 +420,51 @@ def main() -> int:
 
     return _end(site_dir, run, meta, meta_path, stores, state_path, fetch, result)
 
+
+
+def listing_paths(cfg: dict) -> list[str]:
+    """Listing pages to read each run: the upsize page, the home page carousel, the store list."""
+    paths = list(cfg.get("listing_paths") or [])
+    if not paths and cfg.get("hot_list_path"):
+        paths = [cfg["hot_list_path"]]
+    return paths
+
+
+def read_listings(cfg, base, fetch, allowed, stores, run, t0) -> list[str]:
+    """Read each listing page once and return the stores whose listed rate differs from ours,
+    upsized ones first. One request per page. A listed rate is only a hint: the store page
+    is still read before anything is recorded."""
+    upsized: list[str] = []
+    other: list[str] = []
+    listed = 0
+    for path in listing_paths(cfg):
+        url = base + path
+        if not allowed(url):
+            continue
+        st, page = fetch.get(url)
+        if st != 200:
+            continue
+        cards = parse_shopback.parse_store_cards(page, base)
+        if not cards:
+            cards = {k: {"rate": v, "upsized": False, "was": None}
+                     for k, v in parse_shopback.parse_hot_list(page, base).items()}
+        listed += len(cards)
+        for slug, card in cards.items():
+            if is_skipped(slug, cfg):
+                continue
+            if slug not in stores:
+                stores[slug] = {"first_seen": iso(t0)}
+                run["new_stores"] += 1
+            cur = (stores[slug].get("current") or {}).get("headline") or {}
+            rate = card["rate"]
+            if (cur.get("value"), cur.get("unit")) == (rate.get("value"), rate.get("unit")):
+                continue
+            target = upsized if card.get("upsized") or card.get("was") else other
+            if slug not in upsized and slug not in other:
+                target.append(slug)
+    run["listed"] = listed
+    run["listed_moved"] = len(upsized) + len(other)
+    return upsized + other
 
 def _hold(meta: dict, e: Blocked) -> None:
     meta["refusals_in_a_row"] = int(meta.get("refusals_in_a_row", 0)) + 1

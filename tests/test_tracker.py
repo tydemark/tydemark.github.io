@@ -254,6 +254,27 @@ class ParserTests(unittest.TestCase):
         self.assertNotIn("prime-survey", cards)
         self.assertEqual(cards["disney-plus"]["was"]["unit"], "$")
 
+    def test_read_listings(self):
+        base = "https://www.shopback.co.nz"
+        pages = {base + "/upsizes-today": ('<a href="/agoda"></a><span>Upsized</span><p>Up to 20% Cashback</p><del>5.5%</del>'
+                                           '<a href="/trip-com"></a><span>Upsized</span><p>Up to 18% Cashback</p><del>6%</del>'),
+                 base + "/all-stores": ('<a href="/kathmandu"></a><p>Up to 9% Cashback</p>'
+                                        '<a href="/new-shop"></a><p>3% Cashback</p>')}
+
+        class F:
+            def get(self, url):
+                return (200, pages[url]) if url in pages else (404, "")
+
+        stores = {"agoda": {"current": {"headline": {"value": 20.0, "unit": "%", "up_to": False}}},
+                  "trip-com": {"current": {"headline": {"value": 6.0, "unit": "%", "up_to": False}}},
+                  "kathmandu": {"current": {"headline": {"value": 4.0, "unit": "%", "up_to": True}}}}
+        run = {"new_stores": 0}
+        cfg = {"listing_paths": ["/upsizes-today", "/all-stores"], "skip_slugs": [], "skip_slug_patterns": []}
+        got = collect.read_listings(cfg, base, F(), lambda u: True, stores, run, collect.now())
+        self.assertEqual(got, ["trip-com", "kathmandu", "new-shop"])
+        self.assertEqual((run["listed"], run["listed_moved"], run["new_stores"]), (4, 3, 1))
+        self.assertEqual(collect.listing_paths({"hot_list_path": "/all-stores"}), ["/all-stores"])
+
     def test_hot_list(self):
         h = p.parse_hot_list(read("all-stores.html"), "https://www.shopback.co.nz")
         self.assertEqual(set(h), {"agoda", "kathmandu", "hellofresh"})
