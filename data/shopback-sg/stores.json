@@ -14619,124 +14619,478 @@
   "parked_until": "2027-01-19T06:10:33Z"
  },
  "unsprung": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:05:28Z",
+  "last_status": "pay_only",
+  "name": "Unsprung",
+  "parked_until": "2027-01-19T07:05:28Z"
  },
  "urban-kari": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:06:07Z",
+  "last_status": "pay_only",
+  "name": "URBAN KARI",
+  "parked_until": "2027-01-19T07:06:07Z"
  },
  "urban-mood": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T07:06:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T07:06:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:06:46Z",
+  "last_status": "ok",
+  "name": "Urban Mood",
+  "no_rate_count": 0,
+  "terms": [
+   "Creating an Urban Mood account earns points that can be exchanged for store credit or discount dollars, and joining the mailing list gives 5 percent off a first order.",
+   "A second order placed within 14 days of the first can share one delivery and assembly charge and arrive in the same trip, provided it does not add large items such as bedframes or wardrobes."
+  ]
  },
  "us-clinicals": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:07:24Z",
+  "last_status": "pay_only",
+  "name": "US Clinicals",
+  "parked_until": "2027-01-19T07:07:24Z"
  },
  "vans-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:08:02Z",
+  "last_status": "no_rate",
+  "name": "Vans",
+  "no_rate_count": 1
  },
  "velo-velo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:08:41Z",
+  "last_status": "pay_only",
+  "name": "Velo Velo",
+  "parked_until": "2027-01-19T07:08:41Z"
  },
  "vertagear": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:09:20Z",
+  "last_status": "pay_only",
+  "name": "Vertagear",
+  "parked_until": "2027-01-19T07:09:20Z"
  },
  "viagogo-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T07:09:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T07:09:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:09:59Z",
+  "last_status": "ok",
+  "name": "ViaGogo",
+  "no_rate_count": 0
  },
  "viator": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T07:10:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T07:10:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:10:38Z",
+  "last_status": "ok",
+  "name": "Viator",
+  "no_rate_count": 0
  },
  "vietnam-airlines-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T07:11:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-20T07:11:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:11:16Z",
+  "last_status": "ok",
+  "name": "Vietnam Airlines",
+  "no_rate_count": 0
  },
  "vimeo-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T07:11:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T07:11:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:11:55Z",
+  "last_status": "ok",
+  "name": "Vimeo",
+  "no_rate_count": 0
  },
  "vincent-watch": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:12:34Z",
+  "last_status": "pay_only",
+  "name": "Vincent Watch",
+  "parked_until": "2027-01-19T07:12:34Z"
  },
  "vine-and-branches": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:13:13Z",
+  "last_status": "pay_only",
+  "name": "Vine And Branches",
+  "parked_until": "2027-01-19T07:13:13Z"
  },
  "viral-clothing": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:13:51Z",
+  "last_status": "pay_only",
+  "name": "Viral Clothing",
+  "parked_until": "2027-01-19T07:13:51Z"
  },
  "visionpal": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:14:30Z",
+  "last_status": "no_rate",
+  "name": "VisionPal",
+  "no_rate_count": 1
  },
  "vistaprint": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T07:15:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T07:15:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:15:08Z",
+  "last_status": "ok",
+  "name": "Vistaprint",
+  "no_rate_count": 0
  },
  "vitable": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T07:15:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-20T07:15:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:15:48Z",
+  "last_status": "ok",
+  "name": "Vitable",
+  "no_rate_count": 0,
+  "terms": [
+   "Referrals give the friend 25 percent off a first order and you S$15 off your next order."
+  ]
  },
  "vitajuwel": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:16:27Z",
+  "last_status": "pay_only",
+  "name": "VitaJuwel",
+  "parked_until": "2027-01-19T07:16:27Z"
  },
  "vitakids": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:17:05Z",
+  "last_status": "pay_only",
+  "name": "Vitakids",
+  "parked_until": "2027-01-19T07:17:05Z"
  },
  "vitamin-shoppe": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T07:17:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-20T07:17:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:17:44Z",
+  "last_status": "ok",
+  "name": "Vitaminshoppe",
+  "no_rate_count": 0
  },
  "viu-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:18:23Z",
+  "last_status": "no_rate",
+  "name": "Viu",
+  "no_rate_count": 1
  },
  "vouchers": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:19:03Z",
+  "last_status": "no_rate",
+  "name": "Vouchers",
+  "no_rate_count": 1
  },
  "vrbo": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T07:19:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T07:19:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:19:42Z",
+  "last_status": "ok",
+  "name": "Vrbo",
+  "no_rate_count": 0
  },
  "w-network-private-limited": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:20:22Z",
+  "last_status": "pay_only",
+  "name": "W Network Private Limited",
+  "parked_until": "2027-01-19T07:20:22Z"
  },
  "wacoal": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:21:00Z",
+  "last_status": "pay_only",
+  "name": "Wacoal",
+  "parked_until": "2027-01-19T07:21:00Z"
  },
  "walgreens": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T07:21:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T07:21:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:21:39Z",
+  "last_status": "ok",
+  "name": "Walgreens",
+  "no_rate_count": 0
  },
  "wanderlust-adventures": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:22:18Z",
+  "last_status": "pay_only",
+  "name": "Wanderlust Adventures: Yacht Rental",
+  "parked_until": "2027-01-19T07:22:18Z"
  },
  "wang-meng": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T07:22:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T07:22:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:22:56Z",
+  "last_status": "ok",
+  "name": "Wang Meng",
+  "no_rate_count": 0
  },
  "want-skincare": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:23:35Z",
+  "last_status": "pay_only",
+  "name": "Want Skincare",
+  "parked_until": "2027-01-19T07:23:35Z"
  },
  "warehaus": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:24:14Z",
+  "last_status": "pay_only",
+  "name": "Warehaus",
+  "parked_until": "2027-01-19T07:24:14Z"
  },
  "watch-club": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:24:53Z",
+  "last_status": "pay_only",
+  "name": "Watch Club",
+  "parked_until": "2027-01-19T07:24:53Z"
  },
  "watchspree": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:25:32Z",
+  "last_status": "no_rate",
+  "name": "Watchspree",
+  "no_rate_count": 1
  },
  "watelier": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:26:10Z",
+  "last_status": "pay_only",
+  "name": "W. Atelier",
+  "parked_until": "2027-01-19T07:26:10Z"
  },
  "waterpik": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:26:50Z",
+  "last_status": "pay_only",
+  "name": "Waterpik",
+  "parked_until": "2027-01-19T07:26:50Z"
  },
  "wd": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:27:29Z",
+  "last_status": "pay_only",
+  "name": "WD",
+  "parked_until": "2027-01-19T07:27:29Z"
  },
  "we-are-ready": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:28:07Z",
+  "last_status": "pay_only",
+  "name": "We Are Ready",
+  "parked_until": "2027-01-19T07:28:07Z"
  },
  "wear-bums": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:28:47Z",
+  "last_status": "pay_only",
+  "name": "Wear Bums",
+  "parked_until": "2027-01-19T07:28:47Z"
  },
  "wearecozzy": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:29:26Z",
+  "last_status": "pay_only",
+  "name": "We Are Cozzy",
+  "parked_until": "2027-01-19T07:29:26Z"
  },
  "weavve-home": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:30:05Z",
+  "last_status": "pay_only",
+  "name": "Weavvehome",
+  "parked_until": "2027-01-19T07:30:05Z"
  },
  "weekend-sundries": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:30:44Z",
+  "last_status": "pay_only",
+  "name": "Weekend Sundries",
+  "parked_until": "2027-01-19T07:30:44Z"
  },
  "well-bred": {
   "first_seen": "2026-12-19T03:29:04Z"
