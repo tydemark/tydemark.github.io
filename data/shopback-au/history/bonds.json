@@ -7,5 +7,30 @@
    "value": 10.0
   },
   "to": "2026-12-19T08:52:42Z"
+ },
+ {
+  "from": "2026-12-20T12:13:14Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "tiers": [
+   {
+    "label": "New Bonds Customers",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "Existing Bonds Customers",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-20T12:13:14Z"
  }
 ]
