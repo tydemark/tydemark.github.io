@@ -1,0 +1,364 @@
+diff --git a/README_v11.md b/README_v11.md
+index 64de1bf..dee3bfd 100644
+--- a/README_v11.md
++++ b/README_v11.md
+@@ -19,7 +19,9 @@ The site uses the Tideline look, version 5: navy and sea green, Space Grotesk he
+ 
+ `collector/logos.py` runs as its own job each hour and looks up about 150 stores a run. For each store it guesses the store's own domain from its name and the cashback site's country (drmartens.co.nz, then drmartens.com), keeps the guess only when that home page's title names the store and is not a domain sale page, and saves the icon the home page declares: the Apple touch icon first, then the largest icon, then /favicon.ico. Every domain's robots.txt is honoured. If the store's country domain (such as bonds.com.au) exists but refuses the request or is closed to robots, the lookup stops there instead of trying a .com of the same name, which may belong to another business. Logos found before this rule on a domain outside the store's country are looked up again first, and a logo is dropped if the store's country site now refuses the lookup. Nothing is taken from ShopBack or Kiwiwallet. Logos are saved in `data/logos/` with `index.json`, looked up again after 30 days, and copied into the site at build time. Stores with no logo keep their lettermark.
+ 
+-Since version 11 a lookup also tries a store's name without its last word (Surfshark VPN, surfshark.com), drops text after a dash, colon or "by" (Pelago by Singapore Airlines), tries the bare domain when the www address does not answer, reads icons of 96 pixels or more from the site's web app manifest, and tries the hand-checked addresses in `collector/logo_domains.json` first for stores whose name differs from their address (Platypus, platypusshoes.co.nz). Each lookup records why it found nothing (`why`) and what each address answered (`tried`), so a store whose site refuses automated requests shows as "store site refused". Logos under 32 pixels wide are not shown, because they blur at badge size; the store keeps its lettermark until a larger icon is found. Stores with no logo and small logos are looked up again first. To add an address, put the store's key (its name in lower-case letters and digits) and the address in `logo_domains.json`; it is still checked against robots.txt and for domain sale pages. The footer says that names and logos belong to their owners and how to ask for a logo to be removed; to remove one, delete its file and set its `status` to `removed` in `index.json`.
++Since version 11 a lookup also tries a store's name without its last word (Surfshark VPN, surfshark.com), drops text after a dash, colon or "by" (Pelago by Singapore Airlines), tries the bare domain when the www address does not answer, reads icons of 96 pixels or more from the site's web app manifest, and tries the hand-checked addresses in `collector/logo_domains.json` first for stores whose name differs from their address (Platypus, platypusshoes.co.nz). Each lookup records why it found nothing (`why`) and what each address answered (`tried`), so a store whose site refuses automated requests shows as "store site refused". Logos under 32 pixels wide are not shown, because they blur at badge size; the store keeps its lettermark until a larger icon is found. Stores with no logo and small logos are looked up again first. To add an address, put the store's key (its name in lower-case letters and digits) and the address in `logo_domains.json`; it is still checked against robots.txt and for domain sale pages.
++
++Where a store's own site gave no usable logo, `collector/commons_logos.py` can fill the gap from Wikimedia Commons. It is run by hand, not each hour, and the files it finds are saved with the site in `data/logos/commons/` and listed in `data/logos/commons.json`, so the site never loads anything from Wikimedia. It looks the store up on Wikidata and keeps a logo only when the item's official website matches the store's name, or its label is the store's name and its description says it is a company or brand. Only public domain files are kept (simple wordmarks are usually public domain on Commons, though still trademarks). Each entry records the Commons file, its licence and its Commons page. These logos are shown in place of a site icon and the hourly lookup skips those stores. To remove one, delete its entry and file, or set the store's `status` to `removed` in `index.json`. The footer says that names and logos belong to their owners and how to ask for a logo to be removed; to remove one, delete its file and set its `status` to `removed` in `index.json`.
+ 
+ ## Deal features
+ 
+@@ -85,7 +87,7 @@ Set `"enabled": false` for that site in `config.json` and remove it from the `si
+ | `site/build.py`, `site/static/` | Build the static site from the data |
+ | `data/{site}/` | `stores.json` (latest per store), `history/` (every change per store), `runs.jsonl` (one line per run) |
+ | `.github/workflows/collect.yml` | Hourly schedule, one job per site, saves data, publishes when `PUBLISH_SITE` is on |
+-| `tests/` | `python3 -m unittest discover -s tests` (45 tests) |
++| `tests/` | `python3 -m unittest discover -s tests` (46 tests) |
+ | `docs/copy_v7.md` | Current site copy for review |
+ | `docs/plan_v2.md` | Sites, rules, costs and the earnings estimate |
+ 
+diff --git a/collector/commons_logos.py b/collector/commons_logos.py
+new file mode 100644
+index 0000000..2664489
+--- /dev/null
++++ b/collector/commons_logos.py
+@@ -0,0 +1,221 @@
++#!/usr/bin/env python3
++"""Logos from Wikimedia Commons, for stores whose own site gave no usable logo.
++
++Run by hand, not each hour: the files it finds are saved with the site in
++data/logos/commons/ and listed in data/logos/commons.json, so the site never
++loads anything from Wikimedia.
++
++For each store with no logo (or one too small to show), the store's name is
++looked up on Wikidata. An item counts only when it has a logo image and either
++its official website matches the store's name, or its label is the store's name
++and its description says it is a company, brand or similar. Only public domain
++files are kept (most simple wordmarks on Commons are public domain because they
++are too simple for copyright; they are still trademarks, which the site's footer
++covers). The file is saved as a 256 pixel wide PNG made by Commons.
++"""
++from __future__ import annotations
++
++import argparse
++import json
++import re
++import sys
++import time
++import urllib.parse
++import urllib.request
++from pathlib import Path
++
++HERE = Path(__file__).resolve().parent
++ROOT = HERE.parent
++sys.path.insert(0, str(HERE))
++import logos  # noqa: E402
++
++UA = "TydemarkLogoLookup/1.0 (https://tydemark.github.io; https://github.com/tydemark/tydemark.github.io/issues)"
++WD = "https://www.wikidata.org/w/api.php"
++COMMONS = "https://commons.wikimedia.org/w/api.php"
++KINDS = re.compile(r"compan|brand|retail|store|shop|chain|airline|hotel|resort|manufactur|website|online|service|"
++                   r"software|platform|marketplace|travel|corporation|business|label|maker|insurer|operator|"
++                   r"supermarket|pharmac|e-commerce|subsidiary|enterprise|conglomerate|firm|app\b", re.I)
++SKIP = re.compile(r"shopback|cashback|promo code|^(groceries|beauty|marketplace|home & living|everything new zealand)$", re.I)
++PD = ("pd", "cc0", "public domain")
++
++_last = 0.0
++
++
++def get_json(url: str, params: dict) -> dict:
++    global _last
++    wait = _last + 1.0 - time.monotonic()
++    if wait > 0:
++        time.sleep(wait)
++    req = urllib.request.Request(url + "?" + urllib.parse.urlencode(params), headers={"User-Agent": UA})
++    try:
++        with urllib.request.urlopen(req, timeout=20) as r:
++            return json.loads(r.read(2_000_000).decode("utf-8"))
++    except Exception:  # noqa: BLE001  (a failed lookup means no logo, not a failed run)
++        return {}
++    finally:
++        _last = time.monotonic()
++
++
++def get_bytes(url: str) -> bytes:
++    global _last
++    wait = _last + 1.0 - time.monotonic()
++    if wait > 0:
++        time.sleep(wait)
++    req = urllib.request.Request(url, headers={"User-Agent": UA})
++    try:
++        with urllib.request.urlopen(req, timeout=20) as r:
++            return r.read(logos.MAX_ICON_BYTES + 1)
++    except Exception:  # noqa: BLE001
++        return b""
++    finally:
++        _last = time.monotonic()
++
++
++def search_terms(name: str) -> list[str]:
++    s = re.split(r"\s[\u2013\u2014|-]\s|:|\sby\s", name or "")[0]
++    s = re.sub(r"\(.*?\)", " ", s)
++    s = re.sub(logos.DROP_WORDS, " ", s, flags=re.I)
++    s = " ".join(s.split())
++    out = [s] if s else []
++    words = s.split()
++    if len(words) > 1 and len("".join(words[:-1])) >= 5:
++        out.append(" ".join(words[:-1]))
++    return out
++
++
++def host_label(url: str) -> str:
++    host = urllib.parse.urlsplit(url).netloc.lower()
++    host = re.sub(r"^(www\d?|m|shop|store)\.", "", host)
++    return re.sub(r"[^a-z0-9]", "", host.split(".")[0])
++
++
++def norm(s: str) -> str:
++    return re.sub(r"[^a-z0-9]", "", (s or "").lower().replace("&", "and"))
++
++
++def claim_values(entity: dict, prop: str) -> list[str]:
++    out = []
++    for c in entity.get("claims", {}).get(prop, []):
++        v = c.get("mainsnak", {}).get("datavalue", {}).get("value")
++        if isinstance(v, str):
++            out.append(v)
++    return out
++
++
++def accepts(entity: dict, name: str, labels: set[str]) -> str | None:
++    """Why an item is the store ('website' or 'name'), or None."""
++    if not claim_values(entity, "P154"):
++        return None
++    sites = claim_values(entity, "P856")
++    if any(host_label(u) in labels for u in sites):
++        return "website"
++    label = (entity.get("labels", {}).get("en") or {}).get("value", "")
++    desc = (entity.get("descriptions", {}).get("en") or {}).get("value", "")
++    if norm(label) == norm(name) or norm(label) in labels:
++        if KINDS.search(desc):
++            return "name"
++    return None
++
++
++def find(name: str, labels: set[str]) -> dict | None:
++    for term in search_terms(name):
++        hits = get_json(WD, {"action": "wbsearchentities", "search": term, "language": "en",
++                             "type": "item", "limit": 5, "format": "json"}).get("search", [])
++        ids = [h["id"] for h in hits if h.get("id")]
++        if not ids:
++            continue
++        ents = get_json(WD, {"action": "wbgetentities", "ids": "|".join(ids), "props": "claims|labels|descriptions",
++                             "languages": "en", "format": "json"}).get("entities", {})
++        for qid in ids:
++            e = ents.get(qid) or {}
++            why = accepts(e, name, labels)
++            if why:
++                return {"qid": qid, "file": claim_values(e, "P154")[0], "match": why}
++    return None
++
++
++def file_info(title: str) -> dict:
++    pages = get_json(COMMONS, {"action": "query", "titles": f"File:{title}", "prop": "imageinfo",
++                               "iiprop": "url|size|extmetadata", "iiurlwidth": 256, "format": "json"})
++    for p in (pages.get("query", {}).get("pages", {}) or {}).values():
++        ii = (p.get("imageinfo") or [{}])[0]
++        meta = ii.get("extmetadata", {})
++        return {"thumb": ii.get("thumburl", ""), "page": ii.get("descriptionurl", ""),
++                "width": ii.get("thumbwidth"), "height": ii.get("thumbheight"),
++                "license": (meta.get("License", {}) or {}).get("value", ""),
++                "license_name": (meta.get("LicenseShortName", {}) or {}).get("value", "")}
++    return {}
++
++
++def public_domain(info: dict) -> bool:
++    lic = (info.get("license") or "").lower()
++    short = (info.get("license_name") or "").lower()
++    return lic.startswith(PD) or short.startswith(PD)
++
++
++def wanted(index: dict, commons: dict, stores: dict) -> list[str]:
++    out = []
++    for k, (name, _country, _n) in stores.items():
++        if k in commons or SKIP.search(name or ""):
++            continue
++        rec = index.get(k, {})
++        if rec.get("status") == "removed":
++            continue
++        if rec.get("file") and (rec.get("px") is None or rec["px"] >= logos.MIN_PX):
++            continue
++        out.append(k)
++    return sorted(out, key=lambda k: (-stores[k][2], k))
++
++
++def main() -> int:
++    ap = argparse.ArgumentParser()
++    ap.add_argument("--data", default=str(ROOT / "data"))
++    ap.add_argument("--max-seconds", type=int, default=1500)
++    a = ap.parse_args()
++    data_dir = Path(a.data)
++    config = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
++    logo_dir = data_dir / "logos"
++    out_dir = logo_dir / "commons"
++    out_dir.mkdir(parents=True, exist_ok=True)
++    index_path, commons_path = logo_dir / "index.json", logo_dir / "commons.json"
++    index = json.loads(index_path.read_text(encoding="utf-8")) if index_path.exists() else {}
++    commons = json.loads(commons_path.read_text(encoding="utf-8")) if commons_path.exists() else {}
++    known = logos.load_domains()
++    stores = logos.store_names(data_dir, config)
++    queue = wanted(index, commons, stores)
++    start = time.monotonic()
++    tried = found = 0
++    skipped: dict[str, int] = {}
++    for k in queue:
++        if time.monotonic() - start > a.max_seconds:
++            break
++        name = stores[k][0]
++        tried += 1
++        labels = {logos.name_label(name)} | {re.sub(r"[^a-z0-9]", "", d.split(".")[0]) for d in logos.candidates(name, "NZ")}
++        labels |= {host_label("https://" + h) for h in known.get(k, [])}
++        labels.discard("")
++        hit = find(name, labels)
++        if not hit:
++            skipped["no Wikidata item with a logo"] = skipped.get("no Wikidata item with a logo", 0) + 1
++            continue
++        info = file_info(hit["file"])
++        if not public_domain(info):
++            skipped["logo not public domain"] = skipped.get("logo not public domain", 0) + 1
++            continue
++        data = get_bytes(info["thumb"]) if info.get("thumb", "").startswith("https://upload.wikimedia.org/") else b""
++        if logos.image_ext(data) != "png" or len(data) > logos.MAX_ICON_BYTES:
++            skipped["download failed"] = skipped.get("download failed", 0) + 1
++            continue
++        (out_dir / f"{k}.png").write_bytes(data)
++        commons[k] = {"name": name, "file": f"{k}.png", "commons_file": hit["file"], "wikidata": hit["qid"],
++                      "match": hit["match"], "license": info["license_name"] or info["license"],
++                      "page": info["page"], "width": info["width"], "height": info["height"]}
++        found += 1
++        commons_path.write_text(json.dumps(commons, indent=1, sort_keys=True) + "\n", encoding="utf-8")
++    print(f"Looked up {tried} of {len(queue)} stores on Wikidata, saved {found} public domain logos; "
++          f"not saved: {json.dumps(skipped)}")
++    return 0
++
++
++if __name__ == "__main__":
++    sys.exit(main())
+diff --git a/collector/logos.py b/collector/logos.py
+index 83f07aa..3f45c46 100644
+--- a/collector/logos.py
++++ b/collector/logos.py
+@@ -432,7 +432,12 @@ def main() -> int:
+             if px is not None:
+                 rec["px"] = px
+ 
++    commons_path = logo_dir / "commons.json"
++    from_commons = json.loads(commons_path.read_text(encoding="utf-8")) if commons_path.exists() else {}
++
+     def due(k):
++        if k in from_commons:
++            return False  # a public domain logo from Wikimedia Commons is saved for this store
+         rec = index.get(k)
+         if not rec:
+             return True
+diff --git a/site/build.py b/site/build.py
+index 8f9a97b..de850a0 100644
+--- a/site/build.py
++++ b/site/build.py
+@@ -306,6 +306,7 @@ AVATAR_TONES = 6
+ 
+ 
+ LOGOS: dict[str, str] = {}  # logo key -> file name in /logos/, filled in main()
++WIDE_LOGOS: set[str] = set()  # wordmarks at least twice as wide as tall
+ 
+ 
+ def logo_key(name):
+@@ -316,7 +317,7 @@ def avatar(name, size=""):
+     """The store's logo from its own website, or a coloured initials badge where there is none."""
+     f = LOGOS.get(logo_key(name))
+     if f:
+-        return (f'<span class="av logo{" " + size if size else ""}" aria-hidden="true">'
++        return (f'<span class="av logo{" wide" if logo_key(name) in WIDE_LOGOS else ""}{" " + size if size else ""}" aria-hidden="true">'
+                 f'<img src="/logos/{E(f)}" alt="" loading="lazy" decoding="async"></span>')
+     words = re.findall(r"[A-Za-z0-9]+", name or "")
+     if not words:
+@@ -611,6 +612,22 @@ def main():
+             if f and rec.get("status") != "removed" and re.fullmatch(r"[a-z0-9]+\.(png|ico|jpg|webp|gif|svg)", f) and (data_dir / "logos" / f).exists():
+                 shutil.copy2(data_dir / "logos" / f, out / "logos" / f)
+                 LOGOS[logo_key(rec.get("name"))] = f
++        commons_index = data_dir / "logos" / "commons.json"
++        if commons_index.exists():  # public domain logos saved from Wikimedia Commons win over small site icons
++            removed = {k for k, r in json.loads(logo_index.read_text(encoding="utf-8")).items() if r.get("status") == "removed"}
++            for k, rec in json.loads(commons_index.read_text(encoding="utf-8")).items():
++                f = rec.get("file", "")
++                if k in removed:
++                    continue
++                src = data_dir / "logos" / "commons" / f
++                if re.fullmatch(r"[a-z0-9]+\.png", f) and src.exists():
++                    old = LOGOS.get(k)
++                    if old and old != f and (out / "logos" / old).exists():
++                        (out / "logos" / old).unlink()
++                    shutil.copy2(src, out / "logos" / f)
++                    LOGOS[k] = f
++                    if (rec.get("width") or 0) >= 2 * (rec.get("height") or 1):
++                        WIDE_LOGOS.add(k)
+ 
+     rows: dict[str, list] = {}
+     metas = {}
+diff --git a/site/static/style.css b/site/static/style.css
+index ab3808c..54e77dc 100644
+--- a/site/static/style.css
++++ b/site/static/style.css
+@@ -121,6 +121,7 @@ section>.empty{background:var(--card);border:1px solid var(--line);border-radius
+ td.when{width:1%}
+ td small.site{display:block;margin:2px 0 0 48px;font-size:13px;color:var(--muted);font-weight:400}
+ .av{flex:none;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;font:600 13px var(--sans);letter-spacing:.02em}
++.av.logo.wide img{width:88%;height:88%}
+ .av.logo{background:#fff;box-shadow:inset 0 0 0 1px var(--line);overflow:hidden}.av.logo img{width:72%;height:72%;object-fit:contain}
+ .av.lg{width:56px;height:56px;border-radius:16px;font-size:20px}
+ .av.t0{background:#E3F1EF;color:#0B6E69}.av.t1{background:#E6EEF7;color:#1F4E79}.av.t2{background:#FDF1E3;color:#9A4A06}
+diff --git a/tests/test_tracker.py b/tests/test_tracker.py
+index 074d597..5f00848 100644
+--- a/tests/test_tracker.py
++++ b/tests/test_tracker.py
+@@ -30,6 +30,7 @@ def read(name):
+ sys.path.insert(0, str(ROOT / "site"))
+ import build  # noqa: E402
+ import logos  # noqa: E402
++import commons_logos  # noqa: E402
+ 
+ 
+ def run(frm, value, unit="%", to=None):
+@@ -312,6 +313,27 @@ class LogoTests(unittest.TestCase):
+         self.assertEqual((res["status"], res["px"]), ("ok", 192))
+         self.assertIn("platypus", logos.load_domains())
+ 
++    def test_commons_item_must_be_the_store(self):
++        def ent(label, desc, site=None, logo="X logo.svg"):
++            claims = {}
++            if logo:
++                claims["P154"] = [{"mainsnak": {"datavalue": {"value": logo}}}]
++            if site:
++                claims["P856"] = [{"mainsnak": {"datavalue": {"value": site}}}]
++            return {"labels": {"en": {"value": label}}, "descriptions": {"en": {"value": desc}}, "claims": claims}
++
++        labels = {"adidas"}
++        self.assertEqual(commons_logos.accepts(ent("Adidas AG", "German sportswear maker", "https://www.adidas.com/"), "Adidas", labels), "website")
++        self.assertEqual(commons_logos.accepts(ent("Adidas", "German multinational corporation"), "Adidas", labels), "name")
++        self.assertIsNone(commons_logos.accepts(ent("Adidas", "family name"), "Adidas", labels))
++        self.assertIsNone(commons_logos.accepts(ent("Adidas", "company", logo=None), "Adidas", labels))
++        self.assertTrue(commons_logos.public_domain({"license": "pd", "license_name": "Public domain"}))
++        self.assertFalse(commons_logos.public_domain({"license": "cc-by-sa-4.0", "license_name": "CC BY-SA 4.0"}))
++        self.assertEqual(commons_logos.search_terms("Viator \u2013 A Tripadvisor Company"), ["Viator"])
++        idx = {"a": {"file": "a.png", "px": 180}, "b": {"status": "none"}, "c": {"file": "c.ico", "px": 16}, "d": {"status": "removed"}}
++        stores = {k: (k.upper() + "store", "NZ", 1) for k in "abcde"}
++        self.assertEqual(commons_logos.wanted(idx, {"e": {}}, stores), ["b", "c"])
++
+     def test_refused_com_reported(self):
+         class W:
+             def allowed(self, url):
