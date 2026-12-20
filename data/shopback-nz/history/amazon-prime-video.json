@@ -10,7 +10,42 @@
    "unit": "$",
    "value": 0.0
   },
-  "to": "2026-12-19T04:57:27Z",
+  "tiers": [
+   {
+    "label": "Sign Up & First Stream",
+    "rate": {
+     "unit": "$",
+     "value": 12.89
+    },
+    "standard": {
+     "unit": "$",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Start free, get rewarded on your second month.",
+    "rate": {
+     "unit": "$",
+     "value": 2.5
+    },
+    "standard": {
+     "unit": "$",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "View New Releases",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-20T07:06:20Z",
   "upsized": {
    "unit": "$",
    "value": 12.89

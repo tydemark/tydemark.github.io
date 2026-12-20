@@ -452,21 +452,19 @@
    "up_to": false,
    "value": 1.5
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 1.5
-   },
-   "standard": {
-    "unit": "%",
-    "value": 1.5
    }
   },
-  "current_since": "2026-12-19T04:56:25Z",
+  "current_since": "2026-12-20T07:03:48Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:56:25Z",
+  "last_checked": "2026-12-20T07:03:48Z",
   "last_status": "ok",
   "name": "ALLU",
   "no_rate_count": 0
@@ -478,21 +476,54 @@
    "up_to": false,
    "value": 8.5
   },
-  "changes": 0,
+  "category": "Marketplace",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 8.5
    },
-   "upsized": {
-    "unit": "%",
-    "value": 7.0
-   }
+   "tiers": [
+    {
+     "label": "Amazon Devices (Includes Echo, Fire TV & Tablet, Ring Smart Security, Eero Mesh Wi-Fi)",
+     "rate": {
+      "unit": "%",
+      "value": 8.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Alcohol (Includes Wine, Beer & Spirits, Pre-Mixed Drinks)",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Pet Food & Supplies",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-19T04:56:56Z",
+  "current_since": "2026-12-20T07:05:04Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:56:56Z",
+  "last_checked": "2026-12-20T07:05:04Z",
   "last_status": "ok",
   "name": "Amazon",
   "no_rate_count": 0
@@ -504,6 +535,7 @@
    "up_to": false,
    "value": 12.89
   },
+  "category": "Tools & Services",
   "changes": 0,
   "current": {
    "headline": {
@@ -515,14 +547,50 @@
     "unit": "$",
     "value": 0.0
    },
+   "tiers": [
+    {
+     "label": "Sign Up & First Stream",
+     "rate": {
+      "unit": "$",
+      "value": 12.89
+     },
+     "standard": {
+      "unit": "$",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Start free, get rewarded on your second month.",
+     "rate": {
+      "unit": "$",
+      "value": 2.5
+     },
+     "standard": {
+      "unit": "$",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "View New Releases",
+     "rate": {
+      "unit": "%",
+      "value": 1.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ],
    "upsized": {
     "unit": "$",
     "value": 12.89
    }
   },
   "current_since": "2026-12-19T04:57:27Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:57:27Z",
+  "last_checked": "2026-12-20T07:06:20Z",
   "last_status": "ok",
   "name": "Amazon Prime Video",
   "no_rate_count": 0
@@ -534,25 +602,19 @@
    "up_to": false,
    "value": 10.0
   },
-  "changes": 0,
+  "category": "Travel",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 10.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 10.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 4.0
    }
   },
-  "current_since": "2026-12-19T04:57:58Z",
+  "current_since": "2026-12-20T07:07:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:57:58Z",
+  "last_checked": "2026-12-20T07:07:36Z",
   "last_status": "ok",
   "name": "Amigo eSIM",
   "no_rate_count": 0
@@ -564,25 +626,19 @@
    "up_to": false,
    "value": 4.0
   },
-  "changes": 0,
+  "category": "Beauty Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 4.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 4.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 15.0
    }
   },
-  "current_since": "2026-12-19T04:58:29Z",
+  "current_since": "2026-12-20T07:08:52Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:58:29Z",
+  "last_checked": "2026-12-20T07:08:52Z",
   "last_status": "ok",
   "name": "Amore Mall",
   "no_rate_count": 0
@@ -594,25 +650,19 @@
    "up_to": false,
    "value": 5.0
   },
-  "changes": 0,
+  "category": "Marketplace",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 5.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 5.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 7.0
    }
   },
-  "current_since": "2026-12-19T04:59:00Z",
+  "current_since": "2026-12-20T07:10:09Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:59:00Z",
+  "last_checked": "2026-12-20T07:10:09Z",
   "last_status": "ok",
   "name": "Amotopart",
   "no_rate_count": 0
@@ -624,6 +674,7 @@
    "up_to": false,
    "value": 14.0
   },
+  "category": "Lifestyle",
   "changes": 0,
   "current": {
    "headline": {
@@ -641,8 +692,9 @@
    }
   },
   "current_since": "2026-12-19T04:59:31Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:59:31Z",
+  "last_checked": "2026-12-20T07:11:25Z",
   "last_status": "ok",
   "name": "Ancestry",
   "no_rate_count": 0
@@ -654,25 +706,19 @@
    "up_to": false,
    "value": 5.0
   },
-  "changes": 0,
+  "category": "Fitness",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 5.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 5.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
-  "current_since": "2026-12-19T05:45:01Z",
+  "current_since": "2026-12-20T07:12:41Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:45:01Z",
+  "last_checked": "2026-12-20T07:12:41Z",
   "last_status": "ok",
   "name": "Angles90",
   "no_rate_count": 0
@@ -684,21 +730,19 @@
    "up_to": false,
    "value": 3.0
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 3.0
    }
   },
-  "current_since": "2026-12-19T05:45:32Z",
+  "current_since": "2026-12-20T07:13:58Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:45:32Z",
+  "last_checked": "2026-12-20T07:13:58Z",
   "last_status": "ok",
   "name": "Antonioli",
   "no_rate_count": 0
@@ -710,21 +754,19 @@
    "up_to": false,
    "value": 3.5
   },
-  "changes": 0,
+  "category": "Transport",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.5
-   },
-   "standard": {
-    "unit": "%",
-    "value": 3.5
    }
   },
-  "current_since": "2026-12-19T05:46:03Z",
+  "current_since": "2026-12-20T07:15:13Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:46:03Z",
+  "last_checked": "2026-12-20T07:15:13Z",
   "last_status": "ok",
   "name": "Apex Car Rentals",
   "no_rate_count": 0
@@ -736,25 +778,19 @@
    "up_to": false,
    "value": 1.0
   },
-  "changes": 0,
+  "category": "Electronics",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 1.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 1.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 7.5
    }
   },
-  "current_since": "2026-12-19T05:46:34Z",
+  "current_since": "2026-12-20T07:16:30Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:46:34Z",
+  "last_checked": "2026-12-20T07:16:30Z",
   "last_status": "ok",
   "name": "Apple",
   "no_rate_count": 0
@@ -766,28 +802,44 @@
    "up_to": false,
    "value": 90.0
   },
-  "changes": 0,
+  "category": "Tools & Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 90.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 90.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 98.0
    }
   },
-  "current_since": "2026-12-19T05:47:05Z",
+  "current_since": "2026-12-20T07:17:46Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:47:05Z",
+  "last_checked": "2026-12-20T07:17:46Z",
   "last_status": "ok",
   "name": "Apple Music",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Take note",
+    "text": "Individual Plan: New subscribers get 1 month free*. Then pay NZ$18.49/mo."
+   },
+   {
+    "lead": "Take note",
+    "text": "Family Plan: New subscribers get 1 month free*. Then pay NZ$29.99/mo."
+   },
+   {
+    "lead": "Apple Music terms and conditions",
+    "text": "Individual Plan: New subscribers receive one month free. NZ$18.49 per month after free trial. Plan automatically renews until cancelled. Terms apply."
+   },
+   {
+    "lead": "Apple Music terms and conditions",
+    "text": "Annual Individual Plan: New subscribers receive one month free. NZ$184.99 per month after free trial. Plan automatically renews until cancelled. Terms apply."
+   },
+   {
+    "lead": "Apple Music terms and conditions",
+    "text": "Student Plan: New subscribers receive one month free. NZ$10.49 per month after free trial. Plan automatically renews until cancelled. Terms apply."
+   }
+  ]
  },
  "appliances-online": {
   "best": {
@@ -796,25 +848,19 @@
    "up_to": false,
    "value": 1.0
   },
-  "changes": 0,
+  "category": "Electronics",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 1.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 1.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 7.5
    }
   },
-  "current_since": "2026-12-19T05:47:36Z",
+  "current_since": "2026-12-20T07:19:02Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:47:36Z",
+  "last_checked": "2026-12-20T07:19:02Z",
   "last_status": "ok",
   "name": "Appliances Online",
   "no_rate_count": 0
@@ -826,21 +872,19 @@
    "up_to": false,
    "value": 3.0
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 3.0
    }
   },
-  "current_since": "2026-12-19T05:48:07Z",
+  "current_since": "2026-12-20T07:20:18Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:48:07Z",
+  "last_checked": "2026-12-20T07:20:18Z",
   "last_status": "ok",
   "name": "Apt Collections",
   "no_rate_count": 0
@@ -852,21 +896,19 @@
    "up_to": false,
    "value": 3.0
   },
-  "changes": 0,
+  "category": "Travel",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 4.0
    }
   },
-  "current_since": "2026-12-19T05:48:38Z",
+  "current_since": "2026-12-20T07:21:34Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:48:38Z",
+  "last_checked": "2026-12-20T07:21:34Z",
   "last_status": "ok",
   "name": "Arabian Adventures",
   "no_rate_count": 0
@@ -878,25 +920,19 @@
    "up_to": false,
    "value": 2.0
   },
-  "changes": 0,
+  "category": "Electronics",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 2.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 2.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 7.5
    }
   },
-  "current_since": "2026-12-19T05:49:09Z",
+  "current_since": "2026-12-20T07:22:51Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:49:09Z",
+  "last_checked": "2026-12-20T07:22:51Z",
   "last_status": "ok",
   "name": "Arms Of Eve",
   "no_rate_count": 0
@@ -908,6 +944,7 @@
    "up_to": false,
    "value": 1.5
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -917,11 +954,15 @@
    }
   },
   "current_since": "2026-12-19T05:49:40Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:49:40Z",
+  "last_checked": "2026-12-20T07:24:07Z",
   "last_status": "ok",
   "name": "ASOS",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "atura": {
   "best": {
@@ -930,6 +971,7 @@
    "up_to": false,
    "value": 3.5
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -947,8 +989,9 @@
    }
   },
   "current_since": "2026-12-19T05:50:10Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:50:10Z",
+  "last_checked": "2026-12-20T07:25:24Z",
   "last_status": "ok",
   "name": "Atura",
   "no_rate_count": 0
@@ -960,25 +1003,19 @@
    "up_to": false,
    "value": 1.0
   },
-  "changes": 0,
+  "category": "Travel",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 1.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 1.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 4.0
    }
   },
-  "current_since": "2026-12-19T05:50:42Z",
+  "current_since": "2026-12-20T07:26:40Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:50:42Z",
+  "last_checked": "2026-12-20T07:26:40Z",
   "last_status": "ok",
   "name": "Aunt Betty",
   "no_rate_count": 0
@@ -990,25 +1027,19 @@
    "up_to": false,
    "value": 15.0
   },
-  "changes": 0,
+  "category": "Tools & Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 15.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 15.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 98.0
    }
   },
-  "current_since": "2026-12-19T05:51:14Z",
+  "current_since": "2026-12-20T07:27:57Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T05:51:14Z",
+  "last_checked": "2026-12-20T07:27:57Z",
   "last_status": "ok",
   "name": "Avast Software",
   "no_rate_count": 0

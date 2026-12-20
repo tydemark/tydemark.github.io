@@ -11,5 +11,49 @@
    "unit": "%",
    "value": 7.0
   }
+ },
+ {
+  "from": "2026-12-20T07:05:04Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 8.5
+  },
+  "tiers": [
+   {
+    "label": "Amazon Devices (Includes Echo, Fire TV & Tablet, Ring Smart Security, Eero Mesh Wi-Fi)",
+    "rate": {
+     "unit": "%",
+     "value": 8.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Alcohol (Includes Wine, Beer & Spirits, Pre-Mixed Drinks)",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Pet Food & Supplies",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-20T07:05:04Z"
  }
 ]
