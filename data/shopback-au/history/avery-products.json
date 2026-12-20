@@ -10,7 +10,31 @@
    "unit": "%",
    "value": 2.5
   },
-  "to": "2026-12-19T07:20:11Z",
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Coupon Usage",
+    "rate": {
+     "unit": "%",
+     "value": 0.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.5
+    }
+   }
+  ],
+  "to": "2026-12-20T11:02:21Z",
   "upsized": {
    "unit": "%",
    "value": 7.0

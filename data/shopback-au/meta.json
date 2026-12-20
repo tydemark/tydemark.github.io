@@ -1,16 +1,17 @@
 {
  "collecting_since": "2026-12-19T04:48:07Z",
- "last_ok": "2026-12-20T09:48:55Z",
+ "history_version": 2,
+ "last_ok": "2026-12-20T10:47:51Z",
  "last_run": {
-  "changed": 40,
+  "changed": 1,
   "checked": 60,
   "errors": 0,
-  "finished": "2026-12-20T10:20:29Z",
+  "finished": "2026-12-20T11:19:24Z",
   "new_stores": 0,
-  "no_rate": 3,
+  "no_rate": 2,
   "requests": 62,
   "result": "ok",
-  "started": "2026-12-20T09:48:55Z"
+  "started": "2026-12-20T10:47:51Z"
  },
  "refusals_in_a_row": 0,
  "sitemap_fetched": "2026-12-19T05:43:51Z"
