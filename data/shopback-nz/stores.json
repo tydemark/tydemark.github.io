@@ -10909,12 +10909,72 @@
   "no_rate_count": 0
  },
  "yd": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-20T01:12:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-20T01:12:20Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-20T01:12:20Z",
+  "last_status": "ok",
+  "name": "yd.",
+  "no_rate_count": 0
  },
  "yingnflo-wan-chai-hong-kong": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-20T01:17:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T01:17:22Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-20T01:17:22Z",
+  "last_status": "ok",
+  "name": "Ying'nFlo Wan Chai (Hong Kong)",
+  "no_rate_count": 0
  },
  "yingnflo-wesley-admiralty-hong-kong": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-20T01:22:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T01:22:24Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-20T01:22:24Z",
+  "last_status": "ok",
+  "name": "Ying'nFlo Wesley Admiralty (Hong Kong)",
+  "no_rate_count": 0
  }
 }
