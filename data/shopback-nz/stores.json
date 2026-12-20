@@ -4074,8 +4074,9 @@
    }
   },
   "current_since": "2026-12-19T11:20:17Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T11:20:17Z",
+  "last_checked": "2026-12-20T04:14:30Z",
   "last_status": "ok",
   "name": "Glassons",
   "no_rate_count": 0,
@@ -4215,8 +4216,9 @@
    }
   },
   "current_since": "2026-12-19T11:23:23Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T11:23:23Z",
+  "last_checked": "2026-12-20T04:15:46Z",
   "last_status": "ok",
   "name": "Happy Healthy You",
   "no_rate_count": 0,
@@ -4269,8 +4271,9 @@
    }
   },
   "current_since": "2026-12-19T11:24:25Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T11:24:25Z",
+  "last_checked": "2026-12-20T04:17:02Z",
   "last_status": "ok",
   "name": "Helium10",
   "no_rate_count": 0,
@@ -4298,21 +4301,53 @@
     "unit": "%",
     "value": 15.0
    },
+   "tiers": [
+    {
+     "cap": "Capped at $40 per item",
+     "cap_amount": 40.0,
+     "label": "New HelloFresh Customers",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 15.0
+     }
+    },
+    {
+     "cap": "Capped at $20 per item",
+     "cap_amount": 20.0,
+     "label": "Existing HelloFresh Customers",
+     "rate": {
+      "unit": "%",
+      "value": 25.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 100.0
    }
   },
   "current_since": "2026-12-19T11:24:56Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T11:24:56Z",
+  "last_checked": "2026-12-20T04:18:18Z",
   "last_status": "ok",
   "name": "HelloFresh",
   "no_rate_count": 0,
   "terms": [
    "Capped at $40 per item",
    "Capped at $20 per item",
-   "The offer is available for new customers or past customers (past accounts must have been cancelled for 6+ months)"
+   {
+    "lead": "HelloFresh terms and conditions",
+    "text": "The offer is available for new customers or past customers (past accounts must have been cancelled for 6+ months)"
+   }
   ]
  },
  "helloskin": {
@@ -4693,8 +4728,9 @@
    }
   },
   "current_since": "2026-12-19T11:55:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T11:55:22Z",
+  "last_checked": "2026-12-20T04:19:34Z",
   "last_status": "ok",
   "name": "Inika Organic",
   "no_rate_count": 0,
@@ -4972,8 +5008,9 @@
    }
   },
   "current_since": "2026-12-19T12:54:12Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T12:54:12Z",
+  "last_checked": "2026-12-20T04:20:50Z",
   "last_status": "ok",
   "name": "Jo Malone",
   "no_rate_count": 0,
@@ -5067,8 +5104,9 @@
    }
   },
   "current_since": "2026-12-19T12:56:17Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T12:56:17Z",
+  "last_checked": "2026-12-20T04:22:06Z",
   "last_status": "ok",
   "name": "Jurlique",
   "no_rate_count": 0,
@@ -5239,8 +5277,9 @@
    }
   },
   "current_since": "2026-12-19T12:59:54Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T12:59:54Z",
+  "last_checked": "2026-12-20T04:23:22Z",
   "last_status": "ok",
   "name": "Kinguin",
   "no_rate_count": 0,
@@ -5358,8 +5397,9 @@
    }
   },
   "current_since": "2026-12-19T13:02:28Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:02:28Z",
+  "last_checked": "2026-12-20T04:24:39Z",
   "last_status": "ok",
   "name": "KSCY",
   "no_rate_count": 0,
@@ -5430,8 +5470,9 @@
    }
   },
   "current_since": "2026-12-19T13:04:01Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:04:01Z",
+  "last_checked": "2026-12-20T04:25:55Z",
   "last_status": "ok",
   "name": "La Mer",
   "no_rate_count": 0,
@@ -5556,13 +5597,17 @@
    }
   },
   "current_since": "2026-12-19T13:49:02Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:49:02Z",
+  "last_checked": "2026-12-20T04:27:11Z",
   "last_status": "ok",
   "name": "LastPass",
   "no_rate_count": 0,
   "terms": [
-   "Only New Customer is eligible for the cashback"
+   {
+    "lead": "LastPass terms and conditions",
+    "text": "Only New Customer is eligible for the cashback"
+   }
   ]
  },
  "laters": {
@@ -5636,8 +5681,9 @@
    }
   },
   "current_since": "2026-12-19T13:50:34Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:50:34Z",
+  "last_checked": "2026-12-20T04:28:27Z",
   "last_status": "ok",
   "name": "Le Specs",
   "no_rate_count": 0,
@@ -5962,8 +6008,9 @@
    }
   },
   "current_since": "2026-12-19T14:42:48Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:42:48Z",
+  "last_checked": "2026-12-20T04:29:43Z",
   "last_status": "ok",
   "name": "Lululemon",
   "no_rate_count": 0,
@@ -5988,8 +6035,9 @@
    }
   },
   "current_since": "2026-12-19T14:43:19Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:43:19Z",
+  "last_checked": "2026-12-20T04:30:59Z",
   "last_status": "ok",
   "name": "Luv Lou",
   "no_rate_count": 0,
@@ -6045,8 +6093,9 @@
    }
   },
   "current_since": "2026-12-19T14:44:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:44:22Z",
+  "last_checked": "2026-12-20T04:32:18Z",
   "last_status": "ok",
   "name": "MAC Cosmetics",
   "no_rate_count": 0,
@@ -6321,8 +6370,9 @@
    }
   },
   "current_since": "2026-12-19T14:50:05Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:50:05Z",
+  "last_checked": "2026-12-20T04:33:34Z",
   "last_status": "ok",
   "name": "Mighty Ape",
   "no_rate_count": 0,
@@ -6439,14 +6489,33 @@
    }
   },
   "current_since": "2026-12-19T14:52:40Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:52:40Z",
+  "last_checked": "2026-12-20T04:34:50Z",
   "last_status": "ok",
   "name": "Moomoo",
   "no_rate_count": 0,
   "terms": [
-   "Did not register through ShopBack as a first time new user.",
-   "Avoid repeat registration on other Moomoo new user promotions (e.g."
+   {
+    "lead": "You won't get Cashback on:",
+    "text": "Did not register through ShopBack as a first time new user."
+   },
+   {
+    "lead": "Moomoo terms and conditions",
+    "text": "First-time Moomoo users only."
+   },
+   {
+    "lead": "Moomoo terms and conditions",
+    "text": "Avoid repeat registration on other Moomoo new user promotions (e.g. on GoogleAds, YouTube, Finder.com.au)."
+   },
+   {
+    "lead": "Moomoo terms and conditions",
+    "text": "Reach a net asset balance of ≥ NZD 1,000 within 30 days of registration."
+   },
+   {
+    "lead": "Moomoo terms and conditions",
+    "text": "Complete 1 buy trade (excluding CashPlus) within 30 days of first deposit."
+   }
   ]
  },
  "muscle-nation": {
@@ -6597,8 +6666,9 @@
    }
   },
   "current_since": "2026-12-19T15:44:28Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T15:44:28Z",
+  "last_checked": "2026-12-20T04:36:06Z",
   "last_status": "ok",
   "name": "Nena and Pasadena",
   "no_rate_count": 0,
@@ -6646,8 +6716,9 @@
    }
   },
   "current_since": "2026-12-19T15:45:30Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T15:45:30Z",
+  "last_checked": "2026-12-20T04:37:23Z",
   "last_status": "ok",
   "name": "Neverland Store",
   "no_rate_count": 0,
@@ -6672,8 +6743,9 @@
    }
   },
   "current_since": "2026-12-19T15:46:00Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T15:46:00Z",
+  "last_checked": "2026-12-20T04:38:39Z",
   "last_status": "ok",
   "name": "New Balance",
   "no_rate_count": 0,
