@@ -25131,8 +25131,9 @@
    }
   },
   "current_since": "2026-12-19T23:42:49Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T23:42:49Z",
+  "last_checked": "2026-12-20T05:48:28Z",
   "last_status": "ok",
   "name": "P.Louise",
   "no_rate_count": 0,
@@ -25226,13 +25227,17 @@
    }
   },
   "current_since": "2026-12-19T23:44:54Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T23:44:54Z",
+  "last_checked": "2026-12-20T05:49:00Z",
   "last_status": "ok",
   "name": "Powershop (Econnex)",
   "no_rate_count": 0,
   "terms": [
-   "Cashback is only eligible for new customers of Powershop (Compare) only."
+   {
+    "lead": "Powershop (Econnex) terms and conditions",
+    "text": "Cashback is only eligible for new customers of Powershop (Compare) only. This includes existing customers moving into new premises."
+   }
   ]
  },
  "preply-learners": {
@@ -25365,14 +25370,39 @@
     "up_to": true,
     "value": 10.5
    },
+   "tiers": [
+    {
+     "label": "Sign up + First Stream (New Customers Only)",
+     "rate": {
+      "unit": "$",
+      "value": 10.5
+     },
+     "standard": {
+      "unit": "$",
+      "value": 5.02
+     }
+    },
+    {
+     "label": "View New Releases",
+     "rate": {
+      "unit": "%",
+      "value": 2.1
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ],
    "upsized": {
     "unit": "$",
     "value": 10.5
    }
   },
   "current_since": "2026-12-19T23:47:59Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T23:47:59Z",
+  "last_checked": "2026-12-20T05:49:31Z",
   "last_status": "ok",
   "name": "Amazon Prime Video",
   "no_rate_count": 0,
@@ -25397,13 +25427,22 @@
    }
   },
   "current_since": "2026-12-19T23:48:30Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T23:48:30Z",
+  "last_checked": "2026-12-20T05:50:03Z",
   "last_status": "ok",
   "name": "Princess Cruise Line",
   "no_rate_count": 0,
   "terms": [
-   "Cashback is eligible for New Customers only."
+   {
+    "lead": "Princess Cruise Line terms and conditions",
+    "text": "User's First Trip must be taken within 30 days from the sign up date."
+   },
+   {
+    "lead": "Princess Cruise Line terms and conditions",
+    "text": "Cashback is eligible for New Customers only."
+   },
+   "For a family or first-time cruiser wanting Wow-factor onboard, Royal Caribbean usually wins."
   ]
  },
  "princess-highway": {
@@ -25462,8 +25501,9 @@
    }
   },
   "current_since": "2026-12-19T23:49:32Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T23:49:32Z",
+  "last_checked": "2026-12-20T05:50:34Z",
   "last_status": "ok",
   "name": "Princess Polly",
   "no_rate_count": 0,
@@ -25496,14 +25536,16 @@
    }
   },
   "current_since": "2026-12-19T23:50:02Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T23:50:02Z",
+  "last_checked": "2026-12-20T05:51:05Z",
   "last_status": "ok",
   "name": "Private Internet Access VPN",
   "no_rate_count": 0,
   "terms": [
    "Click through from the ShopBack Private Internet Access merchant page before you subscribe to earn Cashback as a new customer at the current published rate.",
-   "ShopBack's Private Internet Access terms limit Cashback to new PIA customers, so the ShopBack payment is a first-purchase incentive rather than something you can earn on renewals."
+   "ShopBack's Private Internet Access terms limit Cashback to new PIA customers, so the ShopBack payment is a first-purchase incentive rather than something you can earn on renewals.",
+   "Every PIA plan is covered by a 30-day money-back guarantee for new or first-time subscribers, so you can cancel within 30 days of purchase for a refund."
   ]
  },
  "prolon-fmd": {
@@ -25645,8 +25687,9 @@
    }
   },
   "current_since": "2026-12-19T23:53:09Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T23:53:09Z",
+  "last_checked": "2026-12-20T05:51:37Z",
   "last_status": "ok",
   "name": "Pulse Charge",
   "no_rate_count": 0,
@@ -25679,13 +25722,15 @@
    }
   },
   "current_since": "2026-12-19T23:53:41Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T23:53:41Z",
+  "last_checked": "2026-12-20T05:52:09Z",
   "last_status": "ok",
   "name": "Puma",
   "no_rate_count": 0,
   "terms": [
-   "What it does offer is a first-order discount for new email subscribers, a student discount through its Student Discount page, separate Youth and Key Worker discounts, a Refer a Friend scheme, and the PUMA app."
+   "What it does offer is a first-order discount for new email subscribers, a student discount through its Student Discount page, separate Youth and Key Worker discounts, a Refer a Friend scheme, and the PUMA app.",
+   "Online orders can be returned free of charge within 30 days of the order date, with one free return label per order; a second return from the same order is at your own cost."
   ]
  },
  "pump-haircare": {
@@ -25774,13 +25819,15 @@
    }
   },
   "current_since": "2026-12-19T23:55:45Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T23:55:45Z",
+  "last_checked": "2026-12-20T05:52:40Z",
   "last_status": "ok",
   "name": "PureVPN",
   "no_rate_count": 0,
   "terms": [
-   "The ShopBack PureVPN offer is for new customers, and the PureVPN page on ShopBack shows the live rate."
+   "The ShopBack PureVPN offer is for new customers, and the PureVPN page on ShopBack shows the live rate.",
+   "PureVPN refunds your initial purchase within 31 days for any reason."
   ]
  },
  "purple-leaf": {
@@ -25969,15 +26016,24 @@
    }
   },
   "current_since": "2026-12-19T23:59:54Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T23:59:54Z",
+  "last_checked": "2026-12-20T05:53:11Z",
   "last_status": "ok",
   "name": "QuiteLike",
   "no_rate_count": 0,
   "terms": [
-   "Cashback is eligible only for new QuiteLike customers on their first order and for returning customer accounts that have been inactive for more than twelve months.",
-   "New customers using a discount code must use the code SHOPBACK.",
-   "Click through from the ShopBack QuiteLike page before your first order and the eligible box earns ShopBack Cashback at the current published rate."
+   {
+    "lead": "QuiteLike terms and conditions",
+    "text": "Cashback is eligible only for new QuiteLike customers on their first order and for returning customer accounts that have been inactive for more than twelve months."
+   },
+   {
+    "lead": "QuiteLike terms and conditions",
+    "text": "New customers using a discount code must use the code SHOPBACK."
+   },
+   "Click through from the ShopBack QuiteLike page before your first order and the eligible box earns ShopBack Cashback at the current published rate.",
+   "The first box is the commitment point, which is also the box ShopBack Cashback attaches to for new customers.",
+   "QuiteLike does not publish a fixed sale calendar; its standing offer is the first-box welcome pricing new customers see at signup, plus Flybuys promotions that lift the points earn."
   ]
  },
  "raco": {
@@ -26289,8 +26345,9 @@
    }
   },
   "current_since": "2026-12-20T00:06:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T00:06:36Z",
+  "last_checked": "2026-12-20T05:53:42Z",
   "last_status": "ok",
   "name": "Red Energy (Econnex)",
   "no_rate_count": 0,
@@ -26732,8 +26789,9 @@
    }
   },
   "current_since": "2026-12-20T01:14:03Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T01:14:03Z",
+  "last_checked": "2026-12-20T05:54:14Z",
   "last_status": "ok",
   "name": "Ringers Western",
   "no_rate_count": 0,
@@ -27251,11 +27309,36 @@
     "unit": "%",
     "up_to": false,
     "value": 8.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "New Customers & Orders Over $250",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Others",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
   },
   "current_since": "2026-12-20T01:25:09Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T01:25:09Z",
+  "last_checked": "2026-12-20T05:54:46Z",
   "last_status": "ok",
   "name": "Saba",
   "no_rate_count": 0,
@@ -27491,8 +27574,9 @@
    }
   },
   "current_since": "2026-12-20T01:30:25Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T01:30:25Z",
+  "last_checked": "2026-12-20T05:55:17Z",
   "last_status": "ok",
   "name": "Sand & Sky",
   "no_rate_count": 0,
@@ -27519,8 +27603,9 @@
    }
   },
   "current_since": "2026-12-20T01:30:57Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T01:30:57Z",
+  "last_checked": "2026-12-20T05:55:47Z",
   "last_status": "ok",
   "name": "SaSa Cosmetics",
   "no_rate_count": 0,
@@ -27837,13 +27922,22 @@
    }
   },
   "current_since": "2026-12-20T01:37:47Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T01:37:47Z",
+  "last_checked": "2026-12-20T05:56:18Z",
   "last_status": "ok",
   "name": "Sephora",
   "no_rate_count": 0,
   "terms": [
-   "New Customer means you haven't made any purchase with Sephora online AND offline."
+   {
+    "lead": "Sephora terms and conditions",
+    "text": "New Customer means you haven't made any purchase with Sephora online AND offline."
+   },
+   {
+    "lead": "Sephora terms and conditions",
+    "text": "T&Cs and Exclusions apply. Minimum spend requirements. Selected products excluded. Limited time. Online only."
+   },
+   "Keep your online order above the minimum spend Sephora Australia sets for free standard delivery, or choose click and collect, which Sephora's recent sale terms have offered free."
   ]
  },
  "shark-ninja-australia": {
@@ -27886,8 +27980,9 @@
    }
   },
   "current_since": "2026-12-20T01:38:50Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T01:38:50Z",
+  "last_checked": "2026-12-20T05:56:49Z",
   "last_status": "ok",
   "name": "Shaver Shop",
   "no_rate_count": 0,
@@ -27967,8 +28062,9 @@
    }
   },
   "current_since": "2026-12-20T01:40:25Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T01:40:25Z",
+  "last_checked": "2026-12-20T05:57:20Z",
   "last_status": "ok",
   "name": "SHEIN",
   "no_rate_count": 0,
@@ -28056,8 +28152,9 @@
    }
   },
   "current_since": "2026-12-20T01:41:59Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T01:41:59Z",
+  "last_checked": "2026-12-20T05:57:52Z",
   "last_status": "ok",
   "name": "SHIELS",
   "no_rate_count": 0,
@@ -28275,8 +28372,9 @@
    }
   },
   "current_since": "2026-12-20T01:58:01Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T01:58:01Z",
+  "last_checked": "2026-12-20T05:58:23Z",
   "last_status": "ok",
   "name": "Shu Uemura",
   "no_rate_count": 0,
@@ -28347,8 +28445,9 @@
    }
   },
   "current_since": "2026-12-20T01:59:35Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T01:59:35Z",
+  "last_checked": "2026-12-20T05:58:55Z",
   "last_status": "ok",
   "name": "Simify",
   "no_rate_count": 0,
@@ -28396,8 +28495,9 @@
    }
   },
   "current_since": "2026-12-20T02:00:37Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T02:00:37Z",
+  "last_checked": "2026-12-20T05:59:26Z",
   "last_status": "ok",
   "name": "SIN Eyewear",
   "no_rate_count": 0,
@@ -28515,8 +28615,9 @@
    }
   },
   "current_since": "2026-12-20T02:03:13Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T02:03:13Z",
+  "last_checked": "2026-12-20T05:59:58Z",
   "last_status": "ok",
   "name": "SkinCeuticals",
   "no_rate_count": 0,
@@ -28810,14 +28911,30 @@
     "unit": "%",
     "value": 1.0
    },
+   "tiers": [
+    {
+     "cap": "Capped at $49 per item",
+     "cap_amount": 49.0,
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 2.8
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 2.8
    }
   },
   "current_since": "2026-12-20T02:09:28Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T02:09:28Z",
+  "last_checked": "2026-12-20T06:00:30Z",
   "last_status": "ok",
   "name": "Snooze",
   "no_rate_count": 0,
@@ -28941,8 +29058,9 @@
    }
   },
   "current_since": "2026-12-20T02:12:38Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T02:12:38Z",
+  "last_checked": "2026-12-20T06:01:01Z",
   "last_status": "ok",
   "name": "Sonos",
   "no_rate_count": 0,
@@ -28999,8 +29117,9 @@
    }
   },
   "current_since": "2026-12-20T02:13:40Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T02:13:40Z",
+  "last_checked": "2026-12-20T06:01:32Z",
   "last_status": "ok",
   "name": "Soulight",
   "no_rate_count": 0,
@@ -29025,8 +29144,9 @@
    }
   },
   "current_since": "2026-12-20T02:14:12Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T02:14:12Z",
+  "last_checked": "2026-12-20T06:02:03Z",
   "last_status": "ok",
   "name": "Southern Cross Travel Insurance",
   "no_rate_count": 0,
@@ -29153,19 +29273,47 @@
     "unit": "%",
     "value": 2.0
    },
+   "tiers": [
+    {
+     "label": "Full Price Items",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    },
+    {
+     "label": "Sale Items",
+     "rate": {
+      "unit": "%",
+      "value": 4.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 7.0
    }
   },
   "current_since": "2026-12-20T02:16:48Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T02:16:48Z",
+  "last_checked": "2026-12-20T06:02:34Z",
   "last_status": "ok",
   "name": "Sports Direct",
   "no_rate_count": 0,
   "terms": [
-   "Cashback will be tracked at New Customer rates and will be amended to the supposed rates once the Cashback turns redeemable."
+   {
+    "lead": "Sports Direct terms and conditions",
+    "text": "Cashback will be tracked at New Customer rates and will be amended to the supposed rates once the Cashback turns redeemable."
+   }
   ]
  },
  "sportscraft": {
@@ -29182,11 +29330,36 @@
     "unit": "%",
     "up_to": false,
     "value": 8.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "New Customers & Orders Over $180",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Others",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
   },
   "current_since": "2026-12-20T02:17:19Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T02:17:19Z",
+  "last_checked": "2026-12-20T06:03:06Z",
   "last_status": "ok",
   "name": "Sportscraft",
   "no_rate_count": 0,
@@ -29265,8 +29438,9 @@
    }
   },
   "current_since": "2026-12-20T02:18:52Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T02:18:52Z",
+  "last_checked": "2026-12-20T06:03:37Z",
   "last_status": "ok",
   "name": "SSENSE",
   "no_rate_count": 0,
@@ -29460,14 +29634,16 @@
    }
   },
   "current_since": "2026-12-20T02:23:05Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T02:23:05Z",
+  "last_checked": "2026-12-20T06:04:08Z",
   "last_status": "ok",
   "name": "Strand",
   "no_rate_count": 0,
   "terms": [
    "New members get 10% off a first full-price purchase.",
-   "After that, your spend accrues and Strand emails a reward voucher twice a year, capped at $300 in vouchers per six months."
+   "After that, your spend accrues and Strand emails a reward voucher twice a year, capped at $300 in vouchers per six months.",
+   "Returns are accepted within 30 days of receipt at any Strand store or via Australia Post, in original condition with tags attached; postage is not refunded for change of mind, and exchanges are handled in store only."
   ]
  },
  "strawberrynet": {
@@ -29564,13 +29740,15 @@
    }
   },
   "current_since": "2026-12-20T02:25:09Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T02:25:09Z",
+  "last_checked": "2026-12-20T06:04:39Z",
   "last_status": "ok",
   "name": "Styletread",
   "no_rate_count": 0,
   "terms": [
-   "Its standing offer is a newsletter sign-up that gives 20 percent off your first order, excluding sale items."
+   "Its standing offer is a newsletter sign-up that gives 20 percent off your first order, excluding sale items.",
+   "Most reduced items in Styletread's Sale section can still be returned within 30 days for a full refund of the price paid."
   ]
  },
  "stylevana": {
@@ -29845,8 +30023,9 @@
    }
   },
   "current_since": "2026-12-20T03:00:37Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:00:37Z",
+  "last_checked": "2026-12-20T06:05:10Z",
   "last_status": "ok",
   "name": "Super Sleeper Pro",
   "no_rate_count": 0,
@@ -30047,12 +30226,14 @@
    }
   },
   "current_since": "2026-12-20T03:05:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:05:15Z",
+  "last_checked": "2026-12-20T06:05:41Z",
   "last_status": "ok",
   "name": "Surfshark VPN",
   "no_rate_count": 0,
   "terms": [
+   "Surfshark says every plan can be refunded in full within 30 days of purchase if the service is not for you: contact Surfshark's 24/7 support and request the refund.",
    "The ShopBack Surfshark page lists a rate for new Surfshark customers, so the Cashback offer is for a first-time subscription rather than a renewal or upgrade on an existing account."
   ]
  },
@@ -30309,8 +30490,9 @@
    }
   },
   "current_since": "2026-12-20T03:11:57Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:11:57Z",
+  "last_checked": "2026-12-20T06:06:13Z",
   "last_status": "ok",
   "name": "T2 Tea",
   "no_rate_count": 0,
@@ -30423,8 +30605,9 @@
    }
   },
   "current_since": "2026-12-20T03:13:30Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:13:30Z",
+  "last_checked": "2026-12-20T06:06:44Z",
   "last_status": "ok",
   "name": "Taking Shape",
   "no_rate_count": 0,
@@ -30472,13 +30655,19 @@
    }
   },
   "current_since": "2026-12-20T03:14:31Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:14:31Z",
+  "last_checked": "2026-12-20T06:07:15Z",
   "last_status": "ok",
   "name": "Taobao",
   "no_rate_count": 0,
   "terms": [
-   "New Customer"
+   "New Customer",
+   {
+    "lead": "Take note",
+    "text": "Transactions made using the promo codes SBAU20 (min spend $200) or SBAU10 (min spend $100) or SBAU5 (min spend $50) are eligible for Cashback"
+   },
+   "Suits first-time Taobao buyers, big-ticket items where seller communication matters, and cases where Alipay international is not viable."
   ]
  },
  "target-australia": {
@@ -30498,8 +30687,9 @@
    }
   },
   "current_since": "2026-12-20T03:15:02Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:15:02Z",
+  "last_checked": "2026-12-20T06:07:46Z",
   "last_status": "ok",
   "name": "Target",
   "no_rate_count": 0,
@@ -30547,14 +30737,18 @@
    }
   },
   "current_since": "2026-12-20T03:16:05Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:16:05Z",
+  "last_checked": "2026-12-20T06:08:18Z",
   "last_status": "ok",
   "name": "Taylor & Hart",
   "no_rate_count": 0,
   "terms": [
    "Capped at $500 per order",
-   "Cashback is capped at $840 per order."
+   {
+    "lead": "Taylor & Hart terms and conditions",
+    "text": "Cashback is capped at $840 per order."
+   }
   ]
  },
  "taylor-morris-eyewear": {
@@ -30650,15 +30844,15 @@
    }
   },
   "current_since": "2026-12-20T03:18:41Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:18:41Z",
+  "last_checked": "2026-12-20T06:08:50Z",
   "last_status": "ok",
   "name": "Temple & Webster",
   "no_rate_count": 0,
   "terms": [
    "The Temple & Webster page on ShopBack shows the live rate, and where the ShopBack page shows a higher new-customer rate, more comes back on a first order.",
-   "New customers can check the new-customer rate shown on this page before a first order.",
-   "$25 off your first order ($199 min."
+   "New customers can check the new-customer rate shown on this page before a first order."
   ]
  },
  "temu": {
@@ -30686,15 +30880,24 @@
    }
   },
   "current_since": "2026-12-20T03:19:12Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:19:12Z",
+  "last_checked": "2026-12-20T06:09:21Z",
   "last_status": "ok",
   "name": "Temu",
   "no_rate_count": 0,
   "terms": [
    "Capped at $106 per order",
    "New Customer (Purchase via Temu App)",
-   "New Customer (Purchase via Web)"
+   "New Customer (Purchase via Web)",
+   {
+    "lead": "Temu terms and conditions",
+    "text": "New App Customer refers to Temu user who downloads and registers with Temu for the first time on the Temu application."
+   },
+   {
+    "lead": "Temu terms and conditions",
+    "text": "New Web Customer refers to a Temu Web user who registers with Temu for the first time on the Temu website and has never place an order on the Temu website."
+   }
   ]
  },
  "teva": {
@@ -30885,8 +31088,9 @@
    }
   },
   "current_since": "2026-12-20T03:22:19Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:22:19Z",
+  "last_checked": "2026-12-20T06:09:53Z",
   "last_status": "ok",
   "name": "The Australian Wine",
   "no_rate_count": 0,
@@ -30911,8 +31115,9 @@
    }
   },
   "current_since": "2026-12-20T03:22:51Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:22:51Z",
+  "last_checked": "2026-12-20T06:10:24Z",
   "last_status": "ok",
   "name": "The Beauty Chef",
   "no_rate_count": 0,
@@ -30937,13 +31142,15 @@
    }
   },
   "current_since": "2026-12-20T03:23:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T03:23:22Z",
+  "last_checked": "2026-12-20T06:10:56Z",
   "last_status": "ok",
   "name": "The Body Shop",
   "no_rate_count": 0,
   "terms": [
    "Joining online currently gives 20% off a first order plus 50 points.",
+   "The Body Shop Australia offers an exchange or refund within 30 days of purchase on current products that are unopened and unused, with proof of purchase such as the receipt or online invoice.",
    "For ShopBack, start the first subscription order from the ShopBack The Body Shop page before you pay."
   ]
  },
@@ -31198,52 +31405,451 @@
   "no_rate_count": 0
  },
  "the-healthy-mummy": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:11:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T06:11:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:11:27Z",
+  "last_status": "ok",
+  "name": "The Healthy Mummy",
+  "no_rate_count": 0
  },
  "the-iconic": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:11:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-20T06:11:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:11:58Z",
+  "last_status": "ok",
+  "name": "THE ICONIC",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer - Purchases via THE ICONIC App",
+   "New Customer - Purchases via All Other Devices"
+  ]
  },
  "the-inkey-list": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:12:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T06:12:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:12:30Z",
+  "last_status": "ok",
+  "name": "The INKEY List",
+  "no_rate_count": 0
  },
  "the-jacket-maker": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:13:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T06:13:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:13:01Z",
+  "last_status": "ok",
+  "name": "The Jacket Maker",
+  "no_rate_count": 0
  },
  "the-lady-shake": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:13:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-20T06:13:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:13:33Z",
+  "last_status": "ok",
+  "name": "The Lady Shake",
+  "no_rate_count": 0
  },
  "the-langham": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:14:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T06:14:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:14:05Z",
+  "last_status": "ok",
+  "name": "The Langham Hotels & Resorts (Pacific)",
+  "no_rate_count": 0
  },
  "the-london-pass": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:14:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T06:14:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:14:37Z",
+  "last_status": "ok",
+  "name": "London Pass",
+  "no_rate_count": 0
  },
  "the-magani-hotel-and-spa": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:15:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T06:15:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:15:09Z",
+  "last_status": "ok",
+  "name": "The Magani Hotel and Spa",
+  "no_rate_count": 0
  },
  "the-man-shake": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:15:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-20T06:15:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:15:40Z",
+  "last_status": "ok",
+  "name": "The Man Shake",
+  "no_rate_count": 0
  },
  "the-memo": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:16:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-20T06:16:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:16:12Z",
+  "last_status": "ok",
+  "name": "The Memo",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "the-nile": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:16:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-20T06:16:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:16:43Z",
+  "last_status": "ok",
+  "name": "The Nile",
+  "no_rate_count": 0
  },
  "the-north-face": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:17:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.6
+   },
+   "tiers": [
+    {
+     "label": "Full Price",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.6
+     }
+    },
+    {
+     "label": "On Sale Items",
+     "rate": {
+      "unit": "%",
+      "value": 4.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T06:17:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:17:15Z",
+  "last_status": "ok",
+  "name": "The North Face",
+  "no_rate_count": 0
  },
  "the-oodie": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:17:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-20T06:17:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:17:46Z",
+  "last_status": "ok",
+  "name": "The Oodie",
+  "no_rate_count": 0
  },
  "the-organic-skin-co": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:18:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-20T06:18:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:18:18Z",
+  "last_status": "ok",
+  "name": "The Organic Skin Co.",
+  "no_rate_count": 0
  },
  "the-phoenix": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:18:49Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 22.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 22.0
+   }
+  },
+  "current_since": "2026-12-20T06:18:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:18:49Z",
+  "last_status": "ok",
+  "name": "The Phoenix",
+  "no_rate_count": 0
  },
  "the-somewhere-co": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T06:19:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.9
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.9
+   }
+  },
+  "current_since": "2026-12-20T06:19:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T06:19:21Z",
+  "last_status": "ok",
+  "name": "The Somewhere Co.",
+  "no_rate_count": 0
  },
  "the-ticket-merchant": {
   "first_seen": "2026-12-19T05:43:51Z"

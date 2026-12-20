@@ -6,6 +6,30 @@
    "up_to": false,
    "value": 8.0
   },
-  "to": "2026-12-20T02:17:19Z"
+  "tiers": [
+   {
+    "label": "New Customers & Orders Over $180",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Others",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-20T06:03:06Z"
  }
 ]

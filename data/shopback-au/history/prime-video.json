@@ -6,7 +6,31 @@
    "up_to": true,
    "value": 10.5
   },
-  "to": "2026-12-19T23:47:59Z",
+  "tiers": [
+   {
+    "label": "Sign up + First Stream (New Customers Only)",
+    "rate": {
+     "unit": "$",
+     "value": 10.5
+    },
+    "standard": {
+     "unit": "$",
+     "value": 5.02
+    }
+   },
+   {
+    "label": "View New Releases",
+    "rate": {
+     "unit": "%",
+     "value": 2.1
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-20T05:49:31Z",
   "upsized": {
    "unit": "$",
    "value": 10.5

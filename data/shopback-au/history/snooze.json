@@ -10,7 +10,22 @@
    "unit": "%",
    "value": 1.0
   },
-  "to": "2026-12-20T02:09:28Z",
+  "tiers": [
+   {
+    "cap": "Capped at $49 per item",
+    "cap_amount": 49.0,
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 2.8
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-20T06:00:30Z",
   "upsized": {
    "unit": "%",
    "value": 2.8
