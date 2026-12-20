@@ -1,0 +1,43 @@
+[
+ {
+  "from": "2026-12-20T06:09:54Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 2.5
+  },
+  "tiers": [
+   {
+    "label": "Regular Price & Sales Items",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Limited Offer Item & APP Member Exclusive Price items",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-20T06:09:54Z",
+  "upsized": {
+   "unit": "%",
+   "value": 7.0
+  }
+ }
+]
