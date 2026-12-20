@@ -136,3 +136,5 @@ td.r.up{color:var(--sea-dark)}td.r.down{color:var(--amber)}
 [hidden]{display:none!important}
 small.tiers{display:block;margin-top:2px;font-size:13px;font-weight:400;color:var(--muted);white-space:normal}
 .breakdown{margin-top:24px}.breakdown h2{margin-top:0}
+.terms p.lead,td.cond p.lead{margin:12px 0 0;color:var(--ink);font-size:15px;font-weight:600}
+td.cond p.lead:first-child{margin-top:0}td.cond ul{margin:4px 0 0}

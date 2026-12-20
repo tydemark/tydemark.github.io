@@ -26,8 +26,11 @@ UPSIZED_RE = re.compile(r"\bupsized\b(?![^%$\d]*\bstandard\b)[^%$\d]{0,40}?(?P<c
 TERMS_RE = re.compile(
     r"new (?:subscribers?|customers?|users?|members?|sign[- ]?ups?)|first[- ](?:time )?(?:purchase|order|transaction|booking|subscription)"
     r"|capp?ed at\s*(?:[A-Z]{0,3}\$)?\d|max(?:imum)?\.? cashback (?:of |is |per \w+ )?(?:[A-Z]{0,3}\$)?\d"
-    r"|only paid (?:upon|after|once)", re.I)
-TERMS_MAX = 3
+    r"|only paid (?:upon|after|once)"
+    r"|first[- ]time\b|\bwithin \d+ days\b|\bmin(?:imum)?\.? (?:spend|deposit|order|balance|purchase)", re.I)
+TERMS_MAX = 5
+# Sentence ends that are not real ends: "e.g." and similar abbreviations
+NO_SPLIT_AFTER = re.compile(r"(?:\be\.g|\bi\.e|\bincl|\betc|\bapprox|\bmin|\bmax|\bno|\bvs|\bT&Cs?)\.$", re.I)
 TERMS_LEN = 220
 PAY_ONLY_RE = re.compile(r"with\s+shopback\s+pay\b", re.I)
 WAS_RE = re.compile(r"\b(?:was|prev(?:iously)?\.?)\s*(?:up\s+to\s+)?(?P<cur>\$)?(?P<num>\d+(?:\.\d+)?)\s*(?P<pct>%)?", re.I)
@@ -51,6 +54,10 @@ class _TextAndMeta(HTMLParser):
         self._table: list[list[str]] | None = None
         self._table_depth = 0
         self._in_cell = False
+        # page text in reading order: ("text", data), ("br",) or ("item", lead, text) for each list item
+        self.seq: list[tuple] = []
+        self._lists: list[str] = []      # lead-in text of each open list
+        self._items: list[list[str]] = []  # text of each open list item
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -83,8 +90,21 @@ class _TextAndMeta(HTMLParser):
             self.text.append(" ")
         if tag in ("br", "p", "div", "li", "tr", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "section"):
             self.blocks.append("\n")
+            if not self._items:
+                self.seq.append(("br",))
+        if tag in ("ul", "ol"):
+            lines = [x for x in "".join(self.blocks).split("\n")[:-1] if x.strip()]
+            self._lists.append(" ".join(lines[-1].split()) if lines else "")
+        elif tag == "li":
+            self._items.append([])
 
     def handle_endtag(self, tag):
+        if tag == "li" and self._items:
+            text = " ".join("".join(self._items.pop()).split())
+            if text:
+                self.seq.append(("item", self._lists[-1] if self._lists else "", text))
+        elif tag in ("ul", "ol") and self._lists:
+            self._lists.pop()
         if tag in ("td", "th"):
             self._in_cell = False
         elif tag == "table" and self._table_depth:
@@ -95,6 +115,8 @@ class _TextAndMeta(HTMLParser):
                 self._in_cell = False
         if tag in ("p", "div", "li", "tr", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "section"):
             self.blocks.append("\n")
+            if not self._items:
+                self.seq.append(("br",))
         if tag == "title":
             self._in_title = False
         elif tag in ("script", "style", "noscript") and self._skip:
@@ -111,6 +133,10 @@ class _TextAndMeta(HTMLParser):
             return
         self.text.append(data)
         self.blocks.append(data)
+        if self._items:
+            self._items[-1].append(data)
+        else:
+            self.seq.append(("text", data))
         if self._in_cell and self._table and self._table[-1]:
             self._table[-1][-1] += data
         if data.strip():
@@ -155,6 +181,58 @@ def parse_tiers(tables: list[list[list[str]]], headline: dict | None) -> list[di
                 return tiers
             return []
     return []
+
+
+def _sentences(line: str) -> list[str]:
+    """Split a line into sentences without breaking after "e.g." and similar abbreviations."""
+    out: list[str] = []
+    for part in re.split(r"(?<=[.!?])\s+", line):
+        if out and NO_SPLIT_AFTER.search(out[-1]):
+            out[-1] += " " + part
+        else:
+            out.append(part)
+    return out
+
+
+def _whole(text: str) -> bool:
+    """A condition worth showing on its own: brackets closed and not ending mid-thought."""
+    return (text.count("(") == text.count(")") and not NO_SPLIT_AFTER.search(text)
+            and not re.search(r"[,:;(\-]$", text))
+
+
+def parse_terms(seq: list[tuple]) -> list:
+    """Offer conditions in page order.
+
+    A list item is kept whole as one condition, with the sentence that introduces its list
+    (such as "You won't get Cashback on:") as its lead, so it never reads out of context.
+    Other text is split into sentences. Anything cut short is left out rather than shown in part.
+    """
+    found: list = []
+    seen: set[str] = set()
+    line: list[str] = []
+
+    def take(text, lead=""):
+        text = " ".join(text.split())
+        if (not text or text.lower() in seen or len(text) > TERMS_LEN or not TERMS_RE.search(text)
+                or re.search(r"\bupsized\b", text, re.I) or not _whole(text)):
+            return
+        seen.add(text.lower())
+        found.append({"lead": lead, "text": text} if lead else text)
+
+    def flush():
+        for sentence in _sentences(" ".join("".join(line).split())):
+            take(sentence)
+        line.clear()
+
+    for entry in seq:
+        if entry[0] == "text":
+            line.append(entry[1])
+            continue
+        flush()
+        if entry[0] == "item":
+            take(entry[2], entry[1] if 2 <= len(entry[1]) <= 80 else "")
+    flush()
+    return found[:TERMS_MAX]
 
 
 def _num(m) -> tuple[float, str]:
@@ -224,14 +302,7 @@ def parse_store_page(raw_html: str) -> dict:
     if (2 <= len(cat) <= 40 and cat.lower() != (name or "").lower() and not re.search(r"\d|%|cashback", cat, re.I)
             and len(cat.split()) <= 5):
         result["category"] = cat
-    terms = []
-    for sentence in re.split(r"\n+|(?<=[.!?])\s+", "".join(p.blocks)):
-        sentence = " ".join(sentence.split())
-        if (TERMS_RE.search(sentence) and len(sentence) <= TERMS_LEN and sentence not in terms
-                and not re.search(r"\bupsized\b", sentence, re.I)):
-            terms.append(sentence)
-        if len(terms) >= TERMS_MAX:
-            break
+    terms = parse_terms(p.seq)
     if terms:
         result["terms"] = terms
     tiers = parse_tiers(p.tables, headline)

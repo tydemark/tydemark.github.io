@@ -225,10 +225,50 @@ def cap_unit(cap_text):
     return f" {m.group(1).lower()}" if m else ""
 
 
+def term_text(t):
+    return t if isinstance(t, str) else t.get("text", "")
+
+
+def term_whole(text):
+    """False for a condition saved before conditions were kept whole, such as one cut at "(e.g."."""
+    return text.count("(") == text.count(")") and not re.search(r"\b(?:e\.g|i\.e)\.$", text)
+
+
 def other_terms(store, tiers):
-    """Offer conditions not already shown in the rate breakdown."""
+    """Offer conditions not already shown in the rate breakdown, leaving out any cut short."""
     caps = {(t.get("cap") or "").lower() for t in tiers}
-    return [t for t in store.get("terms") or [] if t.lower() not in caps]
+    return [t for t in store.get("terms") or []
+            if term_text(t).lower() not in caps and term_whole(term_text(t))]
+
+
+EXCLUSION_LEAD = re.compile(r"won'?t get|will not get|not eligible|no cashback|exclu", re.I)
+
+
+def term_heading(lead, portal):
+    """How a group of conditions is introduced. ShopBack's "You won't get Cashback on:" becomes
+    plain wording that suits both its "Did not..." and "Purchases made..." items."""
+    if not lead:
+        return ""
+    if EXCLUSION_LEAD.search(lead):
+        return f"{portal} pays no cashback if any of these apply:"
+    return lead.rstrip(":").strip() + ":"
+
+
+def terms_html(terms, portal, plain=()):
+    """Conditions as lists, each group of list items under the sentence that introduces it.
+    plain holds extra lines (already written) to show first, ungrouped."""
+    groups = [["", list(plain)]] if plain else []
+    for t in terms:
+        lead = "" if isinstance(t, str) else t.get("lead", "")
+        if groups and groups[-1][0] == lead:
+            groups[-1][1].append(term_text(t))
+        else:
+            groups.append([lead, [term_text(t)]])
+    out = ""
+    for lead, items in groups:
+        head = term_heading(lead, portal)
+        out += (f'<p class="lead">{E(head)}</p>' if head else "") + "<ul>" + "".join(f"<li>{E(i)}</li>" for i in items) + "</ul>"
+    return out
 
 
 def tier_small(r, sym):
@@ -504,9 +544,8 @@ def main():
                           f'<tbody>{trows}</tbody></table></div>')
             terms = other_terms(s, r["tiers"])
             if terms:
-                tiers += ('<div class="terms"><h3>Offer conditions</h3><ul>'
-                          + "".join(f"<li>{E(t)}</li>" for t in terms)
-                          + f'</ul><p>Source: {E(site["portal"])} store page.</p></div>')
+                tiers += ('<div class="terms"><h3>Offer conditions</h3>' + terms_html(terms, site["portal"])
+                          + f'<p>Source: {E(site["portal"])} store page.</p></div>')
             others = [o for o in by_country.get((site["country"], name_key(name)), []) if o["sid"] != sid]
             elsewhere = ""
             if others:
@@ -740,9 +779,9 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
                     continue
                 capped = f", capped at {sym}{num(t['cap_amount'])}{cap_unit(t['cap'])}" if t.get("cap_amount") else ""
                 items.append(f"{tier_name(t['label'])} get {fmt(t['rate'], sym, plain=True)}{capped}.")
-        items += other_terms(r["store"], r["tiers"])
-        if items:
-            return "<ul>" + "".join(f"<li>{E(t)}</li>" for t in items) + "</ul>"
+        rest = other_terms(r["store"], r["tiers"])
+        if items or rest:
+            return terms_html(rest, sites[r["sid"]]["portal"], plain=items)
         return f'None listed by {E(sites[r["sid"]]["portal"])}.'
 
     def free_rate(r):

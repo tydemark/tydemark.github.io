@@ -113,11 +113,18 @@ def check_interval(store: dict, t: dt.datetime) -> dt.timedelta:
     return dt.timedelta(hours=BUSY_HOURS if moved_recently else QUIET_HOURS)
 
 
+def needs_details(store: dict) -> bool:
+    """A store with offer conditions saved before rate breakdowns and whole conditions were read."""
+    return bool(store.get("terms")) and not store.get("details_read")
+
+
 def is_due(store: dict, t: dt.datetime) -> bool:
     parked = parse_iso(store.get("parked_until"))
     if parked and parked > t:
         return False
     last = parse_iso(store.get("last_checked"))
+    if last and needs_details(store):
+        return True
     return not last or t - last >= check_interval(store, t)
 
 
@@ -196,6 +203,7 @@ def record_observation(site_dir: Path, store: dict, slug: str, parsed: dict, t: 
     save_json(hist_path, hist)
 
     store["current"] = {k: v for k, v in entry.items() if k not in ("from", "to")}
+    store["details_read"] = True
     store["current_since"] = hist[-1]["from"]
     if parsed.get("category"):
         store["category"] = parsed["category"]
@@ -316,7 +324,7 @@ def main() -> int:
             return not parked or parked <= t0
 
         rest = sorted((s for s in stores if s not in priority and is_due(stores[s], t0)),
-                      key=lambda s: stores[s].get("last_checked") or "")
+                      key=lambda s: (not needs_details(stores[s]), stores[s].get("last_checked") or ""))
         queue = [s for s in priority[:HOT_LIST_MAX] if not_parked(s)] + rest
         queue = queue[:batch]
         if args.spread > 0 and queue:

@@ -78,6 +78,23 @@ class FeatureTests(unittest.TestCase):
         self.assertEqual(r["terms"], ["Limited time offer for new subscribers redeeming on eligible devices."])
 
 
+    def test_conditions_kept_whole_with_lead_in(self):
+        # Moomoo: list items keep the sentence that introduces their list, and "e.g." never cuts a line
+        terms = p.parse_store_page(read("moomoo.html"))["terms"]
+        self.assertEqual(terms[0], {"lead": "You won't get Cashback on:",
+                                    "text": "Did not register through ShopBack as a first time new user."})
+        self.assertIn({"lead": "Moomoo terms and conditions",
+                       "text": "Avoid repeat registration on other Moomoo new user promotions "
+                               "(e.g. on GoogleAds, YouTube, Finder.com.au)."}, terms)
+        for t in terms:
+            text = t["text"] if isinstance(t, dict) else t
+            self.assertEqual(text.count("("), text.count(")"), text)
+        page = ("<html><head><title>Acme | 5% Cashback, Promo &amp; Discount Codes</title></head><body>"
+                "<p>Valid for new customers only (e.g. those who have not ordered before). Ends soon.</p>"
+                "<p>New customers get it if (some cut</p></body></html>")
+        self.assertEqual(p.parse_store_page(page)["terms"],
+                         ["Valid for new customers only (e.g. those who have not ordered before)."])
+
     def test_rate_changes_ignore_tier_updates(self):
         a = run("2026-12-01T00:00:00Z", 5)
         b = dict(run("2026-12-02T00:00:00Z", 5), standard={"value": 1.0, "unit": "%"})
@@ -321,6 +338,19 @@ class EndToEnd(unittest.TestCase):
         self.assertIn("Rate breakdown", hf)
         self.assertIn("Free for new customers up to $40", hf)
         self.assertIn("New customers 100%, existing customers 25%", (out / "shopback-nz/index.html").read_text())
+        # a condition saved cut short is left out; list items show under their lead-in
+        stores_path = self.tmp / "data/shopback-nz/stores.json"
+        st = json.loads(stores_path.read_text())
+        st["kathmandu"]["terms"] = [{"lead": "You won't get Cashback on:", "text": "Did not register as a first time new user."},
+                                    "Avoid repeat registration on other new user promotions (e.g."]
+        stores_path.write_text(json.dumps(st))
+        b = subprocess.run([sys.executable, str(ROOT / "site" / "build.py"), "--config", str(self.cfg_path),
+                            "--data", str(self.tmp / "data"), "--out", str(out)], capture_output=True, text=True)
+        self.assertEqual(b.returncode, 0, b.stdout + b.stderr)
+        km = (out / "shopback-nz/store/kathmandu.html").read_text()
+        self.assertIn("ShopBack pays no cashback if any of these apply:", km)
+        self.assertIn("Did not register as a first time new user.", km)
+        self.assertNotIn("(e.g.<", km)
 
     def test_refusal_holds_site_without_failing(self):
         handler_get = FakeSite.do_GET
@@ -367,6 +397,13 @@ class PacingTests(unittest.TestCase):
         self.assertFalse(collect.is_due(quiet, self.t))  # 12 hours ago
         quiet["last_checked"] = "2026-12-18T11:00:00Z"
         self.assertTrue(collect.is_due(quiet, self.t))
+
+    def test_store_with_conditions_rechecked_once(self):
+        store = {"last_checked": "2026-12-19T11:00:00Z", "changes": 0, "current_since": "2026-12-10T00:00:00Z",
+                 "terms": ["Capped at $40 per item", "Capped at $20 per item"]}
+        self.assertTrue(collect.is_due(store, self.t))  # checked an hour ago, but before breakdowns were read
+        store["details_read"] = True
+        self.assertFalse(collect.is_due(store, self.t))
 
     def test_busy_store_checked_every_few_hours(self):
         busy = {"changes": 2, "current_since": "2026-12-17T00:00:00Z", "last_checked": "2026-12-19T05:00:00Z"}
