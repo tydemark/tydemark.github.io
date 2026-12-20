@@ -12167,124 +12167,463 @@
   "parked_until": "2027-01-19T00:09:45Z"
  },
  "sk-ii": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:06:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T01:06:04Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:06:04Z",
+  "last_status": "ok",
+  "name": "SK-II",
+  "no_rate_count": 0
  },
  "sk-jewellery": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:06:42Z",
+  "last_status": "pay_only",
+  "name": "SK Jewellery",
+  "parked_until": "2027-01-19T01:06:42Z"
  },
  "skatebruh": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:07:21Z",
+  "last_status": "pay_only",
+  "name": "Skatebruh",
+  "parked_until": "2027-01-19T01:07:21Z"
  },
  "skin-inc": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:07:59Z",
+  "last_status": "pay_only",
+  "name": "Skin Inc",
+  "parked_until": "2027-01-19T01:07:59Z"
  },
  "skyscanner-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:08:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T01:08:38Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:08:38Z",
+  "last_status": "ok",
+  "name": "Skyscanner",
+  "no_rate_count": 0
  },
  "smartbuyglasses": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:09:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T01:09:17Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:09:17Z",
+  "last_status": "ok",
+  "name": "SmartBuyGlasses",
+  "no_rate_count": 0
  },
  "smilefloral": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:09:58Z",
+  "last_status": "pay_only",
+  "name": "Smile Floral",
+  "parked_until": "2027-01-19T01:09:58Z"
  },
  "snaprentals-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:10:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T01:10:36Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:10:36Z",
+  "last_status": "ok",
+  "name": "Snap Rentals",
+  "no_rate_count": 0
  },
  "sneakersnstuff": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:11:15Z",
+  "last_status": "no_rate",
+  "name": "Sneakersnstuff",
+  "no_rate_count": 1
  },
  "sneaksurf": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:11:53Z",
+  "last_status": "pay_only",
+  "name": "Sneaksurf",
+  "parked_until": "2027-01-19T01:11:53Z"
  },
  "snow-slumber": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:12:32Z",
+  "last_status": "pay_only",
+  "name": "SNOW SLUMBER",
+  "parked_until": "2027-01-19T01:12:32Z"
  },
  "society-a": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:13:10Z",
+  "last_status": "pay_only",
+  "name": "SOCIETY A",
+  "parked_until": "2027-01-19T01:13:10Z"
  },
  "sofaandbed": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:13:49Z",
+  "last_status": "pay_only",
+  "name": "Sofaandbed.sg Pte Ltd",
+  "parked_until": "2027-01-19T01:13:49Z"
  },
  "soft-loft": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:14:27Z",
+  "last_status": "pay_only",
+  "name": "Soft Loft",
+  "parked_until": "2027-01-19T01:14:27Z"
  },
  "solis-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:15:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T01:15:06Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:15:06Z",
+  "last_status": "ok",
+  "name": "Solis",
+  "no_rate_count": 0
  },
  "solvil-et-titus": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:15:45Z",
+  "last_status": "pay_only",
+  "name": "Solvil et Titus",
+  "parked_until": "2027-01-19T01:15:45Z"
  },
  "somnuz": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:16:24Z",
+  "last_status": "pay_only",
+  "name": "SOMNUZ",
+  "parked_until": "2027-01-19T01:16:24Z"
  },
  "sorella": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:17:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T01:17:02Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:17:02Z",
+  "last_status": "ok",
+  "name": "Sorella",
+  "no_rate_count": 0
  },
  "soul-good-project": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:17:41Z",
+  "last_status": "pay_only",
+  "name": "Soul Good Project",
+  "parked_until": "2027-01-19T01:17:41Z"
  },
  "source-collections": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:18:19Z",
+  "last_status": "pay_only",
+  "name": "SOURCE COLLECTIONS",
+  "parked_until": "2027-01-19T01:18:19Z"
  },
  "soycraft": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:18:58Z",
+  "last_status": "pay_only",
+  "name": "SOYCRAFT",
+  "parked_until": "2027-01-19T01:18:58Z"
  },
  "spacecuboid-gym-studio": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:19:36Z",
+  "last_status": "pay_only",
+  "name": "SPACECUBOID Gym Studio",
+  "parked_until": "2027-01-19T01:19:36Z"
  },
  "sparks-cleantech": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:20:15Z",
+  "last_status": "pay_only",
+  "name": "Sparks Cleantech",
+  "parked_until": "2027-01-19T01:20:15Z"
  },
  "sports-hub-direct": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:20:53Z",
+  "last_status": "pay_only",
+  "name": "Sports Hub Direct",
+  "parked_until": "2027-01-19T01:20:53Z"
  },
  "ssek-jewelry": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:21:31Z",
+  "last_status": "pay_only",
+  "name": "SSEK Jewelry",
+  "parked_until": "2027-01-19T01:21:31Z"
  },
  "ssense": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:22:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T01:22:10Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:22:10Z",
+  "last_status": "ok",
+  "name": "SSENSE",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "stadiumgoods": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:22:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T01:22:49Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:22:49Z",
+  "last_status": "ok",
+  "name": "Stadium Goods",
+  "no_rate_count": 0
  },
  "stageequip": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:23:27Z",
+  "last_status": "pay_only",
+  "name": "StageEquip Pte Ltd",
+  "parked_until": "2027-01-19T01:23:27Z"
  },
  "standard-chartered-smart-cc": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:24:05Z",
+  "last_status": "no_rate",
+  "name": "Standard Chartered Smart Credit Card",
+  "no_rate_count": 1
  },
  "star-360": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:24:44Z",
+  "last_status": "pay_only",
+  "name": "Star 360",
+  "parked_until": "2027-01-19T01:24:44Z"
  },
  "starlight-jewellery": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:25:22Z",
+  "last_status": "pay_only",
+  "name": "Starlight Jewellery",
+  "parked_until": "2027-01-19T01:25:22Z"
  },
  "starr-insurance": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:26:00Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Insurance",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-20T01:26:00Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:26:00Z",
+  "last_status": "ok",
+  "name": "Starr Insurance Companies",
+  "no_rate_count": 0
  },
  "stationed": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:26:39Z",
+  "last_status": "pay_only",
+  "name": "Stationed",
+  "parked_until": "2027-01-19T01:26:39Z"
  },
  "steady-moto": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:27:17Z",
+  "last_status": "pay_only",
+  "name": "Steady Moto",
+  "parked_until": "2027-01-19T01:27:17Z"
  },
  "steigen": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:27:56Z",
+  "last_status": "pay_only",
+  "name": "Steigen",
+  "parked_until": "2027-01-19T01:27:56Z"
  },
  "stellar-k-beauty": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:28:35Z",
+  "last_status": "no_rate",
+  "name": "Cashback, Promo Codes + Vouchers",
+  "no_rate_count": 1
  },
  "stellar-m": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:29:13Z",
+  "last_status": "pay_only",
+  "name": "Stellar M",
+  "parked_until": "2027-01-19T01:29:13Z"
  },
  "stila-cosmetics": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:29:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T01:29:51Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:29:51Z",
+  "last_status": "ok",
+  "name": "Stila Cosmetics",
+  "no_rate_count": 0
  },
  "stillen-maternity": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:30:30Z",
+  "last_status": "pay_only",
+  "name": "Stillen Maternity",
+  "parked_until": "2027-01-19T01:30:30Z"
  },
  "stockx": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T01:31:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-20T01:31:08Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T01:31:08Z",
+  "last_status": "ok",
+  "name": "StockX",
+  "no_rate_count": 0
  },
  "storeroom-rack-sg": {
   "first_seen": "2026-12-19T03:29:04Z"
