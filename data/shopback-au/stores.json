@@ -6,6 +6,7 @@
    "up_to": false,
    "value": 10.5
   },
+  "category": "Home & Living",
   "changes": 0,
   "current": {
    "headline": {
@@ -15,8 +16,9 @@
    }
   },
   "current_since": "2026-12-19T03:24:47Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:45:25Z",
+  "last_checked": "2026-12-20T09:16:05Z",
   "last_status": "ok",
   "name": "1byone Audio",
   "no_rate_count": 0
@@ -28,21 +30,19 @@
    "up_to": false,
    "value": 75.0
   },
-  "changes": 0,
+  "category": "Utilities",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
     "value": 75.0
-   },
-   "upsized": {
-    "unit": "$",
-    "value": 305.0
    }
   },
-  "current_since": "2026-12-19T03:25:18Z",
+  "current_since": "2026-12-20T09:16:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:45:56Z",
+  "last_checked": "2026-12-20T09:16:36Z",
   "last_status": "ok",
   "name": "1st Energy (Econnex)",
   "no_rate_count": 0
@@ -54,6 +54,7 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -63,8 +64,9 @@
    }
   },
   "current_since": "2026-12-19T03:25:49Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:46:27Z",
+  "last_checked": "2026-12-20T09:17:08Z",
   "last_status": "ok",
   "name": "2XU",
   "no_rate_count": 0
@@ -76,24 +78,28 @@
    "up_to": false,
    "value": 12.0
   },
-  "changes": 0,
+  "category": "Survey & Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 12.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 100.0
    }
   },
-  "current_since": "2026-12-19T03:26:21Z",
+  "current_since": "2026-12-20T09:17:39Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:46:59Z",
+  "last_checked": "2026-12-20T09:17:39Z",
   "last_status": "ok",
   "name": "4S eSim",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Take note",
+    "text": "Use promo code 4SLIPOL to enjoy 15% off on your first order."
+   }
+  ]
  },
  "4wd-supacentre": {
   "best": {
@@ -102,25 +108,19 @@
    "up_to": false,
    "value": 2.5
   },
-  "changes": 0,
+  "category": "Lifestyle",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 2.5
-   },
-   "standard": {
-    "unit": "%",
-    "value": 2.5
-   },
-   "upsized": {
-    "unit": "$",
-    "value": 10.5
    }
   },
-  "current_since": "2026-12-19T03:26:52Z",
+  "current_since": "2026-12-20T09:18:10Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:47:29Z",
+  "last_checked": "2026-12-20T09:18:10Z",
   "last_status": "ok",
   "name": "4WD Supacentre",
   "no_rate_count": 0
@@ -132,21 +132,19 @@
    "up_to": false,
    "value": 3.0
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 3.0
    }
   },
-  "current_since": "2026-12-19T03:27:24Z",
+  "current_since": "2026-12-20T09:18:41Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:48:00Z",
+  "last_checked": "2026-12-20T09:18:41Z",
   "last_status": "ok",
   "name": "Above the Clouds",
   "no_rate_count": 0
@@ -158,24 +156,25 @@
    "up_to": false,
    "value": 4.9
   },
-  "changes": 0,
+  "category": "Beauty Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 4.9
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.5
    }
   },
-  "current_since": "2026-12-19T03:27:56Z",
+  "current_since": "2026-12-20T09:19:13Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:48:31Z",
+  "last_checked": "2026-12-20T09:19:13Z",
   "last_status": "ok",
   "name": "Above The Collar",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "abrand": {
   "best": {
@@ -184,21 +183,19 @@
    "up_to": false,
    "value": 4.0
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 4.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 4.0
    }
   },
-  "current_since": "2026-12-19T05:49:03Z",
+  "current_since": "2026-12-20T09:19:44Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:49:03Z",
+  "last_checked": "2026-12-20T09:19:44Z",
   "last_status": "ok",
   "name": "Abrand Jeans",
   "no_rate_count": 0
@@ -210,6 +207,7 @@
    "up_to": false,
    "value": 5.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -219,11 +217,16 @@
    }
   },
   "current_since": "2026-12-19T05:49:34Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:49:34Z",
+  "last_checked": "2026-12-20T09:20:15Z",
   "last_status": "ok",
   "name": "Accor Live Limitless",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer (Luxury, Lifestyle by Ennismore & Premium Hotels)",
+   "New Customer (Midscale & Economy Hotels)"
+  ]
  },
  "accor-plus": {
   "best": {
@@ -232,6 +235,7 @@
    "up_to": false,
    "value": 4.8
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -241,8 +245,9 @@
    }
   },
   "current_since": "2026-12-19T05:50:04Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:50:04Z",
+  "last_checked": "2026-12-20T09:20:46Z",
   "last_status": "ok",
   "name": "ALL Accor+",
   "no_rate_count": 0
@@ -254,21 +259,19 @@
    "up_to": false,
    "value": 3.0
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 3.0
    }
   },
-  "current_since": "2026-12-19T05:50:35Z",
+  "current_since": "2026-12-20T09:21:17Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:50:35Z",
+  "last_checked": "2026-12-20T09:21:17Z",
   "last_status": "ok",
   "name": "Acler",
   "no_rate_count": 0
@@ -280,21 +283,19 @@
    "up_to": false,
    "value": 75.0
   },
-  "changes": 0,
+  "category": "Utilities",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
     "value": 75.0
-   },
-   "upsized": {
-    "unit": "$",
-    "value": 305.0
    }
   },
-  "current_since": "2026-12-19T05:51:06Z",
+  "current_since": "2026-12-20T09:21:48Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:51:06Z",
+  "last_checked": "2026-12-20T09:21:48Z",
   "last_status": "ok",
   "name": "ActewAGL (Econnex)",
   "no_rate_count": 0
@@ -306,21 +307,19 @@
    "up_to": false,
    "value": 2.0
   },
-  "changes": 0,
+  "category": "Home & Living",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 2.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 2.0
    }
   },
-  "current_since": "2026-12-19T05:51:37Z",
+  "current_since": "2026-12-20T09:22:19Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:51:37Z",
+  "last_checked": "2026-12-20T09:22:19Z",
   "last_status": "ok",
   "name": "Adairs",
   "no_rate_count": 0
@@ -332,21 +331,19 @@
    "up_to": false,
    "value": 6.0
   },
-  "changes": 0,
+  "category": "Marketplace",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 6.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 6.0
    }
   },
-  "current_since": "2026-12-19T05:52:07Z",
+  "current_since": "2026-12-20T09:22:50Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:52:07Z",
+  "last_checked": "2026-12-20T09:22:50Z",
   "last_status": "ok",
   "name": "Adam & Eve",
   "no_rate_count": 0
@@ -358,24 +355,25 @@
    "up_to": false,
    "value": 10.0
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 10.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 10.0
    }
   },
-  "current_since": "2026-12-19T05:52:38Z",
+  "current_since": "2026-12-20T09:23:21Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:52:38Z",
+  "last_checked": "2026-12-20T09:23:21Z",
   "last_status": "ok",
   "name": "adidas",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $30 per order"
+  ]
  },
  "adina-hotels": {
   "best": {
@@ -384,21 +382,19 @@
    "up_to": false,
    "value": 2.5
   },
-  "changes": 0,
+  "category": "Travel",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 2.5
-   },
-   "standard": {
-    "unit": "%",
-    "value": 2.5
    }
   },
-  "current_since": "2026-12-19T05:53:09Z",
+  "current_since": "2026-12-20T09:23:53Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:53:09Z",
+  "last_checked": "2026-12-20T09:23:53Z",
   "last_status": "ok",
   "name": "Adina Hotels",
   "no_rate_count": 0
@@ -410,21 +406,19 @@
    "up_to": false,
    "value": 50.0
   },
-  "changes": 0,
+  "category": "Survey & Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 50.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 100.0
    }
   },
-  "current_since": "2026-12-19T05:53:40Z",
+  "current_since": "2026-12-20T09:24:24Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:53:40Z",
+  "last_checked": "2026-12-20T09:24:24Z",
   "last_status": "ok",
   "name": "Adobe",
   "no_rate_count": 0
@@ -436,28 +430,25 @@
    "up_to": false,
    "value": 2.0
   },
-  "changes": 0,
+  "category": "Cosmetics",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 2.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 2.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 20.0
    }
   },
-  "current_since": "2026-12-19T05:54:11Z",
+  "current_since": "2026-12-20T09:24:55Z",
+  "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-19T05:54:11Z",
+  "last_checked": "2026-12-20T09:24:55Z",
   "last_status": "ok",
   "name": "Adore Beauty",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "For a first purchase, sign up to Adore Rewards, check for a live gift-with-purchase minimum, and go through ShopBack Australia before you pay so part of what you spend comes back as Cashback."
+  ]
  },
  "adrenaline": {
   "best": {
@@ -35027,129 +35018,1071 @@
   "no_rate_count": 0
  },
  "wild-secrets": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:54:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T08:54:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:54:05Z",
+  "last_status": "ok",
+  "name": "Wild Secrets",
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Take note",
+    "text": "use SHOPBACK15 code: 15% off - No minimum spend and includes sale items"
+   }
+  ]
  },
  "wild-secrets-lingerie": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:54:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.5
+   }
+  },
+  "current_since": "2026-12-20T08:54:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:54:37Z",
+  "last_status": "ok",
+  "name": "Wild Secrets Lingerie",
+  "no_rate_count": 0
  },
  "wildlife-sydney": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:55:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-20T08:55:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:55:09Z",
+  "last_status": "ok",
+  "name": "WILD LIFE Sydney Zoo",
+  "no_rate_count": 0
  },
  "williams-shoes": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:55:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-20T08:55:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:55:40Z",
+  "last_status": "ok",
+  "name": "Williams Shoes",
+  "no_rate_count": 0
  },
  "windsor-smith": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:56:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T08:56:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:56:11Z",
+  "last_status": "ok",
+  "name": "Windsor Smith",
+  "no_rate_count": 0
  },
  "wine-selectors": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:56:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Alcohol",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T08:56:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:56:42Z",
+  "last_status": "ok",
+  "name": "Wine Selectors",
+  "no_rate_count": 0
  },
  "witchery": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:57:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T08:57:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:57:13Z",
+  "last_status": "ok",
+  "name": "Witchery",
+  "no_rate_count": 0,
+  "terms": [
+   "Online orders shipped within Australia and New Zealand can be returned for change of mind within 14 days of delivery if items are unworn, unwashed, unused and still tagged."
+  ]
  },
  "with-jean": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:57:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-20T08:57:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:57:45Z",
+  "last_status": "ok",
+  "name": "With Jéan",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "wittner": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:58:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.6
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.6
+   }
+  },
+  "current_since": "2026-12-20T08:58:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:58:17Z",
+  "last_status": "ok",
+  "name": "Wittner",
+  "no_rate_count": 0
  },
  "wolven": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:58:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T08:58:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:58:48Z",
+  "last_status": "ok",
+  "name": "Wolven",
+  "no_rate_count": 0
  },
  "womanizer": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:59:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-20T08:59:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:59:20Z",
+  "last_status": "ok",
+  "name": "Womanizer",
+  "no_rate_count": 0
  },
  "worldfirst": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T08:59:50Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 454.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 454.0
+   },
+   "upsized": {
+    "unit": "$",
+    "value": 454.0
+   }
+  },
+  "current_since": "2026-12-20T08:59:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T08:59:50Z",
+  "last_status": "ok",
+  "name": "WorldFirst",
+  "no_rate_count": 0
  },
  "wotif": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:00:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T09:00:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:00:22Z",
+  "last_status": "ok",
+  "name": "Wotif",
+  "no_rate_count": 0
  },
  "wrinkles-schminkles": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:00:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-20T09:00:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:00:53Z",
+  "last_status": "ok",
+  "name": "Wrinkles Schminkles",
+  "no_rate_count": 0
  },
  "wwe-shop": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:01:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-20T09:01:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:01:25Z",
+  "last_status": "ok",
+  "name": "WWE Shop",
+  "no_rate_count": 0
  },
  "xandro-lab": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:01:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T09:01:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:01:56Z",
+  "last_status": "ok",
+  "name": "Xandro Lab",
+  "no_rate_count": 0
  },
  "xe-money-transfer": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:02:27Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-20T09:02:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:02:27Z",
+  "last_status": "ok",
+  "name": "Xe Money Transfer",
+  "no_rate_count": 0
  },
  "xero": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:02:58Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-20T09:02:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:02:58Z",
+  "last_status": "ok",
+  "name": "Xero",
+  "no_rate_count": 0
  },
  "xhunter": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:03:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.9
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.9
+   }
+  },
+  "current_since": "2026-12-20T09:03:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:03:29Z",
+  "last_status": "ok",
+  "name": "XHunter",
+  "no_rate_count": 0
  },
  "xiaomi-mi-store": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:04:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-20T09:04:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:04:00Z",
+  "last_status": "ok",
+  "name": "Xiaomi",
+  "no_rate_count": 0
  },
  "xpluswear": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:04:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-20T09:04:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:04:31Z",
+  "last_status": "ok",
+  "name": "XplusWear",
+  "no_rate_count": 0
  },
  "xppen": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:05:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T09:05:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:05:02Z",
+  "last_status": "ok",
+  "name": "XP-PEN",
+  "no_rate_count": 0
  },
  "xtool": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:05:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Survey & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-20T09:05:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:05:34Z",
+  "last_status": "ok",
+  "name": "xTool",
+  "no_rate_count": 0
  },
  "yamazaki-home": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:06:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T09:06:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:06:05Z",
+  "last_status": "ok",
+  "name": "Yamazaki Home",
+  "no_rate_count": 0
  },
  "yarra-trail": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:06:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.8
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-20T09:06:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:06:36Z",
+  "last_status": "ok",
+  "name": "Yarra Trail",
+  "no_rate_count": 0
  },
  "yd": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:07:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.1
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-20T09:07:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:07:08Z",
+  "last_status": "ok",
+  "name": "yd AU",
+  "no_rate_count": 0
  },
  "yeltuor": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:07:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T09:07:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:07:39Z",
+  "last_status": "ok",
+  "name": "Yeltuor",
+  "no_rate_count": 0
  },
  "yes-chef-meals": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:08:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-20T09:08:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:08:11Z",
+  "last_status": "ok",
+  "name": "Yes Chef Meals",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "yesstyle-com": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:08:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T09:08:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:08:42Z",
+  "last_status": "ok",
+  "name": "YesStyle.com",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "yinahla": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:09:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T09:09:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:09:14Z",
+  "last_status": "ok",
+  "name": "Yinahla",
+  "no_rate_count": 0
  },
  "yingnflo-hong-kong": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:09:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T09:09:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:09:45Z",
+  "last_status": "ok",
+  "name": "Ying'nFlo (Hong Kong)",
+  "no_rate_count": 0
  },
  "yolova": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:10:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-20T09:10:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:10:17Z",
+  "last_status": "ok",
+  "name": "Yolova",
+  "no_rate_count": 0
  },
  "yoox": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:10:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.1
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-20T09:10:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:10:48Z",
+  "last_status": "ok",
+  "name": "YOOX",
+  "no_rate_count": 0
  },
  "yosuda-bikes": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:11:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T09:11:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:11:19Z",
+  "last_status": "ok",
+  "name": "Yosuda Bikes",
+  "no_rate_count": 0
  },
  "youfoodz": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:11:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 18.0
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 18.0
+   }
+  },
+  "current_since": "2026-12-20T09:11:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:11:51Z",
+  "last_status": "ok",
+  "name": "Youfoodz",
+  "no_rate_count": 0,
+  "terms": [
+   "Orders through duplicate accounts are reversed immediately, so do not open a second account to chase the new customer rate.",
+   "HelloFresh sends ingredients and recipe cards to cook, and its ShopBack Cashback is first box only on Classic, Family and Veggie boxes for new customers or those cancelled at least 6 months.",
+   "QuiteLike is Aussie-owned and mixes Cook meal kits with Heat ready-to-heat meals in one box, with Flybuys points on every dollar and ShopBack Cashback for new customers or accounts inactive for more than twelve months.",
+   "Can I open a second Youfoodz account to get the new customer rate?"
+  ]
  },
  "youi": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:12:23Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 30.0
+  },
+  "category": "Insurance",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-20T09:12:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:12:23Z",
+  "last_status": "ok",
+  "name": "Youi Insurance",
+  "no_rate_count": 0
  },
  "ysl-beauty": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:12:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 16.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 16.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "tiers": [
+    {
+     "cap": "Capped at $30 per order",
+     "cap_amount": 30.0,
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 16.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 16.0
+   }
+  },
+  "current_since": "2026-12-20T09:12:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:12:54Z",
+  "last_status": "ok",
+  "name": "YSL Beauty",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $30 per order"
+  ]
  },
  "zamels": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:13:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T09:13:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:13:26Z",
+  "last_status": "ok",
+  "name": "Zamels",
+  "no_rate_count": 0
  },
  "zeelool": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:13:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T09:13:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:13:57Z",
+  "last_status": "ok",
+  "name": "Zeelool",
+  "no_rate_count": 0
  },
  "ziera": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:14:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T09:14:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:14:30Z",
+  "last_status": "ok",
+  "name": "Ziera",
+  "no_rate_count": 0
  },
  "zoom-lite": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:15:02Z",
+  "last_status": "no_rate",
+  "name": "Zoomlite",
+  "no_rate_count": 1
  },
  "zoom-travel-insurance": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T09:15:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T09:15:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T09:15:34Z",
+  "last_status": "ok",
+  "name": "Zoom Travel Insurance",
+  "no_rate_count": 0
  }
 }

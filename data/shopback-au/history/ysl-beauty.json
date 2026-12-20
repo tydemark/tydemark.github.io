@@ -1,0 +1,34 @@
+[
+ {
+  "from": "2026-12-20T09:12:54Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 16.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 5.0
+  },
+  "tiers": [
+   {
+    "cap": "Capped at $30 per order",
+    "cap_amount": 30.0,
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 16.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   }
+  ],
+  "to": "2026-12-20T09:12:54Z",
+  "upsized": {
+   "unit": "%",
+   "value": 16.0
+  }
+ }
+]
