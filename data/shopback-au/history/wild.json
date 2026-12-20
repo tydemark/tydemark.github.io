@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-20T08:32:32Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "tiers": [
+   {
+    "label": "New Customers & returning customers making a subscription",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Existing Customers",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-20T08:32:32Z"
+ }
+]
