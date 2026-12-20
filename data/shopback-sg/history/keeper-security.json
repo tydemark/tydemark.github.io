@@ -10,7 +10,42 @@
    "unit": "%",
    "value": 5.0
   },
-  "to": "2026-12-19T15:46:56Z",
+  "tiers": [
+   {
+    "label": "All Others",
+    "rate": {
+     "unit": "%",
+     "value": 25.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Keeper Connection Manager Free Trial",
+    "rate": {
+     "unit": "$",
+     "value": 2.5
+    },
+    "standard": {
+     "unit": "$",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Managed Service Provider Free Trial",
+    "rate": {
+     "unit": "$",
+     "value": 2.5
+    },
+    "standard": {
+     "unit": "$",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-20T04:18:23Z",
   "upsized": {
    "unit": "%",
    "value": 25.0
