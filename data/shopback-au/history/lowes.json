@@ -6,6 +6,30 @@
    "up_to": false,
    "value": 4.2
   },
-  "to": "2026-12-19T19:15:51Z"
+  "tiers": [
+   {
+    "label": "Order Total Greater than $100 (excluding school uniforms, gift cards, and discounted items)",
+    "rate": {
+     "unit": "%",
+     "value": 4.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Order Total Below than $100 (excluding school uniforms, gift cards, and discounted items)",
+    "rate": {
+     "unit": "%",
+     "value": 2.1
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-20T21:20:23Z"
  }
 ]

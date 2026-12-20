@@ -15,5 +15,30 @@
    "unit": "%",
    "value": 13.0
   }
+ },
+ {
+  "from": "2026-12-20T21:26:40Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 4.6
+  },
+  "tiers": [
+   {
+    "label": "New Mac Cosmetics Customers",
+    "rate": {
+     "unit": "%",
+     "value": 4.6
+    }
+   },
+   {
+    "label": "Existing Mac Cosmetics Customers",
+    "rate": {
+     "unit": "%",
+     "value": 2.3
+    }
+   }
+  ],
+  "to": "2026-12-20T21:26:40Z"
  }
 ]
