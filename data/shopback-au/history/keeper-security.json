@@ -10,7 +10,42 @@
    "unit": "%",
    "value": 6.0
   },
-  "to": "2026-12-19T17:52:45Z",
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 25.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "Keeper Business Free Trial",
+    "rate": {
+     "unit": "$",
+     "value": 3.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "Managed Service Provider Free Trial",
+    "rate": {
+     "unit": "$",
+     "value": 3.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 3.0
+    }
+   }
+  ],
+  "to": "2026-12-20T20:03:45Z",
   "upsized": {
    "unit": "%",
    "value": 25.0

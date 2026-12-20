@@ -10,7 +10,42 @@
    "unit": "%",
    "value": 3.5
   },
-  "to": "2026-12-19T18:00:04Z",
+  "tiers": [
+   {
+    "label": "Wi-Fi & SIM Cards",
+    "rate": {
+     "unit": "%",
+     "value": 15.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "Tours & Sightseeing",
+    "rate": {
+     "unit": "%",
+     "value": 10.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "KKday Signature Tours",
+    "rate": {
+     "unit": "%",
+     "value": 10.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-20T20:09:27Z",
   "upsized": {
    "unit": "%",
    "value": 15.0
