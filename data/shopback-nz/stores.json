@@ -4422,7 +4422,7 @@
   "current_since": "2026-12-20T13:21:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:21:44Z",
+  "last_checked": "2026-12-20T15:02:18Z",
   "last_status": "ok",
   "name": "GetYourGuide",
   "no_rate_count": 0
@@ -6075,8 +6075,9 @@
    }
   },
   "current_since": "2026-12-19T13:47:29Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:47:29Z",
+  "last_checked": "2026-12-20T15:03:04Z",
   "last_status": "ok",
   "name": "Langham (Hong Kong)",
   "no_rate_count": 0
@@ -6098,8 +6099,9 @@
    }
   },
   "current_since": "2026-12-19T13:47:59Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:47:59Z",
+  "last_checked": "2026-12-20T15:03:51Z",
   "last_status": "ok",
   "name": "Langham (Jakarta)",
   "no_rate_count": 0
@@ -6121,8 +6123,9 @@
    }
   },
   "current_since": "2026-12-19T13:48:31Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:48:31Z",
+  "last_checked": "2026-12-20T15:04:37Z",
   "last_status": "ok",
   "name": "Langham Sydney",
   "no_rate_count": 0
@@ -6174,8 +6177,9 @@
    }
   },
   "current_since": "2026-12-19T13:49:32Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:49:32Z",
+  "last_checked": "2026-12-20T15:05:24Z",
   "last_status": "ok",
   "name": "Laters.com",
   "no_rate_count": 0
@@ -6205,8 +6209,9 @@
    }
   },
   "current_since": "2026-12-19T13:50:03Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:50:03Z",
+  "last_checked": "2026-12-20T15:06:11Z",
   "last_status": "ok",
   "name": "Latest Buy",
   "no_rate_count": 0
@@ -6255,8 +6260,9 @@
    }
   },
   "current_since": "2026-12-19T13:51:05Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:51:05Z",
+  "last_checked": "2026-12-20T15:06:58Z",
   "last_status": "ok",
   "name": "Lee Mathews",
   "no_rate_count": 0
@@ -6280,14 +6286,39 @@
     "unit": "%",
     "value": 1.5
    },
+   "tiers": [
+    {
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    },
+    {
+     "label": "Exclusives",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 5.0
    }
   },
   "current_since": "2026-12-19T13:51:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:51:36Z",
+  "last_checked": "2026-12-20T15:07:44Z",
   "last_status": "ok",
   "name": "Lego",
   "no_rate_count": 0
@@ -6309,8 +6340,9 @@
    }
   },
   "current_since": "2026-12-19T13:52:07Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:52:07Z",
+  "last_checked": "2026-12-20T15:08:30Z",
   "last_status": "ok",
   "name": "Legoland Discovery Centre Melbourne",
   "no_rate_count": 0
@@ -6332,8 +6364,9 @@
    }
   },
   "current_since": "2026-12-19T13:52:38Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:52:38Z",
+  "last_checked": "2026-12-20T15:09:17Z",
   "last_status": "ok",
   "name": "Lenovo",
   "no_rate_count": 0
@@ -6355,8 +6388,9 @@
    }
   },
   "current_since": "2026-12-19T13:53:09Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:53:09Z",
+  "last_checked": "2026-12-20T15:10:03Z",
   "last_status": "ok",
   "name": "Life Cykel",
   "no_rate_count": 0
@@ -6378,8 +6412,9 @@
    }
   },
   "current_since": "2026-12-19T13:53:40Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:53:40Z",
+  "last_checked": "2026-12-20T15:10:50Z",
   "last_status": "ok",
   "name": "Life Pharmacy",
   "no_rate_count": 0
@@ -6401,8 +6436,9 @@
    }
   },
   "current_since": "2026-12-19T13:54:10Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:54:10Z",
+  "last_checked": "2026-12-20T15:11:36Z",
   "last_status": "ok",
   "name": "Liforme",
   "no_rate_count": 0
@@ -6415,25 +6451,18 @@
    "value": 8.4
   },
   "category": "Cosmetics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.4
-   },
-   "standard": {
-    "unit": "%",
     "value": 5.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
-  "current_since": "2026-12-19T13:54:42Z",
+  "current_since": "2026-12-20T15:12:23Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:54:42Z",
+  "last_checked": "2026-12-20T15:12:23Z",
   "last_status": "ok",
   "name": "L'Occitane",
   "no_rate_count": 0
@@ -6455,8 +6484,9 @@
    }
   },
   "current_since": "2026-12-19T13:55:13Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:55:13Z",
+  "last_checked": "2026-12-20T15:13:10Z",
   "last_status": "ok",
   "name": "Loop Earplugs",
   "no_rate_count": 0
@@ -6478,8 +6508,9 @@
    }
   },
   "current_since": "2026-12-19T13:55:44Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:55:44Z",
+  "last_checked": "2026-12-20T15:13:57Z",
   "last_status": "ok",
   "name": "Lorna Jane",
   "no_rate_count": 0
@@ -6509,8 +6540,9 @@
    }
   },
   "current_since": "2026-12-19T13:56:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:56:15Z",
+  "last_checked": "2026-12-20T15:14:44Z",
   "last_status": "ok",
   "name": "Lovehoney",
   "no_rate_count": 0
@@ -6532,8 +6564,9 @@
    }
   },
   "current_since": "2026-12-19T13:56:46Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T13:56:46Z",
+  "last_checked": "2026-12-20T15:15:30Z",
   "last_status": "ok",
   "name": "LSKD",
   "no_rate_count": 0
@@ -6617,8 +6650,9 @@
    }
   },
   "current_since": "2026-12-19T14:43:51Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:43:51Z",
+  "last_checked": "2026-12-20T15:16:17Z",
   "last_status": "ok",
   "name": "Lylo",
   "no_rate_count": 0
@@ -6667,8 +6701,9 @@
    }
   },
   "current_since": "2026-12-19T14:44:54Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:44:54Z",
+  "last_checked": "2026-12-20T15:17:04Z",
   "last_status": "ok",
   "name": "MacPaw",
   "no_rate_count": 0
@@ -6690,8 +6725,9 @@
    }
   },
   "current_since": "2026-12-19T14:45:25Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:45:25Z",
+  "last_checked": "2026-12-20T15:17:50Z",
   "last_status": "ok",
   "name": "MagFone",
   "no_rate_count": 0
@@ -6717,8 +6753,9 @@
    }
   },
   "current_since": "2026-12-19T14:45:57Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:45:57Z",
+  "last_checked": "2026-12-20T15:18:37Z",
   "last_status": "ok",
   "name": "Malaysia Airlines",
   "no_rate_count": 0
@@ -6740,8 +6777,9 @@
    }
   },
   "current_since": "2026-12-19T14:46:28Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:46:28Z",
+  "last_checked": "2026-12-20T15:19:23Z",
   "last_status": "ok",
   "name": "Mandai Wildlife Reserve",
   "no_rate_count": 0
@@ -6763,8 +6801,9 @@
    }
   },
   "current_since": "2026-12-19T14:46:59Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:46:59Z",
+  "last_checked": "2026-12-20T15:20:10Z",
   "last_status": "ok",
   "name": "Maqo Hotels",
   "no_rate_count": 0
@@ -6786,8 +6825,9 @@
    }
   },
   "current_since": "2026-12-19T14:47:30Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:47:30Z",
+  "last_checked": "2026-12-20T15:20:56Z",
   "last_status": "ok",
   "name": "Marco Polo Hotels",
   "no_rate_count": 0
@@ -6809,8 +6849,9 @@
    }
   },
   "current_since": "2026-12-19T14:48:01Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:48:01Z",
+  "last_checked": "2026-12-20T15:21:43Z",
   "last_status": "ok",
   "name": "marhaba Services",
   "no_rate_count": 0
@@ -6832,8 +6873,9 @@
    }
   },
   "current_since": "2026-12-19T14:48:31Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:48:31Z",
+  "last_checked": "2026-12-20T15:22:30Z",
   "last_status": "ok",
   "name": "Martinic Audio",
   "no_rate_count": 0
@@ -6863,11 +6905,18 @@
    }
   },
   "current_since": "2026-12-19T14:49:02Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:49:02Z",
+  "last_checked": "2026-12-20T15:23:17Z",
   "last_status": "ok",
   "name": "McAfee",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "You won't get Cashback on:",
+    "text": "Cashback is not available on renewals, subscriptions cancelled within 60 days of sign up"
+   }
+  ]
  },
  "meta": {
   "best": {
@@ -6894,8 +6943,9 @@
    }
   },
   "current_since": "2026-12-19T14:49:33Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:49:33Z",
+  "last_checked": "2026-12-20T15:24:03Z",
   "last_status": "ok",
   "name": "Meta",
   "no_rate_count": 0
@@ -6944,8 +6994,9 @@
    }
   },
   "current_since": "2026-12-19T14:50:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:50:36Z",
+  "last_checked": "2026-12-20T15:24:50Z",
   "last_status": "ok",
   "name": "Mix & Match",
   "no_rate_count": 0
@@ -6967,8 +7018,9 @@
    }
   },
   "current_since": "2026-12-19T14:51:07Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:51:07Z",
+  "last_checked": "2026-12-20T15:25:36Z",
   "last_status": "ok",
   "name": "Mizuno",
   "no_rate_count": 0
@@ -6990,8 +7042,9 @@
    }
   },
   "current_since": "2026-12-19T14:51:38Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:51:38Z",
+  "last_checked": "2026-12-20T15:26:24Z",
   "last_status": "ok",
   "name": "Modibodi",
   "no_rate_count": 0
@@ -7013,8 +7066,9 @@
    }
   },
   "current_since": "2026-12-19T14:52:09Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T14:52:09Z",
+  "last_checked": "2026-12-20T15:27:11Z",
   "last_status": "ok",
   "name": "Momcozy",
   "no_rate_count": 0
