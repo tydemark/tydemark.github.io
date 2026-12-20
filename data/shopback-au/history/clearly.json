@@ -10,7 +10,31 @@
    "unit": "%",
    "value": 4.8
   },
-  "to": "2026-12-19T11:03:40Z",
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.8
+    }
+   },
+   {
+    "label": "Contact Lenses",
+    "rate": {
+     "unit": "%",
+     "value": 4.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.4
+    }
+   }
+  ],
+  "to": "2026-12-20T14:20:45Z",
   "upsized": {
    "unit": "%",
    "value": 10.0

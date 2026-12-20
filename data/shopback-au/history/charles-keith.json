@@ -10,7 +10,31 @@
    "unit": "%",
    "value": 4.0
   },
-  "to": "2026-12-19T10:49:09Z",
+  "tiers": [
+   {
+    "label": "Charles & Keith New Customer",
+    "rate": {
+     "unit": "%",
+     "value": 10.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "Charles & Keith Existing Customer",
+    "rate": {
+     "unit": "%",
+     "value": 7.7
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-20T14:06:15Z",
   "upsized": {
    "unit": "%",
    "value": 10.5

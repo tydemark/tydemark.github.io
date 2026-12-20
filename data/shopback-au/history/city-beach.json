@@ -6,6 +6,29 @@
    "up_to": false,
    "value": 3.0
   },
-  "to": "2026-12-19T11:01:05Z"
+  "tiers": [
+   {
+    "label": "New City Beach Customers",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "Existing City Beach Customers",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   },
+   {
+    "label": "Sale Items & Use of Coupon Codes",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-20T14:18:09Z"
  }
 ]
