@@ -9792,8 +9792,9 @@
    }
   },
   "current_since": "2026-12-19T19:50:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T19:50:36Z",
+  "last_checked": "2026-12-20T21:08:46Z",
   "last_status": "ok",
   "name": "My Chill Kitchenette",
   "no_rate_count": 0
@@ -9819,11 +9820,28 @@
     "unit": "%",
     "up_to": false,
     "value": 5.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "New Myprotein customer",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Existing Myprotein customer",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T19:51:39Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T19:51:39Z",
+  "last_checked": "2026-12-20T21:09:53Z",
   "last_status": "ok",
   "name": "Myprotein",
   "no_rate_count": 0
@@ -9845,8 +9863,9 @@
    }
   },
   "current_since": "2026-12-19T19:52:09Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T19:52:09Z",
+  "last_checked": "2026-12-20T21:11:00Z",
   "last_status": "ok",
   "name": "MyRepublic",
   "no_rate_count": 0
@@ -9927,8 +9946,9 @@
    }
   },
   "current_since": "2026-12-19T19:55:16Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T19:55:16Z",
+  "last_checked": "2026-12-20T21:12:06Z",
   "last_status": "ok",
   "name": "Naturecan Fitness",
   "no_rate_count": 0
@@ -9964,8 +9984,9 @@
    }
   },
   "current_since": "2026-12-19T19:56:49Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T19:56:49Z",
+  "last_checked": "2026-12-20T21:13:12Z",
   "last_status": "ok",
   "name": "NBA League Pass",
   "no_rate_count": 0
@@ -10067,10 +10088,10 @@
  },
  "new-era": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:00:27Z",
+  "last_checked": "2026-12-20T21:14:18Z",
   "last_status": "no_rate",
   "name": "New Era",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "newage-fsg": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -10088,10 +10109,10 @@
  },
  "nhc-vitamins": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:02:01Z",
+  "last_checked": "2026-12-20T21:15:25Z",
   "last_status": "no_rate",
   "name": "NHC Vitamins",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "niccolohotels-sg": {
   "best": {
@@ -10110,8 +10131,9 @@
    }
   },
   "current_since": "2026-12-19T20:02:33Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:02:33Z",
+  "last_checked": "2026-12-20T21:16:31Z",
   "last_status": "ok",
   "name": "Niccolo Hotels",
   "no_rate_count": 0
@@ -10130,11 +10152,28 @@
     "unit": "%",
     "up_to": false,
     "value": 5.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "Full Price Items",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Sale Price Items",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T20:03:05Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:03:05Z",
+  "last_checked": "2026-12-20T21:17:37Z",
   "last_status": "ok",
   "name": "Nike SG",
   "no_rate_count": 0
@@ -10156,25 +10195,26 @@
    }
   },
   "current_since": "2026-12-19T20:03:36Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:03:36Z",
+  "last_checked": "2026-12-20T21:18:44Z",
   "last_status": "ok",
   "name": "Nine West",
   "no_rate_count": 0
  },
  "nine-wicker-ave": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:43:49Z",
+  "last_checked": "2026-12-20T21:19:50Z",
   "last_status": "no_rate",
   "name": "Nine Wicker Ave",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "ninja-kitchen": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:44:20Z",
+  "last_checked": "2026-12-20T21:20:58Z",
   "last_status": "no_rate",
   "name": "Home & Living",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "nino-nana": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -10207,8 +10247,9 @@
    }
   },
   "current_since": "2026-12-19T20:45:54Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:45:54Z",
+  "last_checked": "2026-12-20T21:22:04Z",
   "last_status": "ok",
   "name": "Nomad Esim",
   "no_rate_count": 0
@@ -10358,8 +10399,9 @@
    }
   },
   "current_since": "2026-12-19T20:50:02Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:50:02Z",
+  "last_checked": "2026-12-20T21:23:11Z",
   "last_status": "ok",
   "name": "Oakley",
   "no_rate_count": 0
@@ -10381,8 +10423,9 @@
    }
   },
   "current_since": "2026-12-19T20:50:33Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:50:33Z",
+  "last_checked": "2026-12-20T21:24:18Z",
   "last_status": "ok",
   "name": "OCBC 365 Credit Card",
   "no_rate_count": 0
@@ -10404,8 +10447,9 @@
    }
   },
   "current_since": "2026-12-19T20:51:04Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:51:04Z",
+  "last_checked": "2026-12-20T21:25:25Z",
   "last_status": "ok",
   "name": "OCBC 90N MasterCard",
   "no_rate_count": 0
@@ -10427,8 +10471,9 @@
    }
   },
   "current_since": "2026-12-19T20:51:35Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:51:35Z",
+  "last_checked": "2026-12-20T21:26:32Z",
   "last_status": "ok",
   "name": "OCBC 90N Visa Credit Card",
   "no_rate_count": 0
@@ -10450,8 +10495,9 @@
    }
   },
   "current_since": "2026-12-19T20:52:06Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:52:06Z",
+  "last_checked": "2026-12-20T21:27:38Z",
   "last_status": "ok",
   "name": "OCBC Infinity Cashback Credit Card",
   "no_rate_count": 0
@@ -10473,8 +10519,9 @@
    }
   },
   "current_since": "2026-12-19T20:52:38Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:52:38Z",
+  "last_checked": "2026-12-20T21:28:44Z",
   "last_status": "ok",
   "name": "OCBC Rewards Credit Card",
   "no_rate_count": 0
@@ -10526,7 +10573,7 @@
   "current_since": "2026-12-20T15:01:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T15:01:49Z",
+  "last_checked": "2026-12-20T21:33:11Z",
   "last_status": "ok",
   "name": "Olive Young",
   "no_rate_count": 0
@@ -10548,8 +10595,9 @@
    }
   },
   "current_since": "2026-12-19T20:55:44Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:55:44Z",
+  "last_checked": "2026-12-20T21:29:52Z",
   "last_status": "ok",
   "name": "Omio",
   "no_rate_count": 0
@@ -10578,8 +10626,9 @@
    }
   },
   "current_since": "2026-12-19T20:56:46Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:56:46Z",
+  "last_checked": "2026-12-20T21:30:58Z",
   "last_status": "ok",
   "name": "One Dollar Only",
   "no_rate_count": 0
@@ -10636,8 +10685,9 @@
    }
   },
   "current_since": "2026-12-19T20:59:53Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T20:59:53Z",
+  "last_checked": "2026-12-20T21:32:05Z",
   "last_status": "ok",
   "name": "OPPO",
   "no_rate_count": 0
