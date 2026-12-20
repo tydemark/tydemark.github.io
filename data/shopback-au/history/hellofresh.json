@@ -6,7 +6,31 @@
    "up_to": false,
    "value": 60.0
   },
-  "to": "2026-12-19T16:04:17Z",
+  "tiers": [
+   {
+    "label": "New Customers (Valid on Classic, Family & Veggie Boxes)",
+    "rate": {
+     "unit": "%",
+     "value": 60.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 18.0
+    }
+   },
+   {
+    "label": "Reactivated Customers (Valid on Classic, Family & Veggie Boxes)",
+    "rate": {
+     "unit": "%",
+     "value": 15.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 9.0
+    }
+   }
+  ],
+  "to": "2026-12-20T04:30:32Z",
   "upsized": {
    "unit": "%",
    "value": 60.0

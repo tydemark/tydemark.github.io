@@ -10,7 +10,31 @@
    "unit": "%",
    "value": 9.0
   },
-  "to": "2026-12-19T14:01:35Z",
+  "tiers": [
+   {
+    "label": "New EveryPlate Customer",
+    "rate": {
+     "unit": "%",
+     "value": 70.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 9.0
+    }
+   },
+   {
+    "label": "Reactivated EveryPlate Customer",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   }
+  ],
+  "to": "2026-12-20T04:19:10Z",
   "upsized": {
    "unit": "%",
    "value": 70.0

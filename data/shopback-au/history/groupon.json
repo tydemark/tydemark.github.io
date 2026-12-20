@@ -6,6 +6,41 @@
    "up_to": false,
    "value": 10.5
   },
-  "to": "2026-12-19T15:48:06Z"
+  "tiers": [
+   {
+    "label": "Local & Travel (New Customers)",
+    "rate": {
+     "unit": "%",
+     "value": 10.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Goods (New Customers)",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   },
+   {
+    "label": "Local & Travel (Existing Customers)",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-20T04:26:55Z"
  }
 ]

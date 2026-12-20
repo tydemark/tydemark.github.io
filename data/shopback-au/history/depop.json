@@ -10,7 +10,42 @@
    "unit": "%",
    "value": 0.0
   },
-  "to": "2026-12-19T11:42:25Z",
+  "tiers": [
+   {
+    "label": "New Customers",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Existing Customer",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Sign up",
+    "rate": {
+     "unit": "$",
+     "value": 2.5
+    },
+    "standard": {
+     "unit": "$",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-20T04:10:24Z",
   "upsized": {
    "unit": "%",
    "value": 8.4
