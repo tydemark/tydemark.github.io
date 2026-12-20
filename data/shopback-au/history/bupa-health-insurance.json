@@ -6,6 +6,29 @@
    "up_to": false,
    "value": 480.0
   },
-  "to": "2026-12-19T09:06:13Z"
+  "tiers": [
+   {
+    "label": "First year Premium > $6250",
+    "rate": {
+     "unit": "$",
+     "value": 480.0
+    }
+   },
+   {
+    "label": "First year Premium $5000 - $6249",
+    "rate": {
+     "unit": "$",
+     "value": 370.0
+    }
+   },
+   {
+    "label": "First year Premium $4000 - $4999",
+    "rate": {
+     "unit": "$",
+     "value": 320.0
+    }
+   }
+  ],
+  "to": "2026-12-20T13:15:12Z"
  }
 ]

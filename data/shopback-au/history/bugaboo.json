@@ -10,7 +10,42 @@
    "unit": "%",
    "value": 4.2
   },
-  "to": "2026-12-19T09:05:11Z",
+  "tiers": [
+   {
+    "label": "Accessories",
+    "rate": {
+     "unit": "%",
+     "value": 6.3
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.2
+    }
+   },
+   {
+    "label": "Strollers",
+    "rate": {
+     "unit": "%",
+     "value": 4.9
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.8
+    }
+   },
+   {
+    "label": "Adjacencies",
+    "rate": {
+     "unit": "%",
+     "value": 4.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.1
+    }
+   }
+  ],
+  "to": "2026-12-20T13:14:10Z",
   "upsized": {
    "unit": "%",
    "value": 6.3
