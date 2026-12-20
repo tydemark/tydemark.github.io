@@ -17,7 +17,7 @@ The site uses the Tideline look, version 5: navy and sea green, Space Grotesk he
 
 ## Store logos
 
-`collector/logos.py` runs as its own job each hour and looks up about 150 stores a run. For each store it guesses the store's own domain from its name and the cashback site's country (drmartens.co.nz, then drmartens.com), keeps the guess only when that home page's title names the store and is not a domain sale page, and saves the icon the home page declares: the Apple touch icon first, then the largest icon, then /favicon.ico. Every domain's robots.txt is honoured. Nothing is taken from ShopBack or Kiwiwallet. Logos are saved in `data/logos/` with `index.json`, looked up again after 30 days, and copied into the site at build time. Stores with no logo keep their lettermark. The footer says that names and logos belong to their owners and how to ask for a logo to be removed; to remove one, delete its file and set its `status` to `removed` in `index.json`.
+`collector/logos.py` runs as its own job each hour and looks up about 150 stores a run. For each store it guesses the store's own domain from its name and the cashback site's country (drmartens.co.nz, then drmartens.com), keeps the guess only when that home page's title names the store and is not a domain sale page, and saves the icon the home page declares: the Apple touch icon first, then the largest icon, then /favicon.ico. Every domain's robots.txt is honoured. If the store's country domain (such as bonds.com.au) exists but refuses the request or is closed to robots, the lookup stops there instead of trying a .com of the same name, which may belong to another business. Logos found before this rule on a domain outside the store's country are looked up again first, and a logo is dropped if the store's country site now refuses the lookup. Nothing is taken from ShopBack or Kiwiwallet. Logos are saved in `data/logos/` with `index.json`, looked up again after 30 days, and copied into the site at build time. Stores with no logo keep their lettermark. The footer says that names and logos belong to their owners and how to ask for a logo to be removed; to remove one, delete its file and set its `status` to `removed` in `index.json`.
 
 ## Deal features
 
@@ -83,7 +83,7 @@ Set `"enabled": false` for that site in `config.json` and remove it from the `si
 | `site/build.py`, `site/static/` | Build the static site from the data |
 | `data/{site}/` | `stores.json` (latest per store), `history/` (every change per store), `runs.jsonl` (one line per run) |
 | `.github/workflows/collect.yml` | Hourly schedule, one job per site, saves data, publishes when `PUBLISH_SITE` is on |
-| `tests/` | `python3 -m unittest discover -s tests` (39 tests) |
+| `tests/` | `python3 -m unittest discover -s tests` (41 tests) |
 | `docs/copy_v7.md` | Current site copy for review |
 | `docs/plan_v2.md` | Sites, rules, costs and the earnings estimate |
 

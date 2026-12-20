@@ -36,6 +36,8 @@ sys.path.insert(0, str(HERE))
 import robots  # noqa: E402
 
 LOOKUP_DAYS = 30
+RULE = 2  # lookups made before rule 2 could take a .com logo when the store's country site refused us
+LOCAL_TLDS = (".co.nz", ".nz", ".com.au", ".com.sg", ".sg")
 MAX_ICON_BYTES = 200_000
 MAX_PAGE_BYTES = 1_500_000
 TLDS = {"NZ": ["co.nz", "com", "nz"], "AU": ["com.au", "com"], "SG": ["com.sg", "sg", "com"]}
@@ -228,10 +230,17 @@ def find_logo(web: Web, name: str, country: str) -> dict:
         return {"status": "none", "why": "short name"}
     for domain in candidates(name, country):
         home = f"https://www.{domain}/"
+        local = not domain.endswith(".com")
         if not web.allowed(home):
+            if local:
+                # the store's own country site exists but is closed to us: stop here rather
+                # than take a logo from a .com of the same name that may be another business
+                return {"status": "none", "why": "store site closed to robots"}
             continue
         st, final, body, _ = web.get(home, MAX_PAGE_BYTES)
         if st != 200 or not body:
+            if local and st:
+                return {"status": "none", "why": f"store site answered {st}"}
             continue
         head = read_head(body[:MAX_PAGE_BYTES].decode("utf-8", "replace"))
         if not names_store(head, label):
@@ -248,6 +257,11 @@ def find_logo(web: Web, name: str, country: str) -> dict:
                         "ext": ext, "data": data}
         return {"status": "none", "why": "no icon", "domain": urllib.parse.urlsplit(final).netloc.lower()}
     return {"status": "none", "why": "no site found"}
+
+
+def needs_recheck(rec: dict) -> bool:
+    """A logo found under the old rule on a non-country domain, looked up again under the current rule."""
+    return bool(rec.get("file")) and rec.get("rule", 1) < RULE and not rec.get("domain", "").endswith(LOCAL_TLDS)
 
 
 def store_names(data_dir: Path, config: dict) -> dict[str, tuple[str, str, int]]:
@@ -296,10 +310,13 @@ def main() -> int:
             return True
         if rec.get("status") == "removed":
             return False  # taken down on request: never looked up again
+        if needs_recheck(rec):
+            return True
         checked = dt.datetime.strptime(rec["checked"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
         return (t0 - checked).days >= LOOKUP_DAYS
 
-    queue = sorted((k for k in stores if due(k)), key=lambda k: (k in index, -stores[k][2], k))[: a.max_stores]
+    queue = sorted((k for k in stores if due(k)),
+                   key=lambda k: (not needs_recheck(index.get(k, {})), k in index, -stores[k][2], k))[: a.max_stores]
     web = Web(ua)
     start = time.monotonic()
     found = tried = 0
@@ -309,7 +326,7 @@ def main() -> int:
         name, country, _ = stores[k]
         res = find_logo(web, name, country)
         tried += 1
-        rec = {"name": name, "checked": iso(now()), "status": res["status"]}
+        rec = {"name": name, "checked": iso(now()), "status": res["status"], "rule": RULE}
         if res.get("domain"):
             rec["domain"] = res["domain"]
         old = index.get(k, {}).get("file")
@@ -320,9 +337,11 @@ def main() -> int:
             found += 1
             if old and old != fname and (logo_dir / old).exists():
                 (logo_dir / old).unlink()
-        elif old and (logo_dir / old).exists():
+        elif old and (logo_dir / old).exists() and not res.get("why", "").startswith("store site"):
             rec["file"] = old  # keep last month's logo when this lookup failed
             rec["status"] = "ok"
+        elif old and (logo_dir / old).exists():
+            (logo_dir / old).unlink()  # the store's own country site refused us: the old logo may be another business's
         index[k] = rec
         index_path.write_text(json.dumps(index, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     have = sum(1 for r in index.values() if r.get("file"))

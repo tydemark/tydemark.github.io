@@ -231,6 +231,30 @@ class LogoTests(unittest.TestCase):
         sale = logos.read_head("<title>drmartens.nz is for sale</title>")
         self.assertFalse(logos.names_store(sale, "drmartens"))
 
+    def test_country_site_refusal_stops_search(self):
+        class W:
+            def __init__(self):
+                self.got = []
+
+            def allowed(self, url):
+                return True
+
+            def get(self, url, limit):
+                self.got.append(url)
+                if "bonds.com.au" in url:
+                    return 403, url, b"", ""
+                return 200, url, b"<title>Bonds trading platform</title>", "text/html"
+
+        w = W()
+        self.assertEqual(logos.find_logo(w, "Bonds", "AU")["status"], "none")
+        self.assertEqual(w.got, ["https://www.bonds.com.au/"])
+
+    def test_old_com_logos_rechecked(self):
+        self.assertTrue(logos.needs_recheck({"file": "bonds.png", "domain": "bonds.com"}))
+        self.assertFalse(logos.needs_recheck({"file": "dyson.png", "domain": "www.dyson.co.nz"}))
+        self.assertFalse(logos.needs_recheck({"file": "temu.ico", "domain": "www.temu.com", "rule": 2}))
+        self.assertFalse(logos.needs_recheck({"status": "none"}))
+
     def test_image_types(self):
         self.assertEqual(logos.image_ext(b"\x89PNG\r\n\x1a\n" + b"0" * 200), "png")
         self.assertEqual(logos.image_ext(b"\x00\x00\x01\x00" + b"0" * 200), "ico")
