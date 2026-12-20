@@ -15093,124 +15093,541 @@
   "parked_until": "2027-01-19T07:30:44Z"
  },
  "well-bred": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T07:59:29Z",
+  "last_status": "pay_only",
+  "name": "Well Bred",
+  "parked_until": "2027-01-19T07:59:29Z"
  },
  "wesports-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:00:08Z",
+  "last_status": "pay_only",
+  "name": "WEsports Singapore",
+  "parked_until": "2027-01-19T08:00:08Z"
  },
  "western-union-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:00:47Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T08:00:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:00:47Z",
+  "last_status": "ok",
+  "name": "Western Union",
+  "no_rate_count": 0
  },
  "weston-corp": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:01:25Z",
+  "last_status": "pay_only",
+  "name": "Weston Corp",
+  "parked_until": "2027-01-19T08:01:25Z"
  },
  "wheelvolution-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:02:04Z",
+  "last_status": "pay_only",
+  "name": "Wheelvolution Singapore",
+  "parked_until": "2027-01-19T08:02:04Z"
  },
  "white-trousseau": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:02:44Z",
+  "last_status": "pay_only",
+  "name": "White Trousseau",
+  "parked_until": "2027-01-19T08:02:44Z"
  },
  "whitefox": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:03:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T08:03:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:03:24Z",
+  "last_status": "ok",
+  "name": "White Fox",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "wild-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:04:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-20T08:04:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:04:03Z",
+  "last_status": "ok",
+  "name": "Wild Cosmetics",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "wilde-beauty-and-cosmetics": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:04:42Z",
+  "last_status": "pay_only",
+  "name": "WILDÉ Beauty and Cosmetics",
+  "parked_until": "2027-01-19T08:04:42Z"
  },
  "wine-and-kitchen": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:05:22Z",
+  "last_status": "pay_only",
+  "name": "Wine & Kitchen",
+  "parked_until": "2027-01-19T08:05:22Z"
  },
  "wine-connection": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:06:02Z",
+  "last_status": "pay_only",
+  "name": "Wine Connection",
+  "parked_until": "2027-01-19T08:06:02Z"
  },
  "wink-formula": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:06:40Z",
+  "last_status": "pay_only",
+  "name": "Wink Formula",
+  "parked_until": "2027-01-19T08:06:40Z"
  },
  "winter": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:07:19Z",
+  "last_status": "pay_only",
+  "name": "Winter Sleep",
+  "parked_until": "2027-01-19T08:07:19Z"
  },
  "wjl": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:07:57Z",
+  "last_status": "pay_only",
+  "name": "Wing Joo Loong",
+  "parked_until": "2027-01-19T08:07:57Z"
  },
  "wonderful-self": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:08:36Z",
+  "last_status": "pay_only",
+  "name": "Wonderful Self",
+  "parked_until": "2027-01-19T08:08:36Z"
  },
  "worldfirst": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:09:14Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-20T08:09:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:09:14Z",
+  "last_status": "ok",
+  "name": "WorldFirst",
+  "no_rate_count": 0,
+  "terms": [
+   "Set-up, subscription and monthly fees are published as $0 with no minimum balance."
+  ]
  },
  "wps-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:09:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 31.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 31.0
+   }
+  },
+  "current_since": "2026-12-20T08:09:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:09:55Z",
+  "last_status": "ok",
+  "name": "WPS",
+  "no_rate_count": 0,
+  "terms": [
+   "Paid Subscription (New User)"
+  ]
  },
  "wray-crafted": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:10:33Z",
+  "last_status": "pay_only",
+  "name": "Wray Crafted",
+  "parked_until": "2027-01-19T08:10:33Z"
  },
  "wynd-active": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:11:12Z",
+  "last_status": "pay_only",
+  "name": "WYND Active",
+  "parked_until": "2027-01-19T08:11:12Z"
  },
  "xandro": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:11:50Z",
+  "last_status": "pay_only",
+  "name": "Xandro",
+  "parked_until": "2027-01-19T08:11:50Z"
  },
  "xandrolab-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:12:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T08:12:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:12:29Z",
+  "last_status": "ok",
+  "name": "Xandro Lab",
+  "no_rate_count": 0
  },
  "xero-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:13:07Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-20T08:13:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:13:07Z",
+  "last_status": "ok",
+  "name": "Xero",
+  "no_rate_count": 0,
+  "terms": [
+   "Xero offers a 30-day free trial for new customers (typically requires a credit card at signup for post-trial billing continuity)."
+  ]
  },
  "xiaomi-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:13:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-20T08:13:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:13:46Z",
+  "last_status": "ok",
+  "name": "Xiaomi",
+  "no_rate_count": 0
  },
  "xplori": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:14:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-20T08:14:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:14:25Z",
+  "last_status": "ok",
+  "name": "Xplori",
+  "no_rate_count": 0
  },
  "xtoria": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:15:04Z",
+  "last_status": "pay_only",
+  "name": "XTORIA",
+  "parked_until": "2027-01-19T08:15:04Z"
  },
  "yacht-21": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:15:42Z",
+  "last_status": "pay_only",
+  "name": "Y21",
+  "parked_until": "2027-01-19T08:15:42Z"
  },
  "yasmeen-cole": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:16:21Z",
+  "last_status": "pay_only",
+  "name": "Yasmeen Cole",
+  "parked_until": "2027-01-19T08:16:21Z"
  },
  "yeobuild-homestore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:17:00Z",
+  "last_status": "pay_only",
+  "name": "Yeobuild HomeStore",
+  "parked_until": "2027-01-19T08:17:00Z"
  },
  "yescpap": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:17:39Z",
+  "last_status": "pay_only",
+  "name": "YesCPAP",
+  "parked_until": "2027-01-19T08:17:39Z"
  },
  "yindii": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:18:17Z",
+  "last_status": "pay_only",
+  "name": "Yindii",
+  "parked_until": "2027-01-19T08:18:17Z"
  },
  "yingthelabel": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:18:56Z",
+  "last_status": "pay_only",
+  "name": "Yingthelabel",
+  "parked_until": "2027-01-19T08:18:56Z"
  },
  "yoga-in-common": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:19:34Z",
+  "last_status": "pay_only",
+  "name": "Yoga In Common",
+  "parked_until": "2027-01-19T08:19:34Z"
  },
  "yoga-strong-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:20:13Z",
+  "last_status": "pay_only",
+  "name": "Yoga Strong SG",
+  "parked_until": "2027-01-19T08:20:13Z"
  },
  "yohomobile-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:20:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T08:20:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:20:54Z",
+  "last_status": "ok",
+  "name": "Yoho Mobile",
+  "no_rate_count": 0
  },
  "yokumoku": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:21:32Z",
+  "last_status": "pay_only",
+  "name": "YOKU MOKU",
+  "parked_until": "2027-01-19T08:21:32Z"
  },
  "yolofoods": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:22:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T08:22:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:22:13Z",
+  "last_status": "ok",
+  "name": "YoloFoods",
+  "no_rate_count": 0,
+  "terms": [
+   "Subscription typically carries a first-order discount for new customers via newsletter code, and periodic sitewide promo windows (birthday, festival).",
+   "First-order depth varies by campaign; hedge on the specific percentage until you check the current landing page.",
+   "Retail pricing may differ from direct yolofoods.sg subscription pricing (subscription typically offers first-order discount and bundle pricing).",
+   "Cashback rates vary by first-time versus recurring subscription and promotional period."
+  ]
  },
  "yoox-com": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:22:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T08:22:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:22:52Z",
+  "last_status": "ok",
+  "name": "Yoox",
+  "no_rate_count": 0
  },
  "young-hearts": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T08:23:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-20T08:23:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:23:31Z",
+  "last_status": "ok",
+  "name": "Young Hearts",
+  "no_rate_count": 0,
+  "terms": [
+   "Try on in-store where possible for first-order fit reference."
+  ]
  },
  "young-hungry-free": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:24:10Z",
+  "last_status": "pay_only",
+  "name": "Young Hungry Free",
+  "parked_until": "2027-01-19T08:24:10Z"
  },
  "yu-home": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T08:24:48Z",
+  "last_status": "pay_only",
+  "name": "YU HOME",
+  "parked_until": "2027-01-19T08:24:48Z"
  },
  "yu-xiang-yan-sgg": {
   "first_seen": "2026-12-19T03:29:04Z"
