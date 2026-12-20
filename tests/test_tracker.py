@@ -117,6 +117,18 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(r["standard"]["value"], 1.0)
         self.assertEqual(r["upsized"]["value"], 7.0)
 
+    def test_tiered_offer(self):
+        # HelloFresh: 100% for new customers capped at $40, 25% for existing customers capped at $20
+        r = p.parse_store_page(read("hellofresh.html"))
+        self.assertEqual(r["headline"]["value"], 100.0)
+        tiers = r["tiers"]
+        self.assertEqual([t["label"] for t in tiers], ["New HelloFresh Customers", "Existing HelloFresh Customers"])
+        self.assertEqual([t["rate"]["value"] for t in tiers], [100.0, 25.0])
+        self.assertEqual([t["standard"]["value"] for t in tiers], [15.0, 5.0])
+        self.assertEqual([t["cap_amount"] for t in tiers], [40.0, 20.0])
+        # a single-rate table with no cap gives no breakdown
+        self.assertNotIn("tiers", p.parse_store_page(read("kathmandu.html")))
+
     def test_other_stores_upsized_ignored(self):
         page = ("<html><head><title>4S eSIM | 12% Cashback, Promo &amp; Discount Codes</title></head><body>"
                 "<p>Standard 12%</p><p>Similar stores</p><p>Upsized 98% Cashback on Adobe</p></body></html>")
@@ -246,6 +258,7 @@ class EndToEnd(unittest.TestCase):
 
         # rate drops at Kathmandu: history should gain a second entry
         FakeSite.pages["/kathmandu"] = FakeSite.pages["/kathmandu"].replace("7%", "3%")
+        FakeSite.pages["/hellofresh"] = read("hellofresh.html")
         r = self.collect()
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         hist = json.loads((self.tmp / "data/shopback-nz/history/kathmandu.json").read_text())
@@ -298,6 +311,16 @@ class EndToEnd(unittest.TestCase):
         self.assertIn('class="site-card" href="kiwiwallet-nz/index.html" data-region="NZ"', home)
         self.assertIn('<select id="region">', page)
         self.assertIn('data-region="NZ"', movers)
+        # an offer with two customer groups: labelled and capped on the free list, both rates shown
+        free = (out / "free.html").read_text()
+        self.assertIn("100% up to $40", free)
+        self.assertIn("New customers only.", free)
+        self.assertIn("Cashback is capped at $40 per item, so spending above $40 is not paid back.", free)
+        self.assertIn("Existing customers get 25%, capped at $20 per item.", free)
+        hf = (out / "shopback-nz/store/hellofresh.html").read_text()
+        self.assertIn("Rate breakdown", hf)
+        self.assertIn("Free for new customers up to $40", hf)
+        self.assertIn("New customers 100%, existing customers 25%", (out / "shopback-nz/index.html").read_text())
 
     def test_refusal_holds_site_without_failing(self):
         handler_get = FakeSite.do_GET

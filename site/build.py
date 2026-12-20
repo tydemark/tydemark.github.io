@@ -114,6 +114,45 @@ def is_free(rate):
     return bool(rate) and rate.get("unit") == "%" and rate.get("value", 0) >= FREE_AT
 
 
+def tier_who(label):
+    """"new" or "existing" when a tier's label names the customers it is for."""
+    low = (label or "").lower()
+    if re.search(r"\bnew\b|first[- ]time", low):
+        return "new"
+    if re.search(r"\bexisting\b|\breturning\b", low):
+        return "existing"
+    return None
+
+
+def tier_name(label):
+    return {"new": "New customers", "existing": "Existing customers"}.get(tier_who(label), label)
+
+
+def tier_line(tiers, sym):
+    """"New customers 100%, existing customers 25%" for a listing row."""
+    parts = []
+    for i, t in enumerate(tiers):
+        name = tier_name(t["label"])
+        if i and tier_who(t["label"]):
+            name = name.lower()
+        parts.append(f"{name} {fmt(t['rate'], sym, plain=True)}")
+    return ", ".join(parts)
+
+
+def free_label(r, sym):
+    """Badge text for a store paying 100% or more, naming who qualifies and any cap."""
+    t = r.get("free_tier")
+    if not t:
+        return "Free after cashback"
+    who = tier_who(t["label"])
+    cap = f" up to {sym}{num(t['cap_amount'])}" if t.get("cap_amount") else ""
+    if who == "new":
+        return f"Free for new customers{cap}"
+    if who == "existing":
+        return f"Free for existing customers{cap}"
+    return f"Free after cashback{cap}" if cap else "Free after cashback"
+
+
 def record_high(hist):
     """True when today's rate beats every earlier rate on record for the store."""
     if len(hist) < 2:
@@ -180,10 +219,28 @@ def rfc822(t):
     return t.astimezone(dt.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
 
 
+def cap_unit(cap_text):
+    """" per item" from "Capped at $40 per item", or "" when no unit is given."""
+    m = re.search(r"\d\s*(per\s+[a-z ]{2,20}?)\s*$", cap_text or "", re.I)
+    return f" {m.group(1).lower()}" if m else ""
+
+
+def other_terms(store, tiers):
+    """Offer conditions not already shown in the rate breakdown."""
+    caps = {(t.get("cap") or "").lower() for t in tiers}
+    return [t for t in store.get("terms") or [] if t.lower() not in caps]
+
+
+def tier_small(r, sym):
+    if len(r.get("tiers") or []) < 2:
+        return ""
+    return f'<small class="tiers">{E(tier_line(r["tiers"], sym))}</small>'
+
+
 def chips(r):
     out = ""
     if r.get("free"):
-        out += '<span class="chip free">Free after cashback</span>'
+        out += f'<span class="chip free">{E(r.get("free_text") or "Free after cashback")}</span>'
     if r.get("record"):
         out += '<span class="chip record">Best on record</span>'
     return out
@@ -384,7 +441,12 @@ def main():
                               "cur": cur, "usual": usual, "best": s.get("best") or cur, "v": vkey, "vt": vtext,
                               "free": is_free(cur), "record": record_high(hist),
                               "pattern": boost_pattern(hist, usual, now),
-                              "changes": rate_changes(hist), "category": s.get("category")})
+                              "changes": rate_changes(hist), "category": s.get("category"),
+                              "tiers": s["current"].get("tiers") or []})
+            r_ = rows[sid][-1]
+            r_["free_tier"] = next((t for t in sorted(r_["tiers"], key=lambda t: -t["rate"]["value"])
+                                    if is_free(t["rate"])), None) if r_["free"] else None
+            r_["free_text"] = free_label(r_, sites[sid].get("currency", "$"))
 
     # stores without a category of their own take one from the same store name on another site
     cat_by_name = {}
@@ -426,14 +488,24 @@ def main():
             tiers = ""
             cs, cu = s["current"].get("standard"), s["current"].get("upsized")
             cur_h = s["current"].get("headline") or {}
-            if (cs and cu and cs.get("unit") == cu.get("unit") == cur_h.get("unit")
+            if (not r["tiers"] and cs and cu and cs.get("unit") == cu.get("unit") == cur_h.get("unit")
                     and cu.get("value") == cur_h.get("value") and cs.get("value", 0) < cu.get("value", 0)):
                 tiers = f'<p class="note">Upsized from a standard rate of {E(fmt(cs, sym))}.</p>'
             if r["pattern"]:
                 tiers += f'<p class="note">{E(r["pattern"])}</p>'
-            if s.get("terms"):
+            if r["tiers"]:
+                trows = "".join(
+                    f'<tr><td>{E(t["label"])}</td><td class="r"><b>{E(fmt(t["rate"], sym, plain=True))}</b></td>'
+                    f'<td class="r dim">{E(fmt(t["standard"], sym, plain=True)) if t.get("standard") else ""}</td>'
+                    f'<td class="dim">{E(sym + num(t["cap_amount"]) + cap_unit(t["cap"])) if t.get("cap_amount") else "No cap listed"}</td></tr>'
+                    for t in r["tiers"])
+                tiers += ('<div class="box breakdown"><h2>Rate breakdown</h2><table><thead><tr><th>Applies to</th>'
+                          '<th class="r">Cashback</th><th class="r">Standard</th><th>Cap</th></tr></thead>'
+                          f'<tbody>{trows}</tbody></table></div>')
+            terms = other_terms(s, r["tiers"])
+            if terms:
                 tiers += ('<div class="terms"><h3>Offer conditions</h3><ul>'
-                          + "".join(f"<li>{E(t)}</li>" for t in s["terms"])
+                          + "".join(f"<li>{E(t)}</li>" for t in terms)
                           + f'</ul><p>Source: {E(site["portal"])} store page.</p></div>')
             others = [o for o in by_country.get((site["country"], name_key(name)), []) if o["sid"] != sid]
             elsewhere = ""
@@ -503,7 +575,7 @@ def main():
 
         table = "".join(
             f'<tr data-n="{E(r["name"].lower())}"><td><a href="store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
-            f'<td class="r"><b>{E(fmt(r["cur"], sym))}</b></td><td class="r dim">{E(fmt(r["usual"], sym))}</td>'
+            f'<td class="r"><b>{E(fmt(r["cur"], sym))}</b>{tier_small(r, sym)}</td><td class="r dim">{E(fmt(r["usual"], sym))}</td>'
             f'<td class="r dim">{E(fmt(r["best"], sym, plain=True))}</td>'
             f'<td class="chips">{chips(r)}<span class="chip {r["v"]}">{E(r["vt"])}</span></td></tr>' for r in rows[sid])
         empty = '<tr><td colspan="5">No rates recorded yet.</td></tr>'
@@ -649,14 +721,40 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
         return f'{sites[r["sid"]]["portal"]} {sites[r["sid"]]["country"]}'
 
     def conditions(r):
-        terms = r["store"].get("terms") or []
-        if terms:
-            return "<ul>" + "".join(f"<li>{E(t)}</li>" for t in terms) + "</ul>"
+        sym = sym_of(r)
+        items = []
+        ft = r.get("free_tier")
+        if ft:
+            who = tier_who(ft["label"])
+            if who == "new":
+                items.append("New customers only.")
+            elif who == "existing":
+                items.append("Existing customers only.")
+            elif len(r["tiers"]) > 1:
+                items.append(f"Applies to {ft['label']} only.")
+            if ft.get("cap_amount"):
+                cap = f"{sym}{num(ft['cap_amount'])}"
+                items.append(f"Cashback is capped at {cap}{cap_unit(ft['cap'])}, so spending above {cap} is not paid back.")
+            for t in r["tiers"]:
+                if t is ft:
+                    continue
+                capped = f", capped at {sym}{num(t['cap_amount'])}{cap_unit(t['cap'])}" if t.get("cap_amount") else ""
+                items.append(f"{tier_name(t['label'])} get {fmt(t['rate'], sym, plain=True)}{capped}.")
+        items += other_terms(r["store"], r["tiers"])
+        if items:
+            return "<ul>" + "".join(f"<li>{E(t)}</li>" for t in items) + "</ul>"
         return f'None listed by {E(sites[r["sid"]]["portal"])}.'
+
+    def free_rate(r):
+        ft = r.get("free_tier")
+        if ft and ft.get("cap_amount"):
+            return f'{fmt(ft["rate"], sym_of(r), plain=True)} up to {sym_of(r)}{num(ft["cap_amount"])}'
+        return fmt(ft["rate"] if ft else r["cur"], sym_of(r), plain=bool(ft))
     free_table = "".join(
-        f'<tr><td><a href="{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
+        f'<tr><td><a href="{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a>'
+        f'{"<small class=tiers>" + E(r["free_text"]) + "</small>" if r.get("free_tier") and tier_who(r["free_tier"]["label"]) else ""}</td>'
         f'<td class="dim">{E(site_name(r))}</td>'
-        f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span></td>'
+        f'<td class="r"><span class="pill">{E(free_rate(r))}</span></td>'
         f'<td class="dim">{E(nz_date(r["store"].get("current_since")))}</td>'
         f'<td class="cond">{conditions(r)}</td></tr>' for r in free_rows)
     free_empty = '<tr><td colspan="5">No store is paying 100% or more at the moment.</td></tr>'
@@ -799,7 +897,7 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
         rs = sorted(rs, key=lambda r: (r["name"].lower(), r["sid"]))
         rows_html = "".join(
             f'<tr><td><a href="../{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
-            f'<td class="dim">{E(site_name(r))}</td><td class="r"><b>{E(fmt(r["cur"], sym_of(r)))}</b></td>'
+            f'<td class="dim">{E(site_name(r))}</td><td class="r"><b>{E(fmt(r["cur"], sym_of(r)))}</b>{tier_small(r, sym_of(r))}</td>'
             f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td>'
             f'<td class="chips">{chips(r)}<span class="chip {r["v"]}">{E(r["vt"])}</span></td></tr>' for r in rs)
         body_c = f"""<section class="wrap page-head"><p class="crumb"><a href="../categories.html">Categories</a></p>

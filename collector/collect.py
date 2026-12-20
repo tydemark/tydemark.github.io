@@ -169,18 +169,30 @@ def rate_key(rec: dict) -> tuple:
     return (h.get("value"), h.get("unit"), h.get("up_to"), s.get("value"), u.get("value"))
 
 
+def tier_key(rec: dict) -> tuple:
+    return tuple((t.get("label"), t["rate"]["value"], t["rate"]["unit"], t.get("cap_amount"))
+                 for t in rec.get("tiers") or [])
+
+
 def record_observation(site_dir: Path, store: dict, slug: str, parsed: dict, t: dt.datetime) -> bool:
     """Append to the store's change history. Returns True if the rate changed."""
     hist_path = site_dir / "history" / f"{slug}.json"
     hist = load_json(hist_path, [])
-    entry = {k: parsed[k] for k in ("headline", "standard", "upsized", "was") if parsed.get(k)}
-    changed = not hist or rate_key(hist[-1]) != rate_key(entry)
+    entry = {k: parsed[k] for k in ("headline", "standard", "upsized", "was", "tiers") if parsed.get(k)}
+    # A change in one customer group's rate or cap counts as a change. Older entries recorded
+    # before tiers were read have none, so the first tiered reading is not a change by itself.
+    changed = not hist or rate_key(hist[-1]) != rate_key(entry) or (
+        bool(hist[-1].get("tiers")) and bool(entry.get("tiers")) and tier_key(hist[-1]) != tier_key(entry))
     if changed:
         entry["from"] = iso(t)
         entry["to"] = iso(t)
         hist.append(entry)
     else:
         hist[-1]["to"] = iso(t)
+        if entry.get("tiers"):
+            hist[-1]["tiers"] = entry["tiers"]
+        else:
+            hist[-1].pop("tiers", None)
     save_json(hist_path, hist)
 
     store["current"] = {k: v for k, v in entry.items() if k not in ("from", "to")}
