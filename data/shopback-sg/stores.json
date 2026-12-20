@@ -2219,73 +2219,82 @@
  },
  "buildyourdesks": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:14:43Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:10:08Z",
+  "last_status": "pay_only",
   "name": "Buildyourdesks",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:10:08Z"
  },
  "burnt-shop": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:15:14Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:10:47Z",
+  "last_status": "pay_only",
   "name": "Burnt.",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:10:47Z"
  },
  "burr-silk": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:15:46Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:11:25Z",
+  "last_status": "pay_only",
   "name": "Burr Silk",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:11:25Z"
  },
  "busonlineticket": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:16:17Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:12:03Z",
+  "last_status": "pay_only",
   "name": "BusOnlineTicket",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:12:03Z"
  },
  "buttersilk": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:16:48Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:12:42Z",
+  "last_status": "pay_only",
   "name": "Buttersilk",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:12:42Z"
  },
  "buubees": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:17:19Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:13:20Z",
+  "last_status": "pay_only",
   "name": "Buubees",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:13:20Z"
  },
  "buydeem": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:53:16Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:13:59Z",
+  "last_status": "pay_only",
   "name": "Buydeem",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:13:59Z"
  },
  "bycaxs-sg": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:53:47Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:14:37Z",
+  "last_status": "pay_only",
   "name": "byCaxs",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:14:37Z"
  },
  "byfood-sg": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:54:18Z",
+  "last_checked": "2026-12-20T13:15:16Z",
   "last_status": "no_rate",
   "name": "ByFood",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "byte-size-technologies": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:54:49Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:15:56Z",
+  "last_status": "pay_only",
   "name": "Byte Size Technologies Pte. Ltd.",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:15:56Z"
  },
  "cafe-britt-gourmet-coffee": {
   "best": {
@@ -2294,6 +2303,7 @@
    "up_to": false,
    "value": 4.0
   },
+  "category": "Food Delivery",
   "changes": 0,
   "current": {
    "headline": {
@@ -2303,8 +2313,9 @@
    }
   },
   "current_since": "2026-12-19T07:55:20Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:55:20Z",
+  "last_checked": "2026-12-20T13:16:34Z",
   "last_status": "ok",
   "name": "Cafe Britt Gourmet Coffee",
   "no_rate_count": 0
@@ -2316,25 +2327,19 @@
    "up_to": false,
    "value": 6.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 6.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 6.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
   "current_since": "2026-12-19T07:55:51Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:55:51Z",
+  "last_checked": "2026-12-20T13:17:13Z",
   "last_status": "ok",
   "name": "Calvin Klein",
   "no_rate_count": 0
@@ -2346,70 +2351,70 @@
    "up_to": false,
    "value": 6.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 6.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 13.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
   "current_since": "2026-12-19T07:56:23Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:56:23Z",
+  "last_checked": "2026-12-20T13:17:51Z",
   "last_status": "ok",
   "name": "Camper",
   "no_rate_count": 0
  },
  "caps-autowerkz": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:56:54Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:18:29Z",
+  "last_status": "pay_only",
   "name": "Caps Autowerkz",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:18:29Z"
  },
  "carbyne": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:57:25Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:19:08Z",
+  "last_status": "pay_only",
   "name": "Carbyne Fitness",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:19:08Z"
  },
  "caring-crystals": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:57:56Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:19:47Z",
+  "last_status": "pay_only",
   "name": "Caring Crystals",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:19:47Z"
  },
  "carrie-k-jewellery": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:58:27Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:20:25Z",
+  "last_status": "pay_only",
   "name": "Carrie K Jewellery",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:20:25Z"
  },
  "carrislabelle-carris": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:58:58Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:21:04Z",
+  "last_status": "pay_only",
   "name": "Carrislabelle",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:21:04Z"
  },
  "casefactorie": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T07:59:29Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:21:42Z",
+  "last_status": "pay_only",
   "name": "Casefactorie",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:21:42Z"
  },
  "casetify": {
   "best": {
@@ -2418,38 +2423,37 @@
    "up_to": false,
    "value": 7.0
   },
+  "category": "Lifestyle",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 7.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 3.0
    }
   },
   "current_since": "2026-12-19T08:00:01Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:00:01Z",
+  "last_checked": "2026-12-20T13:22:22Z",
   "last_status": "ok",
   "name": "Casetify",
   "no_rate_count": 0
  },
  "cathay-cineplexes": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:00:32Z",
+  "last_checked": "2026-12-20T13:23:00Z",
   "last_status": "no_rate",
   "name": "Cathay Cineplexes",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "cats-garage": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:01:03Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:23:39Z",
+  "last_status": "pay_only",
   "name": "CATS GARAGE",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:23:39Z"
  },
  "cdkeys": {
   "best": {
@@ -2458,6 +2462,7 @@
    "up_to": false,
    "value": 2.5
   },
+  "category": "Games",
   "changes": 0,
   "current": {
    "headline": {
@@ -2467,32 +2472,36 @@
    }
   },
   "current_since": "2026-12-19T08:01:34Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:01:34Z",
+  "last_checked": "2026-12-20T13:24:18Z",
   "last_status": "ok",
   "name": "CDKeys",
   "no_rate_count": 0
  },
  "chagee": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:02:05Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:24:57Z",
+  "last_status": "pay_only",
   "name": "CHAGEE",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:24:57Z"
  },
  "charles-and-keith-promo-code": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:02:36Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:25:36Z",
+  "last_status": "pay_only",
   "name": "Charles & Keith",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:25:36Z"
  },
  "cheak": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:03:07Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:26:14Z",
+  "last_status": "pay_only",
   "name": "Cheak",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:26:14Z"
  },
  "cherryaffairs": {
   "best": {
@@ -2501,45 +2510,46 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Health",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 5.0
    }
   },
   "current_since": "2026-12-19T08:03:38Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:03:38Z",
+  "last_checked": "2026-12-20T13:26:53Z",
   "last_status": "ok",
   "name": "Cherry Affairs",
   "no_rate_count": 0
  },
  "chien-chi-tow": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:04:09Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:27:31Z",
+  "last_status": "pay_only",
   "name": "Chien Chi Tow",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:27:31Z"
  },
  "choice-furniture-online": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:04:41Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:28:10Z",
+  "last_status": "pay_only",
   "name": "Choice Furniture",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:28:10Z"
  },
  "chokmah": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:05:12Z",
-  "last_status": "no_rate",
+  "last_checked": "2026-12-20T13:28:48Z",
+  "last_status": "pay_only",
   "name": "Chokmah",
-  "no_rate_count": 1
+  "no_rate_count": 1,
+  "parked_until": "2027-01-19T13:28:48Z"
  },
  "chowsangsang": {
   "best": {
@@ -2548,21 +2558,19 @@
    "up_to": false,
    "value": 5.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 5.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
   "current_since": "2026-12-19T08:05:43Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T08:05:43Z",
+  "last_checked": "2026-12-20T13:29:28Z",
   "last_status": "ok",
   "name": "Chow Sang Sang",
   "no_rate_count": 0
@@ -4103,12 +4111,13 @@
    "up_to": false,
    "value": 8.0
   },
-  "changes": 0,
+  "category": "Electronics",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.0
+    "value": 5.0
    },
    "standard": {
     "unit": "%",
@@ -4116,12 +4125,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 8.0
+    "value": 5.0
    }
   },
-  "current_since": "2026-12-19T10:48:08Z",
+  "current_since": "2026-12-20T13:06:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T10:48:08Z",
+  "last_checked": "2026-12-20T13:06:15Z",
   "last_status": "ok",
   "name": "element14",
   "no_rate_count": 0
@@ -4586,23 +4596,28 @@
  },
  "expedia": {
   "best": {
-   "at": "2026-12-19T11:22:45Z",
+   "at": "2026-12-20T13:04:18Z",
    "unit": "%",
    "up_to": false,
-   "value": 6.0
+   "value": 10.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 6.0
+    "value": 10.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-19T11:22:45Z",
+  "current_since": "2026-12-20T13:04:18Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T11:22:45Z",
+  "last_checked": "2026-12-20T13:04:18Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -7892,6 +7907,54 @@
   "name": "LAWA ABAYA",
   "parked_until": "2027-01-18T16:51:12Z"
  },
+ "lazada": {
+  "best": {
+   "at": "2026-12-20T13:04:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-20T13:04:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-20T13:02:36Z",
+  "last_checked": "2026-12-20T13:04:57Z",
+  "last_status": "ok",
+  "name": "Lazada",
+  "no_rate_count": 0
+ },
+ "lazada-circleslife": {
+  "best": {
+   "at": "2026-12-20T13:06:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-20T13:06:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-20T13:02:36Z",
+  "last_checked": "2026-12-20T13:06:54Z",
+  "last_status": "ok",
+  "name": "Lazada (on Zerofy)",
+  "no_rate_count": 0
+ },
  "lazada-official-store": {
   "best": {
    "at": "2026-12-19T16:51:43Z",
@@ -7921,6 +7984,30 @@
   "last_checked": "2026-12-19T16:51:43Z",
   "last_status": "ok",
   "name": "Lazada Official Store",
+  "no_rate_count": 0
+ },
+ "lazada-standardchartered": {
+  "best": {
+   "at": "2026-12-20T13:07:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-20T13:07:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-20T13:02:36Z",
+  "last_checked": "2026-12-20T13:07:32Z",
+  "last_status": "ok",
+  "name": "Lazada (Standard Chartered)",
   "no_rate_count": 0
  },
  "le-cuore": {
@@ -8764,6 +8851,30 @@
   "last_status": "pay_only",
   "name": "M&F Coffee",
   "parked_until": "2027-01-18T18:51:15Z"
+ },
+ "manulife": {
+  "best": {
+   "at": "2026-12-20T13:08:50Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Insurance",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T13:08:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-20T13:02:36Z",
+  "last_checked": "2026-12-20T13:08:50Z",
+  "last_status": "ok",
+  "name": "ShopBack Surveys - Manulife",
+  "no_rate_count": 0
  },
  "maqohotels-sg": {
   "best": {
@@ -11225,6 +11336,30 @@
   "name": "Quiksilver",
   "parked_until": "2027-01-18T22:28:07Z"
  },
+ "quidsi": {
+  "best": {
+   "at": "2026-12-20T13:08:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T13:08:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-20T13:02:36Z",
+  "last_checked": "2026-12-20T13:08:10Z",
+  "last_status": "ok",
+  "name": "Diapers.com",
+  "no_rate_count": 0
+ },
  "raab-family": {
   "first_seen": "2026-12-19T03:29:04Z",
   "last_checked": "2026-12-19T22:28:46Z",
@@ -12201,6 +12336,30 @@
   "name": "Shop The Paw",
   "parked_until": "2027-01-18T23:55:30Z"
  },
+ "shopback-surveys-igmarkets": {
+  "best": {
+   "at": "2026-12-20T13:09:29Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-20T13:09:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-20T13:02:36Z",
+  "last_checked": "2026-12-20T13:09:29Z",
+  "last_status": "ok",
+  "name": "ShopBack Surveys - IG Markets",
+  "no_rate_count": 0
+ },
  "shopbop": {
   "best": {
    "at": "2026-12-19T23:56:09Z",
@@ -12292,6 +12451,44 @@
    "Existing Customers (Capped at $3)",
    "Capped at $3 per item",
    "A DBS or UOB card promo on Shopee runs on its own terms from Shopee and the bank, such as a participating card and a minimum spend, so read them in the Shopee app before you pay."
+  ]
+ },
+ "shopee-web": {
+  "best": {
+   "at": "2026-12-20T13:05:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.8
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.8
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.8
+   }
+  },
+  "current_since": "2026-12-20T13:05:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-20T13:02:36Z",
+  "last_checked": "2026-12-20T13:05:36Z",
+  "last_status": "ok",
+  "name": "Shopee",
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Shopee terms and conditions",
+    "text": "Cashback will be tracked at the lower amount but will be uplifted once Shopee confirms that the order is made by a new customer"
+   }
   ]
  },
  "shopify-sg": {
