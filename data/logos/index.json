@@ -843,9 +843,28 @@
   "name": "Disney+",
   "status": "ok"
  },
+ "dji": {
+  "checked": "2026-12-20T17:55:41Z",
+  "domain": "www.dji.com",
+  "file": "dji.ico",
+  "name": "DJI",
+  "status": "ok"
+ },
  "dokodemo": {
   "checked": "2026-12-20T12:56:54Z",
   "name": "DOKODEMO",
+  "status": "none"
+ },
+ "donotage": {
+  "checked": "2026-12-20T17:55:54Z",
+  "domain": "donotage.org",
+  "file": "donotage.png",
+  "name": "DoNotAge",
+  "status": "ok"
+ },
+ "doordash": {
+  "checked": "2026-12-20T17:56:00Z",
+  "name": "DoorDash",
   "status": "none"
  },
  "dreame": {
@@ -862,12 +881,29 @@
   "name": "Dr Martens",
   "status": "ok"
  },
+ "dusk": {
+  "checked": "2026-12-20T17:56:07Z",
+  "domain": "dusk.com",
+  "file": "dusk.png",
+  "name": "Dusk",
+  "status": "ok"
+ },
  "dyson": {
   "checked": "2026-12-20T12:57:02Z",
   "domain": "www.dyson.co.nz",
   "file": "dyson.png",
   "name": "Dyson",
   "status": "ok"
+ },
+ "eatonhongkong": {
+  "checked": "2026-12-20T17:56:13Z",
+  "name": "Eaton (Hong Kong)",
+  "status": "none"
+ },
+ "ebay": {
+  "checked": "2026-12-20T17:56:19Z",
+  "name": "Ebay",
+  "status": "none"
  },
  "ecco": {
   "checked": "2026-12-20T14:09:00Z",
@@ -876,11 +912,44 @@
   "name": "Ecco",
   "status": "ok"
  },
+ "ecomodernessentials": {
+  "checked": "2026-12-20T17:56:24Z",
+  "domain": "ecomodernessentials.com.au",
+  "file": "ecomodernessentials.png",
+  "name": "Eco Modern Essentials",
+  "status": "ok"
+ },
  "ecosa": {
   "checked": "2026-12-20T14:09:05Z",
   "domain": "www.ecosa.co.nz",
   "file": "ecosa.png",
   "name": "Ecosa",
+  "status": "ok"
+ },
+ "edureka": {
+  "checked": "2026-12-20T17:56:31Z",
+  "domain": "edureka.com",
+  "file": "edureka.svg",
+  "name": "Edureka",
+  "status": "ok"
+ },
+ "edx": {
+  "checked": "2026-12-20T17:56:37Z",
+  "domain": "www.edx.com",
+  "file": "edx.ico",
+  "name": "EDX",
+  "status": "ok"
+ },
+ "element14": {
+  "checked": "2026-12-20T17:56:42Z",
+  "name": "Element14",
+  "status": "none"
+ },
+ "elitesupps": {
+  "checked": "2026-12-20T17:56:46Z",
+  "domain": "www.elitesupps.co.nz",
+  "file": "elitesupps.png",
+  "name": "Elite Supps",
   "status": "ok"
  },
  "emergent": {
@@ -900,6 +969,40 @@
   "name": "END. Clothing",
   "status": "none"
  },
+ "enjoytravel": {
+  "checked": "2026-12-20T17:56:55Z",
+  "domain": "www.enjoytravel.com",
+  "file": "enjoytravel.png",
+  "name": "Enjoy Travel",
+  "status": "ok"
+ },
+ "ergopouch": {
+  "checked": "2026-12-20T17:57:20Z",
+  "domain": "www.ergopouch.com",
+  "file": "ergopouch.png",
+  "name": "ergoPouch",
+  "status": "ok"
+ },
+ "eset": {
+  "checked": "2026-12-20T17:57:25Z",
+  "domain": "www.eset.com",
+  "file": "eset.png",
+  "name": "ESET",
+  "status": "ok"
+ },
+ "espa": {
+  "checked": "2026-12-20T17:57:30Z",
+  "domain": "www.espa.com.au",
+  "file": "espa.png",
+  "name": "ESPA",
+  "status": "ok"
+ },
+ "esr": {
+  "checked": "2026-12-20T17:58:11Z",
+  "domain": "www.esr.com",
+  "name": "ESR",
+  "status": "none"
+ },
  "esteelauder": {
   "checked": "2026-12-20T14:10:25Z",
   "name": "Estee Lauder",
@@ -909,6 +1012,13 @@
   "checked": "2026-12-20T12:57:45Z",
   "name": "Etihad Airways",
   "status": "none"
+ },
+ "etoro": {
+  "checked": "2026-12-20T17:58:33Z",
+  "domain": "www.etoro.com",
+  "file": "etoro.ico",
+  "name": "eToro",
+  "status": "ok"
  },
  "etravelsim": {
   "checked": "2026-12-20T14:10:32Z",
@@ -922,6 +1032,13 @@
   "name": "Etsy",
   "status": "none"
  },
+ "ettitude": {
+  "checked": "2026-12-20T17:58:38Z",
+  "domain": "www.ettitude.com",
+  "file": "ettitude.png",
+  "name": "Ettitude",
+  "status": "ok"
+ },
  "europcar": {
   "checked": "2026-12-20T14:10:45Z",
   "domain": "www.europcar.co.nz",
@@ -929,10 +1046,42 @@
   "name": "Europcar",
   "status": "ok"
  },
+ "euyansang": {
+  "checked": "2026-12-20T17:58:46Z",
+  "domain": "www.euyansang.com",
+  "file": "euyansang.png",
+  "name": "Eu Yan Sang",
+  "status": "ok"
+ },
+ "eva": {
+  "checked": "2026-12-20T17:58:59Z",
+  "domain": "eva.nz",
+  "name": "Eva",
+  "status": "none"
+ },
+ "everform": {
+  "checked": "2026-12-20T17:59:34Z",
+  "name": "Everform",
+  "status": "none"
+ },
+ "everlast": {
+  "checked": "2026-12-20T17:59:40Z",
+  "domain": "www.everlast.com",
+  "file": "everlast.png",
+  "name": "Everlast",
+  "status": "ok"
+ },
  "everythingnewzealand": {
   "checked": "2026-12-20T14:10:51Z",
   "name": "Everything New Zealand",
   "status": "none"
+ },
+ "evolveskateboards": {
+  "checked": "2026-12-20T17:59:46Z",
+  "domain": "rideevolve.co.nz",
+  "file": "evolveskateboards.png",
+  "name": "Evolve Skateboards",
+  "status": "ok"
  },
  "evtstays": {
   "checked": "2026-12-20T14:10:58Z",
@@ -946,14 +1095,62 @@
   "name": "Expedia",
   "status": "none"
  },
+ "expressvpn": {
+  "checked": "2026-12-20T17:59:51Z",
+  "domain": "www.expressvpn.com",
+  "file": "expressvpn.png",
+  "name": "Express VPN",
+  "status": "ok"
+ },
+ "eyewearindex": {
+  "checked": "2026-12-20T18:00:04Z",
+  "name": "Eyewear Index",
+  "status": "none"
+ },
+ "fabrique": {
+  "checked": "2026-12-20T18:00:13Z",
+  "domain": "www.fabrique.com",
+  "file": "fabrique.png",
+  "name": "Fabrique",
+  "status": "ok"
+ },
+ "facialco": {
+  "checked": "2026-12-20T18:00:26Z",
+  "name": "Facial Co",
+  "status": "none"
+ },
  "farfetch": {
   "checked": "2026-12-20T14:11:26Z",
   "name": "Farfetch",
   "status": "none"
  },
+ "fashion": {
+  "checked": "2026-12-20T18:00:30Z",
+  "domain": "www.fashion.com.au",
+  "file": "fashion.png",
+  "name": "Fashion",
+  "status": "ok"
+ },
  "fever": {
   "checked": "2026-12-20T14:11:34Z",
   "name": "Fever",
+  "status": "none"
+ },
+ "fila": {
+  "checked": "2026-12-20T18:00:35Z",
+  "domain": "fila.co.nz",
+  "file": "fila.jpg",
+  "name": "Fila",
+  "status": "ok"
+ },
+ "fiverr": {
+  "checked": "2026-12-20T18:00:42Z",
+  "name": "Fiverr",
+  "status": "none"
+ },
+ "fleurcollective": {
+  "checked": "2026-12-20T18:00:55Z",
+  "name": "Fleur Collective",
   "status": "none"
  },
  "flightcentre": {
@@ -961,6 +1158,20 @@
   "domain": "www.flightcentre.co.nz",
   "file": "flightcentre.png",
   "name": "Flight Centre",
+  "status": "ok"
+ },
+ "floraandfauna": {
+  "checked": "2026-12-20T18:01:12Z",
+  "domain": "flora-and-fauna.com",
+  "file": "floraandfauna.png",
+  "name": "Flora and Fauna",
+  "status": "ok"
+ },
+ "footlocker": {
+  "checked": "2026-12-20T18:01:16Z",
+  "domain": "www.footlocker.co.nz",
+  "file": "footlocker.png",
+  "name": "Foot Locker",
   "status": "ok"
  },
  "foreo": {
@@ -977,10 +1188,66 @@
   "name": "Forever New",
   "status": "ok"
  },
+ "fossil": {
+  "checked": "2026-12-20T18:01:42Z",
+  "name": "Fossil",
+  "status": "none"
+ },
+ "freedomfurniture": {
+  "checked": "2026-12-20T18:01:51Z",
+  "domain": "www.freedomfurniture.com",
+  "name": "Freedom Furniture",
+  "status": "none"
+ },
+ "freepeople": {
+  "checked": "2026-12-20T18:01:58Z",
+  "name": "Free People",
+  "status": "none"
+ },
+ "freshbeautyco": {
+  "checked": "2026-12-20T18:02:04Z",
+  "domain": "freshbeautyco.co.nz",
+  "file": "freshbeautyco.png",
+  "name": "Fresh Beauty Co.",
+  "status": "ok"
+ },
+ "fruugo": {
+  "checked": "2026-12-20T18:02:11Z",
+  "name": "Fruugo",
+  "status": "none"
+ },
+ "futurelearn": {
+  "checked": "2026-12-20T18:02:18Z",
+  "domain": "www.futurelearn.com",
+  "file": "futurelearn.png",
+  "name": "FutureLearn",
+  "status": "ok"
+ },
+ "gardenofwellness": {
+  "checked": "2026-12-20T18:02:23Z",
+  "domain": "gardenofwellness.com.au",
+  "file": "gardenofwellness.png",
+  "name": "Garden of Wellness",
+  "status": "ok"
+ },
+ "gelous": {
+  "checked": "2026-12-20T18:02:29Z",
+  "domain": "www.gelous.co",
+  "file": "gelous.png",
+  "name": "Gelous",
+  "status": "ok"
+ },
  "getyourguide": {
   "checked": "2026-12-20T12:57:50Z",
   "name": "GetYourGuide",
   "status": "none"
+ },
+ "ghd": {
+  "checked": "2026-12-20T18:02:35Z",
+  "domain": "www.ghd.com",
+  "file": "ghd.ico",
+  "name": "ghd",
+  "status": "ok"
  },
  "glasshousefragrances": {
   "checked": "2026-12-20T14:11:55Z",
@@ -1001,12 +1268,92 @@
   "name": "GoCity",
   "status": "none"
  },
+ "godaddy": {
+  "checked": "2026-12-20T18:02:38Z",
+  "name": "GoDaddy",
+  "status": "none"
+ },
+ "goelia": {
+  "checked": "2026-12-20T18:03:16Z",
+  "name": "Goelia",
+  "status": "none"
+ },
  "gohub": {
   "checked": "2026-12-20T14:12:12Z",
   "domain": "gohub.com",
   "file": "gohub.ico",
   "name": "Gohub",
   "status": "ok"
+ },
+ "googleworkspace": {
+  "checked": "2026-12-20T18:03:24Z",
+  "name": "Google Workspace",
+  "status": "none"
+ },
+ "gorman": {
+  "checked": "2026-12-20T18:03:30Z",
+  "domain": "gormanshop.co.nz",
+  "file": "gorman.png",
+  "name": "gorman",
+  "status": "ok"
+ },
+ "gotomeeting": {
+  "checked": "2026-12-20T18:03:36Z",
+  "domain": "www.goto.com",
+  "file": "gotomeeting.png",
+  "name": "GoToMeeting",
+  "status": "ok"
+ },
+ "groceries": {
+  "checked": "2026-12-20T18:04:10Z",
+  "name": "Groceries",
+  "status": "none"
+ },
+ "gstarraw": {
+  "checked": "2026-12-20T18:05:23Z",
+  "name": "G-Star RAW",
+  "status": "none"
+ },
+ "guess": {
+  "checked": "2026-12-20T18:05:31Z",
+  "name": "GUESS",
+  "status": "none"
+ },
+ "gymshark": {
+  "checked": "2026-12-20T18:06:07Z",
+  "domain": "www.gymshark.com",
+  "file": "gymshark.png",
+  "name": "Gymshark",
+  "status": "ok"
+ },
+ "halara": {
+  "checked": "2026-12-20T18:06:12Z",
+  "domain": "www.halara.com",
+  "file": "halara.png",
+  "name": "HALARA",
+  "status": "ok"
+ },
+ "hallensteinbrothers": {
+  "checked": "2026-12-20T18:06:49Z",
+  "name": "Hallenstein Brothers",
+  "status": "none"
+ },
+ "hamiltonisland": {
+  "checked": "2026-12-20T18:07:22Z",
+  "name": "Hamilton Island",
+  "status": "none"
+ },
+ "happyhealthyyou": {
+  "checked": "2026-12-20T18:07:29Z",
+  "domain": "happyhealthyyou.com",
+  "file": "happyhealthyyou.png",
+  "name": "Happy Healthy You",
+  "status": "ok"
+ },
+ "harrods": {
+  "checked": "2026-12-20T18:07:32Z",
+  "name": "Harrods",
+  "status": "none"
  },
  "havaianas": {
   "checked": "2026-12-20T14:12:17Z",
@@ -1022,6 +1369,13 @@
   "name": "Headout",
   "status": "ok"
  },
+ "helium10": {
+  "checked": "2026-12-20T18:07:38Z",
+  "domain": "www.helium10.com",
+  "file": "helium10.png",
+  "name": "Helium10",
+  "status": "ok"
+ },
  "hellofresh": {
   "checked": "2026-12-20T14:12:28Z",
   "domain": "www.hellofresh.co.nz",
@@ -1029,16 +1383,63 @@
   "name": "HelloFresh",
   "status": "ok"
  },
+ "hellomolly": {
+  "checked": "2026-12-20T18:07:43Z",
+  "domain": "www.hellomolly.com",
+  "file": "hellomolly.png",
+  "name": "Hello Molly",
+  "status": "ok"
+ },
+ "helloskin": {
+  "checked": "2026-12-20T18:07:48Z",
+  "domain": "helloskin.com.au",
+  "file": "helloskin.jpg",
+  "name": "Helloskin",
+  "status": "ok"
+ },
  "hellotickets": {
   "checked": "2026-12-20T14:12:55Z",
   "name": "Hellotickets",
   "status": "none"
+ },
+ "hm": {
+  "checked": "2026-12-20T18:07:56Z",
+  "domain": "www.handm.com",
+  "name": "H&M",
+  "status": "none"
+ },
+ "homeliving": {
+  "checked": "2026-12-20T18:08:14Z",
+  "domain": "www.home-and-living.com",
+  "name": "Home & Living",
+  "status": "none"
+ },
+ "hopegoo": {
+  "checked": "2026-12-20T18:08:23Z",
+  "domain": "www.hopegoo.com",
+  "file": "hopegoo.png",
+  "name": "HopeGoo",
+  "status": "ok"
  },
  "hostelworld": {
   "checked": "2026-12-20T14:13:04Z",
   "domain": "www.hostelworld.com",
   "file": "hostelworld.png",
   "name": "Hostelworld",
+  "status": "ok"
+ },
+ "hostinger": {
+  "checked": "2026-12-20T18:08:27Z",
+  "domain": "www.hostinger.com",
+  "file": "hostinger.png",
+  "name": "Hostinger",
+  "status": "ok"
+ },
+ "hotelindigo": {
+  "checked": "2026-12-20T18:08:34Z",
+  "domain": "www.hotelindigo.com",
+  "file": "hotelindigo.png",
+  "name": "Hotel Indigo",
   "status": "ok"
  },
  "hotelscom": {
@@ -1056,6 +1457,13 @@
   "name": "Hype DC",
   "status": "none"
  },
+ "hypershell": {
+  "checked": "2026-12-20T18:08:40Z",
+  "domain": "www.hypershell.com",
+  "file": "hypershell.png",
+  "name": "Hypershell",
+  "status": "ok"
+ },
  "iherb": {
   "checked": "2026-12-20T14:54:40Z",
   "name": "iHerb",
@@ -1065,6 +1473,25 @@
   "checked": "2026-12-20T14:54:52Z",
   "name": "IHG Hotels & Resorts",
   "status": "none"
+ },
+ "imbibe": {
+  "checked": "2026-12-20T18:10:06Z",
+  "name": "IMBIBE",
+  "status": "none"
+ },
+ "inikaorganic": {
+  "checked": "2026-12-20T18:10:11Z",
+  "domain": "nz.inikaorganic.com",
+  "file": "inikaorganic.jpg",
+  "name": "Inika Organic",
+  "status": "ok"
+ },
+ "inmo": {
+  "checked": "2026-12-20T18:10:17Z",
+  "domain": "www.inmo.com",
+  "file": "inmo.png",
+  "name": "INMO",
+  "status": "ok"
  },
  "insta360": {
   "checked": "2026-12-20T14:55:00Z",
