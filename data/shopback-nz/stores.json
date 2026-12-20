@@ -6,28 +6,28 @@
    "up_to": false,
    "value": 12.0
   },
-  "changes": 0,
+  "category": "Tools & Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 12.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 12.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 98.0
    }
   },
-  "current_since": "2026-12-19T03:24:39Z",
+  "current_since": "2026-12-20T05:59:50Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:49:43Z",
+  "last_checked": "2026-12-20T05:59:50Z",
   "last_status": "ok",
   "name": "4S eSIM",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Take note",
+    "text": "Use promo code 4SLIPOL to enjoy 15% off on your first order."
+   }
+  ]
  },
  "abrand-jeans": {
   "best": {
@@ -36,21 +36,19 @@
    "up_to": false,
    "value": 5.0
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 5.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 5.0
    }
   },
-  "current_since": "2026-12-19T03:25:10Z",
+  "current_since": "2026-12-20T06:01:06Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:50:14Z",
+  "last_checked": "2026-12-20T06:01:06Z",
   "last_status": "ok",
   "name": "Abrand Jeans",
   "no_rate_count": 0
@@ -62,21 +60,19 @@
    "up_to": false,
    "value": 3.0
   },
-  "changes": 0,
+  "category": "Fashion",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 3.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 3.0
    }
   },
-  "current_since": "2026-12-19T03:25:41Z",
+  "current_since": "2026-12-20T06:02:23Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:50:45Z",
+  "last_checked": "2026-12-20T06:02:23Z",
   "last_status": "ok",
   "name": "Acler",
   "no_rate_count": 0
@@ -88,6 +84,7 @@
    "up_to": false,
    "value": 10.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -99,17 +96,36 @@
     "unit": "%",
     "value": 4.0
    },
+   "tiers": [
+    {
+     "cap": "Capped at $30 per order",
+     "cap_amount": 30.0,
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 10.0
    }
   },
   "current_since": "2026-12-19T03:26:11Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:51:16Z",
+  "last_checked": "2026-12-20T06:03:39Z",
   "last_status": "ok",
   "name": "Adidas",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $30 per order"
+  ]
  },
  "adobe": {
   "best": {
@@ -118,21 +134,19 @@
    "up_to": false,
    "value": 42.5
   },
-  "changes": 0,
+  "category": "Tools & Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 42.5
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 98.0
    }
   },
-  "current_since": "2026-12-19T03:26:43Z",
+  "current_since": "2026-12-20T06:04:55Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:51:47Z",
+  "last_checked": "2026-12-20T06:04:55Z",
   "last_status": "ok",
   "name": "Adobe",
   "no_rate_count": 0
@@ -144,6 +158,7 @@
    "up_to": false,
    "value": 3.0
   },
+  "category": "Fashion",
   "changes": 0,
   "current": {
    "headline": {
@@ -153,11 +168,15 @@
    }
   },
   "current_since": "2026-12-19T03:27:14Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:52:18Z",
+  "last_checked": "2026-12-20T06:06:11Z",
   "last_status": "ok",
   "name": "Adore Beauty",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "agoda": {
   "best": {
@@ -166,6 +185,7 @@
    "up_to": false,
    "value": 20.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -177,14 +197,50 @@
     "unit": "%",
     "value": 3.5
    },
+   "tiers": [
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 20.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Hotels",
+     "rate": {
+      "unit": "%",
+      "value": 12.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.5
+     }
+    },
+    {
+     "label": "Activities (Including Airport Transfer)",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 20.0
    }
   },
   "current_since": "2026-12-19T03:27:45Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:52:48Z",
+  "last_checked": "2026-12-20T06:07:27Z",
   "last_status": "ok",
   "name": "Agoda",
   "no_rate_count": 0
@@ -196,24 +252,26 @@
    "up_to": false,
    "value": 5.0
   },
-  "changes": 0,
+  "category": "Lifestyle",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 5.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 15.0
    }
   },
-  "current_since": "2026-12-19T04:53:19Z",
+  "current_since": "2026-12-20T06:08:43Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:53:19Z",
+  "last_checked": "2026-12-20T06:08:43Z",
   "last_status": "ok",
   "name": "Aid Station",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer (Non-Tech Products)",
+   "New Customer (Tech Products)"
+  ]
  },
  "airalo": {
   "best": {
@@ -222,6 +280,7 @@
    "up_to": false,
    "value": 28.0
   },
+  "category": "Travel",
   "changes": 0,
   "current": {
    "headline": {
@@ -233,17 +292,45 @@
     "unit": "%",
     "value": 20.0
    },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 28.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 20.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 14.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 10.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 28.0
    }
   },
   "current_since": "2026-12-19T04:53:50Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:53:50Z",
+  "last_checked": "2026-12-20T06:09:59Z",
   "last_status": "ok",
   "name": "Airalo",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "airasia-travel": {
   "best": {
@@ -252,21 +339,19 @@
    "up_to": false,
    "value": 1.0
   },
-  "changes": 0,
+  "category": "Travel",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 1.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 4.0
    }
   },
-  "current_since": "2026-12-19T04:54:21Z",
+  "current_since": "2026-12-20T06:11:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:54:21Z",
+  "last_checked": "2026-12-20T06:11:15Z",
   "last_status": "ok",
   "name": "AirAsia Travel",
   "no_rate_count": 0
@@ -278,24 +363,32 @@
    "up_to": false,
    "value": 269.78
   },
-  "changes": 0,
+  "category": "Tools & Services",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
     "value": 269.78
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 98.0
    }
   },
-  "current_since": "2026-12-19T04:54:52Z",
+  "current_since": "2026-12-20T06:12:32Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:54:52Z",
+  "last_checked": "2026-12-20T06:12:32Z",
   "last_status": "ok",
   "name": "Airwallex",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Airwallex terms and conditions",
+    "text": "New Customers Only: Valid solely for first-time Airwallex customers who have not previously registered, applied for, or held an account."
+   },
+   {
+    "lead": "Deposit & Minimum Balance Requirements:",
+    "text": "Maintain a minimum balance of USD 200 (or equivalent value) for at least 30 consecutive calendar days following the qualifying deposit."
+   }
+  ]
  },
  "aliexpress": {
   "best": {
@@ -304,24 +397,29 @@
    "up_to": false,
    "value": 5.0
   },
-  "changes": 0,
+  "category": "Marketplace",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 5.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 7.0
    }
   },
-  "current_since": "2026-12-19T04:55:23Z",
+  "current_since": "2026-12-20T06:13:47Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:55:23Z",
+  "last_checked": "2026-12-20T06:13:47Z",
   "last_status": "ok",
   "name": "Aliexpress",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $50 per order",
+   "Affiliated Products in Mobile Phone Accessories, Interior Accessories Garden Supplies, Women's Clothing, Men's Clothing, Children's Clothing (Capped at $50)",
+   "Capped at $50 per item",
+   "Affiliated Products in Other Categories (Capped at $50)",
+   "Affiliated Products in Mobile Phone, Computer Peripherals, Tablets, Desktop, Laptop Netbooks, Home Audio, External Storage, Internal Storage (Capped at $50)"
+  ]
  },
  "all-accor": {
   "best": {
@@ -330,25 +428,19 @@
    "up_to": false,
    "value": 4.0
   },
-  "changes": 0,
+  "category": "Travel",
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
     "value": 4.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 4.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 4.0
    }
   },
-  "current_since": "2026-12-19T04:55:54Z",
+  "current_since": "2026-12-20T06:15:04Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T04:55:54Z",
+  "last_checked": "2026-12-20T06:15:04Z",
   "last_status": "ok",
   "name": "ALL Accor+",
   "no_rate_count": 0
@@ -9731,8 +9823,9 @@
    }
   },
   "current_since": "2026-12-19T22:20:22Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T22:20:22Z",
+  "last_checked": "2026-12-20T05:50:58Z",
   "last_status": "ok",
   "name": "THE ICONIC",
   "no_rate_count": 0,
@@ -9873,8 +9966,9 @@
    }
   },
   "current_since": "2026-12-19T22:28:02Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T22:28:02Z",
+  "last_checked": "2026-12-20T05:52:14Z",
   "last_status": "ok",
   "name": "Tidio",
   "no_rate_count": 0,
@@ -10137,8 +10231,9 @@
    }
   },
   "current_since": "2026-12-19T22:49:11Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T22:49:11Z",
+  "last_checked": "2026-12-20T05:53:30Z",
   "last_status": "ok",
   "name": "Tripo",
   "no_rate_count": 0,
@@ -10240,8 +10335,9 @@
    }
   },
   "current_since": "2026-12-19T22:54:15Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T22:54:15Z",
+  "last_checked": "2026-12-20T05:54:47Z",
   "last_status": "ok",
   "name": "Typo",
   "no_rate_count": 0,
@@ -10598,14 +10694,50 @@
     "unit": "%",
     "value": 0.0
    },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "New Customer - Selected Products",
+     "rate": {
+      "unit": "%",
+      "value": 6.86
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 4.9
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 7.0
    }
   },
   "current_since": "2026-12-19T23:45:07Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T23:45:07Z",
+  "last_checked": "2026-12-20T05:56:03Z",
   "last_status": "ok",
   "name": "VistaPrint",
   "no_rate_count": 0,
@@ -10777,8 +10909,9 @@
    }
   },
   "current_since": "2026-12-19T23:54:03Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T23:54:03Z",
+  "last_checked": "2026-12-20T05:57:19Z",
   "last_status": "ok",
   "name": "White & Co",
   "no_rate_count": 0,
@@ -10826,8 +10959,9 @@
    }
   },
   "current_since": "2026-12-19T23:56:35Z",
+  "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-19T23:56:35Z",
+  "last_checked": "2026-12-20T05:58:35Z",
   "last_status": "ok",
   "name": "Wild Cosmetics",
   "no_rate_count": 0,

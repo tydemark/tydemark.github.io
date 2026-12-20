@@ -10,7 +10,42 @@
    "unit": "%",
    "value": 3.5
   },
-  "to": "2026-12-19T04:52:48Z",
+  "tiers": [
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "Hotels",
+    "rate": {
+     "unit": "%",
+     "value": 12.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   },
+   {
+    "label": "Activities (Including Airport Transfer)",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   }
+  ],
+  "to": "2026-12-20T06:07:27Z",
   "upsized": {
    "unit": "%",
    "value": 20.0

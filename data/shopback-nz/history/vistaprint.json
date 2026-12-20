@@ -10,7 +10,42 @@
    "unit": "%",
    "value": 0.0
   },
-  "to": "2026-12-19T23:45:07Z",
+  "tiers": [
+   {
+    "label": "New Customer",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "New Customer - Selected Products",
+    "rate": {
+     "unit": "%",
+     "value": 6.86
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Existing Customer",
+    "rate": {
+     "unit": "%",
+     "value": 4.9
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-20T05:56:03Z",
   "upsized": {
    "unit": "%",
    "value": 7.0
