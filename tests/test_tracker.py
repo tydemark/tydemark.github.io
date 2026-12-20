@@ -240,6 +240,20 @@ class ParserTests(unittest.TestCase):
         r = p.parse_store_page(read("travel.html"))
         self.assertEqual(r["status"], "no_rate")
 
+    def test_listing_tiles(self):
+        page = ('<div><a href="https://www.shopback.co.nz/agoda?content_uid=x"></a><span>Upsized</span>'
+                '<p><span>Up to <strong>20</strong>% Cashback</span></p><p><del>5.5%</del></p></div>'
+                '<div><a href="https://www.shopback.co.nz/jd-sports?c=1"></a><p><strong>2.5</strong>% Cashback</p></div>'
+                '<div><a href="/prime-survey"></a><p>Up to $<strong>10</strong></p></div>'
+                '<a href="/disney-plus"><div>Upsized</div><p>Up to $34 Cashback</p><del>$16</del></a>')
+        cards = p.parse_store_cards(page, "https://www.shopback.co.nz")
+        self.assertEqual(cards["agoda"], {"rate": {"value": 20.0, "unit": "%", "up_to": True}, "upsized": True,
+                                          "was": {"value": 5.5, "unit": "%", "up_to": False}})
+        self.assertEqual(cards["jd-sports"]["rate"]["value"], 2.5)
+        self.assertFalse(cards["jd-sports"]["upsized"])
+        self.assertNotIn("prime-survey", cards)
+        self.assertEqual(cards["disney-plus"]["was"]["unit"], "$")
+
     def test_hot_list(self):
         h = p.parse_hot_list(read("all-stores.html"), "https://www.shopback.co.nz")
         self.assertEqual(set(h), {"agoda", "kathmandu", "hellofresh"})

@@ -397,3 +397,67 @@ def parse_sitemap(xml_text: str, base_url: str) -> list[str]:
         if re.fullmatch(r"[a-z0-9][a-z0-9-]*", path):
             slugs.append(path)
     return sorted(set(slugs))
+
+
+_STORE_PATH_RE = re.compile(r"/[a-z0-9][a-z0-9-]*")
+_WAS_RE = re.compile(r"(?P<cur>\$)?(?P<num>\d+(?:\.\d+)?)\s*(?P<pct>%)?")
+
+
+class _Cards(HTMLParser):
+    """Store tiles on a listing page: each store link plus the text that follows it."""
+
+    def __init__(self, base: str) -> None:
+        super().__init__(convert_charrefs=True)
+        self.base = base
+        self.cards: list[dict] = []
+        self._skip = 0
+        self._del = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "noscript"):
+            self._skip += 1
+        elif tag in ("del", "s", "strike"):
+            self._del += 1
+        elif tag == "a":
+            href = dict(attrs).get("href") or ""
+            path = href[len(self.base):] if href.startswith(self.base) else href
+            path = path.split("?", 1)[0].split("#", 1)[0]
+            if _STORE_PATH_RE.fullmatch(path):
+                self.cards.append({"slug": path[1:], "text": [], "was": []})
+        if tag in ("p", "div", "span", "br", "li", "strong", "b") and self.cards:
+            self.cards[-1]["text"].append(" ")
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "noscript") and self._skip:
+            self._skip -= 1
+        elif tag in ("del", "s", "strike") and self._del:
+            self._del -= 1
+
+    def handle_data(self, data):
+        if self._skip or not self.cards:
+            return
+        (self.cards[-1]["was"] if self._del else self.cards[-1]["text"]).append(data)
+
+
+def parse_store_cards(raw_html: str, base_url: str) -> dict[str, dict]:
+    """Read store tiles on a listing page such as /upsizes-today or /brands.
+
+    Returns {slug: {"rate": headline, "upsized": bool, "was": rate or None}} for each tile
+    that shows a rate. The store link may wrap the tile or sit beside it, so the text from
+    one store link up to the next is taken as that store's tile.
+    """
+    p = _Cards(base_url.rstrip("/"))
+    p.feed(raw_html)
+    out: dict[str, dict] = {}
+    for card in p.cards:
+        text = " ".join("".join(card["text"]).split())
+        rate = parse_rate_text(text)
+        if not rate or card["slug"] in out:
+            continue
+        was = None
+        wm = _WAS_RE.search(" ".join("".join(card["was"]).split()))
+        if wm:
+            value, unit = _num(wm)
+            was = {"value": value, "unit": unit, "up_to": False}
+        out[card["slug"]] = {"rate": rate, "upsized": bool(re.search(r"\bupsized\b", text, re.I)), "was": was}
+    return out
