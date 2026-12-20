@@ -6,6 +6,29 @@
    "up_to": false,
    "value": 3.5
   },
-  "to": "2026-12-19T14:56:44Z"
+  "tiers": [
+   {
+    "label": "Spend more than $650",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "Others",
+    "rate": {
+     "unit": "%",
+     "value": 2.45
+    }
+   },
+   {
+    "label": "Sale Items",
+    "rate": {
+     "unit": "%",
+     "value": 2.1
+    }
+   }
+  ],
+  "to": "2026-12-20T17:26:28Z"
  }
 ]

@@ -10,7 +10,42 @@
    "unit": "%",
    "value": 3.0
   },
-  "to": "2026-12-19T14:13:28Z",
+  "tiers": [
+   {
+    "label": "Candlelight Concerts",
+    "rate": {
+     "unit": "%",
+     "value": 10.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "Others",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Selected Experiences",
+    "rate": {
+     "unit": "%",
+     "value": 4.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-20T17:09:50Z",
   "upsized": {
    "unit": "%",
    "value": 10.5

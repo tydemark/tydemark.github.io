@@ -6,6 +6,41 @@
    "up_to": false,
    "value": 9.0
   },
-  "to": "2026-12-19T14:11:23Z"
+  "tiers": [
+   {
+    "label": "Unlimited+ Plan",
+    "rate": {
+     "unit": "$",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Unlimited Plan",
+    "rate": {
+     "unit": "$",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "25 GB plan",
+    "rate": {
+     "unit": "$",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 3.5
+    }
+   }
+  ],
+  "to": "2026-12-20T17:07:44Z"
  }
 ]
