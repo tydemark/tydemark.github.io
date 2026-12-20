@@ -13096,124 +13096,369 @@
   "parked_until": "2027-01-19T02:21:16Z"
  },
  "take-a-seat": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:55:21Z",
+  "last_status": "pay_only",
+  "name": "Take A Seat",
+  "parked_until": "2027-01-19T02:55:21Z"
  },
  "tao-singapore": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:56:00Z",
+  "last_status": "pay_only",
+  "name": "Tao Singapore",
+  "parked_until": "2027-01-19T02:56:00Z"
  },
  "taobao-official-store": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:56:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T02:56:39Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:56:39Z",
+  "last_status": "ok",
+  "name": "Taobao Official Store",
+  "no_rate_count": 0,
+  "terms": [
+   "The Taobao app itself, with your country or region set to Singapore, has the widest catalogue, and Taobao's overseas site lists a first-order shipping reduction for new customers.",
+   "Is there a Taobao new user voucher for Singapore?",
+   "New-user offers change often, so check the coupon and voucher section in the app on your first order instead of relying on codes posted elsewhere."
+  ]
  },
  "taylormorriseyewear": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:57:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T02:57:17Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:57:17Z",
+  "last_status": "ok",
+  "name": "Taylor Morris Eyewear",
+  "no_rate_count": 0
  },
  "tcl-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:57:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T02:57:56Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:57:56Z",
+  "last_status": "ok",
+  "name": "TCL Singapore",
+  "no_rate_count": 0
  },
  "tecno": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:58:34Z",
+  "last_status": "pay_only",
+  "name": "Tecno",
+  "parked_until": "2027-01-19T02:58:34Z"
  },
  "temu": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T02:59:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-20T02:59:13Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:59:13Z",
+  "last_status": "ok",
+  "name": "Temu",
+  "no_rate_count": 0
  },
  "terrablush": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T02:59:52Z",
+  "last_status": "pay_only",
+  "name": "Terrablush",
+  "parked_until": "2027-01-19T02:59:52Z"
  },
  "tessellateco": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:00:30Z",
+  "last_status": "pay_only",
+  "name": "Tessellate Co",
+  "parked_until": "2027-01-19T03:00:30Z"
  },
  "tfsouq": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:01:09Z",
+  "last_status": "pay_only",
+  "name": "TFSouq",
+  "parked_until": "2027-01-19T03:01:09Z"
  },
  "thann": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:01:47Z",
+  "last_status": "pay_only",
+  "name": "Thann",
+  "parked_until": "2027-01-19T03:01:47Z"
  },
  "the-attic-place": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:02:26Z",
+  "last_status": "pay_only",
+  "name": "The Attic Place",
+  "parked_until": "2027-01-19T03:02:26Z"
  },
  "the-baby-closet": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:03:04Z",
+  "last_status": "pay_only",
+  "name": "The Baby Closet",
+  "parked_until": "2027-01-19T03:03:04Z"
  },
  "the-casablanca": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:03:43Z",
+  "last_status": "pay_only",
+  "name": "Casa Blanca",
+  "parked_until": "2027-01-19T03:03:43Z"
  },
  "the-castile-soap-shop": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:04:21Z",
+  "last_status": "pay_only",
+  "name": "The Castile Soap Shop",
+  "parked_until": "2027-01-19T03:04:21Z"
  },
  "the-cotton-tale": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:05:00Z",
+  "last_status": "pay_only",
+  "name": "The Cotton Tale",
+  "parked_until": "2027-01-19T03:05:00Z"
  },
  "the-design-closets-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:05:38Z",
+  "last_status": "pay_only",
+  "name": "The Design Closets",
+  "parked_until": "2027-01-19T03:05:38Z"
  },
  "the-featured-store": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:06:17Z",
+  "last_status": "pay_only",
+  "name": "The Featured Store",
+  "parked_until": "2027-01-19T03:06:17Z"
  },
  "the-floral-keep": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:06:55Z",
+  "last_status": "pay_only",
+  "name": "The Floral Keep",
+  "parked_until": "2027-01-19T03:06:55Z"
  },
  "the-furniture-makers": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:07:35Z",
+  "last_status": "pay_only",
+  "name": "The Furniture Makers",
+  "parked_until": "2027-01-19T03:07:35Z"
  },
  "the-green-capsule": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:08:13Z",
+  "last_status": "pay_only",
+  "name": "The Green Capsule",
+  "parked_until": "2027-01-19T03:08:13Z"
  },
  "the-happy-place-sg": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:08:51Z",
+  "last_status": "pay_only",
+  "name": "The Happy Place SG",
+  "parked_until": "2027-01-19T03:08:51Z"
  },
  "the-high-ground": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:09:30Z",
+  "last_status": "pay_only",
+  "name": "The High Ground",
+  "parked_until": "2027-01-19T03:09:30Z"
  },
  "the-islamic-decor": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:10:09Z",
+  "last_status": "pay_only",
+  "name": "The Islamic Decor",
+  "parked_until": "2027-01-19T03:10:09Z"
  },
  "the-little-flower-at-the-end-of-the-rainbow": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:10:47Z",
+  "last_status": "no_rate",
+  "name": "The Little Flower At The End Of The Rainbow",
+  "no_rate_count": 1
  },
  "the-min-list": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:11:26Z",
+  "last_status": "pay_only",
+  "name": "The Min List",
+  "parked_until": "2027-01-19T03:11:26Z"
  },
  "the-moments-lab": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:12:04Z",
+  "last_status": "pay_only",
+  "name": "The Moments Lab",
+  "parked_until": "2027-01-19T03:12:04Z"
  },
  "the-new-york-times-store": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "best": {
+   "at": "2026-12-20T03:12:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T03:12:43Z",
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:12:43Z",
+  "last_status": "ok",
+  "name": "The New York Times Store",
+  "no_rate_count": 0
  },
  "the-oily-blends": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:13:22Z",
+  "last_status": "pay_only",
+  "name": "The Oily Blends",
+  "parked_until": "2027-01-19T03:13:22Z"
  },
  "the-outcall-spa": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:14:00Z",
+  "last_status": "pay_only",
+  "name": "The Outcall Spa",
+  "parked_until": "2027-01-19T03:14:00Z"
  },
  "the-outnet": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:14:38Z",
+  "last_status": "no_rate",
+  "name": "THE OUTNET",
+  "no_rate_count": 1
  },
  "the-peppy-curator": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:15:17Z",
+  "last_status": "pay_only",
+  "name": "The Peppy Curator",
+  "parked_until": "2027-01-19T03:15:17Z"
  },
  "the-planet-traveller": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:15:56Z",
+  "last_status": "pay_only",
+  "name": "The Planet Traveller",
+  "parked_until": "2027-01-19T03:15:56Z"
  },
  "the-plush-club": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:16:34Z",
+  "last_status": "pay_only",
+  "name": "The Plush Club",
+  "parked_until": "2027-01-19T03:16:34Z"
  },
  "the-row-space": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:17:12Z",
+  "last_status": "pay_only",
+  "name": "The Row Space",
+  "parked_until": "2027-01-19T03:17:12Z"
  },
  "the-sense-house": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:17:51Z",
+  "last_status": "pay_only",
+  "name": "The Sense House",
+  "parked_until": "2027-01-19T03:17:51Z"
  },
  "the-singapore-wheelchair": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:18:30Z",
+  "last_status": "pay_only",
+  "name": "THE SINGAPORE WHEELCHAIR",
+  "parked_until": "2027-01-19T03:18:30Z"
  },
  "the-soleil-girl": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:19:08Z",
+  "last_status": "pay_only",
+  "name": "The Soleil Girl",
+  "parked_until": "2027-01-19T03:19:08Z"
  },
  "the-sophia-label": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:19:47Z",
+  "last_status": "pay_only",
+  "name": "The Sophia Label",
+  "parked_until": "2027-01-19T03:19:47Z"
  },
  "the-style-soiree": {
-  "first_seen": "2026-12-19T03:29:04Z"
+  "first_seen": "2026-12-19T03:29:04Z",
+  "last_checked": "2026-12-20T03:20:26Z",
+  "last_status": "pay_only",
+  "name": "The Style Soiree",
+  "parked_until": "2027-01-19T03:20:26Z"
  },
  "the-table-guy": {
   "first_seen": "2026-12-19T03:29:04Z"
