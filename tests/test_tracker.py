@@ -177,6 +177,27 @@ class FeatureTests(unittest.TestCase):
         self.assertIn('class="site-card" href="shopback-nz/index.html" data-region="NZ"', out)
 
 
+    def test_category_icons(self):
+        import icons
+        names = ["Fashion", "Travel", "Cosmetics", "Home & Living", "Tools & Services", "Lifestyle", "Tech",
+                 "Health & Beauty", "Survey & Services", "Marketplace", "Activities", "Electronics", "Beauty Services",
+                 "Fitness", "Telco", "Online Learning", "Health", "Investment", "Pets", "Baby & Kids",
+                 "Furniture & Decor", "Insurance", "Transport", "Food Delivery", "Utilities", "Alcohol",
+                 "Books & Stationery", "Games", "Groceries", "Grocery", "Bank", "Top-Ups", "Dine Out"]
+        for n in names:
+            self.assertNotEqual(icons.category_icon_name(n), "tag", n)
+        self.assertEqual(icons.category_icon_name("Something new"), "tag")
+        self.assertEqual(icons.category_icon_name("Health & Beauty"), "lipstick")
+        self.assertEqual(icons.category_icon_name("Food Delivery"), "scooter")
+        self.assertIn('viewBox="0 0 24 24"', icons.category_icon("Travel"))
+
+    def test_store_avatar(self):
+        self.assertIn(">BC<", build.avatar("Booking.com"))
+        self.assertIn(">Ka<", build.avatar("Kathmandu"))
+        self.assertEqual(build.avatar("Kathmandu"), build.avatar("Kathmandu"))
+        self.assertEqual(build.nz_when("2026-12-20T09:08:00Z"), "20 Dec, 10:08 pm")
+
+
 class ParserTests(unittest.TestCase):
     def test_store_with_tiers(self):
         r = p.parse_store_page(read("kathmandu.html"))
@@ -365,6 +386,12 @@ class EndToEnd(unittest.TestCase):
             self.assertNotIn("—", (out / f).read_text())
         movers = (out / "movers.html").read_text()
         self.assertIn("Kathmandu", movers.split("Biggest drops")[1])
+        self.assertIn('href="movers.html" aria-current="page"', movers)
+        self.assertIn("All recent changes", movers)
+        home = (out / "index.html").read_text()
+        self.assertIn("Kathmandu", home.split("Latest rate changes")[1].split("</table>")[0])
+        self.assertIn('class="cat-tile" href="category/fashion.html"', home)
+        self.assertIn('class="cat-tile" href="category/fashion.html"', (out / "categories.html").read_text())
         self.assertIn("No store has raised its rate", movers)
         self.assertIn("Kathmandu", (out / "category/fashion.html").read_text())
         feed = (out / "shopback-nz/store/kathmandu.xml").read_text()

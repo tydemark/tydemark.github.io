@@ -26,6 +26,8 @@ import shutil
 from collections import Counter
 from pathlib import Path
 
+from icons import svg as icon, category_icon  # noqa: E402  (site/ is on the path when build.py runs)
+
 ROOT = Path(__file__).resolve().parent.parent
 HERE = Path(__file__).resolve().parent
 LEARNING_DAYS = 14
@@ -37,7 +39,9 @@ WEEKLY_TOP = 15
 WEEKLY_WEEKS = 4
 MOVERS_HOURS = 24
 MOVERS_TOP = 15
+RECENT_TOP = 20             # rows per region in the list of recent changes
 FEED_ITEMS = 20
+PANEL_ROWS = 6              # rows per region in each home page list
 WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 LOGO = ('<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#0B6E69"/>'
         '<path d="M6 19c3 0 3-3 6-3s3 3 6 3 3-3 6-3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'
@@ -298,6 +302,49 @@ def chips(r):
     return out
 
 
+AVATAR_TONES = 6
+
+
+def avatar(name, size=""):
+    """A coloured initials badge standing in for a store's logo."""
+    words = re.findall(r"[A-Za-z0-9]+", name or "")
+    if not words:
+        letters = "?"
+    elif len(words) == 1:
+        letters = words[0][:2]
+    else:
+        letters = words[0][0] + words[1][0]
+    tone = sum(ord(ch) for ch in (name or "").lower()) % AVATAR_TONES
+    letters = letters[:1].upper() + letters[1:].lower() if len(words) == 1 else letters.upper()
+    return f'<span class="av t{tone}{" " + size if size else ""}" aria-hidden="true">{E(letters)}</span>'
+
+
+def counted(counts, one="store", many="stores", hide=False):
+    """Attributes and inner HTML for a number that follows the region selector."""
+    total = counts.get("ALL", 0)
+    attrs = f' data-c="{E(json.dumps(counts, separators=(",", ":")))}"' + (" data-c-hide" if hide else "")
+    inner = (f'<span class="count">{total:,}</span> <span class="unit" data-one="{one}" data-many="{many}">'
+             f'{one if total == 1 else many}</span>')
+    return attrs, inner
+
+
+def store_href(r, up=""):
+    return f'{up}{r["sid"]}/store/{r["slug"]}.html'
+
+
+def nz_when(s):
+    """20 Dec, 9:08 pm in New Zealand time."""
+    if not s:
+        return ""
+    d = parse_iso(s).astimezone(NZ)
+    return f"{d.day} {d:%b}, {d.hour % 12 or 12}:{d:%M} {'am' if d.hour < 12 else 'pm'}"
+
+
+def store_cell(r, href):
+    """Store name with its initials badge, for tables."""
+    return f'<a class="store" href="{E(href)}">{avatar(r["name"])}<span>{E(r["name"])}</span></a>'
+
+
 def chart_svg(hist, now, cur_sym, usual=None, W=720, H=240):
     pts = [h for h in hist if h["headline"]["unit"] == hist[-1]["headline"]["unit"]]
     if not pts:
@@ -373,10 +420,13 @@ e.hidden=!(cur==='ALL'||e.getAttribute('data-region')===cur)}
 var only=document.querySelectorAll('[data-only]');for(var j=0;j<only.length;j++)only[j].hidden=only[j].getAttribute('data-only')!==cur;
 var bodies=document.querySelectorAll('tbody');for(var b=0;b<bodies.length;b++){var tb=bodies[b],rows=tb.querySelectorAll('tr[data-region]');
 if(!rows.length)continue;var vis=0,old=tb.querySelector('tr.none');if(old)old.remove();
-var head=tb.parentNode.querySelector('thead th'),num=head&&head.textContent==='#';
-for(var r=0;r<rows.length;r++)if(!rows[r].hidden){vis++;if(num)rows[r].cells[0].textContent=vis}
+var head=tb.parentNode.querySelector('thead th'),num=head&&head.textContent==='#',lim=+tb.getAttribute('data-limit')||0;
+for(var r=0;r<rows.length;r++)if(!rows[r].hidden){if(lim&&vis>=lim){rows[r].hidden=true;continue}vis++;if(num)rows[r].cells[0].textContent=vis}
 if(!vis){var tr=document.createElement('tr'),td=document.createElement('td');tr.className='none';
 td.colSpan=tb.parentNode.querySelectorAll('thead th').length||1;td.textContent='No stores in this region at the moment.';tr.appendChild(td);tb.appendChild(tr)}}
+var cs=document.querySelectorAll('[data-c]');for(var k=0;k<cs.length;k++){var el=cs[k],m=JSON.parse(el.getAttribute('data-c')),v=m[cur]||0,
+t=el.querySelector('.count')||el,u=el.querySelector('.unit');t.textContent=v.toLocaleString('en');if(u)u.textContent=v===1?u.getAttribute('data-one'):u.getAttribute('data-many');
+if(el.hasAttribute('data-c-hide'))el.hidden=!v}
 document.dispatchEvent(new Event('tdregion'))}
 if(sel)sel.addEventListener('change',function(){cur=sel.value;try{sessionStorage.setItem(K,cur)}catch(e){}apply()});
 window.tdRegion=function(){return cur};apply()})();</script>"""
@@ -408,15 +458,27 @@ def region_picker():
     return f'<label class="region"><span class="sr">Region</span><select id="region">{opts}</select></label>'
 
 
-def page(brand, portals, title, body, desc, depth=0, canonical="", feed=""):
+NAV = [("free", "free.html", "Free after cashback"), ("movers", "movers.html", "Movers"),
+       ("weekly", "weekly.html", "Top this week"), ("categories", "categories.html", "Categories"),
+       ("about", "about.html", "How it works")]
+SITE_LINKS: list[tuple[str, str]] = []  # (site id, "ShopBack New Zealand"), set in main()
+
+
+def page(brand, portals, title, body, desc, depth=0, canonical="", feed="", active=""):
     up = "../" * depth
     names = sorted(set(portals))
     owners = " or ".join(names) if len(names) < 3 else ", ".join(names[:-1]) + " or " + names[-1]
+    current = ' aria-current="page"'
+    nav = "".join(f'<a href="{up}{href}"{current if key == active else ""}>{E(text)}</a>' for key, href, text in NAV)
+    browse = "".join(f'<li><a href="{up}{href}">{E(text)}</a></li>' for key, href, text in NAV if key != "about")
+    site_links = "".join(f'<li><a href="{up}{sid}/index.html">{E(text)}</a></li>' for sid, text in SITE_LINKS)
+    year = dt.datetime.now(NZ).year
     return f"""<!doctype html>
 <html lang="en">
 <head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
+<meta name="theme-color" content="#0B1B2B">
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 {f'<link rel="canonical" href="{E(canonical)}">' if canonical else ''}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -424,11 +486,17 @@ def page(brand, portals, title, body, desc, depth=0, canonical="", feed=""):
 <link rel="stylesheet" href="{up}static/style.css">
 <link rel="icon" href="{up}static/favicon.svg" type="image/svg+xml">
 {f'<link rel="alternate" type="application/rss+xml" title="{E(title)}" href="{E(feed)}">' if feed else ''}</head>
-<body><header class="top"><div class="wrap"><a class="logo" href="{up}index.html">{LOGO}{E(brand['name'])}</a>
-<nav aria-label="Main"><a href="{up}free.html">Free after cashback</a><a href="{up}movers.html">Movers</a><a href="{up}weekly.html">Top this week</a><a href="{up}categories.html">Categories</a><a href="{up}about.html">How it works</a></nav>{region_picker()}</div></header>
-<main>{tag_regions(body)}</main>
-<footer><div class="wrap"><p>{E(brand['name'])} is independent and not affiliated with {E(owners)}. Confirm rates and terms on the cashback site before you buy.</p>
-<p><a href="{up}about.html">How it works</a></p></div></footer>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar"><a class="logo" href="{up}index.html">{LOGO}<span>{E(brand['name'])}</span></a>
+<nav class="nav" aria-label="Main">{nav}</nav>{region_picker()}</div></header>
+<main id="main">{tag_regions(body)}</main>
+<footer class="foot"><div class="wrap"><div class="foot-grid">
+<div class="foot-brand"><a class="logo" href="{up}index.html">{LOGO}<span>{E(brand['name'])}</span></a><p>{E(brand.get('tagline', ''))}.</p></div>
+<div><h2>Browse</h2><ul>{browse}</ul></div>
+<div><h2>Cashback sites</h2><ul>{site_links}</ul></div>
+<div><h2>About</h2><ul><li><a href="{up}about.html">How it works</a></li><li><a href="{up}weekly.xml">Weekly RSS feed</a></li></ul></div>
+</div><div class="foot-base"><p>{E(brand['name'])} is independent and not affiliated with {E(owners)}. Confirm rates and terms on the cashback site before you buy.</p>
+<p>&copy; {year} {E(brand['name'])}</p></div></div></footer>
 {REGION_JS % (json.dumps([c for c, _ in REGIONS]), json.dumps(FALLBACK_REGION)) if len(REGIONS) > 1 else ""}</body></html>"""
 
 
@@ -478,6 +546,8 @@ def main():
     REGION_OF.clear()
     REGION_OF.update({sid: s["country"] for sid, s in sites.items()})
     REGIONS.clear()
+    SITE_LINKS.clear()
+    SITE_LINKS.extend((sid, f"{s_['portal']} {s_['country_name']}") for sid, s_ in sites.items())
     for s in sites.values():
         if s["country"] not in [c for c, _ in REGIONS]:
             REGIONS.append((s["country"], s["country_name"]))
@@ -567,7 +637,7 @@ def main():
                     f'<td class="r dim">{E(fmt(t["standard"], sym, plain=True)) if t.get("standard") else ""}</td>'
                     f'<td class="dim">{E(sym + num(t["cap_amount"]) + cap_unit(t["cap"])) if t.get("cap_amount") else "No cap listed"}</td></tr>'
                     for t in r["tiers"])
-                tiers += ('<div class="box breakdown"><h2>Rate breakdown</h2><table><thead><tr><th>Applies to</th>'
+                tiers += ('<div class="box breakdown"><h2 class="box-title">Rate breakdown</h2><table><thead><tr><th>Applies to</th>'
                           '<th class="r">Cashback</th><th class="r">Standard</th><th>Cap</th></tr></thead>'
                           f'<tbody>{trows}</tbody></table></div>')
             terms = other_terms(s, r["tiers"])
@@ -580,7 +650,7 @@ def main():
                 items = "".join(
                     f'<a href="../../{E(o["sid"])}/store/{E(o["slug"])}.html"><span><b>{E(sites[o["sid"]]["portal"])}</b>'
                     f'<small>{E(o["vt"])}</small></span><strong>{E(fmt(o["cur"], sym))}</strong></a>' for o in others)
-                elsewhere = (f'<section class="wrap"><h2>{E(name)} on other cashback sites</h2>'
+                elsewhere = (f'<section class="wrap"><div class="sec-head"><h2>{E(name)} on other cashback sites</h2></div>'
                              f'<div class="elsewhere">{items}</div></section>')
 
             def cls(h, i):
@@ -597,21 +667,21 @@ def main():
                 f'<tr><td>{E(nz_date(h["from"]))}</td><td>{E(nz_date(h["to"]))}</td>'
                 f'<td class="{cls(h, i)}">{E(fmt(h["headline"], sym))}</td></tr>'
                 for i, h in enumerate(reversed(runs)))
-            cat_link = (f'<a href="../../category/{E(slugify(r["category"]))}.html">{E(r["category"])}</a>'
+            cat_link = (f'<a href="../../category/{E(slugify(r["category"]))}.html">{category_icon(r["category"], 18)}{E(r["category"])}</a>'
                         if r["category"] else "")
             sentence = verdict_line(vkey, name, site["portal"], best, sym, nz_date(hist[0]["from"]))
             store_url = site["base_url"].rstrip("/") + (s.get("path") or "/" + r["slug"])
             chip = f'<span class="chip {vkey}">{E(vtext)}</span>' if vkey in ("high", "low", "usual", "learning") else ""
             chip = chips(r) + chip
             body = f"""<section class="wrap page-head"><p class="crumb"><a href="../../index.html#sites">Cashback sites</a> / <a href="../index.html">{E(label)}</a></p>
-<div class="title-row"><h1>{E(name)} cashback history</h1>{chip}</div><p class="lede">{E(sentence)}</p>
-<p class="meta">{cat_link}<a href="{E(r['slug'])}.xml">RSS feed for {E(name)}</a></p></section>
-<section class="wrap" style="margin-top:0"><div class="tiles">{tile_html}</div>{tiers}
+<div class="title-row">{avatar(name, "lg")}<h1>{E(name)} cashback history</h1>{chip}</div><p class="lede">{E(sentence)}</p>
+<p class="meta">{cat_link}<a href="{E(r['slug'])}.xml">{icon("rss", 18)}RSS feed</a></p></section>
+<section class="wrap tight"><div class="tiles">{tile_html}</div>{tiers}
 <div class="card"><div class="chart-head"><h2>Rate over time</h2><div class="legend"><span><i></i>Cashback rate</span><span><i class="u"></i>Usual rate</span></div></div>
 {chart_svg(hist, now, sym, usual, W=1040, H=300)}</div>
-<div class="cta"><a class="btn" href="{E(store_url)}" rel="nofollow">View {E(name)} on {E(site['portal'])}</a></div></section>
+<div class="cta"><a class="btn" href="{E(store_url)}" rel="nofollow">View {E(name)} on {E(site['portal'])}{icon("arrow", 18)}</a></div></section>
 {elsewhere}
-<section class="wrap"><div class="split"><div class="box"><h2>Every change</h2><table><thead><tr><th>From</th><th>Last seen</th><th class="r">Rate</th></tr></thead>
+<section class="wrap"><div class="split"><div class="box"><h2 class="box-title">Every change</h2><table><thead><tr><th>From</th><th>Last seen</th><th class="r">Rate</th></tr></thead>
 <tbody>{log}</tbody></table></div>{referral_box(site)}</div></section>"""
             desc = (f"{name} cashback on {label}: {fmt(cur, sym)} today. "
                     f"Usual rate, best recorded rate and every change since {nz_date(hist[0]['from'])}.")
@@ -641,7 +711,7 @@ def main():
                 encoding="utf-8")
 
         table = "".join(
-            f'<tr data-n="{E(r["name"].lower())}"><td><a href="store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
+            f'<tr data-n="{E(r["name"].lower())}"><td>{store_cell(r, "store/" + r["slug"] + ".html")}</td>'
             f'<td class="r"><b>{E(fmt(r["cur"], sym))}</b>{tier_small(r, sym)}</td><td class="r dim">{E(fmt(r["usual"], sym))}</td>'
             f'<td class="r dim">{E(fmt(r["best"], sym, plain=True))}</td>'
             f'<td class="chips">{chips(r)}<span class="chip {r["v"]}">{E(r["vt"])}</span></td></tr>' for r in rows[sid])
@@ -653,10 +723,10 @@ def main():
                  if since else "Tracking starts soon.")
         ref = referral_box(site)
         body = f"""<section class="wrap page-head"><p class="crumb"><a href="../index.html#sites">Cashback sites</a></p>
-<div class="title-row"><h1>{E(label)} cashback history</h1></div>
+<div class="title-row"><span class="flag">{E(site["country"])}</span><h1>{E(label)} cashback history</h1></div>
 <p class="stamp">{stamp}</p></section>
-<section class="wrap" style="margin-top:32px"><div class="box"><div class="list-head"><h2>All stores</h2>
-<input id="q" type="search" placeholder="Search stores" aria-label="Search stores"></div>
+<section class="wrap tight"><div class="box"><div class="list-head"><h2>All stores</h2>
+<label class="search">{icon("search", 18)}<input id="q" type="search" placeholder="Search stores" aria-label="Search stores"></label></div>
 <table class="stores"><thead><tr><th>Store</th><th class="r">Today</th><th class="r">Usual</th><th class="r">Best recorded</th><th></th></tr></thead>
 <tbody>{table or empty}</tbody></table></div></section>
 {f'<section class="wrap">{ref}</section>' if ref else ''}
@@ -670,21 +740,55 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
 
     boosted.sort(key=lambda b: -b[0])
     all_rows = [r for rs in rows.values() for r in rs]
+    codes = [c for c, _ in REGIONS]
+
+    def by_region(items, region_of):
+        counts = {"ALL": 0, **{c: 0 for c in codes}}
+        for it in items:
+            counts["ALL"] += 1
+            counts[region_of(it)] = counts.get(region_of(it), 0) + 1
+        return counts
+
+    def region_rows(rs, limit):
+        """The first `limit` rows of each region, so every region has a full list."""
+        seen: dict[str, int] = {}
+        out_rs = []
+        for r in rs:
+            code = REGION_OF[r["sid"]]
+            seen[code] = seen.get(code, 0) + 1
+            if seen[code] <= limit:
+                out_rs.append(r)
+        return out_rs
+
+    def sym_of(r):
+        return sites[r["sid"]].get("currency", "$")
+
+    def site_name(r):
+        return f'{sites[r["sid"]]["portal"]} {sites[r["sid"]]["country"]}'
+
     categories: dict[str, list] = {}
     for r in all_rows:
         if r["category"]:
             categories.setdefault(r["category"], []).append(r)
+
+    def cat_tile(c, rs, href, hide=False):
+        attrs, inner = counted(by_region(rs, lambda r: REGION_OF[r["sid"]]), hide=hide)
+        return (f'<a class="cat-tile" href="{E(href)}"{attrs}><span class="cat-ic">{category_icon(c)}</span>'
+                f'<span class="cat-name">{E(c)}</span><span class="cat-n">{inner}</span></a>')
     cat_section = ""
     if categories:
-        cat_links = "".join(f'<a href="category/{E(slugify(c))}.html">{E(c)}<span>{len(rs)}</span></a>'
-                            for c, rs in sorted(categories.items(), key=lambda kv: kv[0].lower()))
-        cat_section = f'<section class="wrap"><h2>Categories</h2><div class="cats">{cat_links}</div></section>'
+        top = sorted(categories.items(), key=lambda kv: (-len(kv[1]), kv[0].lower()))[:12]
+        cat_section = (f'<section class="wrap"><div class="sec-head"><h2>Browse by category</h2>'
+                       f'<a class="more" href="categories.html">All {len(categories)} categories{icon("arrow", 16)}</a></div>'
+                       f'<div class="cat-grid">{"".join(cat_tile(c, rs, "category/" + slugify(c) + ".html", hide=True) for c, rs in top)}</div></section>')
+
     free_rows = sorted((r for r in all_rows if r["free"]), key=lambda r: (-r["cur"]["value"], r["name"].lower()))
+
     def band(n_free, only):
-        return (f'<section class="wrap"{only}><a class="band" href="free.html"><span><b>{n_free} '
-                f'{"store is" if n_free == 1 else "stores are"} free after cashback right now</b>'
+        return (f'<section class="wrap"{only}><a class="band" href="free.html"><span class="band-ic">{icon("gift", 26)}</span>'
+                f'<span class="band-text"><b>{n_free} {"store is" if n_free == 1 else "stores are"} free after cashback right now</b>'
                 f'<small>100% or more back, with each offer\'s conditions.</small></span>'
-                f'<span class="go">View list</span></a></section>')
+                f'<span class="go">View list{icon("arrow", 18)}</span></a></section>')
     free_band = ""
     if free_rows:
         if len(REGIONS) > 1:
@@ -696,22 +800,56 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
         else:
             free_band = band(len(free_rows), "")
 
-    def sym_of(r):
-        return sites[r["sid"]].get("currency", "$")
+    def panel(title, ic, head_cells, body_rows, empty, more="", limit=PANEL_ROWS):
+        if body_rows:
+            table = (f'<table class="compact"><thead><tr>{head_cells}</tr></thead>'
+                     f'<tbody data-limit="{limit}">{body_rows}</tbody></table>')
+        else:
+            table = f'<div class="empty">{icon(ic, 28)}<p>{empty}</p></div>'
+        return (f'<div class="panel"><div class="panel-head"><h2>{icon(ic, 20)}{E(title)}</h2>{more}</div>{table}</div>')
 
-    boost_rows = "".join(
-        f'<tr><td><a href="{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
-        f'<td class="dim">{E(sites[r["sid"]]["portal"])} {E(sites[r["sid"]]["country"])}</td>'
-        f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td>'
-        f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span></td></tr>' for _, r in boosted[:12])
-    boost_section = (f'<section class="wrap"><h2>Paying more than usual</h2>'
-                     f'<div class="box"><table><thead><tr><th>Store</th><th>Cashback site</th><th class="r">Usually</th>'
-                     f'<th class="r">Today</th></tr></thead><tbody>{boost_rows}</tbody></table></div></section>'
-                     if boost_rows else "")
-    site_cards = "".join(
-        f'<a class="site-card" href="{E(sid)}/index.html"><p class="k">{E(s["country_name"])}</p>'
-        f'<p class="n">{E(s["portal"])}</p><p class="s">{len(rows[sid])} stores tracked</p>'
-        f'<p class="go">View stores</p></a>' for sid, s in sites.items())
+    if boosted:
+        lead = region_rows([r for _, r in boosted], PANEL_ROWS)
+        lead_panel = panel("Paying more than usual", "up",
+                           '<th>Store</th><th class="r">Usually</th><th class="r">Today</th>',
+                           "".join(f'<tr><td>{store_cell(r, store_href(r))}<small class="site">{E(site_name(r))}</small></td>'
+                                   f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td>'
+                                   f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span></td></tr>' for r in lead), "")
+    else:
+        pct = sorted((r for r in all_rows if r["cur"]["unit"] == "%"), key=lambda r: (-r["cur"]["value"], r["name"].lower()))
+        lead = region_rows(pct, PANEL_ROWS)
+        lead_panel = panel("Highest rates today", "trophy", '<th>Store</th><th class="r">Today</th>',
+                           "".join(f'<tr><td>{store_cell(r, store_href(r))}<small class="site">{E(site_name(r))}</small></td>'
+                                   f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span></td></tr>' for r in lead),
+                           "No rates recorded yet.", f'<a class="more" href="weekly.html">Top this week{icon("arrow", 16)}</a>')
+    recent = sorted(((parse_iso(h["from"]), prev, h, r) for r in all_rows for prev, h in r["changes"]),
+                    key=lambda m: m[0], reverse=True)
+
+    def change_rows(ms, up=""):
+        return "".join(
+            f'<tr><td>{store_cell(r, store_href(r, up))}<small class="site">{E(site_name(r))}</small></td>'
+            f'<td class="r nowrap"><span class="was">{E(fmt(prev["headline"], sym_of(r)))}</span>{icon("arrow", 14, "ic to")}'
+            f'<b class="{"up" if h["headline"]["value"] > prev["headline"]["value"] else "down"}">{E(fmt(h["headline"], sym_of(r)))}</b></td>'
+            f'<td class="r dim nowrap">{E(nz_when(h["from"]))}</td></tr>' for _, prev, h, r in ms)
+    seen_ids: dict[str, int] = {}
+    recent_shown = []
+    for m in recent:
+        code = REGION_OF[m[3]["sid"]]
+        seen_ids[code] = seen_ids.get(code, 0) + 1
+        if seen_ids[code] <= PANEL_ROWS:
+            recent_shown.append(m)
+    recent_panel = panel("Latest rate changes", "history", '<th>Store</th><th class="r">Rate</th><th class="r">Changed</th>',
+                         change_rows(recent_shown), "No rate changes recorded yet.",
+                         f'<a class="more" href="movers.html">Movers{icon("arrow", 16)}</a>')
+
+    def site_card(sid, s):
+        last = (metas[sid].get("last_run") or {}).get("finished")
+        n = len(rows[sid])
+        return (f'<a class="site-card" href="{E(sid)}/index.html"><span class="flag">{E(s["country"])}</span>'
+                f'<span class="site-body"><span class="k">{E(s["country_name"])}</span><span class="n">{E(s["portal"])}</span>'
+                f'<span class="s">{n:,} {"store" if n == 1 else "stores"} tracked{" &middot; checked " + E(nz_when(last)) if last else ""}</span></span>'
+                f'<span class="go">{icon("arrow", 20)}</span></a>')
+    site_cards = "".join(site_card(sid, s) for sid, s in sites.items())
     total = sum(len(r) for r in rows.values())
     portal_names = " and ".join(sorted(set(portals)))
     countries = []
@@ -719,6 +857,21 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
         if s_["country_name"] not in countries:
             countries.append(s_["country_name"])
     country_text = ", ".join(countries[:-1]) + " and " + countries[-1] if len(countries) > 1 else "".join(countries)
+
+    def stat(ic, counts, one, many):
+        attrs, _ = counted(counts)
+        n = counts.get("ALL", 0)
+        return (f'<div class="stat"{attrs}><span class="stat-ic">{icon(ic, 22)}</span><b class="count">{n:,}</b>'
+                f'<span class="unit" data-one="{one}" data-many="{many}">{one if n == 1 else many}</span></div>')
+    last_runs = [(m.get("last_run") or {}).get("finished") for m in metas.values()]
+    last_runs = [t for t in last_runs if t]
+    updated = max(last_runs) if last_runs else ""
+    stats_html = (stat("grid", by_region(all_rows, lambda r: REGION_OF[r["sid"]]), "store tracked", "stores tracked")
+                  + stat("globe", by_region(list(sites.values()), lambda s_: s_["country"]), "cashback site", "cashback sites")
+                  + stat("history", by_region(recent, lambda m: REGION_OF[m[3]["sid"]]), "rate change recorded", "rate changes recorded")
+                  + (f'<div class="stat"><span class="stat-ic">{icon("clock", 22)}</span>'
+                     f'<b><time data-local datetime="{E(updated)}">{E(nz_when(updated))}</time></b><span>last update</span></div>'
+                     if updated else ""))
 
     # hero card: the most boosted store, else the store with the most changes
     def pick_feature(code=None):
@@ -732,11 +885,14 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
     def feature_card(feature, only=""):
         fsym = sym_of(feature)
         fsite = sites[feature["sid"]]
-        flag = f'<span>{E(feature["vt"])}</span>' if feature["v"] in ("high", "low", "usual") else ""
-        return (f'<a class="hero-card"{only} href="{E(feature["sid"])}/store/{E(feature["slug"])}.html">'
-                f'<p class="k">{E(feature["name"])} on {E(fsite["portal"])} {E(fsite["country"])}</p>'
-                f'<p class="n">{E(fmt(feature["cur"], fsym))}{flag}</p>'
-                f'{chart_svg(feature["hist"], now, fsym, feature["usual"], W=400, H=190)}</a>')
+        flag = f'<span class="chip {feature["v"]}">{E(feature["vt"])}</span>' if feature["v"] in ("high", "low", "usual") else ""
+        return (f'<a class="hero-card"{only} href="{E(store_href(feature))}">'
+                f'<span class="hc-head">{avatar(feature["name"])}<span><span class="k">{E(feature["name"])}</span>'
+                f'<span class="s">{E(fsite["portal"])} {E(fsite["country_name"])}</span></span>{flag}</span>'
+                f'<span class="n">{E(fmt(feature["cur"], fsym))}</span>'
+                f'{chart_svg(feature["hist"], now, fsym, feature["usual"], W=400, H=190)}'
+                f'<span class="hc-foot"><span>Tracked since {E(nz_date(feature["hist"][0]["from"]))}</span>'
+                f'<span class="go">Full history{icon("arrow", 16)}</span></span></a>')
     hero_card = ""
     feature = pick_feature()
     if feature and len(REGIONS) > 1:
@@ -747,36 +903,38 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
                 hero_card += feature_card(f_, f' data-only="{code}"')
     elif feature:
         hero_card = feature_card(feature)
-    index = [{"n": r["name"], "u": f'{r["sid"]}/store/{r["slug"]}.html',
-              "p": f'{sites[r["sid"]]["portal"]} {sites[r["sid"]]["country"]}'} for rs in rows.values() for r in rs]
+    index = [{"n": r["name"], "u": store_href(r), "p": site_name(r)} for r in all_rows]
     (out / "search.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     search_js = """<script>(function(){var q=document.getElementById('hero-q'),ul=document.getElementById('hits'),idx=null;
 function show(){var v=q.value.trim().toLowerCase();ul.innerHTML='';if(!v||!idx)return;
 var reg=window.tdRegion?window.tdRegion():'ALL',RO=%s;
 function local(s){return reg==='ALL'||RO[s.u.split('/')[0]]===reg?0:1}
-idx.filter(function(s){return s.n.toLowerCase().indexOf(v)>-1}).sort(function(a,b){return local(a)-local(b)}).slice(0,8).forEach(function(s){
-var li=document.createElement('li'),a=document.createElement('a'),sp=document.createElement('span');
-a.href=s.u;a.textContent=s.n;sp.textContent=s.p;a.appendChild(sp);li.appendChild(a);ul.appendChild(li)})}
+var hits=idx.filter(function(s){return s.n.toLowerCase().indexOf(v)>-1}).sort(function(a,b){return local(a)-local(b)}).slice(0,8);
+if(!hits.length){var li=document.createElement('li');li.className='miss';li.textContent='No store matches that name.';ul.appendChild(li);return}
+hits.forEach(function(s){
+var li=document.createElement('li'),a=document.createElement('a'),b=document.createElement('b'),sp=document.createElement('span');
+a.href=s.u;b.textContent=s.n;sp.textContent=s.p;a.appendChild(b);a.appendChild(sp);li.appendChild(a);ul.appendChild(li)})}
 q.addEventListener('focus',function(){if(!idx)fetch('search.json').then(function(r){return r.json()}).then(function(d){idx=d;show()})});
-q.addEventListener('input',show);document.addEventListener('tdregion',show)})();</script>""" % json.dumps(REGION_OF)
-    body = f"""<section class="hero"><div class="wrap"><div class="hero-text">
+q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
+(function(){var t=document.querySelectorAll('time[data-local]');for(var i=0;i<t.length;i++){var d=new Date(t[i].getAttribute('datetime'));
+if(!isNaN(d))t[i].textContent=d.toLocaleString('en-NZ',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}})();</script>""" % json.dumps(REGION_OF)
+    body = f"""<section class="hero"><div class="wrap hero-grid"><div class="hero-text">
 <p class="eyebrow">Cashback rate history</p>
 <h1>Know a good cashback rate when you see one.</h1>
 <p class="lede">{E(brand['name'])} records every cashback rate change on {E(portal_names)}, so you can see each store's usual rate, its best rate and how today compares.</p>
 <form class="find" role="search" onsubmit="return false"><label for="hero-q" class="sr">Search stores</label>
-<input id="hero-q" type="search" placeholder="Search a store" autocomplete="off"><ul id="hits"></ul></form></div>
+<span class="find-ic">{icon("search", 20)}</span><input id="hero-q" type="search" placeholder="Search {total:,} stores" autocomplete="off"><ul id="hits"></ul></form>
+<p class="quick"><a href="free.html">{icon("gift", 16)}Free after cashback</a><a href="movers.html">{icon("trend", 16)}Biggest movers</a><a href="weekly.html">{icon("trophy", 16)}Top this week</a></p></div>
 {hero_card}</div></section>
-<section class="wrap stats"><div class="grid3"><div><b>{total:,}</b><span>stores tracked</span></div>
-<div><b>{len(sites)}</b><span>cashback sites in {E(country_text)}</span></div>
-<div><b>Daily</b><span>checks on every store, more often when rates move</span></div></div></section>
+<section class="wrap stats"><div class="stat-row">{stats_html}</div></section>
 {free_band}
-{boost_section}
-<section class="wrap" id="sites"><h2>Cashback sites</h2><div class="cards">{site_cards}</div></section>
+<section class="wrap"><div class="panels">{lead_panel}{recent_panel}</div></section>
 {cat_section}
-<section class="wrap"><h2>How it works</h2><div class="steps">
-<div><p class="num">01</p><h3>Checked every day</h3><p>Stores whose rates move are checked every few hours, and the rest once a day.</p></div>
-<div><p class="num">02</p><h3>Every change recorded</h3><p>Each new rate is saved with the date it changed.</p></div>
-<div><p class="num">03</p><h3>Compared with the usual</h3><p>The usual rate is the one a store offers on the most days. Today's rate is shown against it.</p></div>
+<section class="wrap" id="sites"><div class="sec-head"><h2>Cashback sites</h2></div><div class="cards sites">{site_cards}</div></section>
+<section class="wrap how"><div class="sec-head"><h2>How it works</h2><a class="more" href="about.html">More about {E(brand['name'])}{icon("arrow", 16)}</a></div><div class="steps">
+<div><span class="step-ic">{icon("clock", 24)}</span><h3>Checked every day</h3><p>Stores whose rates move are checked every few hours, and the rest once a day.</p></div>
+<div><span class="step-ic">{icon("history", 24)}</span><h3>Every change recorded</h3><p>Each new rate is saved with the date it changed.</p></div>
+<div><span class="step-ic">{icon("scale", 24)}</span><h3>Compared with the usual</h3><p>The usual rate is the one a store offers on the most days. Today's rate is shown against it.</p></div>
 </div></section>
 {search_js}"""
     (out / "index.html").write_text(page(brand, portals, f"{brand['name']}: {brand['tagline']}", body,
@@ -784,9 +942,6 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
                                          canonical=f"{site_url}/"), encoding="utf-8")
 
     # free after cashback
-    def site_name(r):
-        return f'{sites[r["sid"]]["portal"]} {sites[r["sid"]]["country"]}'
-
     def conditions(r):
         sym = sym_of(r)
         items = []
@@ -818,21 +973,21 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
             return f'{fmt(ft["rate"], sym_of(r), plain=True)} up to {sym_of(r)}{num(ft["cap_amount"])}'
         return fmt(ft["rate"] if ft else r["cur"], sym_of(r), plain=bool(ft))
     free_table = "".join(
-        f'<tr><td><a href="{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a>'
+        f'<tr><td>{store_cell(r, store_href(r))}'
         f'{"<small class=tiers>" + E(r["free_text"]) + "</small>" if r.get("free_tier") and tier_who(r["free_tier"]["label"]) else ""}</td>'
         f'<td class="dim">{E(site_name(r))}</td>'
         f'<td class="r"><span class="pill">{E(free_rate(r))}</span></td>'
         f'<td class="dim">{E(nz_date(r["store"].get("current_since")))}</td>'
         f'<td class="cond">{conditions(r)}</td></tr>' for r in free_rows)
-    free_empty = '<tr><td colspan="5">No store is paying 100% or more at the moment.</td></tr>'
-    free_body = f"""<section class="wrap page-head"><div class="title-row"><h1>Free after cashback</h1></div>
+    free_empty = '<tr class="none"><td colspan="5">No store is paying 100% or more at the moment.</td></tr>'
+    free_body = f"""<section class="wrap page-head"><div class="title-row"><span class="head-ic">{icon("gift", 26)}</span><h1>Free after cashback</h1></div>
 <p class="lede">Stores currently paying 100% or more back, highest first.</p></section>
-<section class="wrap" style="margin-top:32px"><div class="box"><table class="wide"><thead><tr><th>Store</th><th>Cashback site</th><th class="r">Cashback</th><th>Since</th><th>Conditions</th></tr></thead>
+<section class="wrap tight"><div class="box"><table class="wide"><thead><tr><th>Store</th><th>Cashback site</th><th class="r">Cashback</th><th>Since</th><th>Conditions</th></tr></thead>
 <tbody>{free_table or free_empty}</tbody></table></div>
 <p class="note">Offers at this level often carry a cap or apply to new customers only.</p></section>"""
     (out / "free.html").write_text(page(brand, portals, f"Free after cashback | {brand['name']}", free_body,
                                         "Stores paying 100% or more cashback right now, with each offer's conditions.",
-                                        canonical=f"{site_url}/free.html"), encoding="utf-8")
+                                        canonical=f"{site_url}/free.html", active="free"), encoding="utf-8")
     urls.append(f"{site_url}/free.html")
 
     # weekly top rates: the highest % rate each store reached in each New Zealand week (Monday to Sunday)
@@ -866,9 +1021,9 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
 
     def week_table(wr):
         if not wr:
-            return '<p class="note">No rates recorded for this week yet.</p>'
+            return f'<div class="empty">{icon("clock", 28)}<p>No rates recorded for this week yet.</p></div>'
         body_rows = "".join(
-            f'<tr><td class="dim">{i}</td><td><a href="{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a>{chips(r)}</td>'
+            f'<tr><td class="dim">{i}</td><td><span class="cell-row">{store_cell(r, store_href(r))}{chips(r)}</span></td>'
             f'<td class="dim">{E(site_name(r))}</td><td class="r"><span class="pill">{E(fmt(pk, sym_of(r)))}</span></td>'
             f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td><td class="r">{E(fmt(r["cur"], sym_of(r)))}</td></tr>'
             for i, (pk, r) in enumerate(wr, 1))
@@ -878,15 +1033,15 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
     sections = ""
     for i, (a, b, wr) in enumerate(weeks[:2]):
         title = "This week so far" if i == 0 else "Last week"
-        sections += (f'<section class="wrap" style="margin-top:{32 if i == 0 else 48}px"><h2>{title}</h2>'
-                     f'<p class="sub">{E(week_label(a, b))}</p>{week_table(wr)}</section>')
-    weekly_body = f"""<section class="wrap page-head"><div class="title-row"><h1>Top cashback rates this week</h1></div>
+        sections += (f'<section class="wrap{" tight" if i == 0 else ""}"><div class="sec-head"><div><h2>{title}</h2>'
+                     f'<p class="sub">{E(week_label(a, b))}</p></div></div>{week_table(wr)}</section>')
+    weekly_body = f"""<section class="wrap page-head"><div class="title-row"><span class="head-ic">{icon("trophy", 26)}</span><h1>Top cashback rates this week</h1></div>
 <p class="lede">The highest rate each store reached on {E(portal_names)}. Weeks run Monday to Sunday, New Zealand time.</p>
-<p class="stamp"><a href="weekly.xml">RSS feed</a></p></section>
+<p class="meta"><a href="weekly.xml">{icon("rss", 18)}RSS feed</a></p></section>
 {sections}"""
     (out / "weekly.html").write_text(page(brand, portals, f"Top cashback rates this week | {brand['name']}", weekly_body,
                                           f"This week's highest cashback rates across {portal_names}.",
-                                          canonical=f"{site_url}/weekly.html"), encoding="utf-8")
+                                          canonical=f"{site_url}/weekly.html", active="weekly"), encoding="utf-8")
     urls.append(f"{site_url}/weekly.html")
 
     def week_text(a, b, wr, so_far):
@@ -933,28 +1088,29 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
     ups.sort(key=lambda m: -m[0])
     downs.sort(key=lambda m: m[0])
 
-    def movers_table(ms, cls):
-        if not ms:
-            verb = "raised" if cls == "up" else "lowered"
-            return f'<p class="note">No store has {verb} its rate in the last 24 hours.</p>'
-        body_rows = "".join(
-            f'<tr><td><a href="{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
-            f'<td class="dim">{E(site_name(r))}</td><td class="r dim">{E(fmt(prev["headline"], sym_of(r)))}</td>'
-            f'<td class="r {cls}"><b>{E(fmt(h["headline"], sym_of(r)))}</b></td>'
-            f'<td class="dim">{E(nz_time(h["from"]))}</td></tr>' for _, prev, h, r in ms[:MOVERS_TOP])
-        return (f'<div class="box"><table class="wide"><thead><tr><th>Store</th><th>Cashback site</th><th class="r">Was</th>'
-                f'<th class="r">Now</th><th>Changed</th></tr></thead><tbody>{body_rows}</tbody></table></div>')
-
-    def nz_time(s_):
-        d = parse_iso(s_).astimezone(NZ)
-        return f"{d.day} {d:%b}, {d:%-I:%M %p}".replace("AM", "am").replace("PM", "pm")
-    movers_body = f"""<section class="wrap page-head"><div class="title-row"><h1>Biggest movers</h1></div>
+    def per_region(ms, limit):
+        seen: dict[str, int] = {}
+        kept = []
+        for m in ms:
+            code = REGION_OF[m[3]["sid"]]
+            seen[code] = seen.get(code, 0) + 1
+            if seen[code] <= limit:
+                kept.append(m)
+        return kept
+    change_head = '<th>Store</th><th class="r">Rate</th><th class="r">Changed</th>'
+    up_panel = panel("Biggest increases", "up", change_head, change_rows(per_region(ups, MOVERS_TOP)),
+                     "No store has raised its rate in the last 24 hours.", limit=MOVERS_TOP)
+    down_panel = panel("Biggest drops", "down", change_head, change_rows(per_region(downs, MOVERS_TOP)),
+                       "No store has lowered its rate in the last 24 hours.", limit=MOVERS_TOP)
+    log_panel = panel("All recent changes", "history", change_head, change_rows(per_region(recent, RECENT_TOP)),
+                      "No rate changes recorded yet.", limit=RECENT_TOP)
+    movers_body = f"""<section class="wrap page-head"><div class="title-row"><span class="head-ic">{icon("trend", 26)}</span><h1>Biggest movers</h1></div>
 <p class="lede">The largest cashback rate increases and drops in the last 24 hours, ranked by size of change. Times are New Zealand time.</p></section>
-<section class="wrap" style="margin-top:32px"><h2>Biggest increases</h2>{movers_table(ups, "up")}</section>
-<section class="wrap" style="margin-top:48px"><h2>Biggest drops</h2>{movers_table(downs, "down")}</section>"""
+<section class="wrap tight"><div class="panels">{up_panel}{down_panel}</div></section>
+<section class="wrap">{log_panel}</section>"""
     (out / "movers.html").write_text(page(brand, portals, f"Biggest cashback rate movers today | {brand['name']}", movers_body,
                                           f"The largest cashback rate increases and drops in the last 24 hours across {portal_names}.",
-                                          canonical=f"{site_url}/movers.html"), encoding="utf-8")
+                                          canonical=f"{site_url}/movers.html", active="movers"), encoding="utf-8")
     urls.append(f"{site_url}/movers.html")
 
     # category pages
@@ -963,29 +1119,29 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
     for c, rs in sorted(categories.items(), key=lambda kv: kv[0].lower()):
         rs = sorted(rs, key=lambda r: (r["name"].lower(), r["sid"]))
         rows_html = "".join(
-            f'<tr><td><a href="../{E(r["sid"])}/store/{E(r["slug"])}.html">{E(r["name"])}</a></td>'
+            f'<tr><td>{store_cell(r, store_href(r, "../"))}</td>'
             f'<td class="dim">{E(site_name(r))}</td><td class="r"><b>{E(fmt(r["cur"], sym_of(r)))}</b>{tier_small(r, sym_of(r))}</td>'
             f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td>'
             f'<td class="chips">{chips(r)}<span class="chip {r["v"]}">{E(r["vt"])}</span></td></tr>' for r in rs)
+        c_attrs, c_inner = counted(by_region(rs, lambda r: REGION_OF[r["sid"]]))
         body_c = f"""<section class="wrap page-head"><p class="crumb"><a href="../categories.html">Categories</a></p>
-<div class="title-row"><h1>{E(c)} cashback rates</h1></div>
-<p class="lede">{len(rs)} {"store" if len(rs) == 1 else "stores"} on {E(portal_names)}, with today's rate and the usual rate.</p></section>
-<section class="wrap" style="margin-top:32px"><div class="box"><table class="wide"><thead><tr><th>Store</th><th>Cashback site</th>
+<div class="title-row"><span class="head-ic">{category_icon(c, 26)}</span><h1>{E(c)} cashback rates</h1></div>
+<p class="lede"><span{c_attrs}>{c_inner}</span> on {E(portal_names)}, with today's rate and the usual rate.</p></section>
+<section class="wrap tight"><div class="box"><table class="wide"><thead><tr><th>Store</th><th>Cashback site</th>
 <th class="r">Today</th><th class="r">Usual</th><th></th></tr></thead><tbody>{rows_html}</tbody></table></div></section>"""
         slug_c = slugify(c)
         (out / "category" / f"{slug_c}.html").write_text(
             page(brand, portals, f"{c} cashback rates | {brand['name']}", body_c,
                  f"Current and usual cashback rates for {len(rs)} {c.lower()} stores on {portal_names}.",
-                 depth=1, canonical=f"{site_url}/category/{slug_c}.html"), encoding="utf-8")
+                 depth=1, canonical=f"{site_url}/category/{slug_c}.html", active="categories"), encoding="utf-8")
         urls.append(f"{site_url}/category/{slug_c}.html")
-        cat_cards += (f'<a class="site-card" href="category/{E(slug_c)}.html"><p class="n">{E(c)}</p>'
-                      f'<p class="s">{len(rs)} {"store" if len(rs) == 1 else "stores"}</p></a>')
-    cats_body = f"""<section class="wrap page-head"><div class="title-row"><h1>Categories</h1></div>
+        cat_cards += cat_tile(c, rs, f"category/{slug_c}.html", hide=True)
+    cats_body = f"""<section class="wrap page-head"><div class="title-row"><span class="head-ic">{icon("grid", 26)}</span><h1>Categories</h1></div>
 <p class="lede">Stores grouped by the category ShopBack lists them under.</p></section>
-<section class="wrap" style="margin-top:32px">{f'<div class="cards">{cat_cards}</div>' if cat_cards else '<p class="note">No categories recorded yet.</p>'}</section>"""
+<section class="wrap tight">{f'<div class="cat-grid">{cat_cards}</div>' if cat_cards else '<p class="note">No categories recorded yet.</p>'}</section>"""
     (out / "categories.html").write_text(page(brand, portals, f"Cashback rates by category | {brand['name']}", cats_body,
                                               f"Cashback rates by store category across {portal_names}.",
-                                              canonical=f"{site_url}/categories.html"), encoding="utf-8")
+                                              canonical=f"{site_url}/categories.html", active="categories"), encoding="utf-8")
     urls.append(f"{site_url}/categories.html")
 
     contact = brand.get("contact_email")
@@ -996,7 +1152,7 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
         pays = ("<h2>Referral links</h2>\n<p>Links marked as referral links pay Tydemark a bonus when you join a cashback "
                 "site through them and your first cashback is confirmed. There is no cost to you.</p>\n")
     about = f"""<section class="wrap page-head"><div class="title-row"><h1>How {E(brand['name'])} works</h1></div></section>
-<section class="wrap" style="margin-top:0"><div class="card prose">
+<section class="wrap tight"><div class="card prose">
 <h2>What we record</h2>
 <p>{E(brand['name'])} reads the public store pages of {E(portal_list)} and records each store's cashback rate. Stores whose rates move are checked every few hours, and the rest once a day. Every change is saved with its date, building a record of each store's usual rate, best rate and how often it rises.</p>
 <p>The usual rate is the rate a store has offered on the most days since tracking began. A rate above it is marked Higher than usual.</p>
@@ -1011,7 +1167,7 @@ q.addEventListener('input',show);document.addEventListener('tdregion',show)})();
 </div></section>"""
     (out / "about.html").write_text(page(brand, portals, f"How it works | {brand['name']}", about,
                                          f"How {brand['name']} records cashback rates.",
-                                         canonical=f"{site_url}/about.html"), encoding="utf-8")
+                                         canonical=f"{site_url}/about.html", active="about"), encoding="utf-8")
 
     (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                      + "".join(f"<url><loc>{E(u)}</loc></url>" for u in urls) + "</urlset>\n", encoding="utf-8")
