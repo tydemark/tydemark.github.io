@@ -30,7 +30,7 @@ The site uses the Tideline look: navy and sea green, Space Grotesk headings, Int
 
 ## Offers with more than one rate
 
-Some ShopBack offers pay different rates to different customers, for example HelloFresh at 100% for new customers capped at $40 and 25% for existing customers capped at $20. The collector reads each row of the store's rate table, with its standard rate and cap, and keeps them as `tiers` in the store's current rate and history. A change to any row's rate or cap counts as a rate change.
+Some ShopBack offers pay different rates to different customers, for example HelloFresh at 100% for new customers capped at $40 and 25% for existing customers capped at $20. The collector reads each row of the store's rate table, with its standard rate and cap, and keeps them as `tiers` in the store's current rate and history. A change to any row's rate or cap counts as a rate change. Where the table has a Standard column and an unlabelled members' column (ShopBack Plus, as at FairPrice Online SG), the standard rate is today's rate and the members' rate is ignored.
 
 - **Store page:** a Rate breakdown table lists each group with its rate, standard rate and cap.
 - **Store lists and category pages:** a short line under today's rate, such as "New customers 100%, existing customers 25%".
@@ -42,7 +42,7 @@ Every store with saved conditions is checked again at the next run, so breakdown
 
 Conditions shown on store pages and the free list come from the store's ShopBack page. Each bullet point is kept whole, with the sentence that introduces its list, so an item such as "Did not register through ShopBack as a first time new user" appears under "ShopBack pays no cashback if any of these apply:". Text is never split at abbreviations such as "e.g.", and a condition that would be cut short is left out. Up to five conditions are shown per store.
 
-Stores saved before this change are checked again at the next run, so their conditions are replaced within a few hours.
+Only the terms area of the page is read. Store guides, FAQs and deal round-ups further down the page are editorial and are left out, and inside the rate table only cap lines count, because the table's labels already appear as the rate breakdown. Lines saved earlier from those parts are hidden at build time and replaced at each store's next check.
 
 ## Region
 
@@ -79,7 +79,7 @@ Set `"enabled": false` for that site in `config.json` and remove it from the `si
 | `site/build.py`, `site/static/` | Build the static site from the data |
 | `data/{site}/` | `stores.json` (latest per store), `history/` (every change per store), `runs.jsonl` (one line per run) |
 | `.github/workflows/collect.yml` | Hourly schedule, one job per site, saves data, publishes when `PUBLISH_SITE` is on |
-| `tests/` | `python3 -m unittest discover -s tests` (27 tests) |
+| `tests/` | `python3 -m unittest discover -s tests` (29 tests) |
 | `docs/copy_v7.md` | Current site copy for review |
 | `docs/plan_v2.md` | Sites, rules, costs and the earnings estimate |
 
@@ -88,6 +88,7 @@ Set `"enabled": false` for that site in `config.json` and remove it from the `si
 - **Each store has its own interval.** A store whose rate has changed in the last 14 days is checked every 6 hours. Every other store is checked once a day. New stores are checked first.
 - **Requests are spread out.** Each hourly run starts each site at a random minute in the first ten, then spaces its requests over about 25 minutes, never closer than the site's robots.txt crawl delay or 30 seconds.
 - **Refusals pause the site.** If a site refuses a request (401, 403, 429 or 503), collection for that site stops and waits 1 hour, then 2, 4 and up to 12 hours for refusals in a row, or longer if the site sends a Retry-After time. One good run resets it.
+- **Runs never overlap.** A run that starts while another is still going waits for it, then begins from the data that run saved. Each site's save retries up to five times, and a save that still fails marks the run as failed.
 - **Honest identity.** The collector names itself as TydemarkBot with a link to the How it works page, and follows robots.txt. It uses no proxies or disguised browser details.
 
 ## Alerts

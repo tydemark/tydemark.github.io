@@ -26,9 +26,16 @@ UPSIZED_RE = re.compile(r"\bupsized\b(?![^%$\d]*\bstandard\b)[^%$\d]{0,40}?(?P<c
 TERMS_RE = re.compile(
     r"new (?:subscribers?|customers?|users?|members?|sign[- ]?ups?)|first[- ](?:time )?(?:purchase|order|transaction|booking|subscription)"
     r"|capp?ed at\s*(?:[A-Z]{0,3}\$)?\d|max(?:imum)?\.? cashback (?:of |is |per \w+ )?(?:[A-Z]{0,3}\$)?\d"
-    r"|only paid (?:upon|after|once)"
+    r"|only paid (?:upon|after|once)", re.I)
+# A list item in the terms area can state a rule in more ways than free text is trusted to.
+TERMS_ITEM_RE = re.compile(TERMS_RE.pattern +
     r"|first[- ]time\b|\bwithin \d+ days\b|\bmin(?:imum)?\.? (?:spend|deposit|order|balance|purchase)", re.I)
 TERMS_MAX = 5
+# Where conditions live on a store page: ShopBack's "Terms and exclusions" area and its parts.
+# Text under any other heading (store guides, FAQs, deal round-ups) is editorial and is not read
+# as a condition.
+TERMS_SECTION_RE = re.compile(r"terms|exclusion|condition|eligib|disclaimer|refund|cancell", re.I)
+TERMS_LEAD_RE = re.compile(r"terms|condition|exclu|eligib|qualif|won'?t get|will not get|not eligible|no cashback", re.I)
 # Sentence ends that are not real ends: "e.g." and similar abbreviations
 NO_SPLIT_AFTER = re.compile(r"(?:\be\.g|\bi\.e|\bincl|\betc|\bapprox|\bmin|\bmax|\bno|\bvs|\bT&Cs?)\.$", re.I)
 TERMS_LEN = 220
@@ -58,6 +65,7 @@ class _TextAndMeta(HTMLParser):
         self.seq: list[tuple] = []
         self._lists: list[str] = []      # lead-in text of each open list
         self._items: list[list[str]] = []  # text of each open list item
+        self._heading: list[str] | None = None  # text of the open heading, if any
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -86,6 +94,9 @@ class _TextAndMeta(HTMLParser):
                 self._in_cell = True
         if tag == "h1" and self.before_h1 is None:
             self.before_h1 = self._last_text
+        if tag in ("h1", "h2", "h3", "h4", "h5", "h6") and not self._items:
+            self._heading = []
+            self.seq.append(("heading",))
         if tag in ("br", "p", "div", "li", "tr", "td", "th", "h1", "h2", "h3", "span"):
             self.text.append(" ")
         if tag in ("br", "p", "div", "li", "tr", "h1", "h2", "h3", "h4", "h5", "h6", "ul", "ol", "section"):
@@ -99,6 +110,9 @@ class _TextAndMeta(HTMLParser):
             self._items.append([])
 
     def handle_endtag(self, tag):
+        if tag in ("h1", "h2", "h3", "h4", "h5", "h6") and self._heading is not None:
+            self.seq.append(("section", " ".join("".join(self._heading).split())))
+            self._heading = None
         if tag == "li" and self._items:
             text = " ".join("".join(self._items.pop()).split())
             if text:
@@ -133,10 +147,12 @@ class _TextAndMeta(HTMLParser):
             return
         self.text.append(data)
         self.blocks.append(data)
+        if self._heading is not None:
+            self._heading.append(data)
         if self._items:
             self._items[-1].append(data)
         else:
-            self.seq.append(("text", data))
+            self.seq.append(("text", data, self._table_depth > 0))
         if self._in_cell and self._table and self._table[-1]:
             self._table[-1][-1] += data
         if data.strip():
@@ -160,16 +176,23 @@ def parse_tiers(tables: list[list[list[str]]], headline: dict | None) -> list[di
         return []
     for rows in tables:
         tiers: list[dict] = []
+        # Headed "Standard  Upsized", the second rate is today's and the first is the usual one.
+        # Headed "Standard" alone, any further column is a members' rate (ShopBack Plus), so the
+        # standard rate is today's rate.
+        upsized_col = True
         for row in rows:
             cells = [" ".join(c.split()) for c in row]
             cells = [c for c in cells if c]
             if not cells:
                 continue
+            if any(c.lower() == "standard" for c in cells):
+                upsized_col = any(c.lower() == "upsized" for c in cells)
+                continue
             rates = [m for m in (CELL_RATE_RE.match(c) for c in cells[1:]) if m]
             if rates and not CELL_RATE_RE.match(cells[0]):
-                value, unit = _num(rates[-1])
+                value, unit = _num(rates[-1] if upsized_col else rates[0])
                 tier = {"label": cells[0], "rate": {"value": value, "unit": unit}}
-                if len(rates) >= 2:
+                if len(rates) >= 2 and upsized_col:
                     sv, su = _num(rates[0])
                     tier["standard"] = {"value": sv, "unit": su}
                 tiers.append(tier)
@@ -206,31 +229,57 @@ def parse_terms(seq: list[tuple]) -> list:
     A list item is kept whole as one condition, with the sentence that introduces its list
     (such as "You won't get Cashback on:") as its lead, so it never reads out of context.
     Other text is split into sentences. Anything cut short is left out rather than shown in part.
+    Only the terms area of the page is read: text under other headings is store editorial, and
+    inside the rate table only cap lines count, since the table's labels are shown as tiers.
     """
     found: list = []
     seen: set[str] = set()
     line: list[str] = []
+    in_table = False
+    section: str | None = None  # heading above the current text; None before any heading
 
-    def take(text, lead=""):
+    def in_terms() -> bool:
+        return section is None or bool(TERMS_SECTION_RE.search(section))
+
+    def take(text, lead="", pattern=TERMS_RE):
         text = " ".join(text.split())
-        if (not text or text.lower() in seen or len(text) > TERMS_LEN or not TERMS_RE.search(text)
-                or re.search(r"\bupsized\b", text, re.I) or not _whole(text)):
+        if (not text or text.lower() in seen or len(text) > TERMS_LEN or not pattern.search(text)
+                or text.endswith("?") or re.search(r"\bupsized\b", text, re.I) or not _whole(text)):
             return
         seen.add(text.lower())
         found.append({"lead": lead, "text": text} if lead else text)
 
     def flush():
-        for sentence in _sentences(" ".join("".join(line).split())):
-            take(sentence)
+        nonlocal in_table
+        joined = " ".join("".join(line).split())
+        if in_table:
+            if CAP_RE.search(joined):
+                take(joined)
+        elif in_terms():
+            for sentence in _sentences(joined):
+                take(sentence)
         line.clear()
+        in_table = False
 
     for entry in seq:
-        if entry[0] == "text":
+        kind = entry[0]
+        if kind == "text":
+            if entry[2] and not in_table:
+                flush()
+                in_table = True
+            elif not entry[2] and in_table:
+                flush()
             line.append(entry[1])
             continue
         flush()
-        if entry[0] == "item":
-            take(entry[2], entry[1] if 2 <= len(entry[1]) <= 80 else "")
+        if kind == "heading":
+            section = ""          # the heading's own words are never a condition
+        elif kind == "section":
+            section = entry[1]
+        elif kind == "item":
+            lead = entry[1]
+            if in_terms() or TERMS_LEAD_RE.search(lead):
+                take(entry[2], lead if 2 <= len(lead) <= 80 else "", TERMS_ITEM_RE)
     flush()
     return found[:TERMS_MAX]
 

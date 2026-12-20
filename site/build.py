@@ -234,11 +234,23 @@ def term_whole(text):
     return text.count("(") == text.count(")") and not re.search(r"\b(?:e\.g|i\.e)\.$", text)
 
 
+CAP_LINE = re.compile(r"^capp?ed at\b", re.I)
+
+
+def term_shown(t):
+    """False for a line saved before conditions were read only from the terms area: a store guide
+    sentence, a question, or a rate table label such as "New Customer". Each store's next check
+    replaces these with its real conditions."""
+    if isinstance(t, dict):
+        return True
+    return bool(CAP_LINE.search(t)) or (len(t) <= 100 and t.endswith((".", "!")))
+
+
 def other_terms(store, tiers):
     """Offer conditions not already shown in the rate breakdown, leaving out any cut short."""
     caps = {(t.get("cap") or "").lower() for t in tiers}
     return [t for t in store.get("terms") or []
-            if term_text(t).lower() not in caps and term_whole(term_text(t))]
+            if term_text(t).lower() not in caps and term_whole(term_text(t)) and term_shown(t)]
 
 
 EXCLUSION_LEAD = re.compile(r"won'?t get|will not get|not eligible|no cashback|exclu", re.I)

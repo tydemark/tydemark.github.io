@@ -95,6 +95,33 @@ class FeatureTests(unittest.TestCase):
         self.assertEqual(p.parse_store_page(page)["terms"],
                          ["Valid for new customers only (e.g. those who have not ordered before)."])
 
+    def test_members_rate_column_is_not_todays_rate(self):
+        # FairPrice SG: "Standard" plus an unlabelled ShopBack Plus column; the standard rate is today's
+        page = ("<html><head><title>FairPrice Online | Up to 5% Cashback, Promo &amp; Discount Codes</title></head>"
+                "<body><h1>FairPrice Online</h1><table><tr><th></th><th>Standard</th><th><img alt=''></th></tr>"
+                "<tr><td>FairPrice New Customers</td><td>5%</td><td>5.4%</td></tr>"
+                "<tr><td>Capped at $5 per order</td></tr>"
+                "<tr><td>FairPrice Existing Customers</td><td>0.24%</td><td>0.34%</td></tr>"
+                "<tr><td>Capped at $2.47 per order</td></tr></table></body></html>")
+        tiers = p.parse_store_page(page)["tiers"]
+        self.assertEqual([(t["label"], t["rate"]["value"], t.get("cap_amount")) for t in tiers],
+                         [("FairPrice New Customers", 5.0, 5.0), ("FairPrice Existing Customers", 0.24, 2.47)])
+        self.assertNotIn("standard", tiers[0])
+
+    def test_conditions_only_from_terms_area(self):
+        # store guides and FAQs on the page are editorial, and the rate table's labels are tiers
+        page = ("<html><head><title>Acme | 40% Cashback, Promo &amp; Discount Codes</title></head><body>"
+                "<h1>Acme</h1><table><tr><th></th><th>Standard</th><th>Upsized</th></tr>"
+                "<tr><td>New Customer</td><td><del>10%</del></td><td>40%</td></tr>"
+                "<tr><td>Capped at $40 per item</td></tr></table>"
+                "<h2>Does Acme have a new customer discount?</h2>"
+                "<p>New customers usually get 10% off a first order with Acme's own sign-up code.</p>"
+                "<ul><li>Free delivery on your first order over the minimum spend</li></ul>"
+                "<h3>Terms and exclusions</h3><h4>Other terms and conditions</h4>"
+                "<p>Valid for new customers only.</p></body></html>")
+        self.assertEqual(p.parse_store_page(page)["terms"],
+                         ["Capped at $40 per item", "Valid for new customers only."])
+
     def test_rate_changes_ignore_tier_updates(self):
         a = run("2026-12-01T00:00:00Z", 5)
         b = dict(run("2026-12-02T00:00:00Z", 5), standard={"value": 1.0, "unit": "%"})
