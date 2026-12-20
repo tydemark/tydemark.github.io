@@ -11405,8 +11405,9 @@
    }
   },
   "current_since": "2026-12-19T22:13:59Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:13:59Z",
+  "last_checked": "2026-12-20T22:58:55Z",
   "last_status": "ok",
   "name": "Priceline",
   "no_rate_count": 0
@@ -11442,8 +11443,9 @@
    }
   },
   "current_since": "2026-12-19T22:15:54Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:15:54Z",
+  "last_checked": "2026-12-20T23:01:01Z",
   "last_status": "ok",
   "name": "Princess Polly",
   "no_rate_count": 0
@@ -11521,8 +11523,9 @@
    }
   },
   "current_since": "2026-12-19T22:19:08Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:19:08Z",
+  "last_checked": "2026-12-20T23:03:07Z",
   "last_status": "ok",
   "name": "Proton",
   "no_rate_count": 0
@@ -11597,8 +11600,9 @@
    }
   },
   "current_since": "2026-12-19T22:22:21Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:22:21Z",
+  "last_checked": "2026-12-20T23:05:13Z",
   "last_status": "ok",
   "name": "PureVPN",
   "no_rate_count": 0
@@ -11648,8 +11652,9 @@
    }
   },
   "current_since": "2026-12-19T22:25:33Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:25:33Z",
+  "last_checked": "2026-12-20T23:07:19Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
@@ -11678,8 +11683,9 @@
    }
   },
   "current_since": "2026-12-19T22:26:50Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:26:50Z",
+  "last_checked": "2026-12-20T23:09:25Z",
   "last_status": "ok",
   "name": "QT Hotels & Resorts",
   "no_rate_count": 0
@@ -11701,8 +11707,9 @@
    }
   },
   "current_since": "2026-12-19T22:27:29Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:27:29Z",
+  "last_checked": "2026-12-20T23:11:31Z",
   "last_status": "ok",
   "name": "Quay Australia",
   "no_rate_count": 0
@@ -11762,8 +11769,9 @@
    }
   },
   "current_since": "2026-12-19T22:29:24Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:29:24Z",
+  "last_checked": "2026-12-20T23:13:37Z",
   "last_status": "ok",
   "name": "Radisson Hotels",
   "no_rate_count": 0
@@ -11787,14 +11795,50 @@
     "unit": "%",
     "value": 0.0
    },
+   "tiers": [
+    {
+     "label": "Car Rental",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Booking for hotel in Japan",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Non-Japan Hotel Only",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
     "value": 9.0
    }
   },
   "current_since": "2026-12-19T22:30:03Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:30:03Z",
+  "last_checked": "2026-12-20T23:15:44Z",
   "last_status": "ok",
   "name": "Rakuten Travel",
   "no_rate_count": 0
@@ -11823,8 +11867,9 @@
    }
   },
   "current_since": "2026-12-19T22:31:20Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:31:20Z",
+  "last_checked": "2026-12-20T23:17:50Z",
   "last_status": "ok",
   "name": "Razer",
   "no_rate_count": 0
@@ -11846,8 +11891,9 @@
    }
   },
   "current_since": "2026-12-19T22:31:59Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:31:59Z",
+  "last_checked": "2026-12-20T23:19:56Z",
   "last_status": "ok",
   "name": "RC & CO",
   "no_rate_count": 0
@@ -11925,8 +11971,9 @@
    }
   },
   "current_since": "2026-12-19T22:37:45Z",
+  "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-19T22:37:45Z",
+  "last_checked": "2026-12-20T23:22:02Z",
   "last_status": "ok",
   "name": "Resorts World",
   "no_rate_count": 0

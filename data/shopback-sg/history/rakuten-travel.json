@@ -10,7 +10,42 @@
    "unit": "%",
    "value": 0.0
   },
-  "to": "2026-12-19T22:30:03Z",
+  "tiers": [
+   {
+    "label": "Car Rental",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Booking for hotel in Japan",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "Non-Japan Hotel Only",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   }
+  ],
+  "to": "2026-12-20T23:15:44Z",
   "upsized": {
    "unit": "%",
    "value": 9.0
