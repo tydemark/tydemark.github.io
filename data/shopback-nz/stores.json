@@ -10415,64 +10415,498 @@
   "no_rate_count": 0
  },
  "virgin-australia": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:43:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.75
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.75
+   }
+  },
+  "current_since": "2026-12-19T23:43:51Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:43:51Z",
+  "last_status": "ok",
+  "name": "Virgin Australia",
+  "no_rate_count": 0
  },
  "vistaprint": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:45:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-19T23:45:07Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:45:07Z",
+  "last_status": "ok",
+  "name": "VistaPrint",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer",
+   "New Customer - Selected Products"
+  ]
  },
  "vivo-hair-salons": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:46:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-19T23:46:24Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:46:24Z",
+  "last_status": "ok",
+  "name": "Vivo Online Store",
+  "no_rate_count": 0
  },
  "voco-hotels": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:47:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-19T23:47:41Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:47:41Z",
+  "last_status": "ok",
+  "name": "voco Hotels",
+  "no_rate_count": 0
  },
  "volley": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:48:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T23:48:57Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:48:57Z",
+  "last_status": "ok",
+  "name": "Volley",
+  "no_rate_count": 0
  },
  "waterdrop": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:50:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T23:50:14Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:50:14Z",
+  "last_status": "ok",
+  "name": "Waterdrop",
+  "no_rate_count": 0
  },
  "wearnala": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:51:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-19T23:51:31Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:51:31Z",
+  "last_status": "ok",
+  "name": "Wearnala",
+  "no_rate_count": 0
  },
  "weight-watchers": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:52:47Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-19T23:52:47Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:52:47Z",
+  "last_status": "ok",
+  "name": "Weight Watchers",
+  "no_rate_count": 0
  },
  "white-co": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:54:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-19T23:54:03Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:54:03Z",
+  "last_status": "ok",
+  "name": "White & Co",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "white-fox-boutique": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:55:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-19T23:55:19Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:55:19Z",
+  "last_status": "ok",
+  "name": "White Fox Boutique",
+  "no_rate_count": 0
  },
  "wild-cosmetics": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:56:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-19T23:56:35Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:56:35Z",
+  "last_status": "ok",
+  "name": "Wild Cosmetics",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "wild-secrets": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:57:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-19T23:57:52Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:57:52Z",
+  "last_status": "ok",
+  "name": "Wild Secrets",
+  "no_rate_count": 0
  },
  "williams-shoes": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-19T23:59:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-19T23:59:08Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-19T23:59:08Z",
+  "last_status": "ok",
+  "name": "Williams Shoes",
+  "no_rate_count": 0
  },
  "wittner": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-20T00:00:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T00:00:25Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-20T00:00:25Z",
+  "last_status": "ok",
+  "name": "Wittner",
+  "no_rate_count": 0
  },
  "wondershare-software": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-20T00:01:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-20T00:01:41Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-20T00:01:41Z",
+  "last_status": "ok",
+  "name": "Wondershare Software",
+  "no_rate_count": 0
  },
  "worldfirst": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-20T00:02:58Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 551.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 551.0
+   },
+   "standard": {
+    "unit": "$",
+    "value": 134.34
+   },
+   "upsized": {
+    "unit": "$",
+    "value": 551.0
+   }
+  },
+  "current_since": "2026-12-20T00:02:58Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-20T00:02:58Z",
+  "last_status": "ok",
+  "name": "WorldFirst",
+  "no_rate_count": 0
  },
  "wotif": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-20T00:04:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T00:04:14Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-20T00:04:14Z",
+  "last_status": "ok",
+  "name": "Wotif",
+  "no_rate_count": 0
  },
  "xandro-lab": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-20T00:05:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T00:05:31Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-20T00:05:31Z",
+  "last_status": "ok",
+  "name": "Xandro Lab",
+  "no_rate_count": 0
  },
  "xero": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-20T00:06:48Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-20T00:06:48Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-20T00:06:48Z",
+  "last_status": "ok",
+  "name": "Xero",
+  "no_rate_count": 0
  },
  "xhibition": {
-  "first_seen": "2026-12-19T04:48:08Z"
+  "best": {
+   "at": "2026-12-20T00:08:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-20T00:08:04Z",
+  "first_seen": "2026-12-19T04:48:08Z",
+  "last_checked": "2026-12-20T00:08:04Z",
+  "last_status": "ok",
+  "name": "Xhibition",
+  "no_rate_count": 0
  },
  "yd": {
   "first_seen": "2026-12-19T04:48:08Z"
