@@ -10,7 +10,22 @@
    "unit": "%",
    "value": 0.0
   },
-  "to": "2026-12-19T19:14:17Z",
+  "tiers": [
+   {
+    "cap": "Capped at $200 per order",
+    "cap_amount": 200.0,
+    "label": "tandard cashback",
+    "rate": {
+     "unit": "%",
+     "value": 13.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-20T04:59:09Z",
   "upsized": {
    "unit": "%",
    "value": 13.0
