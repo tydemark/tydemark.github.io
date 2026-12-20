@@ -26070,184 +26070,1516 @@
   "no_rate_count": 0
  },
  "reversible": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:11:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T01:11:55Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:11:55Z",
+  "last_status": "ok",
+  "name": "Reversible",
+  "no_rate_count": 0
  },
  "review": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:12:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-20T01:12:26Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:12:26Z",
+  "last_status": "ok",
+  "name": "Review",
+  "no_rate_count": 0
  },
  "revolve": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:12:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T01:12:59Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:12:59Z",
+  "last_status": "ok",
+  "name": "Revolve",
+  "no_rate_count": 0
  },
  "ride-electric": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:13:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Transport",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-20T01:13:31Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:13:31Z",
+  "last_status": "ok",
+  "name": "Ride Electric",
+  "no_rate_count": 0
  },
  "ringer-western": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:14:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T01:14:03Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:14:03Z",
+  "last_status": "ok",
+  "name": "Ringers Western",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer"
+  ]
  },
  "rip-curl": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:14:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T01:14:35Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:14:35Z",
+  "last_status": "ok",
+  "name": "Rip Curl",
+  "no_rate_count": 0
  },
  "roamless": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:15:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 22.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 22.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 7.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 22.0
+   }
+  },
+  "current_since": "2026-12-20T01:15:07Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:15:07Z",
+  "last_status": "ok",
+  "name": "Roamless",
+  "no_rate_count": 0
  },
  "robins-kitchen": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:15:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T01:15:39Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:15:39Z",
+  "last_status": "ok",
+  "name": "Robins Kitchen",
+  "no_rate_count": 0
  },
  "robinsons": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:16:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T01:16:11Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:16:11Z",
+  "last_status": "ok",
+  "name": "Robinsons",
+  "no_rate_count": 0
  },
  "roborock": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:16:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.8
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T01:16:42Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:16:42Z",
+  "last_status": "ok",
+  "name": "Roborock",
+  "no_rate_count": 0
  },
  "rockmans": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:17:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T01:17:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:17:15Z",
+  "last_status": "ok",
+  "name": "Rockmans",
+  "no_rate_count": 0
  },
  "rockwear": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:17:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.75
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.75
+   }
+  },
+  "current_since": "2026-12-20T01:17:46Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:17:46Z",
+  "last_status": "ok",
+  "name": "Rockwear",
+  "no_rate_count": 0
  },
  "rodd-and-gunn": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:18:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T01:18:18Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:18:18Z",
+  "last_status": "ok",
+  "name": "Rodd and Gunn",
+  "no_rate_count": 0
  },
  "rolife": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:18:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Games",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T01:18:50Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:18:50Z",
+  "last_status": "ok",
+  "name": "Rolife",
+  "no_rate_count": 0
  },
  "rollas-jeans": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:19:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T01:19:22Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:19:22Z",
+  "last_status": "ok",
+  "name": "Rolla's Jeans",
+  "no_rate_count": 0
  },
  "rollie-nation": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:19:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T01:19:53Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:19:53Z",
+  "last_status": "ok",
+  "name": "Rollie Nation",
+  "no_rate_count": 0
  },
  "rome-vatican-pass": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:20:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T01:20:25Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:20:25Z",
+  "last_status": "ok",
+  "name": "Rome & Vatican Pass",
+  "no_rate_count": 0
  },
  "rose-rush": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:20:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T01:20:56Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:20:56Z",
+  "last_status": "ok",
+  "name": "Rose Rush",
+  "no_rate_count": 0
  },
  "routledge": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:21:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Books & Stationery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T01:21:28Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:21:28Z",
+  "last_status": "ok",
+  "name": "Routledge",
+  "no_rate_count": 0
  },
  "rubi-shoes": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:22:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-20T01:22:00Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:22:00Z",
+  "last_status": "ok",
+  "name": "Rubi Shoes",
+  "no_rate_count": 0
  },
  "ruggable": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:22:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-20T01:22:32Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:22:32Z",
+  "last_status": "ok",
+  "name": "Ruggable",
+  "no_rate_count": 0
  },
  "rundna": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:23:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.2
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-20T01:23:03Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:23:03Z",
+  "last_status": "ok",
+  "name": "RunDNA",
+  "no_rate_count": 0
  },
  "rusty": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:23:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-20T01:23:34Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:23:34Z",
+  "last_status": "ok",
+  "name": "Rusty",
+  "no_rate_count": 0
  },
  "ry": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:24:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T01:24:06Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:24:06Z",
+  "last_status": "ok",
+  "name": "RY - Recreate Yourself",
+  "no_rate_count": 0
  },
  "rydges-hotels-resorts": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:24:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T01:24:37Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:24:37Z",
+  "last_status": "ok",
+  "name": "Rydges Hotels & Resorts",
+  "no_rate_count": 0
  },
  "saba": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:25:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-20T01:25:09Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:25:09Z",
+  "last_status": "ok",
+  "name": "Saba",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers & Orders Over $250"
+  ]
  },
  "saben": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:25:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T01:25:40Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:25:40Z",
+  "last_status": "ok",
+  "name": "SABEN",
+  "no_rate_count": 0
  },
  "sabo-skirt": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:26:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.1
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-20T01:26:12Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:26:12Z",
+  "last_status": "ok",
+  "name": "Sabo",
+  "no_rate_count": 0
  },
  "saii-resorts": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:26:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.6
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.6
+   }
+  },
+  "current_since": "2026-12-20T01:26:43Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:26:43Z",
+  "last_status": "ok",
+  "name": "Saii Resorts",
+  "no_rate_count": 0
  },
  "saily-esim": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:27:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-20T01:27:15Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:27:15Z",
+  "last_status": "ok",
+  "name": "Saily eSim",
+  "no_rate_count": 0
  },
  "sakuramobile": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:27:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-20T01:27:48Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:27:48Z",
+  "last_status": "ok",
+  "name": "Sakura Mobile",
+  "no_rate_count": 0
  },
  "salvarity": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:28:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T01:28:20Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:28:20Z",
+  "last_status": "ok",
+  "name": "Salvarity",
+  "no_rate_count": 0
  },
  "samsonite": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:28:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-20T01:28:52Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:28:52Z",
+  "last_status": "ok",
+  "name": "Samsonite",
+  "no_rate_count": 0
  },
  "samsung-au": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:29:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-20T01:29:23Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:29:23Z",
+  "last_status": "ok",
+  "name": "Samsung",
+  "no_rate_count": 0
  },
  "samsung-education-store": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:29:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T01:29:54Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:29:54Z",
+  "last_status": "ok",
+  "name": "Samsung Education Store",
+  "no_rate_count": 0
  },
  "sandandsky": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:30:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T01:30:25Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:30:25Z",
+  "last_status": "ok",
+  "name": "Sand & Sky",
+  "no_rate_count": 0,
+  "terms": [
+   "The refer-a-friend mechanic gives your friend $5 off a first order and credits you $5 to spend once they buy.",
+   "Sand & Sky has run a Payday Sale with a sitewide discount, alongside two standing offers: bundles priced below the sum of their parts, and a skin quiz that unlocks a first-order discount code.",
+   "Bundles and value sets are ordinary products in the cart, and the skin quiz unlocks a first-order discount code from the store."
+  ]
  },
  "sasa-cosmetics": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:30:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T01:30:57Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:30:57Z",
+  "last_status": "ok",
+  "name": "SaSa Cosmetics",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "saucony": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:31:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-20T01:31:28Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:31:28Z",
+  "last_status": "ok",
+  "name": "Saucony",
+  "no_rate_count": 0
  },
  "savor-beauty": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:32:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 14.0
+   }
+  },
+  "current_since": "2026-12-20T01:32:00Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:32:00Z",
+  "last_status": "ok",
+  "name": "Savor Beauty",
+  "no_rate_count": 0
  },
  "sea-life-bangkok-aquarium": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:32:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T01:32:31Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:32:31Z",
+  "last_status": "ok",
+  "name": "SEA LIFE Bangkok Aquarium",
+  "no_rate_count": 0
  },
  "sea-life-busan-aquarium": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:33:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-20T01:33:03Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:33:03Z",
+  "last_status": "ok",
+  "name": "SEA LIFE Busan Aquarium",
+  "no_rate_count": 0
  },
  "sea-life-kelly-tarltons-aquarium": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:33:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-20T01:33:34Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:33:34Z",
+  "last_status": "ok",
+  "name": "SEA LIFE Kelly Tarlton’s Aquarium",
+  "no_rate_count": 0
  },
  "sealife-melbourne": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:34:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T01:34:05Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:34:05Z",
+  "last_status": "ok",
+  "name": "SEA LIFE Melbourne Aquarium",
+  "no_rate_count": 0
  },
  "sealife-sunshine-coast": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:34:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.6
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.6
+   }
+  },
+  "current_since": "2026-12-20T01:34:38Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:34:38Z",
+  "last_status": "ok",
+  "name": "SEA LIFE Sunshine Coast Aquarium",
+  "no_rate_count": 0
  },
  "sealife-sydney": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:35:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T01:35:09Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:35:09Z",
+  "last_status": "ok",
+  "name": "SEA LIFE Sydney Aquarium",
+  "no_rate_count": 0
  },
  "segway-ninebot": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:35:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 1.8
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-20T01:35:41Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:35:41Z",
+  "last_status": "ok",
+  "name": "Segway Ninebot",
+  "no_rate_count": 0
  },
  "selfridges": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:36:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-20T01:36:12Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:36:12Z",
+  "last_status": "ok",
+  "name": "Selfridges",
+  "no_rate_count": 0
  },
  "sennheiser": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:36:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-20T01:36:43Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:36:43Z",
+  "last_status": "ok",
+  "name": "Sennheiser",
+  "no_rate_count": 0
  },
  "sensuous": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:37:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.5
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.5
+   }
+  },
+  "current_since": "2026-12-20T01:37:16Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:37:16Z",
+  "last_status": "ok",
+  "name": "Sensuous",
+  "no_rate_count": 0
  },
  "sephora": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:37:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-20T01:37:47Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:37:47Z",
+  "last_status": "ok",
+  "name": "Sephora",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customer means you haven't made any purchase with Sephora online AND offline."
+  ]
  },
  "shark-ninja-australia": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:38:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Tech",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-20T01:38:18Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:38:18Z",
+  "last_status": "ok",
+  "name": "Shark Ninja",
+  "no_rate_count": 0
  },
  "shaver-shop": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:38:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Health & Beauty",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-20T01:38:50Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:38:50Z",
+  "last_status": "ok",
+  "name": "Shaver Shop",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $40 per order",
+   "Capped at $10 per order"
+  ]
  },
  "sheet-society": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:39:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-20T01:39:22Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:39:22Z",
+  "last_status": "ok",
+  "name": "Sheet Society",
+  "no_rate_count": 0
  },
  "sheike": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:39:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-20T01:39:53Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:39:53Z",
+  "last_status": "ok",
+  "name": "SHEIKE",
+  "no_rate_count": 0
  },
  "shein": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:40:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 18.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 18.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 18.0
+   }
+  },
+  "current_since": "2026-12-20T01:40:25Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:40:25Z",
+  "last_status": "ok",
+  "name": "SHEIN",
+  "no_rate_count": 0,
+  "terms": [
+   "SHEIN first order deal AU",
+   "Use the official offers tied to your SHEIN account, such as the first-order discount for new customers, coupons in your account, SHEIN Points and SHEIN CLUB shipping coupons if you are a member."
+  ]
  },
  "sheridan": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:40:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-20T01:40:56Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:40:56Z",
+  "last_status": "ok",
+  "name": "Sheridan",
+  "no_rate_count": 0
  },
  "sheridan-outlet": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:41:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.4
+  },
+  "category": "Home & Living",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-20T01:41:27Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:41:27Z",
+  "last_status": "ok",
+  "name": "Sheridan Outlet",
+  "no_rate_count": 0
  },
  "shiels": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:41:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.8
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.8
+   }
+  },
+  "current_since": "2026-12-20T01:41:59Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:41:59Z",
+  "last_status": "ok",
+  "name": "SHIELS",
+  "no_rate_count": 0,
+  "terms": [
+   "New Customers"
+  ]
  },
  "shoe-warehouse": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:42:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-20T01:42:30Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:42:30Z",
+  "last_status": "ok",
+  "name": "Shoe Warehouse",
+  "no_rate_count": 0
  },
  "shoes-and-sox": {
-  "first_seen": "2026-12-19T05:43:51Z"
+  "best": {
+   "at": "2026-12-20T01:43:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-20T01:43:01Z",
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-20T01:43:01Z",
+  "last_status": "ok",
+  "name": "Shoes & Sox",
+  "no_rate_count": 0
  },
  "shokz": {
   "first_seen": "2026-12-19T05:43:51Z"
