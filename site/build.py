@@ -303,9 +303,11 @@ def chart_svg(hist, now, cur_sym, usual=None, W=720, H=240):
     if not pts:
         return ""
     t0 = parse_iso(pts[0]["from"])
-    t1 = max(now, t0 + dt.timedelta(days=1))
+    span = max(now, t0 + dt.timedelta(days=1)) - t0
+    # room after today, so a change made in the last few hours sits inside the chart, not on its edge
+    t1 = t0 + span + max(span * 0.08, dt.timedelta(hours=3))
     vmax = max(h["headline"]["value"] for h in pts) or 1
-    top = vmax * 1.25
+    top = vmax * 1.3
     L, R, T, B = 48, 12, 16, 30
 
     def x(t):
@@ -330,12 +332,26 @@ def chart_svg(hist, now, cur_sym, usual=None, W=720, H=240):
     uline = ""
     if usual and usual["unit"] == unit:
         uline = f'<line x1="{L}" x2="{W - R}" y1="{y(usual["value"]):.1f}" y2="{y(usual["value"]):.1f}" class="usual"/>'
-    dot = f'<circle cx="{x(now) - 4:.1f}" cy="{y(pts[-1]["headline"]["value"]):.1f}" r="6" class="dot"/>'
+    # a marker where each change happened, and the latest one named
+    marks = ""
+    changes = [(a, b) for a, b in zip(pts, pts[1:]) if a["headline"]["value"] != b["headline"]["value"]]
+    for a, b in changes:
+        marks += f'<circle cx="{x(parse_iso(b["from"])):.1f}" cy="{y(b["headline"]["value"]):.1f}" r="3.5" class="mark"/>'
+    if changes:
+        a, b = changes[-1]
+        cx = x(parse_iso(b["from"]))
+        ty = min(y(a["headline"]["value"]), y(b["headline"]["value"])) - 10
+        anchor = "end" if cx > W * 0.6 else "start"
+        tx = cx - 8 if anchor == "end" else cx + 8
+        marks += (f'<text x="{tx:.1f}" y="{max(ty, T + 10):.1f}" text-anchor="{anchor}" class="note">'
+                  f'{E(nz_date(b["from"]))}: {E(lab(a["headline"]["value"]))} to {E(lab(b["headline"]["value"]))}</text>')
+    xn = x(now)
+    dot = f'<circle cx="{xn:.1f}" cy="{y(pts[-1]["headline"]["value"]):.1f}" r="5.5" class="dot"/>'
     return (
         f'<svg viewBox="0 0 {W} {H}" class="chart" role="img" aria-label="Cashback rate over time">'
-        f'{grid}{uline}<path d="{area}" class="area"/><path d="{" ".join(d)}" class="line"/>{dot}'
+        f'{grid}{uline}<path d="{area}" class="area"/><path d="{" ".join(d)}" class="line"/>{marks}{dot}'
         f'<text x="{L}" y="{H - 8}" class="axis">{E(nz_date(iso(t0)))}</text>'
-        f'<text x="{W - R}" y="{H - 8}" text-anchor="end" class="axis">Today</text></svg>')
+        f'<text x="{min(xn, W - R):.1f}" y="{H - 8}" text-anchor="end" class="axis">Today</text></svg>')
 
 
 REGION_OF: dict[str, str] = {}   # site id -> country code, set in main()

@@ -170,10 +170,60 @@ class Fetcher:
 
 
 def rate_key(rec: dict) -> tuple:
+    """The rate a visitor sees. Standard and upsized figures, and the "Up to" wording, are details
+    of the same rate: a change in them alone is not a rate change."""
     h = rec.get("headline") or {}
-    s = rec.get("standard") or {}
-    u = rec.get("upsized") or {}
-    return (h.get("value"), h.get("unit"), h.get("up_to"), s.get("value"), u.get("value"))
+    return (h.get("value"), h.get("unit"))
+
+
+DETAIL_KEYS = ("headline", "standard", "upsized", "was")
+
+
+def same_rate(a: dict, b: dict) -> bool:
+    return rate_key(a) == rate_key(b) and not (
+        bool(a.get("tiers")) and bool(b.get("tiers")) and tier_key(a) != tier_key(b))
+
+
+def merge_history(hist: list) -> list:
+    """Join neighbouring entries that hold the same rate. Early readings kept standard and upsized
+    figures (some taken from other stores' offers on the page) and counted them as changes."""
+    out: list = []
+    for h in hist:
+        if out and same_rate(out[-1], h):
+            last = out[-1]
+            last["to"] = h.get("to") or last.get("to")
+            for k in DETAIL_KEYS + ("tiers",):
+                if h.get(k):
+                    last[k] = h[k]
+                elif k != "headline":
+                    last.pop(k, None)
+        else:
+            out.append(dict(h))
+    return out
+
+
+HISTORY_VERSION = 2
+
+
+def tidy_histories(site_dir: Path, stores: dict, meta: dict) -> int:
+    """Once per site: merge history entries saved before rate_key ignored details."""
+    if meta.get("history_version") == HISTORY_VERSION:
+        return 0
+    fixed = 0
+    for slug, store in stores.items():
+        p = site_dir / "history" / f"{slug}.json"
+        if not p.exists():
+            continue
+        hist = load_json(p, [])
+        merged = merge_history(hist)
+        if len(merged) != len(hist):
+            save_json(p, merged)
+            fixed += 1
+        if merged:
+            store["changes"] = len(merged) - 1
+            store["current_since"] = merged[-1]["from"]
+    meta["history_version"] = HISTORY_VERSION
+    return fixed
 
 
 def tier_key(rec: dict) -> tuple:
@@ -188,18 +238,18 @@ def record_observation(site_dir: Path, store: dict, slug: str, parsed: dict, t: 
     entry = {k: parsed[k] for k in ("headline", "standard", "upsized", "was", "tiers") if parsed.get(k)}
     # A change in one customer group's rate or cap counts as a change. Older entries recorded
     # before tiers were read have none, so the first tiered reading is not a change by itself.
-    changed = not hist or rate_key(hist[-1]) != rate_key(entry) or (
-        bool(hist[-1].get("tiers")) and bool(entry.get("tiers")) and tier_key(hist[-1]) != tier_key(entry))
+    changed = not hist or not same_rate(hist[-1], entry)
     if changed:
         entry["from"] = iso(t)
         entry["to"] = iso(t)
         hist.append(entry)
     else:
         hist[-1]["to"] = iso(t)
-        if entry.get("tiers"):
-            hist[-1]["tiers"] = entry["tiers"]
-        else:
-            hist[-1].pop("tiers", None)
+        for k in DETAIL_KEYS + ("tiers",):
+            if entry.get(k):
+                hist[-1][k] = entry[k]
+            elif k != "headline":
+                hist[-1].pop(k, None)
     save_json(hist_path, hist)
 
     store["current"] = {k: v for k, v in entry.items() if k not in ("from", "to")}
@@ -263,6 +313,10 @@ def main() -> int:
     if hold and hold > t0:
         print(f"On hold after a refusal until {iso(hold)}, nothing to do")
         return 0
+
+    tidied = tidy_histories(site_dir, stores, meta)
+    if tidied:
+        print(f"Merged repeated entries in {tidied} store histories")
 
     # robots.txt
     fetch = Fetcher(ua, min_delay)

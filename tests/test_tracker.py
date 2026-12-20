@@ -122,6 +122,31 @@ class FeatureTests(unittest.TestCase):
         self.assertEqual(p.parse_store_page(page)["terms"],
                          ["Capped at $40 per item", "Valid for new customers only."])
 
+    def test_detail_only_differences_are_not_changes(self):
+        # early readings stored standard and upsized figures; dropping them is not a rate change
+        import collect
+        hist = [{"from": "2026-12-19T03:26:43Z", "to": "2026-12-19T04:51:47Z",
+                 "headline": {"value": 42.5, "unit": "%", "up_to": False}, "upsized": {"value": 98.0, "unit": "%"}},
+                {"from": "2026-12-20T06:04:55Z", "to": "2026-12-20T06:04:55Z",
+                 "headline": {"value": 42.5, "unit": "%", "up_to": False}},
+                {"from": "2026-12-20T09:08:27Z", "to": "2026-12-20T09:08:27Z",
+                 "headline": {"value": 5.5, "unit": "%", "up_to": False}}]
+        merged = collect.merge_history(hist)
+        self.assertEqual([h["headline"]["value"] for h in merged], [42.5, 5.5])
+        self.assertEqual(merged[0]["to"], "2026-12-20T06:04:55Z")
+        self.assertNotIn("upsized", merged[0])
+        self.assertTrue(collect.same_rate({"headline": {"value": 5, "unit": "%", "up_to": True}},
+                                          {"headline": {"value": 5, "unit": "%", "up_to": False}}))
+
+    def test_chart_leaves_room_after_a_recent_change(self):
+        now = build.dt.datetime(2026, 12, 20, 10, 0, tzinfo=build.dt.timezone.utc)
+        hist = [{"from": "2026-12-19T07:06:56Z", "headline": {"value": 10.0, "unit": "%"}},
+                {"from": "2026-12-20T09:08:27Z", "headline": {"value": 5.5, "unit": "%"}}]
+        svg = build.chart_svg(hist, now, "$", W=400, H=190)
+        self.assertIn("10% to 5.5%", svg)
+        dot = build.re.search(r'class="line"/>.*?<circle cx="([\d.]+)"[^>]*class="dot"', svg)
+        self.assertLess(float(dot.group(1)), 400 - 12 - 10)
+
     def test_rate_changes_ignore_tier_updates(self):
         a = run("2026-12-01T00:00:00Z", 5)
         b = dict(run("2026-12-02T00:00:00Z", 5), standard={"value": 1.0, "unit": "%"})
