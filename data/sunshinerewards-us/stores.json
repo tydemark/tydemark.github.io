@@ -6931,124 +6931,814 @@
   ]
  },
  "journeys": {
+  "best": {
+   "at": "2026-12-21T13:13:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T13:13:04Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Journeys/"
+  "last_checked": "2026-12-21T13:13:04Z",
+  "last_status": "ok",
+  "name": "Journeys",
+  "no_rate_count": 0,
+  "path": "/shopping/Journeys/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "joyorganics": {
+  "best": {
+   "at": "2026-12-21T13:13:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 13.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 13.0
+   }
+  },
+  "current_since": "2026-12-21T13:13:54Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/JoyOrganics/"
+  "last_checked": "2026-12-21T13:13:54Z",
+  "last_status": "ok",
+  "name": "Joy Organics",
+  "no_rate_count": 0,
+  "path": "/shopping/JoyOrganics/",
+  "terms": [
+   "Earn 13% back on purchases."
+  ]
  },
  "junkfoodclothing": {
+  "best": {
+   "at": "2026-12-21T13:14:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T13:14:45Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/JunkFoodClothing/"
+  "last_checked": "2026-12-21T13:14:45Z",
+  "last_status": "ok",
+  "name": "Junk Food Clothing",
+  "no_rate_count": 0,
+  "path": "/shopping/JunkFoodClothing/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "justice": {
+  "best": {
+   "at": "2026-12-21T13:15:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T13:15:35Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Justice/"
+  "last_checked": "2026-12-21T13:15:35Z",
+  "last_status": "ok",
+  "name": "Justice",
+  "no_rate_count": 0,
+  "path": "/shopping/Justice/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "kazootoys": {
+  "best": {
+   "at": "2026-12-21T13:16:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T13:16:25Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/KazooToys/"
+  "last_checked": "2026-12-21T13:16:25Z",
+  "last_status": "ok",
+  "name": "Kazoo Toys",
+  "no_rate_count": 0,
+  "path": "/shopping/KazooToys/",
+  "terms": [
+   "Earn 2.5% back on purchases."
+  ]
  },
  "kennethcole": {
+  "best": {
+   "at": "2026-12-21T13:17:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T13:17:16Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/KennethCole/"
+  "last_checked": "2026-12-21T13:17:16Z",
+  "last_status": "ok",
+  "name": "Kenneth Cole",
+  "no_rate_count": 0,
+  "path": "/shopping/KennethCole/",
+  "terms": [
+   "Earn 6% back on purchases."
+  ]
  },
  "keurig": {
+  "best": {
+   "at": "2026-12-21T13:18:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:18:06Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Keurig/"
+  "last_checked": "2026-12-21T13:18:06Z",
+  "last_status": "ok",
+  "name": "Keurig",
+  "no_rate_count": 0,
+  "path": "/shopping/Keurig/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "keyeats": {
+  "best": {
+   "at": "2026-12-21T13:18:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T13:18:56Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/KeyEats/"
+  "last_checked": "2026-12-21T13:18:56Z",
+  "last_status": "ok",
+  "name": "KEYTO",
+  "no_rate_count": 0,
+  "path": "/shopping/KeyEats/",
+  "terms": [
+   "Earn 5% cash back on purchases."
+  ]
  },
  "kindsnacks": {
+  "best": {
+   "at": "2026-12-21T13:19:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:19:47Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/KINDSnacks/"
+  "last_checked": "2026-12-21T13:19:47Z",
+  "last_status": "ok",
+  "name": "KIND Snacks",
+  "no_rate_count": 0,
+  "path": "/shopping/KINDSnacks/",
+  "terms": [
+   "Earn 2% cash back on purchases."
+  ]
  },
  "kitchenuniverse": {
+  "best": {
+   "at": "2026-12-21T13:20:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T13:20:37Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/KitchenUniverse/"
+  "last_checked": "2026-12-21T13:20:37Z",
+  "last_status": "ok",
+  "name": "Kitchen Universe",
+  "no_rate_count": 0,
+  "path": "/shopping/KitchenUniverse/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "kiwico": {
+  "best": {
+   "at": "2026-12-21T13:21:27Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T13:21:27Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/KiwiCo/"
+  "last_checked": "2026-12-21T13:21:27Z",
+  "last_status": "ok",
+  "name": "KiwiCo",
+  "no_rate_count": 0,
+  "path": "/shopping/KiwiCo/",
+  "terms": [
+   "Earn $5 back on the purchase of a subscription and 5% back on everything else."
+  ]
  },
  "kiyonnaklothing": {
+  "best": {
+   "at": "2026-12-21T13:22:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T13:22:18Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/KiyonnaKlothing/"
+  "last_checked": "2026-12-21T13:22:18Z",
+  "last_status": "ok",
+  "name": "Kiyonna Klothing",
+  "no_rate_count": 0,
+  "path": "/shopping/KiyonnaKlothing/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "kohls": {
+  "best": {
+   "at": "2026-12-21T13:23:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:23:08Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Kohls/"
+  "last_checked": "2026-12-21T13:23:08Z",
+  "last_status": "ok",
+  "name": "Kohl's",
+  "no_rate_count": 0,
+  "path": "/shopping/Kohls/",
+  "terms": [
+   "Earn 2% back on purchases, including physical gift cards but excluding Nutribullets, KitchenAid, gaming systems, Nintendo, Beats, Floorcare, Vans, Skechers, Izod, Grand Slam, Carters, JLab, Apple, BISSELL, Google, and hi"
+  ]
  },
  "krupsonlinestore": {
+  "best": {
+   "at": "2026-12-21T13:23:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T13:23:58Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/KrupsOnlineStore/"
+  "last_checked": "2026-12-21T13:23:58Z",
+  "last_status": "ok",
+  "name": "Krups Online Store",
+  "no_rate_count": 0,
+  "path": "/shopping/KrupsOnlineStore/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "landsend": {
+  "best": {
+   "at": "2026-12-21T13:24:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T13:24:49Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LandsEnd/"
+  "last_checked": "2026-12-21T13:24:49Z",
+  "last_status": "ok",
+  "name": "Lands' End",
+  "no_rate_count": 0,
+  "path": "/shopping/LandsEnd/",
+  "terms": [
+   "Earn 1% back on purchases."
+  ]
  },
  "lanebryant": {
+  "best": {
+   "at": "2026-12-21T13:25:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T13:25:39Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LaneBryant/"
+  "last_checked": "2026-12-21T13:25:39Z",
+  "last_status": "ok",
+  "name": "Lane Bryant",
+  "no_rate_count": 0,
+  "path": "/shopping/LaneBryant/",
+  "terms": [
+   "Earn 1% back on purchases."
+  ]
  },
  "layla": {
+  "best": {
+   "at": "2026-12-21T13:26:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T13:26:29Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Layla/"
+  "last_checked": "2026-12-21T13:26:29Z",
+  "last_status": "ok",
+  "name": "Layla",
+  "no_rate_count": 0,
+  "path": "/shopping/Layla/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "leesa": {
+  "best": {
+   "at": "2026-12-21T13:27:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T13:27:19Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Leesa/"
+  "last_checked": "2026-12-21T13:27:19Z",
+  "last_status": "ok",
+  "name": "Leesa",
+  "no_rate_count": 0,
+  "path": "/shopping/Leesa/",
+  "terms": [
+   "Earn 1% cash back on purchases."
+  ]
  },
  "lego": {
+  "best": {
+   "at": "2026-12-21T13:28:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:28:10Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LEGO/"
+  "last_checked": "2026-12-21T13:28:10Z",
+  "last_status": "ok",
+  "name": "LEGO",
+  "no_rate_count": 0,
+  "path": "/shopping/LEGO/",
+  "terms": [
+   "Earn 2% back on purchases. (Excludes gift certificates and subscriptions)"
+  ]
  },
  "lenovo": {
+  "best": {
+   "at": "2026-12-21T13:29:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T13:29:00Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Lenovo/"
+  "last_checked": "2026-12-21T13:29:00Z",
+  "last_status": "ok",
+  "name": "Lenovo",
+  "no_rate_count": 0,
+  "path": "/shopping/Lenovo/",
+  "terms": [
+   "Earn 1% cash back on purchases. (excludes Outlet sales)"
+  ]
  },
  "lenscrafters": {
+  "best": {
+   "at": "2026-12-21T13:29:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:29:50Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LensCrafters/"
+  "last_checked": "2026-12-21T13:29:50Z",
+  "last_status": "ok",
+  "name": "LensCrafters",
+  "no_rate_count": 0,
+  "path": "/shopping/LensCrafters/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "libertytax": {
+  "best": {
+   "at": "2026-12-21T13:30:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 13.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 13.0
+   }
+  },
+  "current_since": "2026-12-21T13:30:40Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LibertyTax/"
+  "last_checked": "2026-12-21T13:30:40Z",
+  "last_status": "ok",
+  "name": "Liberty Tax",
+  "no_rate_count": 0,
+  "path": "/shopping/LibertyTax/",
+  "terms": [
+   "Earn 13% cash back when you complete an IRS accepted tax return."
+  ]
  },
  "lids": {
+  "best": {
+   "at": "2026-12-21T13:31:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T13:31:31Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Lids/"
+  "last_checked": "2026-12-21T13:31:31Z",
+  "last_status": "ok",
+  "name": "Lids",
+  "no_rate_count": 0,
+  "path": "/shopping/Lids/",
+  "terms": [
+   "Earn 3% back on purchases. (excludes Topps Cards and clearance)"
+  ]
  },
  "lifestride": {
+  "best": {
+   "at": "2026-12-21T13:32:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:32:21Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LifeStride/"
+  "last_checked": "2026-12-21T13:32:21Z",
+  "last_status": "ok",
+  "name": "LifeStride.com",
+  "no_rate_count": 0,
+  "path": "/shopping/LifeStride/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "lightingever": {
+  "best": {
+   "at": "2026-12-21T13:33:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T13:33:11Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LightingEVER/"
+  "last_checked": "2026-12-21T13:33:11Z",
+  "last_status": "ok",
+  "name": "Lighting EVER",
+  "no_rate_count": 0,
+  "path": "/shopping/LightingEVER/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "lightinthebox": {
+  "best": {
+   "at": "2026-12-21T13:34:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T13:34:02Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LightInTheBox/"
+  "last_checked": "2026-12-21T13:34:02Z",
+  "last_status": "ok",
+  "name": "LightInTheBox",
+  "no_rate_count": 0,
+  "path": "/shopping/LightInTheBox/",
+  "terms": [
+   "Earn 6% back on purchases."
+  ]
  },
  "lillianvernon": {
+  "best": {
+   "at": "2026-12-21T13:34:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T13:34:52Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LillianVernon/"
+  "last_checked": "2026-12-21T13:34:52Z",
+  "last_status": "ok",
+  "name": "Lillian Vernon",
+  "no_rate_count": 0,
+  "path": "/shopping/LillianVernon/",
+  "terms": [
+   "Earn 1% cash back on purchases."
+  ]
  },
  "limecrime": {
+  "best": {
+   "at": "2026-12-21T13:35:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T13:35:42Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LimeCrime/"
+  "last_checked": "2026-12-21T13:35:42Z",
+  "last_status": "ok",
+  "name": "Lime Crime",
+  "no_rate_count": 0,
+  "path": "/shopping/LimeCrime/",
+  "terms": [
+   "Earn 3% cash back on purchases."
+  ]
  },
  "limogesjewelry": {
+  "best": {
+   "at": "2026-12-21T13:36:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T13:36:32Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LimogesJewelry/"
+  "last_checked": "2026-12-21T13:36:32Z",
+  "last_status": "ok",
+  "name": "Limoges Jewelry",
+  "no_rate_count": 0,
+  "path": "/shopping/LimogesJewelry/",
+  "terms": [
+   "Earn 6% back on purchases."
+  ]
  },
  "littlegiantladders": {
+  "best": {
+   "at": "2026-12-21T13:37:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T13:37:23Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/LittleGiantLadders/"
+  "last_checked": "2026-12-21T13:37:23Z",
+  "last_status": "ok",
+  "name": "Little Giant Ladders",
+  "no_rate_count": 0,
+  "path": "/shopping/LittleGiantLadders/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "liveandsleepmattress": {
   "first_seen": "2026-12-21T03:39:53Z",
