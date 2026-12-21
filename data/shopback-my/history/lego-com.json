@@ -1,0 +1,27 @@
+[
+ {
+  "from": "2026-12-21T05:19:57Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "tiers": [
+   {
+    "label": "Other Items",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "Exclusives",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-21T05:19:57Z"
+ }
+]

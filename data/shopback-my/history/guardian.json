@@ -1,0 +1,27 @@
+[
+ {
+  "from": "2026-12-21T05:10:20Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 2.8
+  },
+  "tiers": [
+   {
+    "label": "New Customer",
+    "rate": {
+     "unit": "%",
+     "value": 2.8
+    }
+   },
+   {
+    "label": "Existing Customer",
+    "rate": {
+     "unit": "%",
+     "value": 2.1
+    }
+   }
+  ],
+  "to": "2026-12-21T05:10:20Z"
+ }
+]
