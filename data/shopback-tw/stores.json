@@ -14230,19 +14230,123 @@
   "no_rate_count": 0
  },
  "toyselect": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T19:58:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T19:58:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T19:58:41Z",
+  "last_status": "ok",
+  "name": "ToySelect 拓伊生活",
+  "no_rate_count": 0
  },
  "travel-needs": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T19:59:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T19:59:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T19:59:20Z",
+  "last_status": "ok",
+  "name": "旅行必需 Travel Needs",
+  "no_rate_count": 0
  },
  "traveloka": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T19:59:59Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 12.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-21T19:59:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T19:59:59Z",
+  "last_status": "ok",
+  "name": "Traveloka",
+  "no_rate_count": 0
  },
  "tripadvisor": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:00:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T20:00:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:00:39Z",
+  "last_status": "ok",
+  "name": "Tripadvisor",
+  "no_rate_count": 0
  },
  "tripbaa": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:01:18Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T20:01:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:01:18Z",
+  "last_status": "ok",
+  "name": "Tripbaa 趣吧！",
+  "no_rate_count": 0
  },
  "tripcom": {
   "best": {
@@ -14269,28 +14373,196 @@
   "no_rate_count": 0
  },
  "tripo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:01:57Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 40.0
+  },
+  "category": "工具服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 40.0
+   }
+  },
+  "current_since": "2026-12-21T20:01:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:01:57Z",
+  "last_status": "ok",
+  "name": "Tripo",
+  "no_rate_count": 0
  },
  "tripresso": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:02:36Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T20:02:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:02:36Z",
+  "last_status": "ok",
+  "name": "旅遊咖 Tripresso",
+  "no_rate_count": 0
  },
  "trivago": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:03:15Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-21T20:03:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:03:15Z",
+  "last_status": "ok",
+  "name": "Trivago",
+  "no_rate_count": 0
  },
  "trplus": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:03:55Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "傢俱裝飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T20:03:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:03:55Z",
+  "last_status": "ok",
+  "name": "特力屋線上購物",
+  "no_rate_count": 0
  },
  "ttvshopping": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:04:34Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "綜合購物",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T20:04:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:04:34Z",
+  "last_status": "ok",
+  "name": "真享購TTVSHOPPING",
+  "no_rate_count": 0
  },
  "tumi": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:05:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T20:05:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:05:14Z",
+  "last_status": "ok",
+  "name": "Tumi",
+  "no_rate_count": 0
  },
  "turkishairlines": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:05:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.25
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.25
+   }
+  },
+  "current_since": "2026-12-21T20:05:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:05:53Z",
+  "last_status": "ok",
+  "name": "土耳其航空 (Turkish Airlines)",
+  "no_rate_count": 0
  },
  "twowgo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:06:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T20:06:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:06:32Z",
+  "last_status": "ok",
+  "name": "twowgo",
+  "no_rate_count": 0
  },
  "uber": {
   "best": {
@@ -14341,13 +14613,76 @@
   "no_rate_count": 0
  },
  "ubigi": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:07:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T20:07:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:07:12Z",
+  "last_status": "ok",
+  "name": "Ubigi",
+  "no_rate_count": 0
  },
  "udemy": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:07:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "線上學習",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T20:07:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:07:51Z",
+  "last_status": "ok",
+  "name": "Udemy",
+  "no_rate_count": 0
  },
  "under-amour": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:08:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T20:08:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:08:30Z",
+  "last_status": "ok",
+  "name": "Under Armour",
+  "no_rate_count": 0
  },
  "uni-prosperity": {
   "best": {
@@ -14398,49 +14733,381 @@
   "no_rate_count": 0
  },
  "unitravel": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:09:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T20:09:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:09:09Z",
+  "last_status": "ok",
+  "name": "旅天下 (Uni travel)",
+  "no_rate_count": 0
  },
  "urmart": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:09:49Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   },
+   "tiers": [
+    {
+     "label": "營養保健",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "素食蛋白粉",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    },
+    {
+     "label": "植物奶",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T20:09:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:09:49Z",
+  "last_status": "ok",
+  "name": "Urmart",
+  "no_rate_count": 0
  },
  "vayalife": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:10:28Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.5
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-21T20:10:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:10:28Z",
+  "last_status": "ok",
+  "name": "vaya",
+  "no_rate_count": 0
  },
  "verybuy": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:11:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T20:11:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:11:08Z",
+  "last_status": "ok",
+  "name": "VeryBuy Fashion",
+  "no_rate_count": 0
  },
  "video-friday": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:11:46Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.5
+  },
+  "category": "工具服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-21T20:11:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:11:46Z",
+  "last_status": "ok",
+  "name": "遠傳 friDay影音",
+  "no_rate_count": 0
  },
  "vigoway": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:12:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T20:12:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:12:26Z",
+  "last_status": "ok",
+  "name": "威客維 VIGOWAY",
+  "no_rate_count": 0
  },
  "vilebrequin": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:13:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T20:13:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:13:05Z",
+  "last_status": "ok",
+  "name": "Vilebrequin",
+  "no_rate_count": 0
  },
  "vinaera": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:13:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T20:13:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:13:44Z",
+  "last_status": "ok",
+  "name": "Vinaera",
+  "no_rate_count": 0
  },
  "viyas": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:14:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.5
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.5
+   }
+  },
+  "current_since": "2026-12-21T20:14:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:14:24Z",
+  "last_status": "ok",
+  "name": "VIYA's 薇亞絲",
+  "no_rate_count": 0
  },
  "voicetube": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:15:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "線上學習",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T20:15:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:15:03Z",
+  "last_status": "ok",
+  "name": "voicetube",
+  "no_rate_count": 0
  },
  "voye": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:15:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 16.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 16.0
+   }
+  },
+  "current_since": "2026-12-21T20:15:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:15:42Z",
+  "last_status": "ok",
+  "name": "VOYE",
+  "no_rate_count": 0
  },
  "vskin": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:16:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "美容體驗",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T20:16:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:16:21Z",
+  "last_status": "ok",
+  "name": "Vanicream 薇霓肌本",
+  "no_rate_count": 0
  },
  "vtgtestmerchanttw": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:17:01Z",
+  "last_status": "no_rate",
+  "name": "VTG Test Merchant - TW",
+  "no_rate_count": 1
  },
  "walkplus": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:17:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T20:17:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:17:40Z",
+  "last_status": "ok",
+  "name": "織步加 Walkplus",
+  "no_rate_count": 0
  },
  "wantku": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:18:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T20:18:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:18:20Z",
+  "last_status": "ok",
+  "name": "MUW 玩酷子弟",
+  "no_rate_count": 0
  },
  "watsons": {
   "best": {
@@ -14467,22 +15134,148 @@
   "no_rate_count": 0
  },
  "waysim": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:18:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T20:18:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:18:59Z",
+  "last_status": "ok",
+  "name": "威訊 (Waysim)",
+  "no_rate_count": 0
  },
  "wealthshop888": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:19:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T20:19:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:19:39Z",
+  "last_status": "ok",
+  "name": "財神小舖",
+  "no_rate_count": 0
  },
  "weider": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:20:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T20:20:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:20:18Z",
+  "last_status": "ok",
+  "name": "威德保健食品 Weider",
+  "no_rate_count": 0
  },
  "well-come": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:20:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T20:20:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:20:57Z",
+  "last_status": "ok",
+  "name": "Well-Come 好吉康健身志業",
+  "no_rate_count": 0
  },
  "wevideo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:21:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "工具服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T20:21:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:21:36Z",
+  "last_status": "ok",
+  "name": "WeVideo",
+  "no_rate_count": 0
  },
  "wgroup": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:22:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T20:22:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:22:15Z",
+  "last_status": "ok",
+  "name": "風車生活",
+  "no_rate_count": 0
  },
  "wifi-rental-tw": {
   "best": {
@@ -14509,13 +15302,76 @@
   "no_rate_count": 0
  },
  "wild-cosmetics": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:22:54Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.4
+  },
+  "category": "美容體驗",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.4
+   }
+  },
+  "current_since": "2026-12-21T20:22:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:22:54Z",
+  "last_status": "ok",
+  "name": "Wild Cosmetics",
+  "no_rate_count": 0
  },
  "worker360": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:23:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "線上學習",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T20:23:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:23:34Z",
+  "last_status": "ok",
+  "name": "窩課360",
+  "no_rate_count": 0
  },
  "world-esim": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T20:24:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-21T20:24:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T20:24:13Z",
+  "last_status": "ok",
+  "name": "World eSIM",
+  "no_rate_count": 0
  },
  "worldfirst": {
   "first_seen": "2026-12-21T03:39:44Z"
