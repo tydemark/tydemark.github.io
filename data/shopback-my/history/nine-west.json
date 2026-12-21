@@ -1,0 +1,27 @@
+[
+ {
+  "from": "2026-12-21T21:58:58Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "tiers": [
+   {
+    "label": "Full Price Items",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "On Sale Items",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-21T21:58:58Z"
+ }
+]
