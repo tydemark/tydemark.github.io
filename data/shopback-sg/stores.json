@@ -25,10 +25,11 @@
  },
  "3inute-sg": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:59:28Z",
+  "last_checked": "2026-12-21T09:30:50Z",
   "last_status": "no_rate",
   "name": "3inute",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T09:30:50Z"
  },
  "4sesim": {
   "best": {
@@ -49,16 +50,10 @@
   "current_since": "2026-12-19T03:26:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:00:07Z",
+  "last_checked": "2026-12-21T09:31:49Z",
   "last_status": "ok",
   "name": "4S eSim",
-  "no_rate_count": 0,
-  "terms": [
-   {
-    "lead": "Take note",
-    "text": "Use promo code 4SLIPOL to enjoy 15% off on your first order."
-   }
-  ]
+  "no_rate_count": 0
  },
  "5-luxe-scents-singapore": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -135,7 +130,7 @@
   "current_since": "2026-12-19T03:36:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:05:15Z",
+  "last_checked": "2026-12-21T09:32:48Z",
   "last_status": "ok",
   "name": "Abrand Jeans",
   "no_rate_count": 0
@@ -159,7 +154,7 @@
   "current_since": "2026-12-19T03:37:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:05:54Z",
+  "last_checked": "2026-12-21T09:33:46Z",
   "last_status": "ok",
   "name": "Accor Live Limitless",
   "no_rate_count": 0
@@ -183,16 +178,10 @@
   "current_since": "2026-12-19T03:37:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:06:32Z",
+  "last_checked": "2026-12-21T09:34:45Z",
   "last_status": "ok",
   "name": "ALL Accor+",
-  "no_rate_count": 0,
-  "terms": [
-   "Apply via accorplus.com/sg and activate ShopBack through the ShopBack Accor Plus merchant page to earn Cashback on eligible new signups.",
-   "New members joining after 30 September 2026 pay the S$329 rate.",
-   "Signup often bundles a promotional dining voucher for new members.",
-   "Accor Plus signup promotions run throughout the year with recurring dining-voucher bundle offers (recent example: S$40 dining voucher for new members signing up by 7 September 2026)."
-  ]
+  "no_rate_count": 0
  },
  "acryan": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -212,10 +201,11 @@
  },
  "activities": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:08:28Z",
+  "last_checked": "2026-12-21T09:35:44Z",
   "last_status": "no_rate",
   "name": "Activities",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T09:35:44Z"
  },
  "actually": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -244,14 +234,10 @@
   "current_since": "2026-12-19T03:40:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:09:45Z",
+  "last_checked": "2026-12-21T09:36:43Z",
   "last_status": "ok",
   "name": "Adaptabledesk",
-  "no_rate_count": 0,
-  "terms": [
-   "Exchanges are allowed if you request within 7 days of delivery or collection and the product is unused, unassembled and in undamaged original packaging with all parts and manuals.",
-   "Defective items are exchanged one for one, and cosmetic defects must be raised within 7 days."
-  ]
+  "no_rate_count": 0
  },
  "adidas": {
   "best": {
@@ -272,14 +258,10 @@
   "current_since": "2026-12-19T03:40:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:10:23Z",
+  "last_checked": "2026-12-21T09:37:42Z",
   "last_status": "ok",
   "name": "Adidas",
-  "no_rate_count": 0,
-  "terms": [
-   "Capped at $30 per order",
-   "Adidas Singapore accepts online-order returns within 30 days of delivery for change-of-mind, with the 30-day window starting on the day the final parcel is received for multi-parcel orders."
-  ]
+  "no_rate_count": 0
  },
  "adlina-anis": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -301,20 +283,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 30.0
    }
   },
   "current_since": "2026-12-19T03:42:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:11:41Z",
+  "last_checked": "2026-12-21T09:38:42Z",
   "last_status": "ok",
   "name": "Adobe",
-  "no_rate_count": 0,
-  "terms": [
-   "Discounts typically hit Creative Cloud All Apps annual plans for both new subscribers and lapsed users returning, with student pricing sometimes discounted further for verified users."
-  ]
+  "no_rate_count": 0
  },
  "adonis-beauty": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -3143,7 +3122,7 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 6.0
    },
    "tiers": [
@@ -3166,7 +3145,7 @@
   "current_since": "2026-12-20T17:19:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T02:10:15Z",
+  "last_checked": "2026-12-21T09:39:41Z",
   "last_status": "ok",
   "name": "Cotton On",
   "no_rate_count": 0
@@ -7631,7 +7610,7 @@
   "current_since": "2026-12-20T17:19:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T02:11:36Z",
+  "last_checked": "2026-12-21T09:40:40Z",
   "last_status": "ok",
   "name": "Kiehl's",
   "no_rate_count": 0
@@ -15853,7 +15832,7 @@
   "current_since": "2026-12-20T08:00:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:00:47Z",
+  "last_checked": "2026-12-21T09:16:04Z",
   "last_status": "ok",
   "name": "Western Union",
   "no_rate_count": 0
@@ -15891,20 +15870,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.0
    }
   },
   "current_since": "2026-12-20T08:03:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:03:24Z",
+  "last_checked": "2026-12-21T09:17:03Z",
   "last_status": "ok",
   "name": "White Fox",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customer"
-  ]
+  "no_rate_count": 0
  },
  "wild-sg": {
   "best": {
@@ -15918,20 +15894,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 8.4
    }
   },
   "current_since": "2026-12-20T08:04:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:04:03Z",
+  "last_checked": "2026-12-21T09:18:02Z",
   "last_status": "ok",
   "name": "Wild Cosmetics",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customers"
-  ]
+  "no_rate_count": 0
  },
  "wilde-beauty-and-cosmetics": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -15994,20 +15967,17 @@
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
     "value": 100.0
    }
   },
   "current_since": "2026-12-20T08:09:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:09:14Z",
+  "last_checked": "2026-12-21T09:19:01Z",
   "last_status": "ok",
   "name": "WorldFirst",
-  "no_rate_count": 0,
-  "terms": [
-   "Set-up, subscription and monthly fees are published as $0 with no minimum balance."
-  ]
+  "no_rate_count": 0
  },
  "wps-sg": {
   "best": {
@@ -16021,20 +15991,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 31.0
    }
   },
   "current_since": "2026-12-20T08:09:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:09:55Z",
+  "last_checked": "2026-12-21T09:20:01Z",
   "last_status": "ok",
   "name": "WPS",
-  "no_rate_count": 0,
-  "terms": [
-   "Paid Subscription (New User)"
-  ]
+  "no_rate_count": 0
  },
  "wray-crafted": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -16084,7 +16051,7 @@
   "current_since": "2026-12-20T08:12:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:12:29Z",
+  "last_checked": "2026-12-21T09:21:01Z",
   "last_status": "ok",
   "name": "Xandro Lab",
   "no_rate_count": 0
@@ -16108,13 +16075,10 @@
   "current_since": "2026-12-20T08:13:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:13:07Z",
+  "last_checked": "2026-12-21T09:22:00Z",
   "last_status": "ok",
   "name": "Xero",
-  "no_rate_count": 0,
-  "terms": [
-   "Xero offers a 30-day free trial for new customers (typically requires a credit card at signup for post-trial billing continuity)."
-  ]
+  "no_rate_count": 0
  },
  "xiaomi-sg": {
   "best": {
@@ -16128,14 +16092,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 1.8
    }
   },
   "current_since": "2026-12-20T08:13:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:13:46Z",
+  "last_checked": "2026-12-21T09:22:59Z",
   "last_status": "ok",
   "name": "Xiaomi",
   "no_rate_count": 0
@@ -16159,7 +16123,7 @@
   "current_since": "2026-12-20T08:14:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:14:25Z",
+  "last_checked": "2026-12-21T09:23:58Z",
   "last_status": "ok",
   "name": "Xplori",
   "no_rate_count": 0
@@ -16250,7 +16214,7 @@
   "current_since": "2026-12-20T08:20:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:20:54Z",
+  "last_checked": "2026-12-21T09:24:57Z",
   "last_status": "ok",
   "name": "Yoho Mobile",
   "no_rate_count": 0
@@ -16274,23 +16238,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.0
    }
   },
   "current_since": "2026-12-20T08:22:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:22:13Z",
+  "last_checked": "2026-12-21T09:25:56Z",
   "last_status": "ok",
   "name": "YoloFoods",
-  "no_rate_count": 0,
-  "terms": [
-   "Subscription typically carries a first-order discount for new customers via newsletter code, and periodic sitewide promo windows (birthday, festival).",
-   "First-order depth varies by campaign; hedge on the specific percentage until you check the current landing page.",
-   "Retail pricing may differ from direct yolofoods.sg subscription pricing (subscription typically offers first-order discount and bundle pricing).",
-   "Cashback rates vary by first-time versus recurring subscription and promotional period."
-  ]
+  "no_rate_count": 0
  },
  "yoox-com": {
   "best": {
@@ -16311,7 +16269,7 @@
   "current_since": "2026-12-20T08:22:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:22:52Z",
+  "last_checked": "2026-12-21T09:26:55Z",
   "last_status": "ok",
   "name": "Yoox",
   "no_rate_count": 0
@@ -16335,13 +16293,10 @@
   "current_since": "2026-12-20T08:23:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:23:31Z",
+  "last_checked": "2026-12-21T09:27:54Z",
   "last_status": "ok",
   "name": "Young Hearts",
-  "no_rate_count": 0,
-  "terms": [
-   "Try on in-store where possible for first-order fit reference."
-  ]
+  "no_rate_count": 0
  },
  "young-hungry-free": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -16390,7 +16345,7 @@
   "current_since": "2026-12-20T08:54:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:54:58Z",
+  "last_checked": "2026-12-21T09:28:53Z",
   "last_status": "ok",
   "name": "Yves Rocher US & CA",
   "no_rate_count": 0
@@ -16438,7 +16393,7 @@
   "current_since": "2026-12-20T08:56:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T08:56:16Z",
+  "last_checked": "2026-12-21T09:29:51Z",
   "last_status": "ok",
   "name": "zChocolat",
   "no_rate_count": 0
