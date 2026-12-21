@@ -4198,37 +4198,165 @@
   "no_rate_count": 1
  },
  "go-city": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T15:58:42Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   },
+   "tiers": [
+    {
+     "label": "No Voucher Code",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "With Voucher Code",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T15:58:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:58:42Z",
+  "last_status": "ok",
+  "name": "Go City",
+  "no_rate_count": 0
  },
  "godaddy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T15:59:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T15:59:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:59:21Z",
+  "last_status": "ok",
+  "name": "GoDaddy.com",
+  "no_rate_count": 0
  },
  "gohub": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T16:00:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-21T16:00:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:00:00Z",
+  "last_status": "ok",
+  "name": "Gohub",
+  "no_rate_count": 0
  },
  "golden-screen-cinemas": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:00:39Z",
+  "last_status": "no_rate",
+  "name": "Golden Screen Cinemas",
+  "no_rate_count": 1
  },
  "good-life-360": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:01:18Z",
+  "last_status": "no_rate",
+  "name": "Good Life 360",
+  "no_rate_count": 1
  },
  "good-pair-socks": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:01:56Z",
+  "last_status": "no_rate",
+  "name": "Good Pair Socks",
+  "no_rate_count": 1
  },
  "goodlanekl": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:02:34Z",
+  "last_status": "no_rate",
+  "name": "goodlanekl",
+  "no_rate_count": 1
  },
  "google-workspace-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T16:03:13Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 56.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 56.0
+   }
+  },
+  "current_since": "2026-12-21T16:03:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:03:13Z",
+  "last_status": "ok",
+  "name": "Google Workspace",
+  "no_rate_count": 0
  },
  "goritta": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:03:51Z",
+  "last_status": "no_rate",
+  "name": "Goritta Camping Store",
+  "no_rate_count": 1
  },
  "grand-floral-art-studio": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:04:30Z",
+  "last_status": "no_rate",
+  "name": "Grand floral art studio",
+  "no_rate_count": 1
  },
  "great-time": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:05:08Z",
+  "last_status": "no_rate",
+  "name": "Great Time",
+  "no_rate_count": 1
  },
  "guardian": {
   "best": {
@@ -4271,49 +4399,164 @@
   "no_rate_count": 0
  },
  "guess": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:05:47Z",
+  "last_status": "no_rate",
+  "name": "Guess MY",
+  "no_rate_count": 1
  },
  "guitarlicious": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:06:25Z",
+  "last_status": "no_rate",
+  "name": "GUITARLICIOUS",
+  "no_rate_count": 1
  },
  "gung-jewellery": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:07:04Z",
+  "last_status": "no_rate",
+  "name": "Gung Jewellery",
+  "no_rate_count": 1
  },
  "habra": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:07:42Z",
+  "last_status": "no_rate",
+  "name": "HABRA",
+  "no_rate_count": 1
  },
  "hajra-online": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:08:20Z",
+  "last_status": "no_rate",
+  "name": "Hajra Online",
+  "no_rate_count": 1
  },
  "hajuwa": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:08:59Z",
+  "last_status": "no_rate",
+  "name": "Hajuwa",
+  "no_rate_count": 1
  },
  "handmade-heroes-malaysia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:09:38Z",
+  "last_status": "no_rate",
+  "name": "Handmade Heroes Malaysia",
+  "no_rate_count": 1
  },
  "hao-home": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:10:16Z",
+  "last_status": "no_rate",
+  "name": "Hao Home",
+  "no_rate_count": 1
  },
  "happikloth": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:10:55Z",
+  "last_status": "no_rate",
+  "name": "happi.kloth",
+  "no_rate_count": 1
  },
  "hause-living": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:11:33Z",
+  "last_status": "no_rate",
+  "name": "Hause Living",
+  "no_rate_count": 1
  },
  "haute-binti-muslimah": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:12:11Z",
+  "last_status": "no_rate",
+  "name": "Haute Binti Muslimah",
+  "no_rate_count": 1
  },
  "havaianas": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T16:12:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T16:12:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:12:50Z",
+  "last_status": "ok",
+  "name": "Havaianas",
+  "no_rate_count": 0
  },
  "haydena": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:13:28Z",
+  "last_status": "no_rate",
+  "name": "Haydena",
+  "no_rate_count": 1
  },
  "hbx": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T16:14:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.4
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.4
+   }
+  },
+  "current_since": "2026-12-21T16:14:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:14:07Z",
+  "last_status": "ok",
+  "name": "HBX",
+  "no_rate_count": 0
  },
  "headout": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T16:14:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T16:14:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:14:46Z",
+  "last_status": "ok",
+  "name": "Headout",
+  "no_rate_count": 0
  },
  "health-lane-family-pharmacy": {
   "first_seen": "2026-12-21T03:39:43Z",
@@ -4321,28 +4564,94 @@
   "parked_until": "2027-01-20T04:20:44Z"
  },
  "healtopedia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:15:25Z",
+  "last_status": "no_rate",
+  "name": "HEALTOPEDIA",
+  "no_rate_count": 1
  },
  "heaxabell": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:16:04Z",
+  "last_status": "no_rate",
+  "name": "Heaxabell",
+  "no_rate_count": 1
  },
  "hellotickets": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T16:16:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T16:16:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:16:43Z",
+  "last_status": "ok",
+  "name": "Hellotickets",
+  "no_rate_count": 0
  },
  "herkaftan": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:17:21Z",
+  "last_status": "no_rate",
+  "name": "HERKAFTAN",
+  "no_rate_count": 1
  },
  "herms-activewear": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:18:00Z",
+  "last_status": "no_rate",
+  "name": "Herms Activewear",
+  "no_rate_count": 1
  },
  "hias": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:18:38Z",
+  "last_status": "no_rate",
+  "name": "HIAS",
+  "no_rate_count": 1
  },
  "hide-me-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T16:19:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T16:19:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:19:17Z",
+  "last_status": "ok",
+  "name": "Hideme VPN",
+  "no_rate_count": 0
  },
  "hilo-textile": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:19:55Z",
+  "last_status": "no_rate",
+  "name": "Hilo Textile",
+  "no_rate_count": 1
  },
  "hm": {
   "best": {
@@ -4373,19 +4682,39 @@
   "no_rate_count": 0
  },
  "holis-salon": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:20:34Z",
+  "last_status": "no_rate",
+  "name": "Holis Salon",
+  "no_rate_count": 1
  },
  "hollakidz": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:21:12Z",
+  "last_status": "no_rate",
+  "name": "Hollakidz",
+  "no_rate_count": 1
  },
  "homatrix": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:21:51Z",
+  "last_status": "no_rate",
+  "name": "Homatrix",
+  "no_rate_count": 1
  },
  "homecare-shop": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:22:29Z",
+  "last_status": "no_rate",
+  "name": "Homecare Shop",
+  "no_rate_count": 1
  },
  "hoobrey": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:23:08Z",
+  "last_status": "no_rate",
+  "name": "Hoobrey",
+  "no_rate_count": 1
  },
  "hopegoo-my": {
   "best": {
@@ -4455,7 +4784,28 @@
   "no_rate_count": 0
  },
  "hostelworld": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T16:23:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T16:23:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T16:23:47Z",
+  "last_status": "ok",
+  "name": "Hostelworld",
+  "no_rate_count": 0
  },
  "hotels-com": {
   "best": {
