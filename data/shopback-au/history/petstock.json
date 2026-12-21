@@ -15,5 +15,30 @@
    "unit": "%",
    "value": 20.0
   }
+ },
+ {
+  "from": "2026-12-21T06:35:11Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 6.3
+  },
+  "tiers": [
+   {
+    "label": "SoulMate, Tilly, Glow, Billie's Bowl, Petzyo and Be Frank",
+    "rate": {
+     "unit": "%",
+     "value": 6.3
+    }
+   },
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    }
+   }
+  ],
+  "to": "2026-12-21T06:35:11Z"
  }
 ]

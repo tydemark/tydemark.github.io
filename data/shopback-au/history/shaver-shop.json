@@ -3,9 +3,29 @@
   "from": "2026-12-20T01:38:50Z",
   "headline": {
    "unit": "%",
-   "up_to": false,
+   "up_to": true,
    "value": 2.0
   },
-  "to": "2026-12-20T05:56:49Z"
+  "tiers": [
+   {
+    "cap": "Capped at $40 per order",
+    "cap_amount": 40.0,
+    "label": "New Shaver Shop Customer",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "cap": "Capped at $10 per order",
+    "cap_amount": 10.0,
+    "label": "Existing Shaver Shop Customer",
+    "rate": {
+     "unit": "%",
+     "value": 0.5
+    }
+   }
+  ],
+  "to": "2026-12-21T06:44:36Z"
  }
 ]
