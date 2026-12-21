@@ -4053,6 +4053,54 @@
   ],
   "why": "store site refused"
  },
+ "americanfighter": {
+  "checked": "2026-12-21T22:51:28Z",
+  "domain": "www.americanfighter.com",
+  "file": "americanfighter.png",
+  "name": "American Fighter",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.americanfighter.com 200"
+  ]
+ },
+ "americangirl": {
+  "checked": "2026-12-21T22:51:33Z",
+  "domain": "www.americangirl.com",
+  "name": "American Girl",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.americangirl.com 200"
+  ],
+  "why": "no icon"
+ },
+ "americanleather": {
+  "checked": "2026-12-21T22:51:38Z",
+  "domain": "www.americanleather.com",
+  "file": "americanleather.gif",
+  "name": "American Leather",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.americanleather.com 200"
+  ]
+ },
+ "americanprovenance": {
+  "checked": "2026-12-21T22:51:47Z",
+  "domain": "www.americanprovenance.com",
+  "file": "americanprovenance.webp",
+  "name": "American Provenance",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.americanprovenance.com.au 0",
+   "americanprovenance.com.au 0",
+   "www.americanprovenance.com 200"
+  ]
+ },
  "americanstandard": {
   "checked": "2026-12-21T10:21:50Z",
   "name": "American Standard",
@@ -4066,6 +4114,18 @@
   ],
   "why": "store site refused"
  },
+ "americantall": {
+  "checked": "2026-12-21T22:51:53Z",
+  "domain": "americantall.com",
+  "file": "americantall.png",
+  "name": "American Tall",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.americantall.com 200"
+  ]
+ },
  "americantourister": {
   "checked": "2026-12-20T15:58:16Z",
   "domain": "www.americantourister.com.au",
@@ -4073,6 +4133,30 @@
   "name": "American Tourister",
   "px": 196,
   "status": "ok"
+ },
+ "americastestkitchen": {
+  "checked": "2026-12-21T22:51:58Z",
+  "domain": "www.americastestkitchen.com",
+  "file": "americastestkitchen.jpg",
+  "name": "America's Test Kitchen",
+  "px": 360,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.americastestkitchen.com 200"
+  ]
+ },
+ "amerisleep": {
+  "checked": "2026-12-21T22:52:04Z",
+  "domain": "amerisleep.com",
+  "file": "amerisleep.png",
+  "name": "Amerisleep",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.amerisleep.com 200"
+  ]
  },
  "amiclubwear": {
   "checked": "2026-12-21T07:35:27Z",
@@ -4086,6 +4170,27 @@
    "www.amiclubwear.com 200"
   ]
  },
+ "amigoesim": {
+  "checked": "2026-12-21T22:52:34Z",
+  "name": "Amigo eSIM",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.amigoesim.co.nz 0",
+   "amigoesim.co.nz 0",
+   "www.amigoesim.com 0",
+   "amigoesim.com 0",
+   "www.amigoesim.nz 0",
+   "amigoesim.nz 0",
+   "www.amigo-esim.co.nz 0",
+   "amigo-esim.co.nz 0",
+   "www.amigo-esim.com 0",
+   "amigo-esim.com 0",
+   "www.amigo-esim.nz 0",
+   "amigo-esim.nz 0"
+  ],
+  "why": "store site closed to robots"
+ },
  "amiro": {
   "checked": "2026-12-21T11:00:31Z",
   "name": "AMIRO",
@@ -4095,6 +4200,77 @@
    "www.amiro.com 403"
   ],
   "why": "store site refused"
+ },
+ "amishfurniture": {
+  "checked": "2026-12-21T22:52:44Z",
+  "name": "Amish Furniture",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.amishfurniture.com 200 other",
+   "www.amish-furniture.com 200 other",
+   "www.amish.com 0",
+   "amish.com 0"
+  ],
+  "why": "no site found"
+ },
+ "amisimedic": {
+  "checked": "2026-12-21T22:52:55Z",
+  "name": "Amisi Medic",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.amisimedic.com 0",
+   "amisimedic.com 0",
+   "www.amisi-medic.com 0",
+   "amisi-medic.com 0",
+   "www.amisi.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "amisol": {
+  "checked": "2026-12-21T22:52:57Z",
+  "name": "Amisol",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.amisol.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "amiva": {
+  "checked": "2026-12-21T22:52:59Z",
+  "name": "amiva",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.amiva.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "amols": {
+  "checked": "2026-12-21T22:53:03Z",
+  "domain": "www.amols.com",
+  "file": "amols.png",
+  "name": "Amols'",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.amols.com 200"
+  ]
+ },
+ "amorebeds": {
+  "checked": "2026-12-21T22:53:11Z",
+  "domain": "www.amorebeds.com",
+  "file": "amorebeds.gif",
+  "name": "Amore Beds",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.amorebeds.com 200"
+  ]
  },
  "amoremall": {
   "checked": "2026-12-20T23:05:39Z",
@@ -4117,6 +4293,16 @@
   ],
   "why": "store site closed to robots"
  },
+ "amorepacific": {
+  "checked": "2026-12-21T22:53:14Z",
+  "name": "AMOREPACIFIC",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.amorepacific.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "amotopart": {
   "checked": "2026-12-21T11:00:41Z",
   "domain": "amotopart.com",
@@ -4129,6 +4315,117 @@
    "www.amotopart.co.nz 0",
    "amotopart.co.nz 0",
    "www.amotopart.com 200"
+  ]
+ },
+ "amourvert": {
+  "checked": "2026-12-21T22:53:20Z",
+  "domain": "amourvert.com",
+  "name": "Amour Vert",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.amourvert.com 200"
+  ],
+  "why": "no icon"
+ },
+ "amplified": {
+  "checked": "2026-12-21T22:53:25Z",
+  "name": "AMPLIFIED",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.amplified.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "amscope": {
+  "checked": "2026-12-21T22:53:30Z",
+  "domain": "amscope.com",
+  "file": "amscope.png",
+  "name": "AmScope",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.amscope.com 200"
+  ]
+ },
+ "anaabuco": {
+  "checked": "2026-12-21T22:53:36Z",
+  "domain": "anaabu.co",
+  "file": "anaabuco.jpg",
+  "name": "ANAABU.Co",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anaabu.co 200"
+  ]
+ },
+ "anabolicwarfare": {
+  "checked": "2026-12-21T22:53:50Z",
+  "domain": "anabolic-warfare.com",
+  "file": "anabolicwarfare.webp",
+  "name": "Anabolic Warfare",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anabolicwarfare.com 0",
+   "anabolicwarfare.com robots",
+   "www.anabolic-warfare.com 200"
+  ]
+ },
+ "anaconda": {
+  "checked": "2026-12-21T22:55:01Z",
+  "domain": "www.anaconda.com",
+  "file": "anaconda.png",
+  "name": "Anaconda",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anaconda.com.au 0",
+   "anaconda.com.au 0",
+   "www.anaconda.com 200"
+  ]
+ },
+ "anahana": {
+  "checked": "2026-12-21T22:55:14Z",
+  "domain": "www.anahana.com",
+  "file": "anahana.ico",
+  "name": "Ana Hana",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anahana.com.sg 0",
+   "anahana.com.sg 0",
+   "www.anahana.sg 0",
+   "anahana.sg 0",
+   "www.anahana.com 200"
+  ]
+ },
+ "anahitta": {
+  "checked": "2026-12-21T22:55:18Z",
+  "name": "Anahitta",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anahitta.com 0",
+   "anahitta.com 0"
+  ],
+  "why": "no site found"
+ },
+ "analogueapotik": {
+  "checked": "2026-12-21T22:55:24Z",
+  "domain": "analogueapotik.com",
+  "file": "analogueapotik.png",
+  "name": "Analogue Apotik",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.analogueapotik.com 200"
   ]
  },
  "anantara": {
@@ -4173,6 +4470,22 @@
   ],
   "why": "no site found"
  },
+ "anarchyclub": {
+  "checked": "2026-12-21T22:55:38Z",
+  "domain": "anarchyclub.com",
+  "file": "anarchyclub.png",
+  "name": "Anarchy Club",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anarchyclub.com.sg 0",
+   "anarchyclub.com.sg 0",
+   "www.anarchyclub.sg 0",
+   "anarchyclub.sg 0",
+   "www.anarchyclub.com 200"
+  ]
+ },
  "anastasiabeverlyhills": {
   "checked": "2026-12-21T11:00:51Z",
   "domain": "www.anastasiabeverlyhills.com",
@@ -4185,6 +4498,53 @@
    "www.anastasiabeverlyhills.com 200"
   ]
  },
+ "anatara": {
+  "checked": "2026-12-21T22:55:52Z",
+  "name": "Anatara",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anatara.com.sg 0",
+   "anatara.com.sg 0",
+   "www.anatara.sg 0",
+   "anatara.sg 0",
+   "www.anatara.com 0",
+   "anatara.com 0"
+  ],
+  "why": "no site found"
+ },
+ "anatomy": {
+  "checked": "2026-12-21T22:55:57Z",
+  "domain": "www.anatomy.com",
+  "name": "ana tomy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anatomy.com 200"
+  ],
+  "why": "no icon"
+ },
+ "anbo": {
+  "checked": "2026-12-21T22:56:03Z",
+  "name": "ANBO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anbo.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "anbotstore": {
+  "checked": "2026-12-21T22:56:40Z",
+  "name": "ANBOT Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anbot.com 0",
+   "anbot.com 0"
+  ],
+  "why": "no site found"
+ },
  "ancestry": {
   "checked": "2026-12-21T03:00:25Z",
   "name": "Ancestry",
@@ -4194,6 +4554,31 @@
    "www.ancestry.co.nz robots"
   ],
   "why": "store site closed to robots"
+ },
+ "ancestrycom": {
+  "checked": "2026-12-21T22:56:47Z",
+  "name": "Ancestry.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ancestry.com robots",
+   "www.ancestrycom.com 200 other",
+   "www.ancestry-com.com 0",
+   "ancestry-com.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "ancientbrave": {
+  "checked": "2026-12-21T22:56:53Z",
+  "domain": "ancientandbrave.earth",
+  "file": "ancientbrave.jpg",
+  "name": "Ancient + Brave",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ancientbrave.com 200"
+  ]
  },
  "ancientnutrition": {
   "checked": "2026-12-21T11:00:57Z",
@@ -4205,6 +4590,29 @@
   "status": "ok",
   "tried": [
    "www.ancientnutrition.com 200"
+  ]
+ },
+ "ancienttherapy": {
+  "checked": "2026-12-21T22:56:59Z",
+  "domain": "ancienttherapy.com",
+  "file": "ancienttherapy.svg",
+  "name": "Ancient Therapy",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ancienttherapy.com 200"
+  ]
+ },
+ "andaseat": {
+  "checked": "2026-12-21T22:57:03Z",
+  "domain": "www.andaseat.com",
+  "file": "andaseat.png",
+  "name": "AndaSeat",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.andaseat.com 200"
   ]
  },
  "andieswim": {
@@ -4226,6 +4634,55 @@
    "www.andie.com 200"
   ]
  },
+ "andreassous": {
+  "checked": "2026-12-21T22:57:08Z",
+  "domain": "andreassous.com",
+  "file": "andreassous.png",
+  "name": "Andre Assous",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.andreassous.com 200"
+  ]
+ },
+ "andsafe": {
+  "checked": "2026-12-21T22:57:14Z",
+  "domain": "andsafe.de:443",
+  "file": "andsafe.png",
+  "name": "andsafe",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.andsafe.com 200"
+  ]
+ },
+ "anecdotte": {
+  "checked": "2026-12-21T22:57:19Z",
+  "name": "Anecdotte",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anecdotte.com 0",
+   "anecdotte.com 0"
+  ],
+  "why": "no site found"
+ },
+ "anekahome": {
+  "checked": "2026-12-21T22:57:33Z",
+  "name": "Aneka Home",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anekahome.com 0",
+   "anekahome.com 0",
+   "www.aneka-home.com 0",
+   "aneka-home.com 0",
+   "www.aneka.com 500"
+  ],
+  "why": "no site found"
+ },
  "angara": {
   "checked": "2026-12-21T07:35:40Z",
   "domain": "www.angara.com",
@@ -4239,6 +4696,43 @@
   ],
   "why": "no icon"
  },
+ "angelaurora": {
+  "checked": "2026-12-21T22:57:49Z",
+  "domain": "www.angelaurora.com",
+  "name": "ANGELAURORA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.angelaurora.com.sg 0",
+   "angelaurora.com.sg 0",
+   "www.angelaurora.sg 0",
+   "angelaurora.sg 0",
+   "www.angelaurora.com 200"
+  ],
+  "why": "no icon"
+ },
+ "angellala": {
+  "checked": "2026-12-21T22:57:49Z",
+  "name": "\u5929\u4f7f\u5a1c\u62c9 (Angellala)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "angiepalace": {
+  "checked": "2026-12-21T22:57:58Z",
+  "name": "Angie Palace \u5b89\u5a55\u7d72",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.angiepalace.com 0",
+   "angiepalace.com 0",
+   "www.angie-palace.com 0",
+   "angie-palace.com 0",
+   "www.angie.com robots"
+  ],
+  "why": "store site refused"
+ },
  "angles90": {
   "checked": "2026-12-21T03:00:34Z",
   "domain": "angles90.com",
@@ -4251,6 +4745,73 @@
    "www.angles90.co.nz 0",
    "angles90.co.nz 0",
    "www.angles90.com 200"
+  ]
+ },
+ "angusrobertsonbookworld": {
+  "checked": "2026-12-21T22:59:02Z",
+  "domain": "www.angusrobertson.com.au",
+  "file": "angusrobertsonbookworld.png",
+  "name": "Angus & Robertson Bookworld",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.angusandrobertsonbookworld.com.au 0",
+   "angusandrobertsonbookworld.com.au 0",
+   "www.angusandrobertsonbookworld.com 0",
+   "angusandrobertsonbookworld.com 0",
+   "www.angus-and-robertson-bookworld.com.au 0",
+   "angus-and-robertson-bookworld.com.au 0",
+   "www.angus-and-robertson-bookworld.com 0",
+   "angus-and-robertson-bookworld.com 0",
+   "www.angusandrobertson.com.au 200"
+  ]
+ },
+ "aniesiman": {
+  "checked": "2026-12-21T22:59:07Z",
+  "domain": "aniesiman.com",
+  "file": "aniesiman.jpg",
+  "name": "ANIES IMAN",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.aniesiman.com 200"
+  ]
+ },
+ "aniforte": {
+  "checked": "2026-12-21T22:59:13Z",
+  "domain": "www.aniforte.de",
+  "file": "aniforte.png",
+  "name": "Aniforte",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.aniforte.com 200"
+  ]
+ },
+ "animal": {
+  "checked": "2026-12-21T22:59:17Z",
+  "name": "Animal",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.animal.com 0",
+   "animal.com 0"
+  ],
+  "why": "no site found"
+ },
+ "animalpak": {
+  "checked": "2026-12-21T22:59:22Z",
+  "domain": "www.animalpak.com",
+  "file": "animalpak.png",
+  "name": "AnimalPak",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.animalpak.com 200"
   ]
  },
  "aninebing": {
@@ -4267,6 +4828,21 @@
    "www.aninebing.com 200"
   ]
  },
+ "anitazaha": {
+  "checked": "2026-12-21T22:59:34Z",
+  "name": "ANITA & ZAHA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anitaandzaha.com 0",
+   "anitaandzaha.com 0",
+   "www.anita-and-zaha.com 0",
+   "anita-and-zaha.com 0",
+   "www.anitaand.com 0",
+   "anitaand.com 0"
+  ],
+  "why": "no site found"
+ },
  "anker": {
   "checked": "2026-12-21T07:41:16Z",
   "domain": "www.anker.com",
@@ -4279,6 +4855,29 @@
    "www.anker.com 200"
   ]
  },
+ "ankerkraut": {
+  "checked": "2026-12-21T22:59:39Z",
+  "name": "Ankerkraut",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ankerkraut.com 0",
+   "ankerkraut.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ankernordics": {
+  "checked": "2026-12-21T22:59:44Z",
+  "domain": "www.ankernordics.com",
+  "file": "ankernordics.png",
+  "name": "Anker Nordics",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ankernordics.com 200"
+  ]
+ },
  "ankersolix": {
   "checked": "2026-12-21T07:41:20Z",
   "domain": "www.ankersolix.com",
@@ -4289,6 +4888,30 @@
   "status": "ok",
   "tried": [
    "www.ankersolix.com 200"
+  ]
+ },
+ "anlander": {
+  "checked": "2026-12-21T22:59:50Z",
+  "domain": "anlander.com",
+  "file": "anlander.png",
+  "name": "anlander (\u597d\u8ca8\u52a0)",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anlander.com 200"
+  ]
+ },
+ "annecole": {
+  "checked": "2026-12-21T22:59:56Z",
+  "domain": "annecole.com",
+  "file": "annecole.png",
+  "name": "Anne Cole",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.annecole.com 200"
   ]
  },
  "anniecloth": {
@@ -4307,6 +4930,44 @@
    "www.annie-cloth.com 0",
    "annie-cloth.com 0",
    "www.annie.com.au 200"
+  ],
+  "why": "no icon"
+ },
+ "annieselke": {
+  "checked": "2026-12-21T23:00:00Z",
+  "domain": "www.annieselke.com",
+  "file": "annieselke.png",
+  "name": "Annie Selke",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.annieselke.com 200"
+  ]
+ },
+ "anniesway": {
+  "checked": "2026-12-21T23:00:10Z",
+  "domain": "www.annies.com",
+  "file": "anniesway.png",
+  "name": "Annie's Way \u5b89\u59ae\u7d72\u8587",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anniesway.com 200 other",
+   "www.annie-s-way.com 0",
+   "annie-s-way.com 0",
+   "www.annies.com 200"
+  ]
+ },
+ "anns": {
+  "checked": "2026-12-21T23:00:14Z",
+  "domain": "www.anns.com",
+  "name": "Ann'S",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anns.com 200"
   ],
   "why": "no icon"
  },
@@ -4342,6 +5003,41 @@
   "px": 180,
   "status": "ok"
  },
+ "antelope": {
+  "checked": "2026-12-21T23:00:17Z",
+  "domain": "www.antelope.com",
+  "name": "Antelope",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.antelope.com 200"
+  ],
+  "why": "no icon"
+ },
+ "anthbot": {
+  "checked": "2026-12-21T23:00:22Z",
+  "domain": "anthbot.com",
+  "file": "anthbot.png",
+  "name": "Anthbot",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anthbot.com 200"
+  ]
+ },
+ "anthonysquires": {
+  "checked": "2026-12-21T23:00:31Z",
+  "domain": "anthonysquires.com.au",
+  "file": "anthonysquires.png",
+  "name": "Anthony Squires",
+  "px": 30,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anthonysquires.com.au 200"
+  ]
+ },
  "anthropologie": {
   "checked": "2026-12-21T07:41:22Z",
   "name": "Anthropologie",
@@ -4351,6 +5047,34 @@
    "www.anthropologie.com robots"
   ],
   "why": "store site refused"
+ },
+ "anticlockwise": {
+  "checked": "2026-12-21T23:00:44Z",
+  "domain": "anticlockwise.sg",
+  "file": "anticlockwise.png",
+  "name": "Anticlockwise",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anticlockwise.com.sg 0",
+   "anticlockwise.com.sg 0",
+   "www.anticlockwise.sg 200"
+  ]
+ },
+ "antidote": {
+  "checked": "2026-12-21T23:01:00Z",
+  "domain": "antidote.sg",
+  "file": "antidote.png",
+  "name": "Antidote",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.antidote.com.sg 0",
+   "antidote.com.sg 0",
+   "www.antidote.sg 200"
+  ]
  },
  "antler": {
   "checked": "2026-12-21T11:01:53Z",
@@ -4378,6 +5102,65 @@
    "www.antonioli.com 200"
   ]
  },
+ "antoniolimalls": {
+  "checked": "2026-12-21T23:01:32Z",
+  "domain": "www.antonioli.com",
+  "file": "antoniolimalls.png",
+  "name": "Antonioli Malls",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.antoniolimalls.com.au 0",
+   "antoniolimalls.com.au 0",
+   "www.antoniolimalls.com 0",
+   "antoniolimalls.com 0",
+   "www.antonioli-malls.com.au 0",
+   "antonioli-malls.com.au 0",
+   "www.antonioli-malls.com 0",
+   "antonioli-malls.com 0",
+   "www.antonioli.com.au 0",
+   "antonioli.com.au 0",
+   "www.antonioli.com 200"
+  ]
+ },
+ "anumi": {
+  "checked": "2026-12-21T23:01:34Z",
+  "name": "Anumi",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anumi.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "anyaactive": {
+  "checked": "2026-12-21T23:01:48Z",
+  "domain": "www.anyaactive.com",
+  "file": "anyaactive.svg",
+  "name": "Anya Active",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anyaactive.com.sg 0",
+   "anyaactive.com.sg 0",
+   "www.anyaactive.sg 0",
+   "anyaactive.sg 0",
+   "www.anyaactive.com 200"
+  ]
+ },
+ "anyahindmarch": {
+  "checked": "2026-12-21T23:01:53Z",
+  "domain": "www.anyahindmarch.com",
+  "file": "anyahindmarch.png",
+  "name": "Anya Hindmarch",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anyahindmarch.com 200"
+  ]
+ },
  "anycubic": {
   "checked": "2026-12-21T07:35:48Z",
   "domain": "www.anycubic.com",
@@ -4391,6 +5174,65 @@
    "anycubic.com.au 0",
    "www.anycubic.com 200"
   ]
+ },
+ "anydayflorist": {
+  "checked": "2026-12-21T23:02:31Z",
+  "name": "Any Day Florist",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anydayflorist.com.sg 0",
+   "anydayflorist.com.sg 0",
+   "www.anydayflorist.sg 0",
+   "anydayflorist.sg 0",
+   "www.anydayflorist.com 200 other",
+   "www.any-day-florist.com.sg 0",
+   "any-day-florist.com.sg 0",
+   "www.any-day-florist.sg 0",
+   "any-day-florist.sg 0",
+   "www.any-day-florist.com 0",
+   "any-day-florist.com 0",
+   "www.anyday.com.sg 0"
+  ],
+  "why": "no site found"
+ },
+ "anyhelpnow": {
+  "checked": "2026-12-21T23:02:40Z",
+  "domain": "anyhelpnow.com",
+  "file": "anyhelpnow.png",
+  "name": "anyhelpnow",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anyhelpnow.com 200"
+  ]
+ },
+ "anyki": {
+  "checked": "2026-12-21T23:02:46Z",
+  "domain": "www.anyki.com",
+  "file": "anyki.png",
+  "name": "Anyki",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.anyki.com 200"
+  ]
+ },
+ "anypromocom": {
+  "checked": "2026-12-21T23:02:57Z",
+  "name": "AnyPromo.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.anypromo.com 200 other",
+   "www.anypromocom.com 0",
+   "anypromocom.com 0",
+   "www.anypromo-com.com 0",
+   "anypromo-com.com 0"
+  ],
+  "why": "no site found"
  },
  "aosom": {
   "checked": "2026-12-21T11:01:55Z",
@@ -12719,6 +13561,20 @@
   ],
   "why": "store site answered 404"
  },
+ "igloocoolers": {
+  "checked": "2026-12-21T22:48:03Z",
+  "name": "Igloo Coolers",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.igloocoolers.com 200 other",
+   "www.igloo-coolers.com 0",
+   "igloo-coolers.com 0",
+   "www.igloo.com 0",
+   "igloo.com 0"
+  ],
+  "why": "no site found"
+ },
  "iherb": {
   "checked": "2026-12-21T01:35:17Z",
   "name": "iHerb",
@@ -12774,6 +13630,35 @@
    "www.illesteva.com 200"
   ]
  },
+ "illycaffe": {
+  "checked": "2026-12-21T22:48:11Z",
+  "domain": "www.illy-caffe.com",
+  "file": "illycaffe.png",
+  "name": "illy caffe",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.illycaffe.com robots",
+   "www.illy-caffe.com 200"
+  ]
+ },
+ "ilonabeauty": {
+  "checked": "2026-12-21T22:48:25Z",
+  "domain": "ilona.com",
+  "file": "ilonabeauty.png",
+  "name": "ILONA Beauty",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ilonabeauty.com 0",
+   "ilonabeauty.com 0",
+   "www.ilona-beauty.com 0",
+   "ilona-beauty.com 0",
+   "www.ilona.com 200"
+  ]
+ },
  "imageskincare": {
   "checked": "2026-12-21T14:22:59Z",
   "domain": "imageskincare.com",
@@ -12801,6 +13686,18 @@
   ],
   "why": "no site found"
  },
+ "imobie": {
+  "checked": "2026-12-21T22:48:29Z",
+  "domain": "www.imobie.com",
+  "file": "imobie.ico",
+  "name": "iMobie",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.imobie.com 200"
+  ]
+ },
  "incipio": {
   "checked": "2026-12-21T14:23:04Z",
   "domain": "incipio.com",
@@ -12822,6 +13719,18 @@
    "www.indeed.com.au 403"
   ],
   "why": "store site answered 403"
+ },
+ "indochino": {
+  "checked": "2026-12-21T22:48:33Z",
+  "domain": "www.indochino.com",
+  "file": "indochino.png",
+  "name": "Indochino",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.indochino.com 200"
+  ]
  },
  "infinitealoe": {
   "checked": "2026-12-21T14:23:09Z",
@@ -12947,6 +13856,19 @@
   "rule": 2,
   "status": "ok"
  },
+ "intrepidtravel": {
+  "checked": "2026-12-21T22:49:51Z",
+  "domain": "www.intrepidtravel.com",
+  "name": "Intrepid Travel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.intrepidtravel.com.au 0",
+   "intrepidtravel.com.au 0",
+   "www.intrepidtravel.com 200"
+  ],
+  "why": "no icon"
+ },
  "invideo": {
   "checked": "2026-12-21T04:25:44Z",
   "name": "InVideo",
@@ -13034,6 +13956,28 @@
   "px": 192,
   "status": "ok"
  },
+ "itaairways": {
+  "checked": "2026-12-21T22:49:59Z",
+  "name": "ITA Airways",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.itaairways.com 0",
+   "itaairways.com 0",
+   "www.ita-airways.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "itead": {
+  "checked": "2026-12-21T22:50:01Z",
+  "name": "ITEAD",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.itead.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "itluggage": {
   "checked": "2026-12-21T17:54:18Z",
   "domain": "itluggage.com",
@@ -13110,6 +14054,18 @@
   ],
   "why": "no site found"
  },
+ "jaysonhome": {
+  "checked": "2026-12-21T22:50:05Z",
+  "domain": "www.jaysonhome.com",
+  "file": "jaysonhome.png",
+  "name": "Jayson Home",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jaysonhome.com 200"
+  ]
+ },
  "jbl": {
   "checked": "2026-12-20T18:55:44Z",
   "name": "JBL",
@@ -13129,6 +14085,17 @@
    "www.jbtools.com 200"
   ]
  },
+ "jcpenney": {
+  "checked": "2026-12-21T22:50:42Z",
+  "name": "JCPenney",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jcpenney.com 0",
+   "jcpenney.com 0"
+  ],
+  "why": "no site found"
+ },
  "jcrew": {
   "checked": "2026-12-21T14:24:15Z",
   "domain": "www.jcrew.com",
@@ -13139,6 +14106,18 @@
   "status": "ok",
   "tried": [
    "www.jcrew.com 200"
+  ]
+ },
+ "jcrewfactory": {
+  "checked": "2026-12-21T22:50:46Z",
+  "domain": "factory.jcrew.com",
+  "file": "jcrewfactory.png",
+  "name": "J.Crew Factory",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jcrewfactory.com 200"
   ]
  },
  "jdsports": {
@@ -15520,6 +16499,18 @@
    "www.myheritage.com 200"
   ]
  },
+ "myka": {
+  "checked": "2026-12-21T22:50:51Z",
+  "domain": "www.myka.com",
+  "file": "myka.ico",
+  "name": "MYKA",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.myka.com 200"
+  ]
+ },
  "myob": {
   "checked": "2026-12-21T05:12:41Z",
   "domain": "www.myob.com",
@@ -16002,6 +16993,18 @@
   ],
   "why": "no site found"
  },
+ "novelship": {
+  "checked": "2026-12-21T22:50:57Z",
+  "domain": "novelship.com",
+  "file": "novelship.png",
+  "name": "Novelship",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.novelship.com 200"
+  ]
+ },
  "novoshoes": {
   "checked": "2026-12-21T01:41:03Z",
   "domain": "www.novoshoes.co.nz",
@@ -16021,6 +17024,18 @@
   "status": "none",
   "tried": [],
   "why": "short name"
+ },
+ "nuria": {
+  "checked": "2026-12-21T22:51:04Z",
+  "domain": "www.nuria.com",
+  "file": "nuria.png",
+  "name": "Nuria",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nuria.com 200"
+  ]
  },
  "nutraone": {
   "checked": "2026-12-21T15:59:12Z",
@@ -16154,6 +17169,20 @@
   "name": "Omio",
   "status": "none"
  },
+ "omnidesk": {
+  "checked": "2026-12-21T22:51:14Z",
+  "domain": "theomnidesk.com",
+  "file": "omnidesk.png",
+  "name": "Omnidesk",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.omnidesk.com.sg 0",
+   "omnidesk.com.sg 0",
+   "www.omnidesk.sg 200"
+  ]
+ },
  "onbuy": {
   "checked": "2026-12-21T16:00:00Z",
   "name": "OnBuy",
@@ -16192,6 +17221,19 @@
    "onlineshoes-com.com 0"
   ],
   "why": "no site found"
+ },
+ "onthelist": {
+  "checked": "2026-12-21T22:51:24Z",
+  "domain": "sg.onthelist-store.com",
+  "name": "OnTheList",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.onthelist.com.sg 0",
+   "onthelist.com.sg 0",
+   "www.onthelist.sg 200"
+  ],
+  "why": "no icon"
  },
  "ooni": {
   "checked": "2026-12-21T16:00:34Z",
