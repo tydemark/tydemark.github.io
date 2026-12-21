@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T05:29:46Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 12.0
+  },
+  "tiers": [
+   {
+    "label": "와이파이 & 심카드",
+    "rate": {
+     "unit": "%",
+     "value": 12.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "체험",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "투어",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-21T05:29:46Z"
+ }
+]
