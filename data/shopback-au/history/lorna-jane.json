@@ -39,5 +39,37 @@
    "unit": "%",
    "value": 7.7
   }
+ },
+ {
+  "from": "2026-12-21T22:12:58Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "tiers": [
+   {
+    "label": "Purchase Full Priced Items by New Lorna Jane Customers",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Purchase Full Priced Items by Existing Lorna Jane Customers",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "Purchase Sale Items",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-21T22:12:58Z"
  }
 ]
