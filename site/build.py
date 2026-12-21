@@ -472,7 +472,7 @@ def chart_svg(hist, now, cur_sym, usual=None, W=720, H=240):
         v = h["headline"]["value"]
         d.append(f"{'M' if i == 0 else 'L'}{x(start):.1f},{y(v):.1f} L{x(end):.1f},{y(v):.1f}")
     unit = pts[-1]["headline"]["unit"]
-    lab = (lambda v: f"{cur_sym}{num(v)}") if unit == "$" else (lambda v: f"{num(v)}%")
+    lab = (lambda v: f"{num(v)} kr" if cur_sym == "kr" else f"{cur_sym}{num(v)}") if unit == "$" else (lambda v: f"{num(v)}%")
     grid = "".join(
         f'<line x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}" class="grid"/>'
         f'<text x="{L - 8}" y="{y(v) + 4:.1f}" text-anchor="end" class="axis">{E(lab(round(v, 1)))}</text>'
