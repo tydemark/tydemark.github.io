@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T06:20:19Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "tiers": [
+   {
+    "label": "정가 제품",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "세일 제품",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-21T06:20:19Z"
+ }
+]

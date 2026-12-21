@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T06:32:04Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "tiers": [
+   {
+    "label": "첫 구독 시 (연간)",
+    "rate": {
+     "unit": "%",
+     "value": 100.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 40.0
+    }
+   },
+   {
+    "label": "첫 구독 시 (월간)",
+    "rate": {
+     "unit": "%",
+     "value": 100.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 40.0
+    }
+   }
+  ],
+  "to": "2026-12-21T06:32:04Z"
+ }
+]
