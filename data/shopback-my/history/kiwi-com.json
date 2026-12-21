@@ -1,0 +1,27 @@
+[
+ {
+  "from": "2026-12-21T18:19:21Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "tiers": [
+   {
+    "label": "Flights Only",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   },
+   {
+    "label": "Others",
+    "rate": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-21T18:19:21Z"
+ }
+]
