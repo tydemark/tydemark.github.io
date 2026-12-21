@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T03:43:15Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "tiers": [
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "กิจกรรม (ยกเว้น รถรับ-ส่งสนามบิน)",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "ที่พัก",
+    "rate": {
+     "unit": "%",
+     "value": 4.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.5
+    }
+   }
+  ],
+  "to": "2026-12-21T03:43:15Z"
+ }
+]

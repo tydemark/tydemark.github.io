@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T03:42:36Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 18.0
+  },
+  "tiers": [
+   {
+    "label": "บริการรถรับ-ส่งสนามบิน",
+    "rate": {
+     "unit": "%",
+     "value": 18.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 16.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "การเช่ารถ",
+    "rate": {
+     "unit": "%",
+     "value": 13.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   }
+  ],
+  "to": "2026-12-21T03:42:36Z"
+ }
+]

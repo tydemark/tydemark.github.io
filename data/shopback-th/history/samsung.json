@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T03:49:02Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 4.9
+  },
+  "tiers": [
+   {
+    "label": "สินค้าเครื่องใช้ไฟฟ้าหมวดหมู่ เครื่องซักผ้า, ตู้เย็น, ทีวี",
+    "rate": {
+     "unit": "%",
+     "value": 4.9
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "สินค้าเครื่องใช้ไฟฟ้า Consumer Electronic",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "สินค้าทั้งหมด",
+    "rate": {
+     "unit": "%",
+     "value": 2.1
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:49:02Z"
+ }
+]

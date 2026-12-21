@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T03:56:06Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "tiers": [
+   {
+    "label": "เช่ารถ",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "จองโรงแรมในญี่ปุ่น",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "โรงแรมในประเทศอื่นๆ",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:56:06Z"
+ }
+]

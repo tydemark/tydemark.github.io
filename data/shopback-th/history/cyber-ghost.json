@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T03:58:02Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 84.0
+  },
+  "tiers": [
+   {
+    "label": "แพ็กเกจ 3 ปี",
+    "rate": {
+     "unit": "%",
+     "value": 84.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 50.0
+    }
+   },
+   {
+    "label": "แพ็กเกจรายเดือน",
+    "rate": {
+     "unit": "%",
+     "value": 84.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 50.0
+    }
+   },
+   {
+    "label": "แพ็กเกจรายปี",
+    "rate": {
+     "unit": "%",
+     "value": 84.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 50.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:58:02Z"
+ }
+]

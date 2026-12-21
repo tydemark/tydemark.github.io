@@ -1,0 +1,1734 @@
+{
+ "4sesim": {
+  "best": {
+   "at": "2026-12-21T04:01:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "category": "บริการ ซ่อมแซม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-21T04:01:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T04:01:16Z",
+  "last_status": "ok",
+  "name": "4S eSim",
+  "no_rate_count": 0
+ },
+ "abebooks": {
+  "best": {
+   "at": "2026-12-21T04:01:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "หนังสือ",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:01:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T04:01:55Z",
+  "last_status": "ok",
+  "name": "AbeBooks",
+  "no_rate_count": 0
+ },
+ "accor-live-limitless": {
+  "best": {
+   "at": "2026-12-21T04:02:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T04:02:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T04:02:33Z",
+  "last_status": "ok",
+  "name": "Accor Live Limitless",
+  "no_rate_count": 0
+ },
+ "accor-plus": {
+  "best": {
+   "at": "2026-12-21T04:03:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:03:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T04:03:12Z",
+  "last_status": "ok",
+  "name": "Accor Plus",
+  "no_rate_count": 0
+ },
+ "adidas": {
+  "best": {
+   "at": "2026-12-21T03:44:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-21T03:44:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:44:32Z",
+  "last_status": "ok",
+  "name": "adidas",
+  "no_rate_count": 0
+ },
+ "agoda": {
+  "best": {
+   "at": "2026-12-21T03:43:15Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   },
+   "tiers": [
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 20.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "กิจกรรม (ยกเว้น รถรับ-ส่งสนามบิน)",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "ที่พัก",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:43:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:43:15Z",
+  "last_status": "ok",
+  "name": "Agoda",
+  "no_rate_count": 0
+ },
+ "air-india": {
+  "best": {
+   "at": "2026-12-21T04:03:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.4
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.4
+   }
+  },
+  "current_since": "2026-12-21T04:03:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T04:03:51Z",
+  "last_status": "ok",
+  "name": "Air India",
+  "no_rate_count": 0
+ },
+ "airalo": {
+  "best": {
+   "at": "2026-12-21T04:04:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T04:04:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T04:04:30Z",
+  "last_status": "ok",
+  "name": "Airalo",
+  "no_rate_count": 0
+ },
+ "airasia-flight": {
+  "best": {
+   "at": "2026-12-21T04:05:08Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.05
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.05
+   }
+  },
+  "current_since": "2026-12-21T04:05:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T04:05:08Z",
+  "last_status": "ok",
+  "name": "AirAsia Travel",
+  "no_rate_count": 0
+ },
+ "airpaz": {
+  "best": {
+   "at": "2026-12-21T04:05:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T04:05:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T04:05:47Z",
+  "last_status": "ok",
+  "name": "Airpaz",
+  "no_rate_count": 0
+ },
+ "aliexpress": {
+  "best": {
+   "at": "2026-12-21T03:52:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "มาร์เก็ตเพลส",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T03:52:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:52:15Z",
+  "last_status": "ok",
+  "name": "AliExpress",
+  "no_rate_count": 0
+ },
+ "alternativeairlines": {
+  "best": {
+   "at": "2026-12-21T04:06:25Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 300.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 300.0
+   }
+  },
+  "current_since": "2026-12-21T04:06:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T04:06:25Z",
+  "last_status": "ok",
+  "name": "Alternative Airlines",
+  "no_rate_count": 0
+ },
+ "amore-mall": {
+  "best": {
+   "at": "2026-12-21T04:07:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "อุปกรณ์เพื่อความงาม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:07:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T04:07:04Z",
+  "last_status": "ok",
+  "name": "Amore Mall",
+  "no_rate_count": 0
+ },
+ "anantara": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "anta": {
+  "best": {
+   "at": "2026-12-21T03:59:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T03:59:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:59:19Z",
+  "last_status": "ok",
+  "name": "ANTA",
+  "no_rate_count": 0
+ },
+ "apple-online-store": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "applemusic": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "arabianadventures": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "ash": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "asus": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "autodesk": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "axa-accident": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "axa-cancer": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "axa-travel-inter": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "b2s": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "babbel": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "banana-it": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "banyantreebintan": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "berjaya": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "bewell": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "bigc": {
+  "best": {
+   "at": "2026-12-21T03:52:53Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.2
+  },
+  "category": "ซูเปอร์มาร์เก็ต",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-21T03:52:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:52:53Z",
+  "last_status": "ok",
+  "name": "BigC",
+  "no_rate_count": 0
+ },
+ "blackmores": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "bloomingdales": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "bnb-home": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "booking-com": {
+  "best": {
+   "at": "2026-12-21T03:47:06Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.5
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T03:47:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:47:06Z",
+  "last_status": "ok",
+  "name": "Booking.com",
+  "no_rate_count": 0
+ },
+ "busonlineticket": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "case-club": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "casetify": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "central": {
+  "best": {
+   "at": "2026-12-21T03:51:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "มาร์เก็ตเพลส",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T03:51:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:51:36Z",
+  "last_status": "ok",
+  "name": "Central",
+  "no_rate_count": 0
+ },
+ "charleskeith": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "cheapoair-th": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "chow-sang-sang": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "codashop": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "columbia": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "coohom": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "cyber-ghost": {
+  "best": {
+   "at": "2026-12-21T03:58:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 84.0
+  },
+  "category": "บริการ ซ่อมแซม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 84.0
+   },
+   "tiers": [
+    {
+     "label": "แพ็กเกจ 3 ปี",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 50.0
+     }
+    },
+    {
+     "label": "แพ็กเกจรายเดือน",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 50.0
+     }
+    },
+    {
+     "label": "แพ็กเกจรายปี",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 50.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:58:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:58:02Z",
+  "last_status": "ok",
+  "name": "Cyber Ghost",
+  "no_rate_count": 0
+ },
+ "decathlon": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "directferries": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "discover-cars": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "dokodemo": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "drivehub": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "ebay": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "electrolux": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "emergent": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "emirates": {
+  "best": {
+   "at": "2026-12-21T03:56:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T03:56:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:56:45Z",
+  "last_status": "ok",
+  "name": "Emirates",
+  "no_rate_count": 0
+ },
+ "enjoy-travel": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "esther-mall": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "etihad": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "etravelsim": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "expedia": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "expressvpn": {
+  "best": {
+   "at": "2026-12-21T03:57:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 84.0
+  },
+  "category": "บริการ ซ่อมแซม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 84.0
+   },
+   "tiers": [
+    {
+     "label": "แผน 12 เดือน",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 25.0
+     }
+    },
+    {
+     "label": "แผน 6 เดือน",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 25.0
+     }
+    },
+    {
+     "label": "แผน 1 เดือน",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 25.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:57:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:57:24Z",
+  "last_status": "ok",
+  "name": "ExpressVPN",
+  "no_rate_count": 0
+ },
+ "firefly-airways": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "foreo": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "futurelearn": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "g-adventures": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "garmin": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "get-your-guide": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "gettgo": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "goelia": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "gohub": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "google-workspace": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "gother": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "gowabi": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "havaianas": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "headout": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "hm": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "hostelworld": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "hostinger": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "hotels-com": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "hp": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "hungry-hub": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "hypershell": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "iherb": {
+  "best": {
+   "at": "2026-12-21T03:53:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "สุขภาพ",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T03:53:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:53:32Z",
+  "last_status": "ok",
+  "name": "iHerb",
+  "no_rate_count": 0
+ },
+ "ihg-hotels": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "insurverse": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "jaspal": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "jd-sports": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "jetpac": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "kaspersky": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "keeper-security": {
+  "best": {
+   "at": "2026-12-21T04:00:37Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "category": "บริการ ซ่อมแซม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-21T04:00:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T04:00:37Z",
+  "last_status": "ok",
+  "name": "Keeper Security",
+  "no_rate_count": 0
+ },
+ "kickscrew": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "kids21": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "kiwi": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "kkday": {
+  "best": {
+   "at": "2026-12-21T03:54:49Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 10.0
+   },
+   "tiers": [
+    {
+     "label": "Wi-Fi และซิมการ์ด",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "ทัวร์และการชมสถานที่",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "ทัวร์พิเศษเฉพาะที่ KKday",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:54:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:54:49Z",
+  "last_status": "ok",
+  "name": "KKday",
+  "no_rate_count": 0
+ },
+ "klook": {
+  "best": {
+   "at": "2026-12-21T03:45:10Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-21T03:45:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:45:10Z",
+  "last_status": "ok",
+  "name": "Klook",
+  "no_rate_count": 0
+ },
+ "lane-crawford": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "laters": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "lazada-lazmall": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "lenovo": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "lg": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "liforme": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "look-fantastic": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "lotuss": {
+  "best": {
+   "at": "2026-12-21T03:43:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "ซูเปอร์มาร์เก็ต",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T03:43:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:43:53Z",
+  "last_status": "ok",
+  "name": "Lotus's",
+  "no_rate_count": 0
+ },
+ "lululemon": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "madame-tussauds-bangkok": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "makropro": {
+  "best": {
+   "at": "2026-12-21T03:46:27Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 0.74
+  },
+  "category": "ซูเปอร์มาร์เก็ต",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 0.74
+   }
+  },
+  "current_since": "2026-12-21T03:46:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:46:27Z",
+  "last_status": "ok",
+  "name": "Makro Pro",
+  "no_rate_count": 0
+ },
+ "malaysia-airlines": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "mandai": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "maqo-hotels": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "marco-polo-hotels": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "marhabaservices": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "meta": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "millenniumhotels": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "mindvalley": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "minor-plus": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "mistymynx": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "momcozy": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "msig-cancer": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "msig-online": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "myprotein": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "naiin-books": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "nba-league-pass": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "niccolo-hotels": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "nike": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "nine-west": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "nordvpn": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "officemate": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "olaplex": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "oliveyoung": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "omio": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "oppo": {
+  "best": {
+   "at": "2026-12-21T03:55:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "อุปกรณ์ อิเล็กทรอนิกส์",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T03:55:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:55:28Z",
+  "last_status": "ok",
+  "name": "OPPO",
+  "no_rate_count": 0
+ },
+ "otterbox": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "pan-pacific-hotels": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "park-hotel-group": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "pazzion": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "pelago": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "photobook-worldwide": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "pippit": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "plaud": {
+  "best": {
+   "at": "2026-12-21T03:59:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "อุปกรณ์ อิเล็กทรอนิกส์",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T03:59:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:59:58Z",
+  "last_status": "ok",
+  "name": "Plaud.Ai",
+  "no_rate_count": 0
+ },
+ "potico": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "powerbuy": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "preply-learners": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "princesspolly": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "private-internet-access": {
+  "best": {
+   "at": "2026-12-21T03:58:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 84.0
+  },
+  "category": "บริการ ซ่อมแซม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 84.0
+   },
+   "tiers": [
+    {
+     "label": "แพ็กเกจรายเดือน",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 50.0
+     }
+    },
+    {
+     "label": "แพ็กเกจ 1 ปี",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 50.0
+     }
+    },
+    {
+     "label": "แพ็กเกจ 2 ปี",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 50.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:58:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:58:41Z",
+  "last_status": "ok",
+  "name": "Private Internet Access",
+  "no_rate_count": 0
+ },
+ "protonvpn": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "puma": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "qatar-airways": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "radisson-hotels": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "rakutentravel": {
+  "best": {
+   "at": "2026-12-21T03:56:06Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.0
+   },
+   "tiers": [
+    {
+     "label": "เช่ารถ",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "จองโรงแรมในญี่ปุ่น",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "โรงแรมในประเทศอื่นๆ",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:56:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:56:06Z",
+  "last_status": "ok",
+  "name": "Rakuten Travel",
+  "no_rate_count": 0
+ },
+ "razer": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "rovhotels": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "saii-resorts": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "sakuramobile": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "samsung": {
+  "best": {
+   "at": "2026-12-21T03:49:02Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.9
+  },
+  "category": "อุปกรณ์ อิเล็กทรอนิกส์",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.9
+   },
+   "tiers": [
+    {
+     "label": "สินค้าเครื่องใช้ไฟฟ้าหมวดหมู่ เครื่องซักผ้า, ตู้เย็น, ทีวี",
+     "rate": {
+      "unit": "%",
+      "value": 4.9
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "สินค้าเครื่องใช้ไฟฟ้า Consumer Electronic",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "สินค้าทั้งหมด",
+     "rate": {
+      "unit": "%",
+      "value": 2.1
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:49:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:49:02Z",
+  "last_status": "ok",
+  "name": "Samsung",
+  "no_rate_count": 0
+ },
+ "samsung-education-store": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "sealife-bangkok": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "selfridges": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "sephora": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "shein": {
+  "best": {
+   "at": "2026-12-21T03:48:23Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.5
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-21T03:48:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:48:23Z",
+  "last_status": "ok",
+  "name": "SHEIN",
+  "no_rate_count": 0
+ },
+ "shopbop": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "shopify-th": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "singapore-airlines": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "skyscanner": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "ssense": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "stockx": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "strawberrynet-com": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "stress-free-car-rental": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "studio-7": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "sunsiyam": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "supersports": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "surfshark": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "survey-wall": {
+  "best": {
+   "at": "2026-12-21T03:54:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "บริการ ซ่อมแซม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-21T03:54:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:54:10Z",
+  "last_status": "ok",
+  "name": "Survey Wall",
+  "no_rate_count": 0
+ },
+ "suunto": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "swarovski": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "taobao": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "temu": {
+  "best": {
+   "at": "2026-12-21T03:49:40Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 32.0
+  },
+  "category": "มาร์เก็ตเพลส",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 32.0
+   }
+  },
+  "current_since": "2026-12-21T03:49:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:49:40Z",
+  "last_status": "ok",
+  "name": "Temu",
+  "no_rate_count": 0
+ },
+ "tg-fone": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "thai-watsadu": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "tiket-com": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "tiktokshop": {
+  "best": {
+   "at": "2026-12-21T03:41:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.1
+  },
+  "category": "มาร์เก็ตเพลส",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.1
+   }
+  },
+  "current_since": "2026-12-21T03:41:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:41:57Z",
+  "last_status": "ok",
+  "name": "TikTok Shop",
+  "no_rate_count": 0
+ },
+ "tiqets": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "tops": {
+  "best": {
+   "at": "2026-12-21T03:50:19Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "ซูเปอร์มาร์เก็ต",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T03:50:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:50:19Z",
+  "last_status": "ok",
+  "name": "Tops Online",
+  "no_rate_count": 0
+ },
+ "tqm": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "traveligo": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "traveloka-th": {
+  "best": {
+   "at": "2026-12-21T03:45:49Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 12.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-21T03:45:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:45:49Z",
+  "last_status": "ok",
+  "name": "Traveloka",
+  "no_rate_count": 0
+ },
+ "trend-micro": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "trip-com": {
+  "best": {
+   "at": "2026-12-21T03:42:36Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 18.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 18.0
+   },
+   "tiers": [
+    {
+     "label": "บริการรถรับ-ส่งสนามบิน",
+     "rate": {
+      "unit": "%",
+      "value": 18.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 16.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "การเช่ารถ",
+     "rate": {
+      "unit": "%",
+      "value": 13.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:42:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:42:36Z",
+  "last_status": "ok",
+  "name": "Trip.com",
+  "no_rate_count": 0
+ },
+ "tripadvisor": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "triumph": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "trivago": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "true": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "tune-protect": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "turkish-airlines": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "ubigi": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "under-armour": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "uniqlo": {
+  "best": {
+   "at": "2026-12-21T03:47:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T03:47:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:47:45Z",
+  "last_status": "ok",
+  "name": "Uniqlo",
+  "no_rate_count": 0
+ },
+ "vipshop": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "watsons": {
+  "best": {
+   "at": "2026-12-21T03:50:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "สุขภาพ",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T03:50:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T03:50:58Z",
+  "last_status": "ok",
+  "name": "Watsons",
+  "no_rate_count": 0
+ },
+ "wego": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "wild-cosmetic": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "worldfirst": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "xandro-lab": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "xiaomi": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ },
+ "yoox": {
+  "first_seen": "2026-12-21T03:39:44Z"
+ }
+}
