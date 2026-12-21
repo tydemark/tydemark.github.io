@@ -3566,49 +3566,18 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 18.0
-   },
-   "tiers": [
-    {
-     "label": "Airport Transfer",
-     "rate": {
-      "unit": "%",
-      "value": 18.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 6.0
-     }
-    },
-    {
-     "label": "eSIM",
-     "rate": {
-      "unit": "%",
-      "value": 16.0
-     }
-    },
-    {
-     "label": "Rental Mobil",
-     "rate": {
-      "unit": "%",
-      "value": 13.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.0
-     }
-    }
-   ]
+    "value": 6.0
+   }
   },
-  "current_since": "2026-12-21T03:54:25Z",
+  "current_since": "2026-12-21T17:10:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-21T03:54:25Z",
+  "last_checked": "2026-12-21T17:10:18Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
