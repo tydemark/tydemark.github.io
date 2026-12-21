@@ -7,5 +7,37 @@
    "value": 8.5
   },
   "to": "2026-12-21T12:03:03Z"
+ },
+ {
+  "from": "2026-12-21T13:23:31Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "tiers": [
+   {
+    "label": "Amazon Devices (Kindles, Echo, Fire TV & Tablet, Ring Smart Security, Eero Mesh Wi-Fi ONLY)",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Musical Instruments",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Physical Books",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-21T13:23:31Z"
  }
 ]

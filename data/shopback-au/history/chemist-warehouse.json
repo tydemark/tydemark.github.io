@@ -7,5 +7,38 @@
    "value": 0.7
   },
   "to": "2026-12-20T14:12:28Z"
+ },
+ {
+  "from": "2026-12-21T13:18:50Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "tiers": [
+   {
+    "label": "Orders $120 and above",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.7
+    }
+   },
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 0.7
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.7
+    }
+   }
+  ],
+  "to": "2026-12-21T13:18:50Z"
  }
 ]
