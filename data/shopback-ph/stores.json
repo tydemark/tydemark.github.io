@@ -2450,7 +2450,28 @@
   "no_rate_count": 0
  },
  "kiwiph": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:06:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:06:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:06:40Z",
+  "last_status": "ok",
+  "name": "Kiwi.com PH",
+  "no_rate_count": 0
  },
  "kkday": {
   "best": {
@@ -2580,10 +2601,52 @@
   "no_rate_count": 0
  },
  "laters": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:07:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:07:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:07:19Z",
+  "last_status": "ok",
+  "name": "Laters.com",
+  "no_rate_count": 0
  },
  "latest-gadget": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:07:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:07:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:07:58Z",
+  "last_status": "ok",
+  "name": "LatestGadget",
+  "no_rate_count": 0
  },
  "lazada": {
   "best": {
@@ -2620,25 +2683,180 @@
   ]
  },
  "lego": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:08:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:08:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:08:36Z",
+  "last_status": "ok",
+  "name": "Lego",
+  "no_rate_count": 0
  },
  "lenovoph": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:09:14Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:09:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:09:14Z",
+  "last_status": "ok",
+  "name": "Lenovo",
+  "no_rate_count": 0
  },
  "liforme": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:09:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:09:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:09:53Z",
+  "last_status": "ok",
+  "name": "Liforme",
+  "no_rate_count": 0
  },
  "lightinthebox-com": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:10:32Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T06:10:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:10:32Z",
+  "last_status": "ok",
+  "name": "Lightinthebox",
+  "no_rate_count": 0
  },
  "lookfantasticph": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:11:10Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:11:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:11:10Z",
+  "last_status": "ok",
+  "name": "Lookfantastic",
+  "no_rate_count": 0
  },
  "love-bonito": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:11:49Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:11:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:11:49Z",
+  "last_status": "ok",
+  "name": "Love, Bonito",
+  "no_rate_count": 0
  },
  "lovelywholesale": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:12:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T06:12:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:12:27Z",
+  "last_status": "ok",
+  "name": "Lovelywholesale",
+  "no_rate_count": 0
  },
  "lululemon": {
   "best": {
@@ -2665,79 +2883,574 @@
   "no_rate_count": 0
  },
  "lumin": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:13:06Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:13:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:13:06Z",
+  "last_status": "ok",
+  "name": "Lumin",
+  "no_rate_count": 0
  },
  "luxury-closet": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:13:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:13:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:13:44Z",
+  "last_status": "ok",
+  "name": "Luxury Closet",
+  "no_rate_count": 0
  },
  "macpaw": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:14:23Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 17.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 17.5
+   }
+  },
+  "current_since": "2026-12-21T06:14:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:14:23Z",
+  "last_status": "ok",
+  "name": "MacPaw",
+  "no_rate_count": 0
  },
  "maharlikart": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:15:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-21T06:15:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:15:01Z",
+  "last_status": "ok",
+  "name": "Maharlikart",
+  "no_rate_count": 0
  },
  "maki-tienda-online-market": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:15:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.75
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.75
+   }
+  },
+  "current_since": "2026-12-21T06:15:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:15:40Z",
+  "last_status": "ok",
+  "name": "Maki-Tienda Online Market",
+  "no_rate_count": 0
  },
  "malaysia-airlines": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:16:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:16:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:16:18Z",
+  "last_status": "ok",
+  "name": "Malaysia Airlines",
+  "no_rate_count": 0
  },
  "mandaiwildlifegroup": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:16:57Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-21T06:16:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:16:57Z",
+  "last_status": "ok",
+  "name": "Mandai Wildlife Reserve",
+  "no_rate_count": 0
  },
  "maqohotels": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:17:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T06:17:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:17:36Z",
+  "last_status": "ok",
+  "name": "Maqo Hotels",
+  "no_rate_count": 0
  },
  "marcopolohotels": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:18:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T06:18:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:18:15Z",
+  "last_status": "ok",
+  "name": "Marco Polo Hotels",
+  "no_rate_count": 0
  },
  "marhabaservices": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:18:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:18:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:18:53Z",
+  "last_status": "ok",
+  "name": "marhaba Services",
+  "no_rate_count": 0
  },
  "mars-petcare": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:19:32Z",
+  "last_status": "no_rate",
+  "name": "Mars Petcare",
+  "no_rate_count": 1
  },
  "marshall-headphones": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:20:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T06:20:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:20:10Z",
+  "last_status": "ok",
+  "name": "Marshall Headphones",
+  "no_rate_count": 0
  },
  "melissa-and-doug": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:20:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T06:20:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:20:49Z",
+  "last_status": "ok",
+  "name": "Melissa and Doug",
+  "no_rate_count": 0
  },
  "meta": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:21:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:21:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:21:27Z",
+  "last_status": "ok",
+  "name": "Meta",
+  "no_rate_count": 0
  },
  "millennium-hotels": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:22:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T06:22:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:22:06Z",
+  "last_status": "ok",
+  "name": "Millennium Hotels and Resorts",
+  "no_rate_count": 0
  },
  "miniinthebox": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:22:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T06:22:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:22:45Z",
+  "last_status": "ok",
+  "name": "Miniinthebox",
+  "no_rate_count": 0
  },
  "mobvoi": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:23:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T06:23:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:23:23Z",
+  "last_status": "ok",
+  "name": "Mobvoi",
+  "no_rate_count": 0
  },
  "momcozy": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:24:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T06:24:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:24:02Z",
+  "last_status": "ok",
+  "name": "Momcozy",
+  "no_rate_count": 0
  },
  "mr2-sports": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:24:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T06:24:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:24:41Z",
+  "last_status": "ok",
+  "name": "MR2 Sports",
+  "no_rate_count": 0
  },
  "myprotein": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:25:20Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T06:25:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:25:20Z",
+  "last_status": "ok",
+  "name": "Myprotein",
+  "no_rate_count": 0
  },
  "myusshopping": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:25:58Z",
+  "last_status": "no_rate",
+  "name": "MyUS Shopping",
+  "no_rate_count": 1
  },
  "naminatural": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:26:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:26:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:26:37Z",
+  "last_status": "ok",
+  "name": "Nami Natural",
+  "no_rate_count": 0
  },
  "nbaleaguepass": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:27:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T06:27:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:27:15Z",
+  "last_status": "ok",
+  "name": "NBA League Pass",
+  "no_rate_count": 0
  },
  "net-a-porter": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:27:54Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T06:27:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:27:54Z",
+  "last_status": "ok",
+  "name": "NET-A-PORTER",
+  "no_rate_count": 0
  },
  "niccolohotels": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:28:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T06:28:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:28:33Z",
+  "last_status": "ok",
+  "name": "Niccolo Hotels",
+  "no_rate_count": 0
  },
  "nike": {
   "best": {
@@ -2768,19 +3481,124 @@
   "no_rate_count": 0
  },
  "olay": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:29:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-21T06:29:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:29:11Z",
+  "last_status": "ok",
+  "name": "Olay",
+  "no_rate_count": 0
  },
  "oliveyoung": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:29:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:29:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:29:50Z",
+  "last_status": "ok",
+  "name": "Olive Young",
+  "no_rate_count": 0
  },
  "omio": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:30:29Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:30:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:30:29Z",
+  "last_status": "ok",
+  "name": "Omio",
+  "no_rate_count": 0
  },
  "otterbox": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:31:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:31:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:31:07Z",
+  "last_status": "ok",
+  "name": "Otterbox",
+  "no_rate_count": 0
  },
  "panpacifichotels": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T06:31:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:31:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T06:31:46Z",
+  "last_status": "ok",
+  "name": "Pan Pacific Hotels Group",
+  "no_rate_count": 0
  },
  "parkhotelgroup": {
   "first_seen": "2026-12-21T03:39:42Z"
