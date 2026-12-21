@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T13:43:09Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 5.5
+  },
+  "tiers": [
+   {
+    "label": "國內自由行(含高鐵假期)",
+    "rate": {
+     "unit": "%",
+     "value": 5.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.25
+    }
+   },
+   {
+    "label": "國內訂房、國際訂房(長線)",
+    "rate": {
+     "unit": "%",
+     "value": 2.25
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.25
+    }
+   },
+   {
+    "label": "國際訂房(短線)",
+    "rate": {
+     "unit": "%",
+     "value": 1.75
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.75
+    }
+   }
+  ],
+  "to": "2026-12-21T13:43:09Z"
+ }
+]
