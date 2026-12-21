@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T04:32:33Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "tiers": [
+   {
+    "label": "일반 상품",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "세일 상품",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-21T04:32:33Z"
+ }
+]

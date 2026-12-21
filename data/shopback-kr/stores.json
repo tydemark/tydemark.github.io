@@ -718,115 +718,883 @@
   "no_rate_count": 0
  },
  "cettire": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:25:22Z",
+  "last_status": "no_rate",
+  "name": "시스템 개선 안내",
+  "no_rate_count": 1
  },
  "charles-and-keith": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:26:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:26:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:26:01Z",
+  "last_status": "ok",
+  "name": "찰스앤키스 (Charles & Keith)",
+  "no_rate_count": 0
  },
  "cheapoair": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:26:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "항공권 · 렌터카",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-21T04:26:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:26:40Z",
+  "last_status": "ok",
+  "name": "칩오에어 (CheapOair)",
+  "no_rate_count": 0
  },
  "chic": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:27:20Z",
+  "last_status": "no_rate",
+  "name": "스토어 이용 안내",
+  "no_rate_count": 1
  },
  "chichilondon": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:27:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:27:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:27:58Z",
+  "last_status": "ok",
+  "name": "치치런던 (Chi Chi London)",
+  "no_rate_count": 0
  },
  "chicor": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:28:38Z",
+  "last_status": "no_rate",
+  "name": "SSG.COM 통합 안내",
+  "no_rate_count": 1
  },
  "cjthemarket": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:29:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.1
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.1
+   }
+  },
+  "current_since": "2026-12-21T04:29:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:29:17Z",
+  "last_status": "ok",
+  "name": "CJ더마켓 (CJthemarket)",
+  "no_rate_count": 0
  },
  "club21": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:29:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-21T04:29:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:29:56Z",
+  "last_status": "ok",
+  "name": "클럽21 (Club 21)",
+  "no_rate_count": 0
  },
  "clubclio": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:30:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "화장품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T04:30:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:30:36Z",
+  "last_status": "ok",
+  "name": "클리오 (Clubclio)",
+  "no_rate_count": 0
  },
  "coda-shop": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:31:16Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "게임",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T04:31:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:31:16Z",
+  "last_status": "ok",
+  "name": "코다샵 (CodaShop)",
+  "no_rate_count": 0
  },
  "columbia": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:31:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T04:31:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:31:55Z",
+  "last_status": "ok",
+  "name": "콜롬비아 (Columbia)",
+  "no_rate_count": 0
  },
  "cos": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:32:33Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   },
+   "tiers": [
+    {
+     "label": "일반 상품",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
+    },
+    {
+     "label": "세일 상품",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:32:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:32:33Z",
+  "last_status": "ok",
+  "name": "코스(COS)",
+  "no_rate_count": 0
  },
  "coupang": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:33:12Z",
+  "last_status": "no_rate",
+  "name": "쿠팡 (Coupang)",
+  "no_rate_count": 1
  },
  "crocs": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:33:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.7
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.7
+   }
+  },
+  "current_since": "2026-12-21T04:33:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:33:51Z",
+  "last_status": "ok",
+  "name": "크록스 (Crocs)",
+  "no_rate_count": 0
  },
  "cyberghost-vpn": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:34:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "서비스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "tiers": [
+    {
+     "label": "첫 구독 시 (6개월 요금제)",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 32.0
+     }
+    },
+    {
+     "label": "첫 구독 시 (1개월 요금제)",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 32.0
+     }
+    },
+    {
+     "label": "첫 구독 시 (2년 요금제)",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 32.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:34:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:34:30Z",
+  "last_status": "ok",
+  "name": "사이버고스트 (CyberGhost VPN)",
+  "no_rate_count": 0
  },
  "diesel": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:35:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:35:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:35:09Z",
+  "last_status": "ok",
+  "name": "디젤 (Diesel)",
+  "no_rate_count": 0
  },
  "diptyque": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:35:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "화장품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:35:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:35:49Z",
+  "last_status": "ok",
+  "name": "딥디크 (Diptyque)",
+  "no_rate_count": 0
  },
  "disney-plus": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:36:28Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 29000.0
+  },
+  "category": "서비스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 29000.0
+   }
+  },
+  "current_since": "2026-12-21T04:36:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:36:28Z",
+  "last_status": "ok",
+  "name": "디즈니 플러스 (Disney +)",
+  "no_rate_count": 0
  },
  "dji": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:37:07Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "가전",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:37:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:37:07Z",
+  "last_status": "ok",
+  "name": "디제이아이 (DJI)",
+  "no_rate_count": 0
  },
  "dswellife": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:37:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "헬스·뷰티",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T04:37:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:37:46Z",
+  "last_status": "ok",
+  "name": "대상웰라이프 (Dswellife)",
+  "no_rate_count": 0
  },
  "ecco-us": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:38:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T04:38:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:38:25Z",
+  "last_status": "ok",
+  "name": "에코 (ECCO US)",
+  "no_rate_count": 0
  },
  "eleonorabonucci": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:39:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:39:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:39:04Z",
+  "last_status": "ok",
+  "name": "엘레오노라 보누치 (Eleonora Bonucci)",
+  "no_rate_count": 0
  },
  "elizabeth-arden": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:39:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "화장품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T04:39:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:39:43Z",
+  "last_status": "ok",
+  "name": "엘리자베스 아덴 (Elizabeth Arden)",
+  "no_rate_count": 0
  },
  "emartmall": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:40:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.6
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.6
+   }
+  },
+  "current_since": "2026-12-21T04:40:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:40:23Z",
+  "last_status": "ok",
+  "name": "이마트몰 (Emartmall)",
+  "no_rate_count": 0
  },
  "emiratesair": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:41:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:41:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:41:02Z",
+  "last_status": "ok",
+  "name": "에미레이트 항공 (Emirates)",
+  "no_rate_count": 0
  },
  "end-clothing": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:41:41Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:41:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:41:41Z",
+  "last_status": "ok",
+  "name": "엔드클로딩 (END.)",
+  "no_rate_count": 0
  },
  "esim-korea": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:42:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "서비스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T04:42:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:42:20Z",
+  "last_status": "ok",
+  "name": "이심 코리아 (eSIM Korea)",
+  "no_rate_count": 0
  },
  "esteelauder": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:42:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "화장품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:42:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:42:59Z",
+  "last_status": "ok",
+  "name": "에스티 로더 (Estee Lauder)",
+  "no_rate_count": 0
  },
  "etlandmall": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:43:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "가전",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T04:43:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:43:41Z",
+  "last_status": "ok",
+  "name": "전자랜드 (ETland)",
+  "no_rate_count": 0
  },
  "expedia": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:44:20Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:44:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:44:20Z",
+  "last_status": "ok",
+  "name": "익스피디아 (Expedia Korea)",
+  "no_rate_count": 0
  },
  "expressvpn": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:45:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "서비스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T04:45:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:45:00Z",
+  "last_status": "ok",
+  "name": "익스프레스VPN (ExpressVPN)",
+  "no_rate_count": 0
  },
  "eyoumall": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:45:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:45:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:45:39Z",
+  "last_status": "ok",
+  "name": "이유몰 (Eyoumall)",
+  "no_rate_count": 0
  },
  "farfetch": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:46:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 11.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 11.0
+   }
+  },
+  "current_since": "2026-12-21T04:46:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:46:17Z",
+  "last_status": "ok",
+  "name": "파페치 (Farfetch)",
+  "no_rate_count": 0
  },
  "feelway": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:46:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.8
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.8
+   }
+  },
+  "current_since": "2026-12-21T04:46:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:46:56Z",
+  "last_status": "ok",
+  "name": "필웨이 (Feelway)",
+  "no_rate_count": 0
  },
  "fever": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:47:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "액티비티",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:47:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:47:36Z",
+  "last_status": "ok",
+  "name": "피버 (Fever)",
+  "no_rate_count": 0
  },
  "finish-line": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:48:15Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:48:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:48:15Z",
+  "last_status": "ok",
+  "name": "피니쉬 라인 (Finish Line)",
+  "no_rate_count": 0
  },
  "fitflop": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T04:48:55Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.5
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:48:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:48:55Z",
+  "last_status": "ok",
+  "name": "핏플랍 (Fitflop)",
+  "no_rate_count": 0
  },
  "foreo": {
   "first_seen": "2026-12-21T03:39:41Z"
@@ -884,10 +1652,10 @@
  },
  "goodchoice": {
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-21T03:50:04Z",
+  "last_checked": "2026-12-21T04:24:43Z",
   "last_status": "no_rate",
   "name": "스토어 이용 안내",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "googleworkspace": {
   "first_seen": "2026-12-21T03:39:41Z"
@@ -1035,10 +1803,10 @@
  },
  "kurly": {
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-21T03:45:29Z",
+  "last_checked": "2026-12-21T04:23:24Z",
   "last_status": "no_rate",
   "name": "스토어 이용 안내",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "kyobo-book": {
   "first_seen": "2026-12-21T03:39:41Z"
@@ -1551,10 +2319,10 @@
  },
  "yanolja": {
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-21T03:48:06Z",
+  "last_checked": "2026-12-21T04:24:04Z",
   "last_status": "no_rate",
   "name": "스토어 이용 안내",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "yes24": {
   "first_seen": "2026-12-21T03:39:41Z"
