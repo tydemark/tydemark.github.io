@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T13:30:05Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "tiers": [
+   {
+    "label": "小米 18 系列",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   },
+   {
+    "label": "POCO 系列",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "其他所有機型",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-21T13:30:05Z"
+ }
+]
