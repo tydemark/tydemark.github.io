@@ -4848,23 +4848,40 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.0
-   }
+   },
+   "tiers": [
+    {
+     "cap": "Capped at $5 per order",
+     "cap_amount": 5.0,
+     "label": "FairPrice New Customers",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "cap": "Capped at $2.47 per order",
+     "cap_amount": 2.47,
+     "label": "FairPrice Existing Customers",
+     "rate": {
+      "unit": "%",
+      "value": 0.24
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T11:25:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:06:43Z",
+  "last_checked": "2026-12-21T04:21:13Z",
   "last_status": "ok",
   "name": "FairPrice Online",
   "no_rate_count": 0,
   "terms": [
-   "FairPrice New Customers",
    "Capped at $5 per order",
-   "Capped at $2.47 per order",
-   "Clip them in-app before checkout to apply the discount, and note that some may require a minimum spend.",
-   "FairPrice Online typically issues its own promo codes around new-customer signup, minimum-basket thresholds, first-time app downloads, and headline sale windows (National Day, GSS, 11.11, 12.12, CNY)."
+   "Capped at $2.47 per order"
   ]
  },
  "famous-amos": {
@@ -5136,13 +5153,10 @@
   "current_since": "2026-12-19T11:37:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:07:21Z",
+  "last_checked": "2026-12-21T04:22:49Z",
   "last_status": "ok",
   "name": "Flow SG",
-  "no_rate_count": 0,
-  "terms": [
-   "New accounts automatically receive a first-booking voucher that must be applied before paying for the first booking."
-  ]
+  "no_rate_count": 0
  },
  "flower-advisor": {
   "best": {
@@ -5187,13 +5201,10 @@
   "current_since": "2026-12-19T11:38:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:08:00Z",
+  "last_checked": "2026-12-21T04:24:24Z",
   "last_status": "ok",
   "name": "Flower Chimp",
-  "no_rate_count": 0,
-  "terms": [
-   "New members receive a joining credit of Petal Points worth S$10 after verifying their email."
-  ]
+  "no_rate_count": 0
  },
  "floxha": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -5259,24 +5270,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 0.1
    }
   },
   "current_since": "2026-12-19T11:53:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:08:39Z",
+  "last_checked": "2026-12-21T04:26:00Z",
   "last_status": "ok",
   "name": "foodpanda",
-  "no_rate_count": 0,
-  "terms": [
-   "foodpanda says pandapro subscribers get free delivery on qualifying orders above a minimum spend, with member pricing applied at checkout rather than as a promo code.",
-   "foodpanda first order deal SG",
-   "Those are foodpanda's own first-order savings.",
-   "Separately, going through ShopBack Singapore before you pay on your first order brings part of it back as Cashback.",
-   "foodpanda pandapro official benefits: free delivery minimum order and is it worth it"
-  ]
+  "no_rate_count": 0
  },
  "foreo": {
   "best": {
@@ -5297,14 +5301,10 @@
   "current_since": "2026-12-19T11:53:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:09:19Z",
+  "last_checked": "2026-12-21T04:27:35Z",
   "last_status": "ok",
   "name": "FOREO",
-  "no_rate_count": 0,
-  "terms": [
-   "FOREO newsletter signup and first-order discount Singapore",
-   "FOREO typically offers a first-order welcome discount for new account signups on foreo.com, delivered via newsletter email confirmation."
-  ]
+  "no_rate_count": 0
  },
  "forth-co": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -5408,14 +5408,10 @@
   "current_since": "2026-12-19T11:58:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:09:58Z",
+  "last_checked": "2026-12-21T04:29:10Z",
   "last_status": "ok",
   "name": "Futur Living",
-  "no_rate_count": 0,
-  "terms": [
-   "Cashback capped at $50",
-   "Capped at $50 per item"
-  ]
+  "no_rate_count": 0
  },
  "fwd-insurance-promo-code": {
   "best": {
@@ -5802,13 +5798,10 @@
   "current_since": "2026-12-19T12:09:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:10:37Z",
+  "last_checked": "2026-12-21T04:30:47Z",
   "last_status": "ok",
   "name": "GOELIA",
-  "no_rate_count": 0,
-  "terms": [
-   "For a first order, size up one size if you sit between EU M and L; check the item-level size chart in centimetres for a like-for-like reading against a well-fitting reference piece."
-  ]
+  "no_rate_count": 0
  },
  "gohub": {
   "best": {
@@ -5853,14 +5846,10 @@
   "current_since": "2026-12-19T12:11:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:11:16Z",
+  "last_checked": "2026-12-21T04:32:23Z",
   "last_status": "ok",
   "name": "Golden Village",
-  "no_rate_count": 0,
-  "terms": [
-   "Standard Movies (Cashback capped at 2 SGD)",
-   "Capped at $2 per item"
-  ]
+  "no_rate_count": 0
  },
  "gomo": {
   "best": {
@@ -5912,21 +5901,17 @@
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
     "value": 24.0
    }
   },
   "current_since": "2026-12-19T12:55:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:11:55Z",
+  "last_checked": "2026-12-21T04:33:58Z",
   "last_status": "ok",
   "name": "Google Workspace",
-  "no_rate_count": 0,
-  "terms": [
-   "ShopBack cashback applies to eligible new sign-ups at the current published rate on the Google Workspace merchant page.",
-   "Google Workspace typically offers a 14-day free trial on Business Starter, Standard, and Plus editions for new customers, with the trial requiring a payment method on file."
-  ]
+  "no_rate_count": 0
  },
  "gotomeeting": {
   "best": {
@@ -6145,14 +6130,10 @@
   "current_since": "2026-12-19T13:06:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:12:34Z",
+  "last_checked": "2026-12-21T04:35:33Z",
   "last_status": "ok",
   "name": "Happy Town Pets",
-  "no_rate_count": 0,
-  "terms": [
-   "Referring a friend gives you a $5 voucher and gives them $10 off a first order of $50 or more.",
-   "Non-food items can be returned within 30 days if unused, in the original packaging and with proof of purchase, and the store sends a return shipping label."
-  ]
+  "no_rate_count": 0
  },
  "harmankardon-sg": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -6370,22 +6351,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.0
    }
   },
   "current_since": "2026-12-19T13:48:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:13:13Z",
+  "last_checked": "2026-12-21T04:37:09Z",
   "last_status": "ok",
   "name": "HipVan",
-  "no_rate_count": 0,
-  "terms": [
-   "HipVan Singapore typically issues its own promo codes around newsletter signup (a first-order welcome offer of up to 16 percent off is commonly advertised on hipvan.com), festive sale windows, and clearance events.",
-   "HipVan first order deal",
-   "First-time HipVan Singapore shoppers can typically unlock a newsletter welcome offer at signup, commonly advertised on hipvan.com as up to 16 percent off the first order."
-  ]
+  "no_rate_count": 0
  },
  "hitlifestyle": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -6955,20 +6931,17 @@
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
     "value": 35.0
    }
   },
   "current_since": "2026-12-19T14:44:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:15:09Z",
+  "last_checked": "2026-12-21T04:38:44Z",
   "last_status": "ok",
   "name": "Income Insurance",
-  "no_rate_count": 0,
-  "terms": [
-   "Does Income Insurance have a new customer discount in Singapore?"
-  ]
+  "no_rate_count": 0
  },
  "indosole": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -7117,20 +7090,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.0
    }
   },
   "current_since": "2026-12-19T14:51:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:15:48Z",
+  "last_checked": "2026-12-21T04:40:18Z",
   "last_status": "ok",
   "name": "IRVINS",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customers"
-  ]
+  "no_rate_count": 0
  },
  "ishopchangi-sg": {
   "best": {
@@ -7345,13 +7315,10 @@
   "current_since": "2026-12-19T15:00:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:17:05Z",
+  "last_checked": "2026-12-21T04:41:56Z",
   "last_status": "ok",
   "name": "Jetpac",
-  "no_rate_count": 0,
-  "terms": [
-   "Savings come from platform-wide promo codes (first-purchase discount, mega-sale windows), referral credits when you invite friends to Jetpac, and periodic returning-customer email offers."
-  ]
+  "no_rate_count": 0
  },
  "jj-gold-fine-jewellery": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -7442,13 +7409,10 @@
   "current_since": "2026-12-19T15:44:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:17:44Z",
+  "last_checked": "2026-12-21T04:43:31Z",
   "last_status": "ok",
   "name": "Kal by J",
-  "no_rate_count": 0,
-  "terms": [
-   "First orders are usually best kept modest to test fit."
-  ]
+  "no_rate_count": 0
  },
  "karva": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -7507,7 +7471,7 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 25.0
    },
    "standard": {
@@ -7557,7 +7521,7 @@
   "current_since": "2026-12-19T15:46:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:18:23Z",
+  "last_checked": "2026-12-21T04:45:07Z",
   "last_status": "ok",
   "name": "Keeper Security",
   "no_rate_count": 0,

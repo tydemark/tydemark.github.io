@@ -3,9 +3,29 @@
   "from": "2026-12-19T11:25:22Z",
   "headline": {
    "unit": "%",
-   "up_to": false,
+   "up_to": true,
    "value": 5.0
   },
-  "to": "2026-12-20T04:06:43Z"
+  "tiers": [
+   {
+    "cap": "Capped at $5 per order",
+    "cap_amount": 5.0,
+    "label": "FairPrice New Customers",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "cap": "Capped at $2.47 per order",
+    "cap_amount": 2.47,
+    "label": "FairPrice Existing Customers",
+    "rate": {
+     "unit": "%",
+     "value": 0.24
+    }
+   }
+  ],
+  "to": "2026-12-21T04:21:13Z"
  }
 ]
