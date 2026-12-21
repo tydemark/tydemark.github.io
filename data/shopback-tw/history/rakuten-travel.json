@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T17:19:53Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "tiers": [
+   {
+    "label": "租車",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "日本飯店訂房",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "僅非日本飯店",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   }
+  ],
+  "to": "2026-12-21T17:19:53Z"
+ }
+]

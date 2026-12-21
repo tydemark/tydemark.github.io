@@ -6755,24 +6755,24 @@
  },
  "ihg": {
   "best": {
-   "at": "2026-12-21T12:08:54Z",
+   "at": "2026-12-21T17:04:47Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.5
+   "value": 6.0
   },
   "category": "戶外旅遊",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 1.5
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-21T12:08:54Z",
+  "current_since": "2026-12-21T17:04:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T12:08:54Z",
+  "last_checked": "2026-12-21T17:04:47Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts 洲際酒店集團",
   "no_rate_count": 0
@@ -8247,23 +8247,23 @@
  },
  "lg": {
   "best": {
-   "at": "2026-12-21T13:40:33Z",
+   "at": "2026-12-21T17:06:05Z",
    "unit": "%",
    "up_to": true,
-   "value": 4.0
+   "value": 6.0
   },
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 4.0
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-21T13:40:33Z",
+  "current_since": "2026-12-21T17:06:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T13:40:33Z",
+  "last_checked": "2026-12-21T17:06:05Z",
   "last_status": "ok",
   "name": "LG",
   "no_rate_count": 0
@@ -10024,24 +10024,24 @@
  },
  "myprotein": {
   "best": {
-   "at": "2026-12-21T15:23:28Z",
+   "at": "2026-12-21T17:06:44Z",
    "unit": "%",
    "up_to": true,
-   "value": 4.5
+   "value": 10.5
   },
   "category": "保健",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 4.5
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-21T15:23:28Z",
+  "current_since": "2026-12-21T17:06:44Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T15:23:28Z",
+  "last_checked": "2026-12-21T17:06:44Z",
   "last_status": "ok",
   "name": "MyProtein",
   "no_rate_count": 0
@@ -11329,64 +11329,479 @@
   "no_rate_count": 0
  },
  "popsockets": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:07:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T17:07:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:07:25Z",
+  "last_status": "ok",
+  "name": "Popsockets",
+  "no_rate_count": 0
  },
  "power-tenergy": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:08:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T17:08:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:08:04Z",
+  "last_status": "ok",
+  "name": "Tenergy Power",
+  "no_rate_count": 0
  },
  "preply-learners": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:08:44Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 35.0
+  },
+  "category": "線上學習",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-21T17:08:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:08:44Z",
+  "last_status": "ok",
+  "name": "Preply Learners",
+  "no_rate_count": 0
  },
  "presto": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:09:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T17:09:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:09:23Z",
+  "last_status": "ok",
+  "name": "可易家電 (Presto)",
+  "no_rate_count": 0
  },
  "pretties": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:10:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "美容體驗",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T17:10:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:10:03Z",
+  "last_status": "ok",
+  "name": "Pretties",
+  "no_rate_count": 0
  },
  "princesspolly": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:10:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T17:10:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:10:43Z",
+  "last_status": "ok",
+  "name": "Princess Polly",
+  "no_rate_count": 0
  },
  "private-internet-access": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:11:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 85.0
+  },
+  "category": "工具服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 85.0
+   }
+  },
+  "current_since": "2026-12-21T17:11:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:11:22Z",
+  "last_status": "ok",
+  "name": "Private Internet Access VPN",
+  "no_rate_count": 0
  },
  "proskit": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:12:02Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T17:12:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:12:02Z",
+  "last_status": "ok",
+  "name": "Pro's Kit 寶工專業工具",
+  "no_rate_count": 0
  },
  "proton": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:12:41Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "工具服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T17:12:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:12:41Z",
+  "last_status": "ok",
+  "name": "Proton",
+  "no_rate_count": 0
  },
  "puregear": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:13:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T17:13:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:13:21Z",
+  "last_status": "ok",
+  "name": "普格爾 (PureGear)",
+  "no_rate_count": 0
  },
  "puriginal-life": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:14:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T17:14:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:14:00Z",
+  "last_status": "ok",
+  "name": "Puriginal Life 昂萃",
+  "no_rate_count": 0
  },
  "pxmart": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:14:39Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "綜合購物",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T17:14:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:14:39Z",
+  "last_status": "ok",
+  "name": "全電商 PXMart",
+  "no_rate_count": 0
  },
  "qatar-airways": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:15:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.75
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.75
+   }
+  },
+  "current_since": "2026-12-21T17:15:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:15:18Z",
+  "last_status": "ok",
+  "name": "卡達航空 Qatar Airways",
+  "no_rate_count": 0
  },
  "qc-uni-prosperity": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:05:26Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.5
+  },
+  "category": "食品雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T17:05:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:05:26Z",
+  "last_status": "ok",
+  "name": "家速配",
+  "no_rate_count": 0
  },
  "qivation": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:15:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T17:15:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:15:58Z",
+  "last_status": "ok",
+  "name": "Qivation",
+  "no_rate_count": 0
  },
  "qmomo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:16:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T17:16:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:16:38Z",
+  "last_status": "ok",
+  "name": "Qmomo",
+  "no_rate_count": 0
  },
  "qsquare": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:17:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "綜合購物",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T17:17:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:17:17Z",
+  "last_status": "ok",
+  "name": "京站時尚廣場 (Qsquare)",
+  "no_rate_count": 0
  },
  "queenshop": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:17:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T17:17:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:17:57Z",
+  "last_status": "ok",
+  "name": "Queenshop",
+  "no_rate_count": 0
  },
  "radissonhotels": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:18:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T17:18:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:18:35Z",
+  "last_status": "ok",
+  "name": "Radisson Hotels (麗筠酒店)",
+  "no_rate_count": 0
  },
  "raileurope": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:19:14Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T17:19:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:19:14Z",
+  "last_status": "ok",
+  "name": "Rail Europe",
+  "no_rate_count": 0
  },
  "rakuten": {
   "best": {
@@ -11413,46 +11828,373 @@
   "no_rate_count": 0
  },
  "rakuten-travel": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:19:53Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.0
+   },
+   "tiers": [
+    {
+     "label": "租車",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "日本飯店訂房",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "僅非日本飯店",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T17:19:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:19:53Z",
+  "last_status": "ok",
+  "name": "樂天旅遊 (Rakuten Travel)",
+  "no_rate_count": 0
  },
  "readmoo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:20:33Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "工具服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T17:20:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:20:33Z",
+  "last_status": "ok",
+  "name": "讀墨電子書 (Readmoo)",
+  "no_rate_count": 0
  },
  "red-cow": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:21:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "食品雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T17:21:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:21:12Z",
+  "last_status": "ok",
+  "name": "紅牛 red cow",
+  "no_rate_count": 0
  },
  "redbubble": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:21:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T17:21:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:21:51Z",
+  "last_status": "ok",
+  "name": "Redbubble",
+  "no_rate_count": 0
  },
  "relaxtime": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:22:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T17:22:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:22:30Z",
+  "last_status": "ok",
+  "name": "Relax Time",
+  "no_rate_count": 0
  },
  "renata": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:23:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T17:23:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:23:09Z",
+  "last_status": "ok",
+  "name": "RENATA 蕾娜塔",
+  "no_rate_count": 0
  },
  "renderforest": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:23:49Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "線上學習",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T17:23:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:23:49Z",
+  "last_status": "ok",
+  "name": "Renderforest",
+  "no_rate_count": 0
  },
  "rentalcars": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:24:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T17:24:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:24:29Z",
+  "last_status": "ok",
+  "name": "RentalCars 旅途客",
+  "no_rate_count": 0
  },
  "retissue": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:25:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T17:25:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:25:08Z",
+  "last_status": "ok",
+  "name": "ReTissue",
+  "no_rate_count": 0
  },
  "revolve": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:25:47Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 11.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 11.0
+   }
+  },
+  "current_since": "2026-12-21T17:25:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:25:47Z",
+  "last_status": "ok",
+  "name": "REVOLVE",
+  "no_rate_count": 0
  },
  "ricebean": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:26:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T17:26:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:26:26Z",
+  "last_status": "ok",
+  "name": "米豆美麗研究所 Rice Bean",
+  "no_rate_count": 0
  },
  "rj-concept": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:27:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T17:27:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:27:05Z",
+  "last_status": "ok",
+  "name": "RJ concept 雅街嚴選",
+  "no_rate_count": 0
  },
  "rollas-jeans": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:27:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T17:27:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:27:45Z",
+  "last_status": "ok",
+  "name": "Rolla's Jeans",
+  "no_rate_count": 0
  },
  "roommitw": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:28:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T17:28:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:28:25Z",
+  "last_status": "ok",
+  "name": "Roommi",
+  "no_rate_count": 0
  },
  "rosellejewelry": {
   "first_seen": "2026-12-21T03:39:44Z"
@@ -11587,7 +12329,52 @@
   "first_seen": "2026-12-21T03:39:44Z"
  },
  "skyscanner": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T17:04:08Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.2
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.2
+   },
+   "tiers": [
+    {
+     "label": "訂房",
+     "rate": {
+      "unit": "%",
+      "value": 4.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.2
+     }
+    },
+    {
+     "label": "租車",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T17:04:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T17:04:08Z",
+  "last_status": "ok",
+  "name": "Skyscanner",
+  "no_rate_count": 0
  },
  "snacklips": {
   "first_seen": "2026-12-21T03:39:44Z"
@@ -11654,24 +12441,24 @@
  },
  "surfshark": {
   "best": {
-   "at": "2026-12-21T04:00:52Z",
+   "at": "2026-12-21T17:03:28Z",
    "unit": "%",
    "up_to": false,
-   "value": 80.0
+   "value": 90.0
   },
   "category": "工具服務",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 80.0
+    "value": 90.0
    }
   },
-  "current_since": "2026-12-21T04:00:52Z",
+  "current_since": "2026-12-21T17:03:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T16:02:35Z",
+  "last_checked": "2026-12-21T17:03:28Z",
   "last_status": "ok",
   "name": "Surfshark VPN",
   "no_rate_count": 0
@@ -11891,24 +12678,24 @@
  },
  "uni-prosperity": {
   "best": {
-   "at": "2026-12-21T03:51:07Z",
+   "at": "2026-12-21T17:02:49Z",
    "unit": "%",
-   "up_to": false,
-   "value": 1.0
+   "up_to": true,
+   "value": 5.5
   },
   "category": "綜合購物",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 1.0
+    "up_to": true,
+    "value": 5.5
    }
   },
-  "current_since": "2026-12-21T03:51:07Z",
+  "current_since": "2026-12-21T17:02:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T03:51:07Z",
+  "last_checked": "2026-12-21T17:02:49Z",
   "last_status": "ok",
   "name": "萬家福線上購物",
   "no_rate_count": 0
