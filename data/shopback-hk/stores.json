@@ -2992,24 +2992,59 @@
  },
  "expedia": {
   "best": {
-   "at": "2026-12-21T03:50:29Z",
+   "at": "2026-12-21T16:19:10Z",
    "unit": "%",
    "up_to": true,
-   "value": 5.5
+   "value": 10.0
   },
   "category": "旅遊",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 5.5
-   }
+    "value": 10.0
+   },
+   "tiers": [
+    {
+     "label": "租車",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "當地玩樂",
+     "rate": {
+      "unit": "%",
+      "value": 5.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "住宿",
+     "rate": {
+      "unit": "%",
+      "value": 5.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.5
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-21T03:50:29Z",
+  "current_since": "2026-12-21T16:19:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-21T03:50:29Z",
+  "last_checked": "2026-12-21T16:19:10Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -4022,24 +4057,24 @@
  },
  "hopegoo": {
   "best": {
-   "at": "2026-12-21T03:45:58Z",
+   "at": "2026-12-21T16:14:08Z",
    "unit": "%",
    "up_to": true,
-   "value": 10.5
+   "value": 20.0
   },
   "category": "旅遊",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 10.5
+    "value": 20.0
    }
   },
-  "current_since": "2026-12-21T03:45:58Z",
+  "current_since": "2026-12-21T16:14:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-21T03:45:58Z",
+  "last_checked": "2026-12-21T16:14:08Z",
   "last_status": "ok",
   "name": "HopeGoo",
   "no_rate_count": 0
@@ -8998,36 +9033,14 @@
    "value": 18.0
   },
   "category": "旅遊",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 18.0
+    "value": 13.0
    },
    "tiers": [
-    {
-     "label": "機場接送",
-     "rate": {
-      "unit": "%",
-      "value": 18.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 18.0
-     }
-    },
-    {
-     "label": "eSIM",
-     "rate": {
-      "unit": "%",
-      "value": 16.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 16.0
-     }
-    },
     {
      "label": "租車",
      "rate": {
@@ -9036,15 +9049,37 @@
      },
      "standard": {
       "unit": "%",
-      "value": 13.0
+      "value": 5.5
+     }
+    },
+    {
+     "label": "機場接送",
+     "rate": {
+      "unit": "%",
+      "value": 11.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "郵輪",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
      }
     }
    ]
   },
-  "current_since": "2026-12-21T03:42:05Z",
+  "current_since": "2026-12-21T16:09:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-21T03:42:05Z",
+  "last_checked": "2026-12-21T16:09:06Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -9728,24 +9763,24 @@
  },
  "zalora": {
   "best": {
-   "at": "2026-12-21T13:38:33Z",
+   "at": "2026-12-21T16:24:13Z",
    "unit": "%",
    "up_to": false,
-   "value": 4.0
+   "value": 10.0
   },
   "category": "時尚服飾",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 4.0
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T13:38:33Z",
+  "current_since": "2026-12-21T16:24:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-21T13:38:33Z",
+  "last_checked": "2026-12-21T16:24:13Z",
   "last_status": "ok",
   "name": "Zalora",
   "no_rate_count": 0

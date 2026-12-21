@@ -42,5 +42,49 @@
    }
   ],
   "to": "2026-12-21T03:42:05Z"
+ },
+ {
+  "from": "2026-12-21T16:09:06Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 13.0
+  },
+  "tiers": [
+   {
+    "label": "租車",
+    "rate": {
+     "unit": "%",
+     "value": 13.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   },
+   {
+    "label": "機場接送",
+    "rate": {
+     "unit": "%",
+     "value": 11.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "郵輪",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   }
+  ],
+  "to": "2026-12-21T16:09:06Z"
  }
 ]

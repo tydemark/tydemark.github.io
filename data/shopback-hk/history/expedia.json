@@ -7,5 +7,49 @@
    "value": 5.5
   },
   "to": "2026-12-21T03:50:29Z"
+ },
+ {
+  "from": "2026-12-21T16:19:10Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "tiers": [
+   {
+    "label": "租車",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "當地玩樂",
+    "rate": {
+     "unit": "%",
+     "value": 5.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "住宿",
+    "rate": {
+     "unit": "%",
+     "value": 5.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   }
+  ],
+  "to": "2026-12-21T16:19:10Z"
  }
 ]
