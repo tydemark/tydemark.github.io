@@ -2308,124 +2308,773 @@
   ]
  },
  "checksunlimited": {
+  "best": {
+   "at": "2026-12-21T06:11:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T06:11:42Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ChecksUnlimited/"
+  "last_checked": "2026-12-21T06:11:42Z",
+  "last_status": "ok",
+  "name": "Checks Unlimited",
+  "no_rate_count": 0,
+  "path": "/shopping/ChecksUnlimited/",
+  "terms": [
+   "Earn 10% cash back on purchases."
+  ]
  },
  "cherylco": {
+  "best": {
+   "at": "2026-12-21T06:12:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:12:33Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/CherylCo/"
+  "last_checked": "2026-12-21T06:12:33Z",
+  "last_status": "ok",
+  "name": "Cheryl's",
+  "no_rate_count": 0,
+  "path": "/shopping/CherylCo/",
+  "terms": [
+   "Earn 3% cash back on purchases. (excludes cookie cards, alcohol, and popcorn cards)"
+  ]
  },
  "chesapeakefinefoods": {
+  "best": {
+   "at": "2026-12-21T06:13:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:13:23Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ChesapeakeFineFoods/"
+  "last_checked": "2026-12-21T06:13:23Z",
+  "last_status": "ok",
+  "name": "Chesapeake Fine Foods",
+  "no_rate_count": 0,
+  "path": "/shopping/ChesapeakeFineFoods/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "chewy": {
+  "best": {
+   "at": "2026-12-21T06:14:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:14:14Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Chewy/"
+  "last_checked": "2026-12-21T06:14:14Z",
+  "last_status": "ok",
+  "name": "Chewy",
+  "no_rate_count": 0,
+  "path": "/shopping/Chewy/",
+  "terms": [
+   "Earn 1% back on purchases. (excludes prescriptions, treats, and gift cards)"
+  ]
  },
  "chicagosteakcompany": {
+  "best": {
+   "at": "2026-12-21T06:15:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:15:04Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ChicagoSteakCompany/"
+  "last_checked": "2026-12-21T06:15:04Z",
+  "last_status": "ok",
+  "name": "Chicago Steak Company",
+  "no_rate_count": 0,
+  "path": "/shopping/ChicagoSteakCompany/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "chicco": {
+  "best": {
+   "at": "2026-12-21T06:15:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:15:55Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Chicco/"
+  "last_checked": "2026-12-21T06:15:55Z",
+  "last_status": "ok",
+  "name": "Chicco",
+  "no_rate_count": 0,
+  "path": "/shopping/Chicco/",
+  "terms": [
+   "Earn 2% cash back on purchases."
+  ]
  },
  "chiccoshop": {
+  "best": {
+   "at": "2026-12-21T06:16:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T06:16:45Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ChiccoShop/"
+  "last_checked": "2026-12-21T06:16:45Z",
+  "last_status": "ok",
+  "name": "ChiccoShop",
+  "no_rate_count": 0,
+  "path": "/shopping/ChiccoShop/",
+  "terms": [
+   "Earn 2.5% cash back on purchases."
+  ]
  },
  "chocolatebellesthe": {
+  "best": {
+   "at": "2026-12-21T06:17:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:17:35Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ChocolateBellesThe/"
+  "last_checked": "2026-12-21T06:17:35Z",
+  "last_status": "ok",
+  "name": "Chocolate Belles (The)",
+  "no_rate_count": 0,
+  "path": "/shopping/ChocolateBellesThe/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "choicehotels": {
   "first_seen": "2026-12-21T03:39:53Z",
+  "last_checked": "2026-12-21T06:18:26Z",
+  "last_status": "no_rate",
+  "name": "Choice Hotels",
+  "no_rate_count": 1,
   "path": "/shopping/ChoiceHotels/"
  },
  "christianstrong": {
+  "best": {
+   "at": "2026-12-21T06:19:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T06:19:16Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ChristianStrong/"
+  "last_checked": "2026-12-21T06:19:16Z",
+  "last_status": "ok",
+  "name": "Christian Strong",
+  "no_rate_count": 0,
+  "path": "/shopping/ChristianStrong/",
+  "terms": [
+   "Earn 6% back on purchases."
+  ]
  },
  "classtracker": {
+  "best": {
+   "at": "2026-12-21T06:20:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:20:07Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ClassTracker/"
+  "last_checked": "2026-12-21T06:20:07Z",
+  "last_status": "ok",
+  "name": "Class Tracker",
+  "no_rate_count": 0,
+  "path": "/shopping/ClassTracker/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "clearly": {
+  "best": {
+   "at": "2026-12-21T06:20:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:20:57Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Clearly/"
+  "last_checked": "2026-12-21T06:20:57Z",
+  "last_status": "ok",
+  "name": "Clearly",
+  "no_rate_count": 0,
+  "path": "/shopping/Clearly/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "clubsofamericagift-of-the-month-clubs": {
   "first_seen": "2026-12-21T03:39:53Z",
+  "last_checked": "2026-12-21T06:21:48Z",
+  "last_status": "no_rate",
+  "name": "Clubs of America Gift-of-the-Month-Clubs",
+  "no_rate_count": 1,
   "path": "/shopping/ClubsofAmericaGift-of-the-Month-Clubs/"
  },
  "cmfrtweightedblankets": {
+  "best": {
+   "at": "2026-12-21T06:22:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:22:38Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/CMFRTWeightedBlankets/"
+  "last_checked": "2026-12-21T06:22:38Z",
+  "last_status": "ok",
+  "name": "CMFRT Weighted Blankets",
+  "no_rate_count": 0,
+  "path": "/shopping/CMFRTWeightedBlankets/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "coldwatercreek": {
+  "best": {
+   "at": "2026-12-21T06:23:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:23:29Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ColdwaterCreek/"
+  "last_checked": "2026-12-21T06:23:29Z",
+  "last_status": "ok",
+  "name": "Coldwater Creek",
+  "no_rate_count": 0,
+  "path": "/shopping/ColdwaterCreek/",
+  "terms": [
+   "Earn 1% back on purchases."
+  ]
  },
  "collegeteamtrains": {
+  "best": {
+   "at": "2026-12-21T06:24:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:24:19Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/CollegeTeamTrains/"
+  "last_checked": "2026-12-21T06:24:19Z",
+  "last_status": "ok",
+  "name": "College Team Trains",
+  "no_rate_count": 0,
+  "path": "/shopping/CollegeTeamTrains/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "colonialcandle": {
+  "best": {
+   "at": "2026-12-21T06:25:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:25:10Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ColonialCandle/"
+  "last_checked": "2026-12-21T06:25:10Z",
+  "last_status": "ok",
+  "name": "Colonial Candle",
+  "no_rate_count": 0,
+  "path": "/shopping/ColonialCandle/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "colorfulimages": {
+  "best": {
+   "at": "2026-12-21T06:26:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T06:26:00Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ColorfulImages/"
+  "last_checked": "2026-12-21T06:26:00Z",
+  "last_status": "ok",
+  "name": "Colorful Images",
+  "no_rate_count": 0,
+  "path": "/shopping/ColorfulImages/",
+  "terms": [
+   "Earn 1.5% cash back on purchases."
+  ]
  },
  "columbiasportswear": {
+  "best": {
+   "at": "2026-12-21T06:26:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:26:51Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ColumbiaSportswear/"
+  "last_checked": "2026-12-21T06:26:51Z",
+  "last_status": "ok",
+  "name": "Columbia Sportswear",
+  "no_rate_count": 0,
+  "path": "/shopping/ColumbiaSportswear/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "corelle": {
+  "best": {
+   "at": "2026-12-21T06:27:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:27:41Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Corelle/"
+  "last_checked": "2026-12-21T06:27:41Z",
+  "last_status": "ok",
+  "name": "Corelle",
+  "no_rate_count": 0,
+  "path": "/shopping/Corelle/",
+  "terms": [
+   "Earn 1% back on purchases."
+  ]
  },
  "costumes": {
+  "best": {
+   "at": "2026-12-21T06:28:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:28:32Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Costumes/"
+  "last_checked": "2026-12-21T06:28:32Z",
+  "last_status": "ok",
+  "name": "Costumes.com",
+  "no_rate_count": 0,
+  "path": "/shopping/Costumes/",
+  "terms": [
+   "Earn 2% cash back on purchases."
+  ]
  },
  "coursesmart": {
+  "best": {
+   "at": "2026-12-21T06:29:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:29:22Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/CourseSmart/"
+  "last_checked": "2026-12-21T06:29:22Z",
+  "last_status": "ok",
+  "name": "CourseSmart",
+  "no_rate_count": 0,
+  "path": "/shopping/CourseSmart/",
+  "terms": [
+   "Earn 1% back on purchases."
+  ]
  },
  "coversandall": {
+  "best": {
+   "at": "2026-12-21T06:30:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:30:13Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/CoversAndAll/"
+  "last_checked": "2026-12-21T06:30:13Z",
+  "last_status": "ok",
+  "name": "Covers And All",
+  "no_rate_count": 0,
+  "path": "/shopping/CoversAndAll/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "craftbeerclub": {
+  "best": {
+   "at": "2026-12-21T06:31:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:31:03Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
+  "last_checked": "2026-12-21T06:31:03Z",
+  "last_status": "ok",
+  "name": "CraftBeerClub.com",
+  "no_rate_count": 0,
   "path": "/shopping/CraftBeerClub/"
  },
  "cratejoy": {
+  "best": {
+   "at": "2026-12-21T06:31:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:31:54Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Cratejoy/"
+  "last_checked": "2026-12-21T06:31:54Z",
+  "last_status": "ok",
+  "name": "Cratejoy",
+  "no_rate_count": 0,
+  "path": "/shopping/Cratejoy/",
+  "terms": [
+   "Earn 4% cash back on subscription purchases."
+  ]
  },
  "cuddledown": {
+  "best": {
+   "at": "2026-12-21T06:32:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:32:44Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Cuddledown/"
+  "last_checked": "2026-12-21T06:32:44Z",
+  "last_status": "ok",
+  "name": "Cuddledown",
+  "no_rate_count": 0,
+  "path": "/shopping/Cuddledown/",
+  "terms": [
+   "Earn 2% cash back on purchases."
+  ]
  },
  "cufflinks": {
+  "best": {
+   "at": "2026-12-21T06:33:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:33:34Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Cufflinks/"
+  "last_checked": "2026-12-21T06:33:34Z",
+  "last_status": "ok",
+  "name": "Cufflinks.com",
+  "no_rate_count": 0,
+  "path": "/shopping/Cufflinks/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "currentcatalog": {
+  "best": {
+   "at": "2026-12-21T06:34:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:34:25Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/CurrentCatalog/"
+  "last_checked": "2026-12-21T06:34:25Z",
+  "last_status": "ok",
+  "name": "Current Catalog",
+  "no_rate_count": 0,
+  "path": "/shopping/CurrentCatalog/",
+  "terms": [
+   "Earn 1% cash back on purchases."
+  ]
  },
  "cushionlab": {
+  "best": {
+   "at": "2026-12-21T06:35:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:35:16Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/CushionLab/"
+  "last_checked": "2026-12-21T06:35:16Z",
+  "last_status": "ok",
+  "name": "Cushion Lab",
+  "no_rate_count": 0,
+  "path": "/shopping/CushionLab/",
+  "terms": [
+   "Earn 5% cash back on purchases."
+  ]
  },
  "customink": {
+  "best": {
+   "at": "2026-12-21T06:36:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:36:06Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/CustomInk/"
+  "last_checked": "2026-12-21T06:36:06Z",
+  "last_status": "ok",
+  "name": "CustomInk",
+  "no_rate_count": 0,
+  "path": "/shopping/CustomInk/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "customsignsandplaques": {
   "first_seen": "2026-12-21T03:39:53Z",
