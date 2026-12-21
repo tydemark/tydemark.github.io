@@ -1,0 +1,29 @@
+[
+ {
+  "from": "2026-12-21T23:20:09Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "tiers": [
+   {
+    "cap": "Capped at RM5 per order",
+    "cap_amount": 5.0,
+    "label": "Flight",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    }
+   },
+   {
+    "label": "Name Your Own Price Hotel Express, Rental Cars Express, Flight Express, Retail Hotel Merchant, Retail Hotel Agency, Retail Rental Car, Cruise",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-21T23:20:09Z"
+ }
+]
