@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T03:42:41Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 18.0
+  },
+  "tiers": [
+   {
+    "label": "機場接駁",
+    "rate": {
+     "unit": "%",
+     "value": 18.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 18.0
+    }
+   },
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 16.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 16.0
+    }
+   },
+   {
+    "label": "租車",
+    "rate": {
+     "unit": "%",
+     "value": 13.3
+    },
+    "standard": {
+     "unit": "%",
+     "value": 13.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:42:41Z"
+ }
+]
