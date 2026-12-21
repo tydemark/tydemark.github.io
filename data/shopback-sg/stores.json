@@ -1990,7 +1990,7 @@
   "current_since": "2026-12-19T07:07:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T12:01:44Z",
+  "last_checked": "2026-12-21T13:15:39Z",
   "last_status": "ok",
   "name": "Boscov's Department Store",
   "no_rate_count": 0
@@ -2014,7 +2014,7 @@
   "current_since": "2026-12-19T07:08:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T12:02:22Z",
+  "last_checked": "2026-12-21T13:17:36Z",
   "last_status": "ok",
   "name": "BoundbyWine",
   "no_rate_count": 0
@@ -2054,7 +2054,7 @@
   "current_since": "2026-12-19T07:10:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T12:04:19Z",
+  "last_checked": "2026-12-21T13:19:33Z",
   "last_status": "ok",
   "name": "Braun Household",
   "no_rate_count": 0
@@ -2102,7 +2102,7 @@
   "current_since": "2026-12-19T07:12:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T12:06:54Z",
+  "last_checked": "2026-12-21T13:21:30Z",
   "last_status": "ok",
   "name": "Brooks Brothers",
   "no_rate_count": 0
@@ -2142,7 +2142,7 @@
   "current_since": "2026-12-19T07:13:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T12:08:51Z",
+  "last_checked": "2026-12-21T13:23:27Z",
   "last_status": "ok",
   "name": "BSTN",
   "no_rate_count": 0
@@ -2166,7 +2166,7 @@
   "current_since": "2026-12-19T07:14:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T12:09:30Z",
+  "last_checked": "2026-12-21T13:25:25Z",
   "last_status": "ok",
   "name": "Budget Pet Care",
   "no_rate_count": 0
@@ -8067,14 +8067,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 8.0
    }
   },
   "current_since": "2026-12-20T13:04:57Z",
   "details_read": true,
   "first_seen": "2026-12-20T13:02:36Z",
-  "last_checked": "2026-12-20T13:04:57Z",
+  "last_checked": "2026-12-21T13:27:22Z",
   "last_status": "ok",
   "name": "Lazada",
   "no_rate_count": 0
@@ -8098,7 +8098,7 @@
   "current_since": "2026-12-20T13:06:54Z",
   "details_read": true,
   "first_seen": "2026-12-20T13:02:36Z",
-  "last_checked": "2026-12-20T13:06:54Z",
+  "last_checked": "2026-12-21T13:31:15Z",
   "last_status": "ok",
   "name": "Lazada (on Zerofy)",
   "no_rate_count": 0
@@ -8154,7 +8154,7 @@
   "current_since": "2026-12-20T13:07:32Z",
   "details_read": true,
   "first_seen": "2026-12-20T13:02:36Z",
-  "last_checked": "2026-12-20T13:07:32Z",
+  "last_checked": "2026-12-21T13:33:12Z",
   "last_status": "ok",
   "name": "Lazada (Standard Chartered)",
   "no_rate_count": 0
@@ -9083,7 +9083,7 @@
   "current_since": "2026-12-20T13:08:50Z",
   "details_read": true,
   "first_seen": "2026-12-20T13:02:36Z",
-  "last_checked": "2026-12-20T13:08:50Z",
+  "last_checked": "2026-12-21T13:37:06Z",
   "last_status": "ok",
   "name": "ShopBack Surveys - Manulife",
   "no_rate_count": 0
@@ -11629,14 +11629,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.0
    }
   },
   "current_since": "2026-12-20T13:08:10Z",
   "details_read": true,
   "first_seen": "2026-12-20T13:02:36Z",
-  "last_checked": "2026-12-20T13:08:10Z",
+  "last_checked": "2026-12-21T13:35:09Z",
   "last_status": "ok",
   "name": "Diapers.com",
   "no_rate_count": 0
@@ -12698,7 +12698,7 @@
   "current_since": "2026-12-20T13:09:29Z",
   "details_read": true,
   "first_seen": "2026-12-20T13:02:36Z",
-  "last_checked": "2026-12-20T13:09:29Z",
+  "last_checked": "2026-12-21T13:39:03Z",
   "last_status": "ok",
   "name": "ShopBack Surveys - IG Markets",
   "no_rate_count": 0
@@ -12791,12 +12791,8 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.8
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.5
    },
    "upsized": {
     "unit": "%",
@@ -12806,7 +12802,7 @@
   "current_since": "2026-12-20T13:05:36Z",
   "details_read": true,
   "first_seen": "2026-12-20T13:02:36Z",
-  "last_checked": "2026-12-20T13:05:36Z",
+  "last_checked": "2026-12-21T13:29:19Z",
   "last_status": "ok",
   "name": "Shopee",
   "no_rate_count": 0,
