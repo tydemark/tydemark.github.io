@@ -4832,10 +4832,18 @@
   "no_rate_count": 0
  },
  "hotelscombined": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:08:35Z",
+  "last_status": "no_rate",
+  "name": "HotelsCombined",
+  "no_rate_count": 1
  },
  "hova": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:09:13Z",
+  "last_status": "no_rate",
+  "name": "HOVA",
+  "no_rate_count": 1
  },
  "hp-my": {
   "best": {
@@ -4862,7 +4870,11 @@
   "no_rate_count": 0
  },
  "hs-collectio": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:09:52Z",
+  "last_status": "no_rate",
+  "name": "HS Collectio",
+  "no_rate_count": 1
  },
  "huawei": {
   "best": {
@@ -4889,25 +4901,70 @@
   "no_rate_count": 0
  },
  "hundred-percent": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:10:30Z",
+  "last_status": "no_rate",
+  "name": "Hundred%",
+  "no_rate_count": 1
  },
  "hush-puppies": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:11:09Z",
+  "last_status": "no_rate",
+  "name": "Hush Puppies",
+  "no_rate_count": 1
  },
  "hype-vault": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:11:47Z",
+  "last_status": "no_rate",
+  "name": "Hype Vault",
+  "no_rate_count": 1
  },
  "hypecity": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:12:26Z",
+  "last_status": "no_rate",
+  "name": "HYPECITY",
+  "no_rate_count": 1
  },
  "hypershell": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T17:13:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T17:13:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:13:05Z",
+  "last_status": "ok",
+  "name": "Hypershell",
+  "no_rate_count": 0
  },
  "hyrem": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:13:44Z",
+  "last_status": "no_rate",
+  "name": "Hyrem",
+  "no_rate_count": 1
  },
  "ian-sham-kl": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:14:23Z",
+  "last_status": "no_rate",
+  "name": "Ian Sham KL",
+  "no_rate_count": 1
  },
  "iherb": {
   "best": {
@@ -4935,57 +4992,118 @@
  },
  "ihg-hotels-resorts": {
   "best": {
-   "at": "2026-12-21T06:12:57Z",
+   "at": "2026-12-21T17:07:18Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.5
+   "value": 6.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 1.5
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-21T06:12:57Z",
+  "current_since": "2026-12-21T17:07:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T06:12:57Z",
+  "last_checked": "2026-12-21T17:07:18Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
  },
  "ijmal": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:15:01Z",
+  "last_status": "no_rate",
+  "name": "IJMAL",
+  "no_rate_count": 1
  },
  "ilash-malaysia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:15:40Z",
+  "last_status": "no_rate",
+  "name": "ILASH Malaysia",
+  "no_rate_count": 1
  },
  "imhomestylist": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:16:19Z",
+  "last_status": "no_rate",
+  "name": "imhomestylist",
+  "no_rate_count": 1
  },
  "impi": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:16:57Z",
+  "last_status": "no_rate",
+  "name": "IMPI",
+  "no_rate_count": 1
  },
  "imyfone": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T17:17:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-21T17:17:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:17:36Z",
+  "last_status": "ok",
+  "name": "iMyFone",
+  "no_rate_count": 0
  },
  "inari-jewellery": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:18:14Z",
+  "last_status": "no_rate",
+  "name": "Inari Jewellery",
+  "no_rate_count": 1
  },
  "infinity-lab": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:18:52Z",
+  "last_status": "no_rate",
+  "name": "Infinity Lab",
+  "no_rate_count": 1
  },
  "inhanna": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:19:31Z",
+  "last_status": "no_rate",
+  "name": "Inhanna",
+  "no_rate_count": 1
  },
  "innai-and-co": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:20:09Z",
+  "last_status": "no_rate",
+  "name": "Innai & Co",
+  "no_rate_count": 1
  },
  "insangpari": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:20:48Z",
+  "last_status": "no_rate",
+  "name": "Insangpari",
+  "no_rate_count": 1
  },
  "insta360-my": {
   "best": {
@@ -5012,19 +5130,39 @@
   "no_rate_count": 0
  },
  "insteestore": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:21:26Z",
+  "last_status": "no_rate",
+  "name": "Instee Store",
+  "no_rate_count": 1
  },
  "inthiga-fashions": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:22:05Z",
+  "last_status": "no_rate",
+  "name": "Inthiga Fashions",
+  "no_rate_count": 1
  },
  "intrix-lifestyle": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:22:44Z",
+  "last_status": "no_rate",
+  "name": "Intrix Lifestyle",
+  "no_rate_count": 1
  },
  "irisa-cosmetics": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:23:23Z",
+  "last_status": "no_rate",
+  "name": "Irisa Cosmetics",
+  "no_rate_count": 1
  },
  "irsa-the-label": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:24:01Z",
+  "last_status": "no_rate",
+  "name": "Irsa The Label",
+  "no_rate_count": 1
  },
  "irvins": {
   "best": {
@@ -5051,7 +5189,11 @@
   "no_rate_count": 0
  },
  "isani-malaysia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:24:40Z",
+  "last_status": "no_rate",
+  "name": "Isani Malaysia",
+  "no_rate_count": 1
  },
  "ishopchangi": {
   "best": {
@@ -5078,34 +5220,74 @@
   "no_rate_count": 0
  },
  "itsu-world": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:25:18Z",
+  "last_status": "no_rate",
+  "name": "ITSU World",
+  "no_rate_count": 1
  },
  "ivacy-vpn": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:25:57Z",
+  "last_status": "no_rate",
+  "name": "Ivacy VPN",
+  "no_rate_count": 1
  },
  "ivy-beauty-corporation": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:26:35Z",
+  "last_status": "no_rate",
+  "name": "IVY Beauty Corporation",
+  "no_rate_count": 1
  },
  "j-labella-atelier": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:27:14Z",
+  "last_status": "no_rate",
+  "name": "J. Labella Atelier",
+  "no_rate_count": 1
  },
  "jakel-malaysia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:27:52Z",
+  "last_status": "no_rate",
+  "name": "Jakel",
+  "no_rate_count": 1
  },
  "jamna-co": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:28:30Z",
+  "last_status": "no_rate",
+  "name": "Jamna & Co",
+  "no_rate_count": 1
  },
  "jane-iredale": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:29:10Z",
+  "last_status": "no_rate",
+  "name": "Jane Iredale",
+  "no_rate_count": 1
  },
  "jannahnoe": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:29:48Z",
+  "last_status": "no_rate",
+  "name": "JannahNoe",
+  "no_rate_count": 1
  },
  "jaserie": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:30:27Z",
+  "last_status": "no_rate",
+  "name": "Jaserie",
+  "no_rate_count": 1
  },
  "jasmina": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T17:31:05Z",
+  "last_status": "no_rate",
+  "name": "JASMINA",
+  "no_rate_count": 1
  },
  "jd-sports": {
   "best": {
@@ -5882,24 +6064,28 @@
  },
  "malaysia-airlines": {
   "best": {
-   "at": "2026-12-21T03:55:26Z",
+   "at": "2026-12-21T17:06:39Z",
    "unit": "%",
    "up_to": true,
-   "value": 3.0
+   "value": 4.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 3.0
+    "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
    }
   },
-  "current_since": "2026-12-21T03:55:26Z",
+  "current_since": "2026-12-21T17:06:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T03:55:26Z",
+  "last_checked": "2026-12-21T17:06:39Z",
   "last_status": "ok",
   "name": "Malaysia Airlines",
   "no_rate_count": 0,
@@ -6883,24 +7069,28 @@
  },
  "qatar-airways": {
   "best": {
-   "at": "2026-12-21T06:16:11Z",
+   "at": "2026-12-21T17:07:56Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.0
+   "value": 3.75
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 1.0
+    "value": 3.75
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.75
    }
   },
-  "current_since": "2026-12-21T06:16:11Z",
+  "current_since": "2026-12-21T17:07:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T06:16:11Z",
+  "last_checked": "2026-12-21T17:07:56Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
@@ -8258,61 +8448,18 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 18.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 6.0
-   },
-   "tiers": [
-    {
-     "label": "Airport Transfers",
-     "rate": {
-      "unit": "%",
-      "value": 18.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 6.0
-     }
-    },
-    {
-     "label": "eSIM",
-     "rate": {
-      "unit": "%",
-      "value": 16.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.5
-     }
-    },
-    {
-     "label": "Car Rentals",
-     "rate": {
-      "unit": "%",
-      "value": 13.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.5
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 18.0
    }
   },
-  "current_since": "2026-12-21T03:42:38Z",
+  "current_since": "2026-12-21T17:06:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T03:42:38Z",
+  "last_checked": "2026-12-21T17:06:00Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0,
