@@ -3,9 +3,25 @@
   "from": "2026-12-20T03:11:57Z",
   "headline": {
    "unit": "%",
-   "up_to": false,
+   "up_to": true,
    "value": 2.5
   },
-  "to": "2026-12-20T06:06:13Z"
+  "tiers": [
+   {
+    "label": "New Customers",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Existing Customers",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-21T07:44:19Z"
  }
 ]
