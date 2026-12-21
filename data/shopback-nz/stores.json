@@ -4043,7 +4043,7 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 9.0
    },
    "standard": {
@@ -4095,7 +4095,7 @@
   "current_since": "2026-12-19T10:46:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:16:36Z",
+  "last_checked": "2026-12-21T14:15:43Z",
   "last_status": "ok",
   "name": "Flight Centre",
   "no_rate_count": 0,
@@ -4122,7 +4122,7 @@
   "current_since": "2026-12-19T10:47:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:17:14Z",
+  "last_checked": "2026-12-21T14:16:24Z",
   "last_status": "ok",
   "name": "Flora and Fauna",
   "no_rate_count": 0
@@ -4146,7 +4146,7 @@
   "current_since": "2026-12-19T10:47:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:17:52Z",
+  "last_checked": "2026-12-21T14:17:04Z",
   "last_status": "ok",
   "name": "Foot Locker",
   "no_rate_count": 0
@@ -4163,14 +4163,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.0
    }
   },
   "current_since": "2026-12-19T10:48:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:18:31Z",
+  "last_checked": "2026-12-21T14:17:45Z",
   "last_status": "ok",
   "name": "Forever New",
   "no_rate_count": 0
@@ -4187,14 +4187,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.5
    }
   },
   "current_since": "2026-12-19T10:48:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:19:10Z",
+  "last_checked": "2026-12-21T14:18:25Z",
   "last_status": "ok",
   "name": "Freedom Furniture",
   "no_rate_count": 0
@@ -4218,7 +4218,7 @@
   "current_since": "2026-12-19T10:49:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:19:48Z",
+  "last_checked": "2026-12-21T14:19:06Z",
   "last_status": "ok",
   "name": "Fruugo",
   "no_rate_count": 0
@@ -4242,7 +4242,7 @@
   "current_since": "2026-12-19T10:49:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:20:27Z",
+  "last_checked": "2026-12-21T14:19:47Z",
   "last_status": "ok",
   "name": "Fytoo Optical",
   "no_rate_count": 0
@@ -4259,14 +4259,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.0
    }
   },
   "current_since": "2026-12-19T10:50:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:21:05Z",
+  "last_checked": "2026-12-21T14:20:28Z",
   "last_status": "ok",
   "name": "Gelous",
   "no_rate_count": 0
@@ -4298,7 +4298,7 @@
   "current_since": "2026-12-20T13:21:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T13:18:33Z",
+  "last_checked": "2026-12-21T14:15:03Z",
   "last_status": "ok",
   "name": "GetYourGuide",
   "no_rate_count": 0
@@ -4311,47 +4311,21 @@
    "value": 18.0
   },
   "category": "Cosmetics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 18.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 2.5
-   },
-   "tiers": [
-    {
-     "cap": "Capped at $50 per order",
-     "cap_amount": 50.0,
-     "label": "Standard Cashback",
-     "rate": {
-      "unit": "%",
-      "value": 18.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.5
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 18.0
    }
   },
-  "current_since": "2026-12-19T10:51:15Z",
+  "current_since": "2026-12-21T14:21:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:22:22Z",
+  "last_checked": "2026-12-21T14:21:09Z",
   "last_status": "ok",
   "name": "GHD Hair",
-  "no_rate_count": 0,
-  "terms": [
-   "Capped at $50 per order"
-  ]
+  "no_rate_count": 0
  },
  "ginger-me": {
   "best": {
@@ -4372,7 +4346,7 @@
   "current_since": "2026-12-19T11:19:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:23:01Z",
+  "last_checked": "2026-12-21T14:21:50Z",
   "last_status": "ok",
   "name": "GINGER & ME",
   "no_rate_count": 0
@@ -4396,7 +4370,7 @@
   "current_since": "2026-12-19T11:19:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:23:40Z",
+  "last_checked": "2026-12-21T14:22:31Z",
   "last_status": "ok",
   "name": "Glasshouse Fragrances",
   "no_rate_count": 0
@@ -4444,7 +4418,7 @@
   "current_since": "2026-12-19T11:20:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:24:18Z",
+  "last_checked": "2026-12-21T14:23:11Z",
   "last_status": "ok",
   "name": "GoCity",
   "no_rate_count": 0
@@ -4468,7 +4442,7 @@
   "current_since": "2026-12-19T11:21:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:24:56Z",
+  "last_checked": "2026-12-21T14:23:51Z",
   "last_status": "ok",
   "name": "Gohub",
   "no_rate_count": 0
@@ -4492,7 +4466,7 @@
   "current_since": "2026-12-19T11:21:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:25:35Z",
+  "last_checked": "2026-12-21T14:24:32Z",
   "last_status": "ok",
   "name": "gorman",
   "no_rate_count": 0
@@ -4509,14 +4483,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.8
    }
   },
   "current_since": "2026-12-19T11:22:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:26:13Z",
+  "last_checked": "2026-12-21T14:25:12Z",
   "last_status": "ok",
   "name": "Gymshark",
   "no_rate_count": 0
@@ -4540,7 +4514,7 @@
   "current_since": "2026-12-19T11:22:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:26:51Z",
+  "last_checked": "2026-12-21T14:25:53Z",
   "last_status": "ok",
   "name": "Hallensteins",
   "no_rate_count": 0
@@ -4588,7 +4562,7 @@
   "current_since": "2026-12-19T11:23:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:27:30Z",
+  "last_checked": "2026-12-21T14:26:34Z",
   "last_status": "ok",
   "name": "Headout",
   "no_rate_count": 0
@@ -4709,7 +4683,7 @@
   "current_since": "2026-12-19T11:25:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T13:28:09Z",
+  "last_checked": "2026-12-21T14:27:14Z",
   "last_status": "ok",
   "name": "Helloskin",
   "no_rate_count": 0
@@ -4733,7 +4707,7 @@
   "current_since": "2026-12-19T11:25:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:01:39Z",
+  "last_checked": "2026-12-21T14:27:55Z",
   "last_status": "ok",
   "name": "Hellotickets",
   "no_rate_count": 0
@@ -4757,7 +4731,7 @@
   "current_since": "2026-12-19T11:26:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:02:17Z",
+  "last_checked": "2026-12-21T14:28:35Z",
   "last_status": "ok",
   "name": "Holiday Inn Express",
   "no_rate_count": 0
@@ -4781,7 +4755,7 @@
   "current_since": "2026-12-19T11:26:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:02:55Z",
+  "last_checked": "2026-12-21T14:29:16Z",
   "last_status": "ok",
   "name": "Holiday Inn Hotels & Resorts",
   "no_rate_count": 0
@@ -4798,14 +4772,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 15.0
    }
   },
   "current_since": "2026-12-19T11:27:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:03:34Z",
+  "last_checked": "2026-12-21T14:29:56Z",
   "last_status": "ok",
   "name": "Homestyler",
   "no_rate_count": 0
@@ -4829,7 +4803,7 @@
   "current_since": "2026-12-19T11:28:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:04:12Z",
+  "last_checked": "2026-12-21T14:30:37Z",
   "last_status": "ok",
   "name": "Hostinger",
   "no_rate_count": 0
@@ -4853,7 +4827,7 @@
   "current_since": "2026-12-19T11:28:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:04:50Z",
+  "last_checked": "2026-12-21T14:31:17Z",
   "last_status": "ok",
   "name": "Hotel Indigo",
   "no_rate_count": 0
@@ -4877,7 +4851,7 @@
   "current_since": "2026-12-19T11:51:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:05:29Z",
+  "last_checked": "2026-12-21T14:31:57Z",
   "last_status": "ok",
   "name": "Hotels.com",
   "no_rate_count": 0
@@ -4901,7 +4875,7 @@
   "current_since": "2026-12-19T11:51:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:06:07Z",
+  "last_checked": "2026-12-21T14:32:38Z",
   "last_status": "ok",
   "name": "HP",
   "no_rate_count": 0
@@ -4918,14 +4892,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.0
    }
   },
   "current_since": "2026-12-19T11:52:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:06:45Z",
+  "last_checked": "2026-12-21T14:33:18Z",
   "last_status": "ok",
   "name": "Hype DC",
   "no_rate_count": 0
@@ -4973,7 +4947,7 @@
   "current_since": "2026-12-19T11:53:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:07:24Z",
+  "last_checked": "2026-12-21T14:33:59Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -4997,7 +4971,7 @@
   "current_since": "2026-12-19T11:53:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:08:03Z",
+  "last_checked": "2026-12-21T14:34:39Z",
   "last_status": "ok",
   "name": "IMBIBE",
   "no_rate_count": 0
@@ -5010,26 +4984,18 @@
    "value": 15.0
   },
   "category": "Lifestyle",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 15.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 10.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 15.0
    }
   },
-  "current_since": "2026-12-19T11:54:20Z",
+  "current_since": "2026-12-21T14:35:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:08:41Z",
+  "last_checked": "2026-12-21T14:35:20Z",
   "last_status": "ok",
   "name": "In Time Incense",
   "no_rate_count": 0
@@ -5053,7 +5019,7 @@
   "current_since": "2026-12-19T11:54:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:09:19Z",
+  "last_checked": "2026-12-21T14:36:01Z",
   "last_status": "ok",
   "name": "INDO Trick Scooter",
   "no_rate_count": 0
@@ -5101,31 +5067,39 @@
   "current_since": "2026-12-19T11:55:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:09:57Z",
+  "last_checked": "2026-12-21T14:36:41Z",
   "last_status": "ok",
   "name": "INMO",
   "no_rate_count": 0
  },
  "inspiring-vacations": {
   "best": {
-   "at": "2026-12-19T11:56:23Z",
+   "at": "2026-12-21T14:37:22Z",
    "unit": "%",
    "up_to": false,
-   "value": 0.75
+   "value": 4.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 4.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 0.75
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
    }
   },
-  "current_since": "2026-12-19T11:56:23Z",
+  "current_since": "2026-12-21T14:37:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:10:36Z",
+  "last_checked": "2026-12-21T14:37:22Z",
   "last_status": "ok",
   "name": "Inspiring Vacations",
   "no_rate_count": 0
@@ -5142,14 +5116,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.25
    }
   },
   "current_since": "2026-12-19T11:56:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:11:14Z",
+  "last_checked": "2026-12-21T14:38:02Z",
   "last_status": "ok",
   "name": "Insta360",
   "no_rate_count": 0
@@ -5173,7 +5147,7 @@
   "current_since": "2026-12-19T11:57:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:11:53Z",
+  "last_checked": "2026-12-21T14:38:42Z",
   "last_status": "ok",
   "name": "Interflora",
   "no_rate_count": 0
@@ -5190,14 +5164,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 12.5
    }
   },
   "current_since": "2026-12-19T11:57:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:12:31Z",
+  "last_checked": "2026-12-21T14:39:23Z",
   "last_status": "ok",
   "name": "InVideo",
   "no_rate_count": 0
@@ -5221,7 +5195,7 @@
   "current_since": "2026-12-19T11:58:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-20T14:13:09Z",
+  "last_checked": "2026-12-21T14:40:03Z",
   "last_status": "ok",
   "name": "IPRoyal",
   "no_rate_count": 0
