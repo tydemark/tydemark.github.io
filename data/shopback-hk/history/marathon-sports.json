@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T09:35:08Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "tiers": [
+   {
+    "label": "所有品牌 (除精選品牌)",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "精選品牌 (請看明細列表)",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   },
+   {
+    "label": "電子禮品卡",
+    "rate": {
+     "unit": "%",
+     "value": 0.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-21T09:35:08Z"
+ }
+]

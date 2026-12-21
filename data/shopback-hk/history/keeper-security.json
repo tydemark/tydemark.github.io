@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T09:12:16Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "tiers": [
+   {
+    "label": "全館",
+    "rate": {
+     "unit": "%",
+     "value": 25.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Keeper 商業版免費試用、託管服務供應商免費試用、Keeper 連線管理器免費試用",
+    "rate": {
+     "unit": "$",
+     "value": 19.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 19.0
+    }
+   }
+  ],
+  "to": "2026-12-21T09:12:16Z"
+ }
+]

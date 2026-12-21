@@ -4675,19 +4675,148 @@
   "no_rate_count": 0
  },
  "joox": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:10:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-21T09:10:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:10:55Z",
+  "last_status": "ok",
+  "name": "JOOX",
+  "no_rate_count": 0
  },
  "kanebo": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:11:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "美容服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:11:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:11:34Z",
+  "last_status": "ok",
+  "name": "KANEBO",
+  "no_rate_count": 0
  },
  "keeper-security": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:12:16Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 25.0
+   },
+   "tiers": [
+    {
+     "label": "全館",
+     "rate": {
+      "unit": "%",
+      "value": 25.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Keeper 商業版免費試用、託管服務供應商免費試用、Keeper 連線管理器免費試用",
+     "rate": {
+      "unit": "$",
+      "value": 19.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 19.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T09:12:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:12:16Z",
+  "last_status": "ok",
+  "name": "Keeper Security",
+  "no_rate_count": 0
  },
  "kent-brushes": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:12:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T09:12:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:12:56Z",
+  "last_status": "ok",
+  "name": "Kent Brushes",
+  "no_rate_count": 0
  },
  "kerastase": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:13:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T09:13:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:13:36Z",
+  "last_status": "ok",
+  "name": "Kerastase",
+  "no_rate_count": 0
  },
  "kfc": {
   "best": {
@@ -4714,16 +4843,100 @@
   "no_rate_count": 0
  },
  "kicks-crew": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:14:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T09:14:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:14:16Z",
+  "last_status": "ok",
+  "name": "KICKS CREW",
+  "no_rate_count": 0
  },
  "kids21": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:14:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "母嬰育兒",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-21T09:14:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:14:55Z",
+  "last_status": "ok",
+  "name": "Kids 21",
+  "no_rate_count": 0
  },
  "kiwi-com": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:15:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T09:15:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:15:35Z",
+  "last_status": "ok",
+  "name": "Kiwi.com",
+  "no_rate_count": 0
  },
  "kkbox": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:16:14Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T09:16:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:16:14Z",
+  "last_status": "ok",
+  "name": "KKBOX",
+  "no_rate_count": 0
  },
  "kkday": {
   "best": {
@@ -4750,7 +4963,28 @@
   "no_rate_count": 0
  },
  "klaiyi": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:16:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.45
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.45
+   }
+  },
+  "current_since": "2026-12-21T09:16:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:16:53Z",
+  "last_status": "ok",
+  "name": "Klaiyi Hair",
+  "no_rate_count": 0
  },
  "klook": {
   "best": {
@@ -4812,94 +5046,811 @@
   "no_rate_count": 0
  },
  "la-mer": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:17:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:17:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:17:31Z",
+  "last_status": "ok",
+  "name": "La Mer",
+  "no_rate_count": 0
  },
  "lacolline": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:18:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "美容服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:18:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:18:11Z",
+  "last_status": "ok",
+  "name": "La Colline",
+  "no_rate_count": 0
  },
  "lancome": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:18:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.75
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.75
+   }
+  },
+  "current_since": "2026-12-21T09:18:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:18:50Z",
+  "last_status": "ok",
+  "name": "Lancôme",
+  "no_rate_count": 0
  },
  "lane-crawford": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:19:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T09:19:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:19:29Z",
+  "last_status": "ok",
+  "name": "Lane Crawford",
+  "no_rate_count": 0
  },
  "laters": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:20:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:20:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:20:09Z",
+  "last_status": "ok",
+  "name": "Laters.com",
+  "no_rate_count": 0
  },
  "latestbuy": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:20:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "超級市場",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T09:20:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:20:48Z",
+  "last_status": "ok",
+  "name": "LatestBuy HK",
+  "no_rate_count": 0
  },
  "leam": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:21:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-21T09:21:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:21:27Z",
+  "last_status": "ok",
+  "name": "Leam",
+  "no_rate_count": 0
  },
  "learnworlds": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:22:06Z",
+  "last_status": "gone",
+  "parked_until": "2027-01-20T09:22:06Z"
  },
  "legoland": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:22:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-21T09:22:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:22:45Z",
+  "last_status": "ok",
+  "name": "LEGOLAND Discovery Centre",
+  "no_rate_count": 0
  },
  "lenovo": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:23:25Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   },
+   "tiers": [
+    {
+     "label": "Lenovo Pro 商務採購商店",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Lenovo Education 教育商店",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "全部商品(部分商品除外)",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T09:23:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:23:25Z",
+  "last_status": "ok",
+  "name": "Lenovo",
+  "no_rate_count": 0
  },
  "levis": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:24:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T09:24:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:24:04Z",
+  "last_status": "ok",
+  "name": "Levi's",
+  "no_rate_count": 0
  },
  "lghk": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:24:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T09:24:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:24:44Z",
+  "last_status": "ok",
+  "name": "LG",
+  "no_rate_count": 0
  },
  "life-club": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:25:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:25:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:25:23Z",
+  "last_status": "ok",
+  "name": "Life Club",
+  "no_rate_count": 0
  },
  "liforme": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:26:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "健身用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T09:26:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:26:02Z",
+  "last_status": "ok",
+  "name": "Liforme",
+  "no_rate_count": 0
  },
  "log-on": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:26:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "零食雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T09:26:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:26:41Z",
+  "last_status": "ok",
+  "name": "LOG-ON",
+  "no_rate_count": 0
  },
  "longbridge-ai": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:27:20Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T09:27:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:27:20Z",
+  "last_status": "ok",
+  "name": "LongbridgeAI",
+  "no_rate_count": 0
  },
  "lookfantastic": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:27:59Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "美容服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   },
+   "tiers": [
+    {
+     "label": "減價產品",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "全部商品 (部分商品除外)",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "禮品卡",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T09:27:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:27:59Z",
+  "last_status": "ok",
+  "name": "LOOKFANTASTIC",
+  "no_rate_count": 0
  },
  "love-bonito": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:28:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T09:28:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:28:38Z",
+  "last_status": "ok",
+  "name": "Love Bonito",
+  "no_rate_count": 0
  },
  "lululemon": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:29:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T09:29:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:29:17Z",
+  "last_status": "ok",
+  "name": "Lululemon",
+  "no_rate_count": 0
  },
  "lumin": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:29:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T09:29:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:29:56Z",
+  "last_status": "ok",
+  "name": "Lumin",
+  "no_rate_count": 0
  },
  "luxury-escapes": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:30:35Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:30:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:30:35Z",
+  "last_status": "ok",
+  "name": "Luxury Escapes",
+  "no_rate_count": 0
  },
  "madame-tussauds": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:31:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.6
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.6
+   }
+  },
+  "current_since": "2026-12-21T09:31:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:31:14Z",
+  "last_status": "ok",
+  "name": "Madame Tussauds (香港杜莎夫人蠟像館)",
+  "no_rate_count": 0
  },
  "magniflex": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:31:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "家品傢俬",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:31:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:31:52Z",
+  "last_status": "ok",
+  "name": "Magniflex",
+  "no_rate_count": 0
  },
  "majormade": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:32:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.45
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.45
+   }
+  },
+  "current_since": "2026-12-21T09:32:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:32:32Z",
+  "last_status": "ok",
+  "name": "Major Made HK",
+  "no_rate_count": 0
  },
  "malaysia-airlines": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:33:11Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T09:33:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:33:11Z",
+  "last_status": "ok",
+  "name": "Malaysia Airlines",
+  "no_rate_count": 0
  },
  "mandai-wildlife": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:33:51Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-21T09:33:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:33:51Z",
+  "last_status": "ok",
+  "name": "Mandai Wildlife Reserve",
+  "no_rate_count": 0
  },
  "maqohotel": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:34:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T09:34:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:34:30Z",
+  "last_status": "ok",
+  "name": "Maqo Hotels",
+  "no_rate_count": 0
  },
  "marathon-sports": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:35:08Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   },
+   "tiers": [
+    {
+     "label": "所有品牌 (除精選品牌)",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "精選品牌 (請看明細列表)",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    },
+    {
+     "label": "電子禮品卡",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T09:35:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:35:08Z",
+  "last_status": "ok",
+  "name": "Marathon Sports 馬拉松",
+  "no_rate_count": 0
  },
  "marcopolohotel": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:35:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T09:35:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:35:48Z",
+  "last_status": "ok",
+  "name": "Marco Polo Hotels",
+  "no_rate_count": 0
  },
  "marhaba": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T09:36:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T09:36:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T09:36:26Z",
+  "last_status": "ok",
+  "name": "Marhaba Services",
+  "no_rate_count": 0
  },
  "marshall-headphones": {
   "first_seen": "2026-12-21T03:39:45Z"

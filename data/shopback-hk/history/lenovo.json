@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T09:23:25Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "tiers": [
+   {
+    "label": "Lenovo Pro 商務採購商店",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Lenovo Education 教育商店",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "全部商品(部分商品除外)",
+    "rate": {
+     "unit": "%",
+     "value": 6.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-21T09:23:25Z"
+ }
+]
