@@ -2539,139 +2539,1084 @@
   "no_rate_count": 0
  },
  "aspinal-of-london": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:15:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-21T06:15:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:15:21Z",
+  "last_status": "ok",
+  "name": "Aspinal of London",
+  "no_rate_count": 0
  },
  "asus": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:15:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.8
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.8
+   }
+  },
+  "current_since": "2026-12-21T06:15:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:15:56Z",
+  "last_status": "ok",
+  "name": "ASUS",
+  "no_rate_count": 0
  },
  "athleta": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:16:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:16:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:16:30Z",
+  "last_status": "ok",
+  "name": "Athleta",
+  "no_rate_count": 0
  },
  "atlantabraves": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:17:05Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:17:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:17:05Z",
+  "last_status": "ok",
+  "name": "Atlanta Braves",
+  "no_rate_count": 0
  },
  "att-business": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:17:39Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 80.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 80.0
+   }
+  },
+  "current_since": "2026-12-21T06:17:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:17:39Z",
+  "last_status": "ok",
+  "name": "AT&T Business",
+  "no_rate_count": 0
  },
  "att-internet": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:18:14Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 70.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 70.0
+   }
+  },
+  "current_since": "2026-12-21T06:18:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:18:14Z",
+  "last_status": "ok",
+  "name": "AT&T Internet",
+  "no_rate_count": 0
  },
  "att-prepaid": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:18:49Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T06:18:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:18:49Z",
+  "last_status": "ok",
+  "name": "AT&T Prepaid",
+  "no_rate_count": 0
  },
  "att-wireless": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:19:24Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T06:19:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:19:24Z",
+  "last_status": "ok",
+  "name": "AT&T Wireless",
+  "no_rate_count": 0
  },
  "attstadiumtours": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:19:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-21T06:19:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:19:59Z",
+  "last_status": "ok",
+  "name": "AT&T Stadium Tours",
+  "no_rate_count": 0
  },
  "audioengine": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:20:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:20:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:20:33Z",
+  "last_status": "ok",
+  "name": "Audioengine",
+  "no_rate_count": 0
  },
  "aurora-training-advantage": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:21:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 18.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 18.0
+   }
+  },
+  "current_since": "2026-12-21T06:21:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:21:08Z",
+  "last_status": "ok",
+  "name": "Aurora Training Advantage",
+  "no_rate_count": 0
  },
  "aurzen": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:21:42Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.5
+   }
+  },
+  "current_since": "2026-12-21T06:21:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:21:42Z",
+  "last_status": "ok",
+  "name": "Aurzen",
+  "no_rate_count": 0
  },
  "austrianairlines": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:22:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:22:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:22:17Z",
+  "last_status": "ok",
+  "name": "Austrian Airlines",
+  "no_rate_count": 0
  },
  "autonomous": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:22:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T06:22:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:22:51Z",
+  "last_status": "ok",
+  "name": "Autonomous",
+  "no_rate_count": 0
  },
  "av-access": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:23:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T06:23:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:23:26Z",
+  "last_status": "ok",
+  "name": "AV Access",
+  "no_rate_count": 0
  },
  "avg": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:24:00Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 40.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 40.0
+   }
+  },
+  "current_since": "2026-12-21T06:24:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:24:00Z",
+  "last_status": "ok",
+  "name": "AVG",
+  "no_rate_count": 0
  },
  "avidlove": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:24:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.5
+   }
+  },
+  "current_since": "2026-12-21T06:24:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:24:34Z",
+  "last_status": "ok",
+  "name": "Avidlove",
+  "no_rate_count": 0
  },
  "avis": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:25:09Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.5
+  },
+  "category": "Transport",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T06:25:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:25:09Z",
+  "last_status": "ok",
+  "name": "Avis Car Rental",
+  "no_rate_count": 0
  },
  "avon": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:25:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:25:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:25:43Z",
+  "last_status": "ok",
+  "name": "Avon",
+  "no_rate_count": 0
  },
  "aw-bridal": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:26:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T06:26:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:26:18Z",
+  "last_status": "ok",
+  "name": "AW Bridal",
+  "no_rate_count": 0
  },
  "awesomeaminos": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:26:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T06:26:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:26:53Z",
+  "last_status": "ok",
+  "name": "Awesome Aminos",
+  "no_rate_count": 0
  },
  "axiology-beauty": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:27:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:27:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:27:27Z",
+  "last_status": "ok",
+  "name": "Axiology Beauty",
+  "no_rate_count": 0
  },
  "azuna": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:28:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T06:28:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:28:02Z",
+  "last_status": "ok",
+  "name": "Azuna",
+  "no_rate_count": 0
  },
  "babbel": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:28:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T06:28:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:28:36Z",
+  "last_status": "ok",
+  "name": "Babbel",
+  "no_rate_count": 0
  },
  "babbleroo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:29:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Baby & Toddler",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T06:29:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:29:10Z",
+  "last_status": "ok",
+  "name": "BabbleRoo",
+  "no_rate_count": 0
  },
  "babeside": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:29:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "category": "Baby & Toddler",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 14.0
+   }
+  },
+  "current_since": "2026-12-21T06:29:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:29:45Z",
+  "last_status": "ok",
+  "name": "Babeside",
+  "no_rate_count": 0
  },
  "babo-botanicals": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:30:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T06:30:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:30:20Z",
+  "last_status": "ok",
+  "name": "Babo Botanicals",
+  "no_rate_count": 0
  },
  "babor": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:30:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T06:30:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:30:54Z",
+  "last_status": "ok",
+  "name": "BABOR",
+  "no_rate_count": 0
  },
  "baby-jogger": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:31:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Baby & Toddler",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:31:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:31:29Z",
+  "last_status": "ok",
+  "name": "Baby Jogger",
+  "no_rate_count": 0
  },
  "babybasket": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:32:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Baby & Toddler",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:32:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:32:03Z",
+  "last_status": "ok",
+  "name": "BabyBasket",
+  "no_rate_count": 0
  },
  "babyquip": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:32:38Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Baby & Toddler",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T06:32:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:32:38Z",
+  "last_status": "ok",
+  "name": "BabyQuip",
+  "no_rate_count": 0
  },
  "bad-ass-extension-cords": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:33:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:33:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:33:13Z",
+  "last_status": "ok",
+  "name": "Bad Ass Extension Cords",
+  "no_rate_count": 0
  },
  "bad-birdie-golf": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:33:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:33:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:33:48Z",
+  "last_status": "ok",
+  "name": "Bad Birdie Golf",
+  "no_rate_count": 0
  },
  "badlands-ranch": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:34:22Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T06:34:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:34:22Z",
+  "last_status": "ok",
+  "name": "Badlands Ranch",
+  "no_rate_count": 0
  },
  "bagsmart": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:34:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T06:34:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:34:57Z",
+  "last_status": "ok",
+  "name": "Bagsmart",
+  "no_rate_count": 0
  },
  "balance-of-nature": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:35:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:35:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:35:32Z",
+  "last_status": "ok",
+  "name": "Balance of Nature",
+  "no_rate_count": 0
  },
  "balearia-caribbean": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:36:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:36:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:36:06Z",
+  "last_status": "ok",
+  "name": "Balearia Caribbean",
+  "no_rate_count": 0
  },
  "bali-bras": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:36:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.8
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.8
+   }
+  },
+  "current_since": "2026-12-21T06:36:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:36:41Z",
+  "last_status": "ok",
+  "name": "Bali Bras",
+  "no_rate_count": 0
  },
  "baloo-living": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:37:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:37:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:37:16Z",
+  "last_status": "ok",
+  "name": "Baloo Living",
+  "no_rate_count": 0
  },
  "banana-republic": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:37:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:37:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:37:51Z",
+  "last_status": "ok",
+  "name": "Banana Republic",
+  "no_rate_count": 0
  },
  "banana-republic-factory": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:38:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:38:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:38:25Z",
+  "last_status": "ok",
+  "name": "Banana Republic Factory",
+  "no_rate_count": 0
  },
  "banggood": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:38:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Market Places",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:38:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:38:59Z",
+  "last_status": "ok",
+  "name": "Banggood",
+  "no_rate_count": 0
  },
  "banwood": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:39:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Baby & Toddler",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:39:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:39:34Z",
+  "last_status": "ok",
+  "name": "Banwood",
+  "no_rate_count": 0
  },
  "banyantreebintan": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:40:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:40:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:40:09Z",
+  "last_status": "ok",
+  "name": "Banyan Tree Bintan",
+  "no_rate_count": 0
  },
  "barclayscenter-tours": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T06:40:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T06:40:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T06:40:43Z",
+  "last_status": "ok",
+  "name": "Barclays Center Tours",
+  "no_rate_count": 0
  },
  "bare-necessities": {
   "first_seen": "2026-12-21T03:39:43Z"
