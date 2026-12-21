@@ -1,0 +1,34 @@
+[
+ {
+  "from": "2026-12-21T07:44:26Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "tiers": [
+   {
+    "label": "Full-Priced (New Customers)",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Beauty",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "Clearance",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-21T07:44:26Z"
+ }
+]

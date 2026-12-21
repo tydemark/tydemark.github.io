@@ -815,37 +815,136 @@
   "no_rate_count": 1
  },
  "anahitta": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:48:17Z",
+  "last_status": "no_rate",
+  "name": "Anahitta",
+  "no_rate_count": 1
  },
  "analogue-apotik": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:48:55Z",
+  "last_status": "no_rate",
+  "name": "Analogue Apotik",
+  "no_rate_count": 1
  },
  "anantara": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:49:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-21T07:49:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:49:34Z",
+  "last_status": "ok",
+  "name": "Anantara",
+  "no_rate_count": 0
  },
  "anantara-hotels-and-resorts-global": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:50:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T07:50:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:50:13Z",
+  "last_status": "ok",
+  "name": "Anantara Hotels & Resorts (GLOBAL)",
+  "no_rate_count": 0
  },
  "anbo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:50:52Z",
+  "last_status": "no_rate",
+  "name": "ANBO",
+  "no_rate_count": 1
  },
  "anbot-store": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:51:31Z",
+  "last_status": "no_rate",
+  "name": "ANBOT Store",
+  "no_rate_count": 1
  },
  "anecdotte": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:52:09Z",
+  "last_status": "no_rate",
+  "name": "Anecdotte",
+  "no_rate_count": 1
  },
  "aneka-home": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:52:47Z",
+  "last_status": "no_rate",
+  "name": "Aneka Home",
+  "no_rate_count": 1
  },
  "anies-iman": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:53:26Z",
+  "last_status": "no_rate",
+  "name": "ANIES IMAN",
+  "no_rate_count": 1
  },
  "anta": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:54:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T07:54:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:54:05Z",
+  "last_status": "ok",
+  "name": "ANTA",
+  "no_rate_count": 0
  },
  "anumi": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:54:44Z",
+  "last_status": "no_rate",
+  "name": "Anumi",
+  "no_rate_count": 1
  },
  "apple-music": {
   "best": {
@@ -896,55 +995,174 @@
   "no_rate_count": 0
  },
  "arabianadventures": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:55:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:55:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:55:23Z",
+  "last_status": "ok",
+  "name": "Arabian Adventures",
+  "no_rate_count": 0
  },
  "arcana-exotic-leathers": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:56:02Z",
+  "last_status": "no_rate",
+  "name": "Arcana Exotic Leathers",
+  "no_rate_count": 1
  },
  "ardora-natural": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:56:40Z",
+  "last_status": "no_rate",
+  "name": "Ardora Natural",
+  "no_rate_count": 1
  },
  "arley": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:57:18Z",
+  "last_status": "no_rate",
+  "name": "Arley",
+  "no_rate_count": 1
  },
  "armorig": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:57:57Z",
+  "last_status": "no_rate",
+  "name": "ARMORIG",
+  "no_rate_count": 1
  },
  "arora-skincare": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:58:35Z",
+  "last_status": "no_rate",
+  "name": "Arora Skincare",
+  "no_rate_count": 1
  },
  "artilife": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:59:13Z",
+  "last_status": "no_rate",
+  "name": "Artilife",
+  "no_rate_count": 1
  },
  "arturo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:59:52Z",
+  "last_status": "no_rate",
+  "name": "Arturo",
+  "no_rate_count": 1
  },
  "arumn-official": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T08:00:30Z",
+  "last_status": "no_rate",
+  "name": "ARUMN OFFICIAL",
+  "no_rate_count": 1
  },
  "as-galleria": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T08:01:08Z",
+  "last_status": "no_rate",
+  "name": "AS Galleria",
+  "no_rate_count": 1
  },
  "asian-integrated-medical-sdn-bhd": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T08:01:47Z",
+  "last_status": "no_rate",
+  "name": "Asian Integrated Medical Sdn Bhd",
+  "no_rate_count": 1
  },
  "asiayo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T08:02:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T08:02:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T08:02:26Z",
+  "last_status": "ok",
+  "name": "AsiaYo",
+  "no_rate_count": 0
  },
  "ast-music": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T08:03:04Z",
+  "last_status": "no_rate",
+  "name": "AST Music",
+  "no_rate_count": 1
  },
  "atheena": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T08:03:43Z",
+  "last_status": "no_rate",
+  "name": "Atheena",
+  "no_rate_count": 1
  },
  "attention-design": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T08:04:21Z",
+  "last_status": "no_rate",
+  "name": "Attention Design",
+  "no_rate_count": 1
  },
  "atura-hotels-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T08:04:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T08:04:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T08:04:59Z",
+  "last_status": "ok",
+  "name": "Atura Hotels",
+  "no_rate_count": 0
  },
  "aulia-sofea": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T08:05:38Z",
+  "last_status": "no_rate",
+  "name": "Aulia Sofea",
+  "no_rate_count": 1
  },
  "auri": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -1168,7 +1386,44 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "bonds": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:45:43Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 2.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T07:45:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:45:43Z",
+  "last_status": "ok",
+  "name": "BONDS",
+  "no_rate_count": 0
  },
  "bonia": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -1397,7 +1652,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "charles-and-keith": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:40:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:40:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:40:35Z",
+  "last_status": "ok",
+  "name": "Charles & Keith",
+  "no_rate_count": 0
  },
  "charlie-lolas": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -1603,7 +1879,44 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "cotton-on": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:41:14Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T07:41:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:41:14Z",
+  "last_status": "ok",
+  "name": "Cotton On",
+  "no_rate_count": 0
  },
  "coursera": {
   "best": {
@@ -1902,7 +2215,28 @@
   "no_rate_count": 0
  },
  "ecco-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:43:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T07:43:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:43:48Z",
+  "last_status": "ok",
+  "name": "ECCO",
+  "no_rate_count": 0
  },
  "ed-hardy": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -2904,7 +3238,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "jd-sports": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:43:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T07:43:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:43:10Z",
+  "last_status": "ok",
+  "name": "JD Sports",
+  "no_rate_count": 0
  },
  "jemels": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3517,7 +3872,44 @@
   ]
  },
  "love-bonito": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:46:21Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T07:46:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:46:21Z",
+  "last_status": "ok",
+  "name": "Love, Bonito Malaysia",
+  "no_rate_count": 0
  },
  "loveta": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3529,7 +3921,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "lululemon": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:42:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:42:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:42:31Z",
+  "last_status": "ok",
+  "name": "lululemon",
+  "no_rate_count": 0
  },
  "lunox": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3652,7 +4065,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "marksspencer-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:47:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:47:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:47:38Z",
+  "last_status": "ok",
+  "name": "Marks & Spencer",
+  "no_rate_count": 0
  },
  "marque-de-luxe": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3986,7 +4420,51 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "net-a-porter": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:44:26Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   },
+   "tiers": [
+    {
+     "label": "Full-Priced (New Customers)",
+     "rate": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Beauty",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     }
+    },
+    {
+     "label": "Clearance",
+     "rate": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T07:44:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:44:26Z",
+  "last_status": "ok",
+  "name": "NET-A-PORTER",
+  "no_rate_count": 0
  },
  "neubodi": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3995,7 +4473,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "newbalancemy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:41:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:41:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:41:53Z",
+  "last_status": "ok",
+  "name": "New Balance",
+  "no_rate_count": 0
  },
  "niccolohotels-my": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -4004,7 +4503,44 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "nike": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:45:05Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   },
+   "tiers": [
+    {
+     "label": "Full Price Items",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Sale Price Item",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T07:45:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:45:05Z",
+  "last_status": "ok",
+  "name": "Nike MY",
+  "no_rate_count": 0
  },
  "nine-west": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -5694,7 +6230,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "tommy-hilfiger": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T07:46:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T07:46:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T07:46:59Z",
+  "last_status": "ok",
+  "name": "Tommy Hilfiger",
+  "no_rate_count": 0
  },
  "toocanplay": {
   "first_seen": "2026-12-21T03:39:43Z"
