@@ -4676,139 +4676,1084 @@
   "no_rate_count": 0
  },
  "bugatti": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:18:28Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T09:18:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:18:28Z",
+  "last_status": "ok",
+  "name": "bugatti",
+  "no_rate_count": 0
  },
  "bupell": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:19:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T09:19:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:19:04Z",
+  "last_status": "ok",
+  "name": "bupell",
+  "no_rate_count": 0
  },
  "burga": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:19:38Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T09:19:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:19:38Z",
+  "last_status": "ok",
+  "name": "BURGA",
+  "no_rate_count": 0
  },
  "burlington": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:20:14Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T09:20:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:20:14Z",
+  "last_status": "ok",
+  "name": "Burlington",
+  "no_rate_count": 0
  },
  "buroshop24": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:20:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Bücher und Schreibwaren",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T09:20:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:20:48Z",
+  "last_status": "ok",
+  "name": "büroshop24",
+  "no_rate_count": 0
  },
  "butikumi": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:21:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Marktplatz",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T09:21:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:21:24Z",
+  "last_status": "ok",
+  "name": "Butikumi",
+  "no_rate_count": 0
  },
  "butternut-box": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:21:59Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Haustiere",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T09:21:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:21:59Z",
+  "last_status": "ok",
+  "name": "Butternut Box",
+  "no_rate_count": 0
  },
  "buttinette": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:22:34Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T09:22:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:22:34Z",
+  "last_status": "ok",
+  "name": "Buttinette",
+  "no_rate_count": 0
  },
  "buy-best-gear": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:23:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T09:23:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:23:09Z",
+  "last_status": "ok",
+  "name": "BuyBestGear",
+  "no_rate_count": 0
  },
  "byrokko-world": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:23:45Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T09:23:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:23:45Z",
+  "last_status": "ok",
+  "name": "Byrokko World",
+  "no_rate_count": 0
  },
  "callie": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:24:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T09:24:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:24:19Z",
+  "last_status": "ok",
+  "name": "Callie",
+  "no_rate_count": 0
  },
  "calumet": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:24:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T09:24:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:24:54Z",
+  "last_status": "ok",
+  "name": "Calumet Photo Video",
+  "no_rate_count": 0
  },
  "calvin-klein": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:25:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T09:25:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:25:30Z",
+  "last_status": "ok",
+  "name": "Calvin Klein",
+  "no_rate_count": 0
  },
  "camperdays": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:26:05Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T09:26:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:26:05Z",
+  "last_status": "ok",
+  "name": "Camperdays",
+  "no_rate_count": 0
  },
  "camping-and-co": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:26:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T09:26:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:26:41Z",
+  "last_status": "ok",
+  "name": "Camping and Co",
+  "no_rate_count": 0
  },
  "canon": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:27:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T09:27:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:27:16Z",
+  "last_status": "ok",
+  "name": "Canon",
+  "no_rate_count": 0
  },
  "capalus": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:27:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Essenslieferung",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T09:27:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:27:51Z",
+  "last_status": "ok",
+  "name": "capalus",
+  "no_rate_count": 0
  },
  "carhartt": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:28:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:28:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:28:26Z",
+  "last_status": "ok",
+  "name": "Carhartt",
+  "no_rate_count": 0
  },
  "carrera-toys": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:29:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Marktplatz",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T09:29:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:29:02Z",
+  "last_status": "ok",
+  "name": "Carrera Toys",
+  "no_rate_count": 0
  },
  "carvertical": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:29:36Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 0.7
+  },
+  "category": "Versorgungsunternehmen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 0.7
+   }
+  },
+  "current_since": "2026-12-21T09:29:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:29:36Z",
+  "last_status": "ok",
+  "name": "carVertical",
+  "no_rate_count": 0
  },
  "casa-moro": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:30:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:30:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:30:12Z",
+  "last_status": "ok",
+  "name": "Casa Moro",
+  "no_rate_count": 0
  },
  "casamoda": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:30:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:30:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:30:47Z",
+  "last_status": "ok",
+  "name": "CASAMODA",
+  "no_rate_count": 0
  },
  "casio": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:31:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T09:31:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:31:23Z",
+  "last_status": "ok",
+  "name": "Casio",
+  "no_rate_count": 0
  },
  "cathay-pacific-airways": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:31:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T09:31:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:31:58Z",
+  "last_status": "ok",
+  "name": "Cathay Pacific Airways",
+  "no_rate_count": 0
  },
  "catlink": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:32:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Haustiere",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:32:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:32:32Z",
+  "last_status": "ok",
+  "name": "Catlink",
+  "no_rate_count": 0
  },
  "cawo": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:33:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T09:33:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:33:08Z",
+  "last_status": "ok",
+  "name": "Cawö",
+  "no_rate_count": 0
  },
  "cecil": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:33:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T09:33:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:33:43Z",
+  "last_status": "ok",
+  "name": "CECIL",
+  "no_rate_count": 0
  },
  "change-lingerie": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:34:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T09:34:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:34:18Z",
+  "last_status": "ok",
+  "name": "CHANGE Lingerie",
+  "no_rate_count": 0
  },
  "charles-keith": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:34:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:34:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:34:54Z",
+  "last_status": "ok",
+  "name": "Charles & Keith",
+  "no_rate_count": 0
  },
  "charles-tyrwhitt": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:35:28Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:35:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:35:28Z",
+  "last_status": "ok",
+  "name": "Charles Tyrwhitt",
+  "no_rate_count": 0
  },
  "charlotte-tilbury": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:36:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "Kosmetika",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T09:36:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:36:04Z",
+  "last_status": "ok",
+  "name": "Charlotte Tilbury",
+  "no_rate_count": 0
  },
  "check24-reisen": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:36:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:36:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:36:39Z",
+  "last_status": "ok",
+  "name": "Check24 Mietwagen",
+  "no_rate_count": 0
  },
  "chili-shop24": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:37:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Lebensmittel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:37:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:37:14Z",
+  "last_status": "ok",
+  "name": "Chili-Shop24",
+  "no_rate_count": 0
  },
  "chillsim": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:37:49Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T09:37:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:37:49Z",
+  "last_status": "ok",
+  "name": "ChillSim",
+  "no_rate_count": 0
  },
  "chipolo": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:38:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:38:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:38:24Z",
+  "last_status": "ok",
+  "name": "Chipolo",
+  "no_rate_count": 0
  },
  "chocolissimo": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:38:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Lebensmittel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T09:38:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:38:59Z",
+  "last_status": "ok",
+  "name": "Chocolissimo",
+  "no_rate_count": 0
  },
  "chowsangsang": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:39:35Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T09:39:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:39:35Z",
+  "last_status": "ok",
+  "name": "Chow Sang Sang",
+  "no_rate_count": 0
  },
  "christ": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:40:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T09:40:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:40:09Z",
+  "last_status": "ok",
+  "name": "Christ",
+  "no_rate_count": 0
  },
  "cleva": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:40:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:40:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:40:44Z",
+  "last_status": "ok",
+  "name": "CLEVA",
+  "no_rate_count": 0
  },
  "clickandboat": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:41:19Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "Aktivitäten",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:41:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:41:19Z",
+  "last_status": "ok",
+  "name": "Click&Boat",
+  "no_rate_count": 0
  },
  "clickandprint": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:41:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 11.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 11.0
+   }
+  },
+  "current_since": "2026-12-21T09:41:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:41:55Z",
+  "last_status": "ok",
+  "name": "clickandprint",
+  "no_rate_count": 0
  },
  "clickmeeting": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:42:30Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T09:42:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:42:30Z",
+  "last_status": "ok",
+  "name": "ClickMeeting",
+  "no_rate_count": 0
  },
  "clip-studio-paint": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:43:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T09:43:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:43:04Z",
+  "last_status": "ok",
+  "name": "Clip Studio Paint",
+  "no_rate_count": 0
  },
  "club-med": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:43:40Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T09:43:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:43:40Z",
+  "last_status": "ok",
+  "name": "Club Med",
+  "no_rate_count": 0
  },
  "club21": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T09:44:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T09:44:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T09:44:15Z",
+  "last_status": "ok",
+  "name": "Club21",
+  "no_rate_count": 0
  },
  "clubofwine": {
   "first_seen": "2026-12-21T03:40:02Z"
