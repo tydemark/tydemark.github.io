@@ -1,0 +1,27 @@
+[
+ {
+  "from": "2026-12-21T03:55:23Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "tiers": [
+   {
+    "label": "Auf die ersten drei valide Bestellungen von Zooplus-Neukunden",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "Auf valide Bestellungen als Bestandkunde",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:55:23Z"
+ }
+]
