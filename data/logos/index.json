@@ -7610,6 +7610,18 @@
   ],
   "why": "no site found"
  },
+ "gnoce": {
+  "checked": "2026-12-21T15:55:49Z",
+  "domain": "www.gnoce.com.au",
+  "file": "gnoce.png",
+  "name": "GNOCE",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gnoce.com.au 200"
+  ]
+ },
  "gocity": {
   "checked": "2026-12-20T23:57:19Z",
   "name": "GoCity",
@@ -7700,6 +7712,18 @@
    "www.goldbelly.com 200"
   ]
  },
+ "golfapparelshop": {
+  "checked": "2026-12-21T15:55:53Z",
+  "domain": "www.golfapparelshop.com",
+  "file": "golfapparelshop.png",
+  "name": "Golf Apparel Shop",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.golfapparelshop.com 200"
+  ]
+ },
  "googleworkspace": {
   "checked": "2026-12-20T18:03:24Z",
   "name": "Google Workspace",
@@ -7738,6 +7762,17 @@
    "govee.com.au 0",
    "www.govee.com 200"
   ]
+ },
+ "grammarly": {
+  "checked": "2026-12-21T15:55:57Z",
+  "domain": "www.grammarly.com.au",
+  "name": "Grammarly",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.grammarly.com.au 200"
+  ],
+  "why": "no icon"
  },
  "greenpan": {
   "checked": "2026-12-21T14:16:45Z",
@@ -7785,6 +7820,18 @@
    "www.groupon.com.au 403"
   ],
   "why": "store site answered 403"
+ },
+ "growgorgeous": {
+  "checked": "2026-12-21T15:56:04Z",
+  "name": "Grow Gorgeous",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.growgorgeous.com 200 other",
+   "www.grow-gorgeous.com 0",
+   "grow-gorgeous.com 0"
+  ],
+  "why": "no site found"
  },
  "gstarraw": {
   "checked": "2026-12-20T18:05:23Z",
@@ -10772,6 +10819,18 @@
   ],
   "why": "store site refused"
  },
+ "mobvoi": {
+  "checked": "2026-12-21T15:56:07Z",
+  "domain": "www.mobvoi.com",
+  "file": "mobvoi.png",
+  "name": "Mobvoi",
+  "px": 33,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.mobvoi.com 200"
+  ]
+ },
  "modaoperandi": {
   "checked": "2026-12-21T15:11:56Z",
   "domain": "www.modaoperandi.com",
@@ -10786,6 +10845,30 @@
    "www.modaoperandi.com 200"
   ]
  },
+ "modcloth": {
+  "checked": "2026-12-21T15:56:12Z",
+  "domain": "modcloth.com",
+  "file": "modcloth.png",
+  "name": "ModCloth",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.modcloth.com 200"
+  ]
+ },
+ "mode": {
+  "checked": "2026-12-21T15:56:19Z",
+  "domain": "mode.com",
+  "file": "mode.png",
+  "name": "Mode",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.mode.com 200"
+  ]
+ },
  "modibodi": {
   "checked": "2026-12-20T14:59:54Z",
   "domain": "www.modibodi.co.nz",
@@ -10793,6 +10876,18 @@
   "name": "Modibodi",
   "px": 128,
   "status": "ok"
+ },
+ "molekule": {
+  "checked": "2026-12-21T15:56:25Z",
+  "domain": "molekule.com",
+  "file": "molekule.png",
+  "name": "Molekule",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.molekule.com 200"
+  ]
  },
  "momcozy": {
   "checked": "2026-12-20T22:03:42Z",
@@ -10854,6 +10949,36 @@
    "www.mosthelabel.com 200"
   ],
   "why": "no icon"
+ },
+ "motel6": {
+  "checked": "2026-12-21T15:57:10Z",
+  "domain": "motel.com",
+  "file": "motel6.png",
+  "name": "Motel 6",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.motel6.com 0",
+   "motel6.com 0",
+   "www.motel-6.com 0",
+   "motel-6.com 0",
+   "www.motel.com 200"
+  ]
+ },
+ "motivescosmetics": {
+  "checked": "2026-12-21T15:57:23Z",
+  "name": "Motives Cosmetics",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.motivescosmetics.com 200 other",
+   "www.motives-cosmetics.com 0",
+   "motives-cosmetics.com 0",
+   "www.motives.com 0",
+   "motives.com 0"
+  ],
+  "why": "no site found"
  },
  "mountainwarehouse": {
   "checked": "2026-12-21T15:12:16Z",
@@ -11080,6 +11205,28 @@
   ],
   "why": "store site refused"
  },
+ "naturesjewelry": {
+  "checked": "2026-12-21T15:57:29Z",
+  "domain": "www.naturesjewelry.com",
+  "file": "naturesjewelry.gif",
+  "name": "Nature's Jewelry",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.naturesjewelry.com 200"
+  ]
+ },
+ "nautica": {
+  "checked": "2026-12-21T15:55:25Z",
+  "name": "Nautica",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nautica.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
  "nbaleaguepass": {
   "checked": "2026-12-21T01:40:43Z",
   "name": "NBA League Pass",
@@ -11101,6 +11248,16 @@
   ],
   "why": "store site refused"
  },
+ "nbastore": {
+  "checked": "2026-12-21T15:55:26Z",
+  "name": "NBA Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nba.com robots"
+  ],
+  "why": "store site refused"
+ },
  "nenaandpasadena": {
   "checked": "2026-12-21T05:13:00Z",
   "domain": "nenaandpasadena.com",
@@ -11113,6 +11270,30 @@
    "www.nenaandpasadena.co.nz 0",
    "nenaandpasadena.co.nz 0",
    "www.nenaandpasadena.com 200"
+  ]
+ },
+ "nespresso": {
+  "checked": "2026-12-21T15:57:34Z",
+  "domain": "www.nespresso.com",
+  "file": "nespresso.ico",
+  "name": "Nespresso",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nespresso.com 200"
+  ]
+ },
+ "nestedbean": {
+  "checked": "2026-12-21T15:57:38Z",
+  "domain": "www.nestedbean.com",
+  "file": "nestedbean.png",
+  "name": "Nested Bean",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nestedbean.com 200"
   ]
  },
  "netaporter": {
@@ -11158,6 +11339,51 @@
   ],
   "why": "store site closed to robots"
  },
+ "newera": {
+  "checked": "2026-12-21T15:58:00Z",
+  "name": "New Era",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newera.com.sg 0",
+   "newera.com.sg 0",
+   "www.newera.sg 0",
+   "newera.sg 0",
+   "www.newera.com 200 other",
+   "www.new-era.com.sg 0",
+   "new-era.com.sg 0",
+   "www.new-era.sg 0",
+   "new-era.sg 0",
+   "www.new-era.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "nflshop": {
+  "checked": "2026-12-21T15:55:29Z",
+  "name": "NFL Shop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nflshop.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "nhlshop": {
+  "checked": "2026-12-21T15:55:45Z",
+  "name": "NHL Shop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nhlshop.com.au 0",
+   "nhlshop.com.au 0",
+   "www.nhlshop.com 403",
+   "www.nhl-shop.com.au 0",
+   "nhl-shop.com.au 0",
+   "www.nhl-shop.com 0",
+   "nhl-shop.com 0"
+  ],
+  "why": "store site refused"
+ },
  "niccolohotels": {
   "checked": "2026-12-20T22:03:52Z",
   "domain": "www.niccolohotels.com",
@@ -11192,6 +11418,16 @@
    "www.ninewest.com 200"
   ]
  },
+ "noah": {
+  "checked": "2026-12-21T15:58:12Z",
+  "name": "NOAH",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.noah.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "nomadesim": {
   "checked": "2026-12-20T22:03:58Z",
   "domain": "www.nomadesim.com",
@@ -11213,6 +11449,30 @@
    "www.nomadthelabel.co.nz 0",
    "nomadthelabel.co.nz 0",
    "www.nomadthelabel.com 200"
+  ]
+ },
+ "nononsense": {
+  "checked": "2026-12-21T15:58:17Z",
+  "domain": "nononsense.com",
+  "file": "nononsense.png",
+  "name": "No Nonsense",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nononsense.com 200"
+  ]
+ },
+ "nood": {
+  "checked": "2026-12-21T15:58:22Z",
+  "domain": "trynood.com",
+  "file": "nood.png",
+  "name": "NOOD",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nood.com 200"
   ]
  },
  "nordpass": {
@@ -11243,6 +11503,18 @@
   ],
   "why": "store site refused"
  },
+ "northstyle": {
+  "checked": "2026-12-21T15:58:27Z",
+  "domain": "www.northstyle.com",
+  "file": "northstyle.gif",
+  "name": "NorthStyle",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.northstyle.com 200"
+  ]
+ },
  "norton": {
   "checked": "2026-12-20T21:54:58Z",
   "domain": "us.norton.com",
@@ -11259,6 +11531,18 @@
   "name": "Nourished Life",
   "status": "ok"
  },
+ "novakid": {
+  "checked": "2026-12-21T15:58:36Z",
+  "name": "Novakid",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.novakid.com.au 0",
+   "novakid.com.au 0",
+   "www.novakid.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "novoshoes": {
   "checked": "2026-12-21T01:41:03Z",
   "domain": "www.novoshoes.co.nz",
@@ -11270,6 +11554,35 @@
   "tried": [
    "www.novoshoes.co.nz 200"
   ]
+ },
+ "nunnbush": {
+  "checked": "2026-12-21T15:58:36Z",
+  "name": "\ub10c\ubd80\uc26c (Nunn Bush)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "nutraone": {
+  "checked": "2026-12-21T15:59:12Z",
+  "name": "NutraOne",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nutraone.com 0",
+   "nutraone.com 0"
+  ],
+  "why": "no site found"
+ },
+ "nutrisystem": {
+  "checked": "2026-12-21T15:59:13Z",
+  "name": "Nutrisystem",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nutrisystem.com robots"
+  ],
+  "why": "store site refused"
  },
  "oakley": {
   "checked": "2026-12-21T01:41:15Z",
@@ -11299,6 +11612,18 @@
    "www.oakshotels.com 200"
   ]
  },
+ "officedepot": {
+  "checked": "2026-12-21T15:59:18Z",
+  "domain": "www.officedepot.com",
+  "file": "officedepot.png",
+  "name": "Office Depot",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.officedepot.com 200"
+  ]
+ },
  "olaplex": {
   "checked": "2026-12-21T11:00:26Z",
   "domain": "au.olaplex.com",
@@ -11311,6 +11636,28 @@
    "www.olaplex.com.au 200"
   ]
  },
+ "olehenriksen": {
+  "checked": "2026-12-21T15:59:18Z",
+  "name": "\uc62c\ub808 \ud5e8\ub9ad\uc2a8 (Ole Henriksen)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "olight": {
+  "checked": "2026-12-21T15:59:58Z",
+  "domain": "www.olight.com",
+  "file": "olight.png",
+  "name": "Olight",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.olight.com.au 0",
+   "olight.com.au 0",
+   "www.olight.com 200"
+  ]
+ },
  "oliveyoung": {
   "checked": "2026-12-20T15:00:58Z",
   "name": "Olive Young",
@@ -11320,6 +11667,42 @@
   "checked": "2026-12-20T19:46:12Z",
   "name": "Omio",
   "status": "none"
+ },
+ "onbuy": {
+  "checked": "2026-12-21T16:00:00Z",
+  "name": "OnBuy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.onbuy.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "onetravel": {
+  "checked": "2026-12-21T16:00:29Z",
+  "domain": "www.onetravel.com",
+  "file": "onetravel.ico",
+  "name": "OneTravel",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.onetravel.com.au 0",
+   "onetravel.com.au 0",
+   "www.onetravel.com 200"
+  ]
+ },
+ "ooni": {
+  "checked": "2026-12-21T16:00:34Z",
+  "domain": "ooni.com.au",
+  "file": "ooni.png",
+  "name": "Ooni",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ooni.com.au 200"
+  ]
  },
  "oppo": {
   "checked": "2026-12-21T07:39:26Z",
@@ -11357,6 +11740,14 @@
   "px": 180,
   "status": "ok"
  },
+ "origins": {
+  "checked": "2026-12-21T16:00:34Z",
+  "name": "\uc624\ub9ac\uc9c4\uc2a4 (Origins)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
  "otterbox": {
   "checked": "2026-12-20T19:46:39Z",
   "domain": "www.otterbox.com.au",
@@ -11364,6 +11755,27 @@
   "name": "OtterBox",
   "px": 48,
   "status": "ok"
+ },
+ "otticanet": {
+  "checked": "2026-12-21T16:00:39Z",
+  "domain": "www.otticanet.com",
+  "file": "otticanet.svg",
+  "name": "Otticanet",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.otticanet.com 200"
+  ]
+ },
+ "owlet": {
+  "checked": "2026-12-21T16:00:42Z",
+  "name": "Owlet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.owlet.com 200 other"
+  ],
+  "why": "no site found"
  },
  "oxfordshop": {
   "checked": "2026-12-21T05:15:33Z",
@@ -11408,6 +11820,16 @@
   "px": 32,
   "status": "ok"
  },
+ "panasonic": {
+  "checked": "2026-12-21T16:00:43Z",
+  "name": "Panasonic",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.panasonic.com robots"
+  ],
+  "why": "store site refused"
+ },
  "pandahall": {
   "checked": "2026-12-21T01:41:26Z",
   "name": "PandaHall",
@@ -11421,6 +11843,20 @@
    "pandahall.nz 0"
   ],
   "why": "store site refused"
+ },
+ "pandasecurity": {
+  "checked": "2026-12-21T16:00:52Z",
+  "domain": "www.pandasecurity.com",
+  "file": "pandasecurity.ico",
+  "name": "Panda Security",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pandasecurity.co.nz 0",
+   "pandasecurity.co.nz 0",
+   "www.pandasecurity.com 200"
+  ]
  },
  "panpacifichotelsgroup": {
   "checked": "2026-12-21T01:41:30Z",
@@ -11461,6 +11897,28 @@
   "px": 32,
   "rule": 2,
   "status": "ok"
+ },
+ "patricktabeauty": {
+  "checked": "2026-12-21T16:01:19Z",
+  "domain": "patrickta.com",
+  "file": "patricktabeauty.png",
+  "name": "Patrick Ta Beauty",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.patricktabeauty.com.au 0",
+   "patricktabeauty.com.au 0",
+   "www.patricktabeauty.com 0",
+   "patricktabeauty.com 0",
+   "www.patrick-ta-beauty.com.au 0",
+   "patrick-ta-beauty.com.au 0",
+   "www.patrick-ta-beauty.com 0",
+   "patrick-ta-beauty.com 0",
+   "www.patrickta.com.au 0",
+   "patrickta.com.au 0",
+   "www.patrickta.com 200"
+  ]
  },
  "paulaschoice": {
   "checked": "2026-12-20T15:01:58Z",
@@ -11531,6 +11989,32 @@
    "www.pelago.com 200"
   ]
  },
+ "perfectmoment": {
+  "checked": "2026-12-21T16:01:30Z",
+  "domain": "www.perfectmoment.com",
+  "file": "perfectmoment.png",
+  "name": "Perfect Moment",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.perfectmoment.com.au 0",
+   "perfectmoment.com.au 0",
+   "www.perfectmoment.com 200"
+  ]
+ },
+ "pergolux": {
+  "checked": "2026-12-21T16:01:37Z",
+  "domain": "pergolux.au",
+  "file": "pergolux.png",
+  "name": "PERGOLUX",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pergolux.com.au 200"
+  ]
+ },
  "perriconemd": {
   "checked": "2026-12-21T04:19:21Z",
   "domain": "www.perriconemd.com",
@@ -11562,6 +12046,17 @@
    "www.petalsnetwork.co.nz robots"
   ],
   "why": "store site closed to robots"
+ },
+ "petsafe": {
+  "checked": "2026-12-21T16:01:43Z",
+  "domain": "www.petsafe.com.au",
+  "name": "PetSafe",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.petsafe.com.au 200"
+  ],
+  "why": "no icon"
  },
  "petstock": {
   "checked": "2026-12-21T01:41:40Z",
@@ -11601,6 +12096,18 @@
    "www.photobookworldwide.sg 0",
    "photobookworldwide.sg 0",
    "www.photobookworldwide.com 200"
+  ]
+ },
+ "pinkoi": {
+  "checked": "2026-12-21T16:01:51Z",
+  "domain": "www.pinkoi.com",
+  "file": "pinkoi.png",
+  "name": "Pinkoi",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pinkoi.com 200"
   ]
  },
  "pippit": {
@@ -11680,6 +12187,34 @@
    "www.plaud-ai.com 200"
   ]
  },
+ "pond5": {
+  "checked": "2026-12-21T16:01:56Z",
+  "name": "Pond5",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pond5.com.au 0",
+   "pond5.com.au 0",
+   "www.pond5.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "popmart": {
+  "checked": "2026-12-21T16:02:14Z",
+  "domain": "www.popmart.com",
+  "file": "popmart.ico",
+  "name": "POP MART",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.popmart.com.sg 0",
+   "popmart.com.sg 0",
+   "www.popmart.sg 0",
+   "popmart.sg 0",
+   "www.popmart.com 200"
+  ]
+ },
  "preplylearners": {
   "checked": "2026-12-21T01:42:14Z",
   "domain": "preply.com",
@@ -11717,6 +12252,20 @@
   ],
   "why": "store site closed to robots"
  },
+ "priceline": {
+  "checked": "2026-12-21T16:04:01Z",
+  "name": "Priceline",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.priceline.com.sg 0",
+   "priceline.com.sg 0",
+   "www.priceline.sg 0",
+   "priceline.sg 0",
+   "www.priceline.com 403"
+  ],
+  "why": "store site refused"
+ },
  "princesshighway": {
   "checked": "2026-12-20T19:50:17Z",
   "domain": "princesshighway.com.au",
@@ -11745,6 +12294,28 @@
   "tried": [
    "www.privateinternetaccess.co.nz 0",
    "privateinternetaccess.co.nz 0",
+   "www.privateinternetaccess.com 200"
+  ]
+ },
+ "privateinternetaccessvpn": {
+  "checked": "2026-12-21T16:04:26Z",
+  "domain": "www.privateinternetaccess.com",
+  "file": "privateinternetaccessvpn.png",
+  "name": "Private Internet Access VPN",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.privateinternetaccessvpn.com.au 0",
+   "privateinternetaccessvpn.com.au 0",
+   "www.privateinternetaccessvpn.com 0",
+   "privateinternetaccessvpn.com 0",
+   "www.private-internet-access-vpn.com.au 0",
+   "private-internet-access-vpn.com.au 0",
+   "www.private-internet-access-vpn.com 0",
+   "private-internet-access-vpn.com 0",
+   "www.privateinternetaccess.com.au 0",
+   "privateinternetaccess.com.au 0",
    "www.privateinternetaccess.com 200"
   ]
  },
@@ -11792,6 +12363,23 @@
   "rule": 2,
   "status": "ok"
  },
+ "purpleleaf": {
+  "checked": "2026-12-21T16:04:46Z",
+  "domain": "www.purple.com.au",
+  "name": "Purple Leaf",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.purpleleaf.com.au 0",
+   "purpleleaf.com.au 0",
+   "www.purpleleaf.com 200 other",
+   "www.purple-leaf.com.au 0",
+   "purple-leaf.com.au 0",
+   "www.purple-leaf.com 403",
+   "www.purple.com.au 200"
+  ],
+  "why": "no icon"
+ },
  "qatarairways": {
   "checked": "2026-12-20T22:59:02Z",
   "name": "Qatar Airways",
@@ -11835,10 +12423,63 @@
   "px": 180,
   "status": "ok"
  },
+ "qvc": {
+  "checked": "2026-12-21T16:04:56Z",
+  "domain": "www.qvc.com",
+  "file": "qvc.png",
+  "name": "QVC",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.qvc.com 200"
+  ]
+ },
  "radissonhotels": {
   "checked": "2026-12-20T15:04:55Z",
   "name": "Radisson Hotels",
   "status": "none"
+ },
+ "raileurope": {
+  "checked": "2026-12-21T16:05:22Z",
+  "name": "Rail Europe",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.raileurope.co.nz 0",
+   "raileurope.co.nz 0",
+   "www.raileurope.com robots",
+   "www.raileurope.nz 0",
+   "raileurope.nz 0",
+   "www.rail-europe.co.nz 0",
+   "rail-europe.co.nz 0",
+   "www.rail-europe.com 0",
+   "rail-europe.com 0",
+   "www.rail-europe.nz 0",
+   "rail-europe.nz 0"
+  ],
+  "why": "store site refused"
+ },
+ "rakutenglobalexpress": {
+  "checked": "2026-12-21T16:05:47Z",
+  "name": "Rakuten Global Express",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rakutenglobalexpress.com.au 0",
+   "rakutenglobalexpress.com.au 0",
+   "www.rakutenglobalexpress.com 0",
+   "rakutenglobalexpress.com 0",
+   "www.rakuten-global-express.com.au 0",
+   "rakuten-global-express.com.au 0",
+   "www.rakuten-global-express.com 0",
+   "rakuten-global-express.com 0",
+   "www.rakutenglobal.com.au 0",
+   "rakutenglobal.com.au 0",
+   "www.rakutenglobal.com 0",
+   "rakutenglobal.com 0"
+  ],
+  "why": "no site found"
  },
  "rakutentravel": {
   "checked": "2026-12-20T15:05:09Z",
@@ -11864,6 +12505,20 @@
    "www.razer.sg 0",
    "razer.sg 0",
    "www.razer.com 200"
+  ]
+ },
+ "rboutique": {
+  "checked": "2026-12-21T16:05:56Z",
+  "domain": "www.rboutique.com",
+  "file": "rboutique.jpg",
+  "name": "RBoutique",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rboutique.co.nz 0",
+   "rboutique.co.nz 0",
+   "www.rboutique.com 200"
   ]
  },
  "rcco": {
@@ -11918,6 +12573,18 @@
   ],
   "why": "store site answered 405"
  },
+ "redbubble": {
+  "checked": "2026-12-21T16:06:03Z",
+  "domain": "www.redbubble.com",
+  "file": "redbubble.png",
+  "name": "Redbubble",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.redbubble.com.au 200"
+  ]
+ },
  "redratclothing": {
   "checked": "2026-12-21T05:17:50Z",
   "domain": "www.redrat.co.nz",
@@ -11948,6 +12615,29 @@
   "name": "Reebok",
   "px": 180,
   "status": "ok"
+ },
+ "renogy": {
+  "checked": "2026-12-21T16:06:06Z",
+  "domain": "www.renogy.com.au",
+  "name": "Renogy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.renogy.com.au 200"
+  ],
+  "why": "no icon"
+ },
+ "reolink": {
+  "checked": "2026-12-21T16:06:11Z",
+  "domain": "reolink.com",
+  "file": "reolink.png",
+  "name": "Reolink",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.reolink.com 200"
+  ]
  },
  "review": {
   "checked": "2026-12-20T19:52:15Z",
@@ -12007,6 +12697,25 @@
    "www.roborock.com.au 0",
    "roborock.com.au 0",
    "www.roborock.com 200"
+  ]
+ },
+ "rockbottomgolf": {
+  "checked": "2026-12-21T16:06:11Z",
+  "name": "\ub85d \ubcf4\ud140 \uace8\ud504 (Rock Bottom Golf)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "rocketlanguages": {
+  "checked": "2026-12-21T16:06:17Z",
+  "domain": "www.rocketlanguages.com",
+  "file": "rocketlanguages.svg",
+  "name": "Rocket Languages",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rocketlanguages.co.nz 200"
   ]
  },
  "rockmans": {
@@ -12075,6 +12784,20 @@
    "www.romwe.com 200"
   ]
  },
+ "rosewe": {
+  "checked": "2026-12-21T16:06:25Z",
+  "domain": "www.rosewe.com",
+  "file": "rosewe.png",
+  "name": "Rosewe",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rosewe.co.nz 0",
+   "rosewe.co.nz 0",
+   "www.rosewe.com 200"
+  ]
+ },
  "routledge": {
   "checked": "2026-12-21T04:19:46Z",
   "domain": "www.routledge.com",
@@ -12088,6 +12811,26 @@
    "routledge.co.nz 0",
    "www.routledge.com 200"
   ]
+ },
+ "rovehotels": {
+  "checked": "2026-12-21T16:06:51Z",
+  "name": "Rove Hotels",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rovehotels.co.nz 0",
+   "rovehotels.co.nz 0",
+   "www.rovehotels.com 200 other",
+   "www.rovehotels.nz 0",
+   "rovehotels.nz 0",
+   "www.rove-hotels.co.nz 0",
+   "rove-hotels.co.nz 0",
+   "www.rove-hotels.com 0",
+   "rove-hotels.com 0",
+   "www.rove-hotels.nz 0",
+   "rove-hotels.nz 0"
+  ],
+  "why": "no site found"
  },
  "roxy": {
   "checked": "2026-12-21T09:21:45Z",
@@ -12118,6 +12861,29 @@
    "www.rydges.co.nz robots"
   ],
   "why": "store site closed to robots"
+ },
+ "saatchiart": {
+  "checked": "2026-12-21T16:07:59Z",
+  "domain": "saatchi.us",
+  "file": "saatchiart.png",
+  "name": "Saatchi Art",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.saatchiart.com.sg 0",
+   "saatchiart.com.sg 0",
+   "www.saatchiart.sg 200 other",
+   "www.saatchiart.com robots",
+   "www.saatchi-art.com.sg 0",
+   "saatchi-art.com.sg 0",
+   "www.saatchi-art.sg 0",
+   "saatchi-art.sg 0",
+   "www.saatchi-art.com 0",
+   "saatchi-art.com 0",
+   "www.saatchi.com.sg 0",
+   "saatchi.com.sg 0"
+  ]
  },
  "saba": {
   "checked": "2026-12-20T15:07:04Z",
@@ -12183,6 +12949,20 @@
   ],
   "why": "store site refused"
  },
+ "saily": {
+  "checked": "2026-12-21T16:08:09Z",
+  "name": "Saily",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.saily.co.nz 0",
+   "saily.co.nz 0",
+   "www.saily.com robots",
+   "www.saily.nz 0",
+   "saily.nz 0"
+  ],
+  "why": "store site refused"
+ },
  "sailyesim": {
   "checked": "2026-12-21T05:21:04Z",
   "name": "Saily eSim",
@@ -12199,6 +12979,27 @@
    "saily-esim.com 0",
    "www.saily.com.au 200 other",
    "www.saily.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "saksfifthavenue": {
+  "checked": "2026-12-21T16:09:32Z",
+  "name": "Saks Fifth Avenue",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.saksfifthavenue.co.nz 0",
+   "saksfifthavenue.co.nz 0",
+   "www.saksfifthavenue.com robots",
+   "www.saksfifthavenue.nz 0",
+   "saksfifthavenue.nz 0",
+   "www.saks-fifth-avenue.co.nz 0",
+   "saks-fifth-avenue.co.nz 0",
+   "www.saks-fifth-avenue.com 0",
+   "saks-fifth-avenue.com 0",
+   "www.saks-fifth-avenue.nz 0",
+   "saks-fifth-avenue.nz 0",
+   "www.saksfifth.co.nz 0"
   ],
   "why": "store site refused"
  },
@@ -12223,6 +13024,18 @@
    "www.sakura-mobile.nz 0",
    "sakura-mobile.nz 0",
    "www.sakura.co.nz 200"
+  ]
+ },
+ "samsclub": {
+  "checked": "2026-12-21T16:09:36Z",
+  "domain": "www.samsclub.com",
+  "file": "samsclub.ico",
+  "name": "Sam's Club",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.samsclub.com 200"
   ]
  },
  "samsonite": {
@@ -12271,6 +13084,30 @@
   "tried": [
    "www.sasa.co.nz 200 other",
    "www.sasa.com 200"
+  ]
+ },
+ "saucony": {
+  "checked": "2026-12-21T16:09:39Z",
+  "name": "Saucony",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.saucony.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "scotchsoda": {
+  "checked": "2026-12-21T16:09:49Z",
+  "domain": "www.scotchandsoda.com",
+  "file": "scotchsoda.png",
+  "name": "Scotch & Soda",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scotchandsoda.co.nz 0",
+   "scotchandsoda.co.nz 0",
+   "www.scotchandsoda.com 200"
   ]
  },
  "sealifekellytarltons": {
@@ -12403,6 +13240,16 @@
    "www.shopbop.com 200"
   ]
  },
+ "shopdisney": {
+  "checked": "2026-12-21T16:09:54Z",
+  "name": "shopDisney",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shopdisney.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "shopee": {
   "checked": "2026-12-21T09:23:32Z",
   "domain": "shopee.com",
@@ -12450,6 +13297,14 @@
   "px": 180,
   "rule": 2,
   "status": "ok"
+ },
+ "shutterstock": {
+  "checked": "2026-12-21T16:09:54Z",
+  "name": "\uc154\ud130\uc2a4\ud1a1 (Shutter Stock)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
  },
  "shuuemura": {
   "checked": "2026-12-21T11:55:34Z",
@@ -12545,6 +13400,32 @@
   "px": 256,
   "status": "ok"
  },
+ "skii": {
+  "checked": "2026-12-21T16:10:07Z",
+  "domain": "www.sk-ii.com",
+  "file": "skii.png",
+  "name": "SK-II",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.skii.com.sg 0",
+   "skii.com.sg 0",
+   "www.skii.sg 0",
+   "skii.sg 0",
+   "www.skii.com 200"
+  ]
+ },
+ "skinceuticals": {
+  "checked": "2026-12-21T16:10:10Z",
+  "name": "SkinCeuticals",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.skinceuticals.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
  "skyscanner": {
   "checked": "2026-12-20T15:07:55Z",
   "domain": "www.skyscanner.co.nz",
@@ -12552,6 +13433,20 @@
   "name": "Skyscanner",
   "px": 64,
   "status": "ok"
+ },
+ "slamjam": {
+  "checked": "2026-12-21T16:10:49Z",
+  "domain": "slamjam.com",
+  "file": "slamjam.png",
+  "name": "Slam Jam",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.slamjam.co.nz 0",
+   "slamjam.co.nz 0",
+   "www.slamjam.com 200"
+  ]
  },
  "smartbuyglasses": {
   "checked": "2026-12-21T01:45:30Z",
