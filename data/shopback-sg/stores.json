@@ -665,14 +665,14 @@
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
     "value": 52.0
    }
   },
   "current_since": "2026-12-20T17:15:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:20:37Z",
+  "last_checked": "2026-12-21T07:59:01Z",
   "last_status": "ok",
   "name": "Allianz Travel Insurance",
   "no_rate_count": 0
@@ -1974,7 +1974,7 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 8.0
    },
    "upsized": {
@@ -1985,7 +1985,7 @@
   "current_since": "2026-12-20T17:08:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:13:35Z",
+  "last_checked": "2026-12-21T07:50:26Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -2662,7 +2662,7 @@
   "current_since": "2026-12-20T17:12:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:16:47Z",
+  "last_checked": "2026-12-21T07:54:20Z",
   "last_status": "ok",
   "name": "Cinch",
   "no_rate_count": 0,
@@ -3236,7 +3236,7 @@
   "current_since": "2026-12-20T17:17:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:21:54Z",
+  "last_checked": "2026-12-21T08:00:35Z",
   "last_status": "ok",
   "name": "Crocs",
   "no_rate_count": 0
@@ -4384,7 +4384,7 @@
   "current_since": "2026-12-20T17:10:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:15:30Z",
+  "last_checked": "2026-12-21T07:52:45Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -4739,7 +4739,7 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 6.0
    },
    "tiers": [
@@ -4769,7 +4769,7 @@
   "current_since": "2026-12-20T17:14:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:19:21Z",
+  "last_checked": "2026-12-21T07:57:27Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -6406,7 +6406,7 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 7.0
    },
    "upsized": {
@@ -6417,7 +6417,7 @@
   "current_since": "2026-12-20T17:10:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:14:52Z",
+  "last_checked": "2026-12-21T07:51:59Z",
   "last_status": "ok",
   "name": "H&M",
   "no_rate_count": 0
@@ -6869,7 +6869,7 @@
   "current_since": "2026-12-20T17:14:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:18:42Z",
+  "last_checked": "2026-12-21T07:56:41Z",
   "last_status": "ok",
   "name": "iHerb",
   "no_rate_count": 0
@@ -7263,7 +7263,7 @@
   "current_since": "2026-12-20T17:18:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:23:11Z",
+  "last_checked": "2026-12-21T08:02:09Z",
   "last_status": "ok",
   "name": "JD Sports",
   "no_rate_count": 0
@@ -8763,7 +8763,7 @@
   "current_since": "2026-12-20T17:09:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:14:13Z",
+  "last_checked": "2026-12-21T07:51:12Z",
   "last_status": "ok",
   "name": "Lufthansa",
   "no_rate_count": 0
@@ -10009,7 +10009,7 @@
   "current_since": "2026-12-20T17:17:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:22:33Z",
+  "last_checked": "2026-12-21T08:01:22Z",
   "last_status": "ok",
   "name": "New Balance",
   "no_rate_count": 0
@@ -11494,7 +11494,7 @@
   "current_since": "2026-12-20T17:11:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:16:08Z",
+  "last_checked": "2026-12-21T07:53:33Z",
   "last_status": "ok",
   "name": "Puma SG",
   "no_rate_count": 0
@@ -12499,14 +12499,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.0
    }
   },
   "current_since": "2026-12-20T17:15:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:19:59Z",
+  "last_checked": "2026-12-21T07:58:14Z",
   "last_status": "ok",
   "name": "Selfridges",
   "no_rate_count": 0
@@ -13777,7 +13777,7 @@
   "current_since": "2026-12-20T17:12:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:17:25Z",
+  "last_checked": "2026-12-21T07:55:07Z",
   "last_status": "ok",
   "name": "Surfshark VPN",
   "no_rate_count": 0
@@ -14924,7 +14924,7 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 18.0
    },
    "standard": {
@@ -14974,7 +14974,7 @@
   "current_since": "2026-12-20T17:08:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:12:56Z",
+  "last_checked": "2026-12-21T07:49:39Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -15341,7 +15341,7 @@
   "current_since": "2026-12-20T17:13:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:18:04Z",
+  "last_checked": "2026-12-21T07:55:53Z",
   "last_status": "ok",
   "name": "Uniqlo",
   "no_rate_count": 0
@@ -15386,14 +15386,10 @@
   "current_since": "2026-12-20T07:06:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:06:46Z",
+  "last_checked": "2026-12-21T07:37:11Z",
   "last_status": "ok",
   "name": "Urban Mood",
-  "no_rate_count": 0,
-  "terms": [
-   "Creating an Urban Mood account earns points that can be exchanged for store credit or discount dollars, and joining the mailing list gives 5 percent off a first order.",
-   "A second order placed within 14 days of the first can share one delivery and assembly charge and arrive in the same trip, provided it does not add large items such as bedframes or wardrobes."
-  ]
+  "no_rate_count": 0
  },
  "us-clinicals": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -15404,10 +15400,10 @@
  },
  "vans-sg": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:08:02Z",
+  "last_checked": "2026-12-21T07:37:58Z",
   "last_status": "no_rate",
   "name": "Vans",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "velo-velo": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -15442,7 +15438,7 @@
   "current_since": "2026-12-20T07:09:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:09:59Z",
+  "last_checked": "2026-12-21T07:38:44Z",
   "last_status": "ok",
   "name": "ViaGogo",
   "no_rate_count": 0
@@ -15466,7 +15462,7 @@
   "current_since": "2026-12-20T07:10:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:10:38Z",
+  "last_checked": "2026-12-21T07:39:31Z",
   "last_status": "ok",
   "name": "Viator",
   "no_rate_count": 0
@@ -15490,7 +15486,7 @@
   "current_since": "2026-12-20T07:11:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:11:16Z",
+  "last_checked": "2026-12-21T07:40:17Z",
   "last_status": "ok",
   "name": "Vietnam Airlines",
   "no_rate_count": 0
@@ -15514,7 +15510,7 @@
   "current_since": "2026-12-20T07:11:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:11:55Z",
+  "last_checked": "2026-12-21T07:41:04Z",
   "last_status": "ok",
   "name": "Vimeo",
   "no_rate_count": 0
@@ -15542,10 +15538,10 @@
  },
  "visionpal": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:14:30Z",
+  "last_checked": "2026-12-21T07:41:50Z",
   "last_status": "no_rate",
   "name": "VisionPal",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "vistaprint": {
   "best": {
@@ -15559,14 +15555,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.0
    }
   },
   "current_since": "2026-12-20T07:15:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:15:08Z",
+  "last_checked": "2026-12-21T07:42:37Z",
   "last_status": "ok",
   "name": "Vistaprint",
   "no_rate_count": 0
@@ -15590,13 +15586,10 @@
   "current_since": "2026-12-20T07:15:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:15:48Z",
+  "last_checked": "2026-12-21T07:43:24Z",
   "last_status": "ok",
   "name": "Vitable",
-  "no_rate_count": 0,
-  "terms": [
-   "Referrals give the friend 25 percent off a first order and you S$15 off your next order."
-  ]
+  "no_rate_count": 0
  },
  "vitajuwel": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -15631,24 +15624,24 @@
   "current_since": "2026-12-20T07:17:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:17:44Z",
+  "last_checked": "2026-12-21T07:44:11Z",
   "last_status": "ok",
   "name": "Vitaminshoppe",
   "no_rate_count": 0
  },
  "viu-sg": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:18:23Z",
+  "last_checked": "2026-12-21T07:44:57Z",
   "last_status": "no_rate",
   "name": "Viu",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "vouchers": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:19:03Z",
+  "last_checked": "2026-12-21T07:45:44Z",
   "last_status": "no_rate",
   "name": "Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "vrbo": {
   "best": {
@@ -15669,7 +15662,7 @@
   "current_since": "2026-12-20T07:19:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:19:42Z",
+  "last_checked": "2026-12-21T07:46:32Z",
   "last_status": "ok",
   "name": "Vrbo",
   "no_rate_count": 0
@@ -15700,14 +15693,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 4.2
    }
   },
   "current_since": "2026-12-20T07:21:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:21:39Z",
+  "last_checked": "2026-12-21T07:47:18Z",
   "last_status": "ok",
   "name": "Walgreens",
   "no_rate_count": 0
@@ -15738,7 +15731,7 @@
   "current_since": "2026-12-20T07:22:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:22:56Z",
+  "last_checked": "2026-12-21T07:48:05Z",
   "last_status": "ok",
   "name": "Wang Meng",
   "no_rate_count": 0
@@ -15766,10 +15759,10 @@
  },
  "watchspree": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T07:25:32Z",
+  "last_checked": "2026-12-21T07:48:52Z",
   "last_status": "no_rate",
   "name": "Watchspree",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "watelier": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -16421,7 +16414,7 @@
   "current_since": "2026-12-20T17:16:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T00:21:16Z",
+  "last_checked": "2026-12-21T07:59:48Z",
   "last_status": "ok",
   "name": "ZALORA",
   "no_rate_count": 0
