@@ -1,0 +1,54 @@
+[
+ {
+  "from": "2026-12-21T03:45:50Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 3.5
+  },
+  "tiers": [
+   {
+    "label": "Wi-Fi SIM Cards",
+    "rate": {
+     "unit": "%",
+     "value": 15.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "Exclusive tours only at KKday",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 7.0
+    }
+   },
+   {
+    "label": "Tours & Sighseeing",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   }
+  ],
+  "to": "2026-12-21T03:45:50Z",
+  "upsized": {
+   "unit": "%",
+   "value": 15.0
+  }
+ }
+]

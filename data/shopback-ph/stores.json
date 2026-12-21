@@ -1,0 +1,1709 @@
+{
+ "4sesim": {
+  "best": {
+   "at": "2026-12-21T04:01:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-21T04:01:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:01:21Z",
+  "last_status": "ok",
+  "name": "4S eSim",
+  "no_rate_count": 0
+ },
+ "accorlivelimitless": {
+  "best": {
+   "at": "2026-12-21T04:02:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:02:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:02:01Z",
+  "last_status": "ok",
+  "name": "Accor Live Limitless",
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Accor Live Limitless terms and conditions",
+    "text": "New Customers: Non-members (no loyalty account)"
+   }
+  ]
+ },
+ "adidas": {
+  "best": {
+   "at": "2026-12-21T03:49:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T03:49:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:49:03Z",
+  "last_status": "ok",
+  "name": "Adidas",
+  "no_rate_count": 0
+ },
+ "adobe": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "agoda": {
+  "best": {
+   "at": "2026-12-21T03:41:56Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.5
+   },
+   "tiers": [
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 20.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Activities (Including Airport Transfer)",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Hotels",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T03:41:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:41:56Z",
+  "last_status": "ok",
+  "name": "Agoda",
+  "no_rate_count": 0
+ },
+ "airalo": {
+  "best": {
+   "at": "2026-12-21T03:56:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T03:56:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:56:10Z",
+  "last_status": "ok",
+  "name": "Airalo",
+  "no_rate_count": 0
+ },
+ "airpaz": {
+  "best": {
+   "at": "2026-12-21T04:02:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.75
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.75
+   }
+  },
+  "current_since": "2026-12-21T04:02:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:02:40Z",
+  "last_status": "ok",
+  "name": "Airpaz",
+  "no_rate_count": 0
+ },
+ "aliexpress-coupons": {
+  "best": {
+   "at": "2026-12-21T03:58:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T03:58:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:58:06Z",
+  "last_status": "ok",
+  "name": "AliExpress",
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "AliExpress terms and conditions",
+    "text": "Cashback is capped at 2,000PHP per transaction."
+   },
+   {
+    "lead": "AliExpress terms and conditions",
+    "text": "Confirm delivery/goods received to get Cashback within 90 days."
+   }
+  ]
+ },
+ "alternativeairlines": {
+  "best": {
+   "at": "2026-12-21T04:03:19Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 450.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 450.0
+   }
+  },
+  "current_since": "2026-12-21T04:03:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:03:19Z",
+  "last_status": "ok",
+  "name": "Alternative Airlines",
+  "no_rate_count": 0
+ },
+ "althea-coupon-code": {
+  "best": {
+   "at": "2026-12-21T04:03:58Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:03:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:03:58Z",
+  "last_status": "ok",
+  "name": "Althea",
+  "no_rate_count": 0
+ },
+ "amoremall": {
+  "best": {
+   "at": "2026-12-21T04:04:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:04:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:04:37Z",
+  "last_status": "ok",
+  "name": "Amore Mall",
+  "no_rate_count": 0
+ },
+ "anantara": {
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:05:15Z",
+  "last_status": "no_rate",
+  "name": "Anantara",
+  "no_rate_count": 1
+ },
+ "anantarahotels": {
+  "best": {
+   "at": "2026-12-21T04:05:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:05:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:05:55Z",
+  "last_status": "ok",
+  "name": "Anantara Hotels & Resorts",
+  "no_rate_count": 0
+ },
+ "ann-taylor": {
+  "best": {
+   "at": "2026-12-21T04:06:34Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:06:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:06:34Z",
+  "last_status": "ok",
+  "name": "Ann Taylor",
+  "no_rate_count": 0
+ },
+ "anta": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "apple-ph": {
+  "best": {
+   "at": "2026-12-21T04:07:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T04:07:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:07:13Z",
+  "last_status": "ok",
+  "name": "Apple Store Online",
+  "no_rate_count": 0
+ },
+ "applemusic": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "arabianadventures": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "autodesk": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "babbel": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "balthazar": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "banggood": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "banyantreebintan": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "beamandgo": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "belmont-hotel": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "berjaya-hotels-and-resorts": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "berrylook": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "best-vet-care": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "bloomingdale": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "bluewater-resorts": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "booking-com": {
+  "best": {
+   "at": "2026-12-21T03:49:42Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T03:49:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:49:42Z",
+  "last_status": "ok",
+  "name": "Booking.com",
+  "no_rate_count": 0
+ },
+ "boozeshop": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "boscovs": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "bstn": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "budget-pet-care": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "calendars-com": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "casemate": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "casetify": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "charlesandkeith": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "club21": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "cocomi": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "codashop": {
+  "best": {
+   "at": "2026-12-21T03:54:53Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "Games",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T03:54:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:54:53Z",
+  "last_status": "ok",
+  "name": "Codashop",
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Codashop terms and conditions",
+    "text": "Please make sure you clicked from ShopBack within 7 days."
+   }
+  ]
+ },
+ "colourpop": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "coohom": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "crimsonboracay": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "cyberghost-vpn": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "cyberlink": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "decathlon": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "diageo-lazada": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "directferries": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "discovercars": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "disney-store": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "dji": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "dokodemo": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "drshiba": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "ebay": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "ellysage": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "emergent": {
+  "best": {
+   "at": "2026-12-21T03:57:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T03:57:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:57:27Z",
+  "last_status": "ok",
+  "name": "Emergent",
+  "no_rate_count": 0,
+  "terms": [
+   "1.Cashback only eligible for a new subscriber's first payment and the subsequent monthly payments within 6 months of the firsts payment."
+  ]
+ },
+ "emirates": {
+  "best": {
+   "at": "2026-12-21T03:46:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T03:46:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:46:28Z",
+  "last_status": "ok",
+  "name": "Emirates",
+  "no_rate_count": 0
+ },
+ "emma-sleep": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "endclothing": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "enjoytravel": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "esteelauderofficialstore": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "etihad-airways": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "expedia-promo-code": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "expressvpn": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "eye-republic": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "fabrique": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "farfetchph": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "fat-brain-toys": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "fireflyairlines": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "flowerchimpphilippines": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "foodpandaph": {
+  "best": {
+   "at": "2026-12-21T03:47:45Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 225.0
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 225.0
+   }
+  },
+  "current_since": "2026-12-21T03:47:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:47:45Z",
+  "last_status": "ok",
+  "name": "foodpanda",
+  "no_rate_count": 0
+ },
+ "foreo": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "fragrance-x": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "gamersgate-com": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "geekbuying": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "getyourguide": {
+  "best": {
+   "at": "2026-12-21T04:00:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:00:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:00:43Z",
+  "last_status": "ok",
+  "name": "GetYourGuide",
+  "no_rate_count": 0
+ },
+ "giftaway": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "godaddy": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "goelia": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "gohub": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "googleworkspace": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "havaianas": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "headout": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "hm": {
+  "best": {
+   "at": "2026-12-21T03:45:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T03:45:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:45:11Z",
+  "last_status": "ok",
+  "name": "H&M",
+  "no_rate_count": 0
+ },
+ "holo": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "hostelworld": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "hotels-com": {
+  "best": {
+   "at": "2026-12-21T03:54:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T03:54:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:54:14Z",
+  "last_status": "ok",
+  "name": "Hotels.com",
+  "no_rate_count": 0
+ },
+ "hypershell": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "iherb": {
+  "best": {
+   "at": "2026-12-21T03:53:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T03:53:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:53:35Z",
+  "last_status": "ok",
+  "name": "iHerb",
+  "no_rate_count": 0
+ },
+ "ihghotels": {
+  "best": {
+   "at": "2026-12-21T03:59:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T03:59:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:59:23Z",
+  "last_status": "ok",
+  "name": "IHG Hotels & Resorts",
+  "no_rate_count": 0
+ },
+ "insta360": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "islandrose": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "johnson-johnson": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "keepersecurity": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "kickscrew": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "kitchenaid": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "kiwiph": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "kkday": {
+  "best": {
+   "at": "2026-12-21T03:45:50Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 15.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 3.5
+   },
+   "tiers": [
+    {
+     "label": "Wi-Fi SIM Cards",
+     "rate": {
+      "unit": "%",
+      "value": 15.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Exclusive tours only at KKday",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 7.0
+     }
+    },
+    {
+     "label": "Tours & Sighseeing",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T03:45:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:45:50Z",
+  "last_status": "ok",
+  "name": "KKday",
+  "no_rate_count": 0
+ },
+ "klook-ph": {
+  "best": {
+   "at": "2026-12-21T03:42:36Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 25.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-21T03:42:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:42:36Z",
+  "last_status": "ok",
+  "name": "Klook",
+  "no_rate_count": 0
+ },
+ "lanecrawford": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "laters": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "latest-gadget": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "lazada": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "lego": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "lenovoph": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "liforme": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "lightinthebox-com": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "lookfantasticph": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "love-bonito": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "lovelywholesale": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "lululemon": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "lumin": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "luxury-closet": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "macpaw": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "maharlikart": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "maki-tienda-online-market": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "malaysia-airlines": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "mandaiwildlifegroup": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "maqohotels": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "marcopolohotels": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "marhabaservices": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "mars-petcare": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "marshall-headphones": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "melissa-and-doug": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "meta": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "millennium-hotels": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "miniinthebox": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "mobvoi": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "momcozy": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "mr2-sports": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "myprotein": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "myusshopping": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "naminatural": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "nbaleaguepass": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "net-a-porter": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "niccolohotels": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "nike": {
+  "best": {
+   "at": "2026-12-21T03:51:38Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T03:51:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:51:38Z",
+  "last_status": "ok",
+  "name": "Nike",
+  "no_rate_count": 0
+ },
+ "olay": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "oliveyoung": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "omio": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "otterbox": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "panpacifichotels": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "parkhotelgroup": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "parlon": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "patpat": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "pdffiller": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "pelago": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "photobook-worldwide": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "pickaroo": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "pippit": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "pizzahut": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "plaud": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "pldthome": {
+  "best": {
+   "at": "2026-12-21T03:55:31Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 250.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 250.0
+   }
+  },
+  "current_since": "2026-12-21T03:55:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:55:31Z",
+  "last_status": "ok",
+  "name": "PLDT Home",
+  "no_rate_count": 0
+ },
+ "preply-learners": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "privateinternetaccess": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "proton": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "pumaph": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "qatarairways": {
+  "best": {
+   "at": "2026-12-21T04:00:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T04:00:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:00:03Z",
+  "last_status": "ok",
+  "name": "Qatar Airways",
+  "no_rate_count": 0
+ },
+ "quay-australia": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "questhoteltagaytay": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "radissonhotels": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "rakutentravel": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "readysetglowph": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "recovy": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "s5casino": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "saatchi-art": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "saiiresorts": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "sakuramobile": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "samsungedu": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "samsungph": {
+  "best": {
+   "at": "2026-12-21T03:44:32Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   },
+   "tiers": [
+    {
+     "label": "8kg Top load Washer DualStorm™",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Galaxy S26 Ultra, Galaxy S26, Galaxy Z Fold8, Galaxy S26 FE, Galaxy Tab S12 Ultra 5G, Galaxy Z Fold8 Ultra, Galaxy Z Flip8",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "TVs, Home Appliances & Monitors",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:44:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:44:32Z",
+  "last_status": "ok",
+  "name": "Samsung",
+  "no_rate_count": 0
+ },
+ "sasaglobal": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "sephora-promo-code": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "shein": {
+  "best": {
+   "at": "2026-12-21T03:48:24Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.2
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.2
+   }
+  },
+  "current_since": "2026-12-21T03:48:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:48:24Z",
+  "last_status": "ok",
+  "name": "Shein",
+  "no_rate_count": 0
+ },
+ "shopbop": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "shopee": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "shopee-official-store": {
+  "best": {
+   "at": "2026-12-21T03:47:07Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T03:47:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:47:07Z",
+  "last_status": "ok",
+  "name": "Shopee Official Store",
+  "no_rate_count": 0
+ },
+ "shopify": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "skyscannerph": {
+  "best": {
+   "at": "2026-12-21T03:58:44Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.2
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-21T03:58:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:58:44Z",
+  "last_status": "ok",
+  "name": "Skyscanner",
+  "no_rate_count": 0
+ },
+ "ssense": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "stockx": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "strawberrynet-com": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "stressfreecarrental": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "sukigrocermnl": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "sunbeamslifestyle": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "sunsiyamresorts": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "surfshark": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "survey-wall": {
+  "best": {
+   "at": "2026-12-21T03:52:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-21T03:52:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:52:17Z",
+  "last_status": "ok",
+  "name": "Survey Wall",
+  "no_rate_count": 0
+ },
+ "suunto": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "tekplay": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "temu": {
+  "best": {
+   "at": "2026-12-21T03:50:20Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 32.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 32.0
+   }
+  },
+  "current_since": "2026-12-21T03:50:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:50:20Z",
+  "last_status": "ok",
+  "name": "Temu",
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Temu terms and conditions",
+    "text": "New customer refers to someone who has successfully registered a new account and has never made a purchase before."
+   }
+  ]
+ },
+ "threadless": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "ticketliquidator": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "tiny-buds": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "tommy-hilfiger": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "traveloka": {
+  "best": {
+   "at": "2026-12-21T03:52:56Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 12.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-21T03:52:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:52:56Z",
+  "last_status": "ok",
+  "name": "Traveloka",
+  "no_rate_count": 0
+ },
+ "trendmicro": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "trip-com": {
+  "best": {
+   "at": "2026-12-21T03:43:15Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 18.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 18.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 6.0
+   },
+   "tiers": [
+    {
+     "label": "Airport Transfers",
+     "rate": {
+      "unit": "%",
+      "value": 18.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 16.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Car Rentals",
+     "rate": {
+      "unit": "%",
+      "value": 13.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 18.0
+   }
+  },
+  "current_since": "2026-12-21T03:43:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:43:15Z",
+  "last_status": "ok",
+  "name": "Trip.com",
+  "no_rate_count": 0
+ },
+ "tripadvisor": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "trivago": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "turkishairlines": {
+  "best": {
+   "at": "2026-12-21T03:56:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.4
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.4
+   }
+  },
+  "current_since": "2026-12-21T03:56:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:56:49Z",
+  "last_status": "ok",
+  "name": "Turkish Airlines",
+  "no_rate_count": 0
+ },
+ "ubigi": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "ustore": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "vapexpress": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "viagogo": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "viator": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "walgreens": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "walmart": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "watsons": {
+  "best": {
+   "at": "2026-12-21T03:43:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T03:43:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:43:53Z",
+  "last_status": "ok",
+  "name": "Watsons",
+  "no_rate_count": 0
+ },
+ "wego": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "wild-cosmetic": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "wisechoice": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "wish": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "worldfirst": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "worldofwarships": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "xandrolab": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "yesstyle": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "yoox-com": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ },
+ "zalora-promo-code": {
+  "best": {
+   "at": "2026-12-21T03:50:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T03:50:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T03:50:59Z",
+  "last_status": "ok",
+  "name": "ZALORA",
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "ZALORA terms and conditions",
+    "text": "Cashback will be capped at Php 300 for each ZALORA user per order per month. The order exceeded the user's cap of Php 300 will be tracked at Php 0 until the refresh in the subsequent month."
+   }
+  ]
+ },
+ "zatchels": {
+  "first_seen": "2026-12-21T03:39:42Z"
+ }
+}
