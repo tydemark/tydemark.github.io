@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T11:12:49Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "tiers": [
+   {
+    "label": "品牌：Power Living、Kusa 和 Dr. Dream",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "其他品牌",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-21T11:12:49Z"
+ }
+]

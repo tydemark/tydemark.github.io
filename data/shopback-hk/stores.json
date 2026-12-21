@@ -6979,100 +6979,866 @@
   "no_rate_count": 0
  },
  "plaud": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:09:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T11:09:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:09:33Z",
+  "last_status": "ok",
+  "name": "Plaud",
+  "no_rate_count": 0
  },
  "plaza-premium": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:10:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.4
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.4
+   }
+  },
+  "current_since": "2026-12-21T11:10:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:10:12Z",
+  "last_status": "ok",
+  "name": "Plaza Premium Global",
+  "no_rate_count": 0
  },
  "polo-ralph-lauren": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:10:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T11:10:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:10:51Z",
+  "last_status": "ok",
+  "name": "POLO Ralph Lauren",
+  "no_rate_count": 0
  },
  "popchill": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:11:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T11:11:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:11:30Z",
+  "last_status": "ok",
+  "name": "PopChill 拍拍圈",
+  "no_rate_count": 0
  },
  "pots-pans": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:12:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "生活用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T11:12:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:12:09Z",
+  "last_status": "ok",
+  "name": "Pots & Pans (美亞廚具)",
+  "no_rate_count": 0
  },
  "powerliving": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:12:49Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   },
+   "tiers": [
+    {
+     "label": "品牌：Power Living、Kusa 和 Dr. Dream",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "其他品牌",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T11:12:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:12:49Z",
+  "last_status": "ok",
+  "name": "Power Living",
+  "no_rate_count": 0
  },
  "preply-learners": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:13:28Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 35.0
+  },
+  "category": "網上學習",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-21T11:13:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:13:28Z",
+  "last_status": "ok",
+  "name": "Preply Learners",
+  "no_rate_count": 0
  },
  "prettyme": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:14:07Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T11:14:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:14:07Z",
+  "last_status": "ok",
+  "name": "Prettyme",
+  "no_rate_count": 0
  },
  "pricerite": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:14:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "家品傢俬",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T11:14:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:14:45Z",
+  "last_status": "ok",
+  "name": "Pricerite 實惠",
+  "no_rate_count": 0
  },
  "primecredit-earnmore": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:15:24Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T11:15:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:15:24Z",
+  "last_status": "ok",
+  "name": "安信EarnMORE銀聯鑽石卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "primecredit-wewa": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:16:03Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T11:16:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:16:03Z",
+  "last_status": "ok",
+  "name": "安信WeWa Visa Signature卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "private-internet-access-vpn": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:16:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "tiers": [
+    {
+     "label": "月付方案",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 45.0
+     }
+    },
+    {
+     "label": "兩年付方案",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 45.0
+     }
+    },
+    {
+     "label": "一年付方案",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 45.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T11:16:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:16:42Z",
+  "last_status": "ok",
+  "name": "Private Internet Access VPN",
+  "no_rate_count": 0
  },
  "proton": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:17:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T11:17:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:17:20Z",
+  "last_status": "ok",
+  "name": "Proton",
+  "no_rate_count": 0
  },
  "puma": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:18:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T11:18:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:18:01Z",
+  "last_status": "ok",
+  "name": "Puma",
+  "no_rate_count": 0
  },
  "purevpn": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:18:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-21T11:18:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:18:40Z",
+  "last_status": "ok",
+  "name": "PureVPN",
+  "no_rate_count": 0
  },
  "qatar-airways": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:19:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T11:19:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:19:19Z",
+  "last_status": "ok",
+  "name": "Qatar Airways",
+  "no_rate_count": 0
  },
  "qmomo": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:19:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.45
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.45
+   }
+  },
+  "current_since": "2026-12-21T11:19:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:19:59Z",
+  "last_status": "ok",
+  "name": "Qmomo",
+  "no_rate_count": 0
  },
  "qpets": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:20:37Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "寵物用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T11:20:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:20:37Z",
+  "last_status": "ok",
+  "name": "Q-Pets",
+  "no_rate_count": 0
  },
  "quico": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:21:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "美容服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T11:21:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:21:16Z",
+  "last_status": "ok",
+  "name": "Quico",
+  "no_rate_count": 0
  },
  "radissonhotelshk": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:21:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T11:21:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:21:56Z",
+  "last_status": "ok",
+  "name": "Radisson Hotels",
+  "no_rate_count": 0
  },
  "rakuten-global-express": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:22:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "零食雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-21T11:22:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:22:34Z",
+  "last_status": "ok",
+  "name": "Rakuten Global Express",
+  "no_rate_count": 0
  },
  "rakuten-travel": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:23:13Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.0
+   },
+   "tiers": [
+    {
+     "label": "租車",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "日本住宿",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "非日本住宿",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T11:23:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:23:13Z",
+  "last_status": "ok",
+  "name": "Rakuten Travel",
+  "no_rate_count": 0
  },
  "rasonic": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:23:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T11:23:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:23:52Z",
+  "last_status": "ok",
+  "name": "Rasonic",
+  "no_rate_count": 0
  },
  "red-box-storage": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:24:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "生活用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T11:24:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:24:31Z",
+  "last_status": "ok",
+  "name": "RedBox Storage",
+  "no_rate_count": 0
  },
  "regal-airport-hotel": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:25:09Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-21T11:25:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:25:09Z",
+  "last_status": "ok",
+  "name": "Regal Hotel",
+  "no_rate_count": 0
  },
  "revolve": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:25:49Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 11.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 11.0
+   }
+  },
+  "current_since": "2026-12-21T11:25:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:25:49Z",
+  "last_status": "ok",
+  "name": "Revolve",
+  "no_rate_count": 0
  },
  "rmk": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:26:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "美容服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T11:26:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:26:27Z",
+  "last_status": "ok",
+  "name": "RMK",
+  "no_rate_count": 0
  },
  "sabon": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:27:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T11:27:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:27:07Z",
+  "last_status": "ok",
+  "name": "Sabon",
+  "no_rate_count": 0
  },
  "saiiresorts": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:27:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T11:27:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:27:47Z",
+  "last_status": "ok",
+  "name": "SAii Resorts (GLOBAL)",
+  "no_rate_count": 0
  },
  "saily": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:28:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T11:28:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:28:26Z",
+  "last_status": "ok",
+  "name": "Saily (eSIM)",
+  "no_rate_count": 0
  },
  "sakuramobile": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:29:05Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "category": "電訊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-21T11:29:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:29:05Z",
+  "last_status": "ok",
+  "name": "Sakura Mobile",
+  "no_rate_count": 0
  },
  "samsung-hk": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:29:45Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T11:29:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:29:45Z",
+  "last_status": "ok",
+  "name": "Samsung (HK)",
+  "no_rate_count": 0
  },
  "sasa": {
   "best": {
@@ -7134,16 +7900,100 @@
   "no_rate_count": 0
  },
  "scb-cathay-banking": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:30:24Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 700.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 700.0
+   }
+  },
+  "current_since": "2026-12-21T11:30:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:30:24Z",
+  "last_status": "ok",
+  "name": "渣打國泰Mastercard - 優先理財優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "scb-cathay-private": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:31:04Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 700.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 700.0
+   }
+  },
+  "current_since": "2026-12-21T11:31:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:31:04Z",
+  "last_status": "ok",
+  "name": "渣打國泰Mastercard - 優先私人理財優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "scb-cx": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:31:43Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 700.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 700.0
+   }
+  },
+  "current_since": "2026-12-21T11:31:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:31:43Z",
+  "last_status": "ok",
+  "name": "渣打國泰Mastercard優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "scb-simply": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:32:22Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 500.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 500.0
+   }
+  },
+  "current_since": "2026-12-21T11:32:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:32:22Z",
+  "last_status": "ok",
+  "name": "渣打Simply Cash Visa卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "selfridges": {
   "best": {
@@ -7229,16 +8079,100 @@
   "no_rate_count": 0
  },
  "shopbop": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:33:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T11:33:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:33:01Z",
+  "last_status": "ok",
+  "name": "Shopbop",
+  "no_rate_count": 0
  },
  "shopdisney": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:33:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "母嬰育兒",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T11:33:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:33:39Z",
+  "last_status": "ok",
+  "name": "shopDisney",
+  "no_rate_count": 0
  },
  "shuuemura": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:34:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.75
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.75
+   }
+  },
+  "current_since": "2026-12-21T11:34:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:34:18Z",
+  "last_status": "ok",
+  "name": "shu uemura",
+  "no_rate_count": 0
  },
  "singapore-airlines": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T11:34:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T11:34:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T11:34:57Z",
+  "last_status": "ok",
+  "name": "Singapore Airlines",
+  "no_rate_count": 0
  },
  "skechers": {
   "first_seen": "2026-12-21T03:39:45Z"
