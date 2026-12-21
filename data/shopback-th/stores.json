@@ -1438,13 +1438,76 @@
   "no_rate_count": 0
  },
  "etihad": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:14:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.7
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.7
+   }
+  },
+  "current_since": "2026-12-21T05:14:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:14:26Z",
+  "last_status": "ok",
+  "name": "Etihad Airways",
+  "no_rate_count": 0
  },
  "etravelsim": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:15:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T05:15:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:15:05Z",
+  "last_status": "ok",
+  "name": "EtravelSim",
+  "no_rate_count": 0
  },
  "expedia": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:15:43Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.5
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T05:15:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:15:43Z",
+  "last_status": "ok",
+  "name": "Expedia",
+  "no_rate_count": 0
  },
  "expressvpn": {
   "best": {
@@ -1506,67 +1569,508 @@
   "no_rate_count": 0
  },
  "firefly-airways": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:16:22Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.5
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T05:16:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:16:22Z",
+  "last_status": "ok",
+  "name": "Firefly Airlines",
+  "no_rate_count": 0
  },
  "foreo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:17:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "เครื่องสำอาง",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T05:17:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:17:00Z",
+  "last_status": "ok",
+  "name": "FOREO",
+  "no_rate_count": 0
  },
  "futurelearn": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:17:39Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "คลาสเรียนออนไลน์",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T05:17:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:17:39Z",
+  "last_status": "ok",
+  "name": "FutureLearn",
+  "no_rate_count": 0
  },
  "g-adventures": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:18:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T05:18:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:18:17Z",
+  "last_status": "ok",
+  "name": "G Adventures",
+  "no_rate_count": 0
  },
  "garmin": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:18:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T05:18:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:18:56Z",
+  "last_status": "ok",
+  "name": "Garmin",
+  "no_rate_count": 0
  },
  "get-your-guide": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:19:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T05:19:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:19:35Z",
+  "last_status": "ok",
+  "name": "Get Your Guide",
+  "no_rate_count": 0
  },
  "gettgo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:20:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "ประกัน",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T05:20:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:20:13Z",
+  "last_status": "ok",
+  "name": "Gettgo",
+  "no_rate_count": 0
  },
  "goelia": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:20:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T05:20:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:20:52Z",
+  "last_status": "ok",
+  "name": "Goelia",
+  "no_rate_count": 0
  },
  "gohub": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:21:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "อินเตอร์เน็ต มือถือ",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-21T05:21:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:21:31Z",
+  "last_status": "ok",
+  "name": "Gohub",
+  "no_rate_count": 0
  },
  "google-workspace": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:22:10Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 335.0
+  },
+  "category": "บริการ ซ่อมแซม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 335.0
+   }
+  },
+  "current_since": "2026-12-21T05:22:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:22:10Z",
+  "last_status": "ok",
+  "name": "Google Workspace",
+  "no_rate_count": 0
  },
  "gother": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:22:49Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T05:22:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:22:49Z",
+  "last_status": "ok",
+  "name": "Gother",
+  "no_rate_count": 0
  },
  "gowabi": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:23:28Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "อุปกรณ์เพื่อความงาม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T05:23:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:23:28Z",
+  "last_status": "ok",
+  "name": "GoWabi",
+  "no_rate_count": 0
  },
  "havaianas": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:24:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.9
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.9
+   }
+  },
+  "current_since": "2026-12-21T05:24:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:24:06Z",
+  "last_status": "ok",
+  "name": "Havaianas",
+  "no_rate_count": 0
  },
  "headout": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:24:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T05:24:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:24:45Z",
+  "last_status": "ok",
+  "name": "Headout",
+  "no_rate_count": 0
  },
  "hm": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:25:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T05:25:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:25:24Z",
+  "last_status": "ok",
+  "name": "H&M",
+  "no_rate_count": 0
  },
  "hostelworld": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:26:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T05:26:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:26:02Z",
+  "last_status": "ok",
+  "name": "Hostelworld",
+  "no_rate_count": 0
  },
  "hostinger": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:26:41Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 45.0
+  },
+  "category": "บริการ ซ่อมแซม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 45.0
+   }
+  },
+  "current_since": "2026-12-21T05:26:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:26:41Z",
+  "last_status": "ok",
+  "name": "Hostinger",
+  "no_rate_count": 0
  },
  "hotels-com": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:27:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T05:27:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:27:19Z",
+  "last_status": "ok",
+  "name": "Hotels.com",
+  "no_rate_count": 0
  },
  "hp": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:27:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "อุปกรณ์ อิเล็กทรอนิกส์",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T05:27:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:27:58Z",
+  "last_status": "ok",
+  "name": "HP",
+  "no_rate_count": 0
  },
  "hungry-hub": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:28:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T05:28:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:28:37Z",
+  "last_status": "ok",
+  "name": "Hungry Hub",
+  "no_rate_count": 0
  },
  "hypershell": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:29:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T05:29:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:29:15Z",
+  "last_status": "ok",
+  "name": "Hypershell",
+  "no_rate_count": 0
  },
  "iherb": {
   "best": {
@@ -1593,22 +2097,148 @@
   "no_rate_count": 0
  },
  "ihg-hotels": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:29:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T05:29:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:29:54Z",
+  "last_status": "ok",
+  "name": "IHG Hotels & Resorts",
+  "no_rate_count": 0
  },
  "insurverse": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:30:32Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 350.0
+  },
+  "category": "ประกัน",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 350.0
+   }
+  },
+  "current_since": "2026-12-21T05:30:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:30:32Z",
+  "last_status": "ok",
+  "name": "Insurverse",
+  "no_rate_count": 0
  },
  "jaspal": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:31:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T05:31:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:31:11Z",
+  "last_status": "ok",
+  "name": "Jaspal",
+  "no_rate_count": 0
  },
  "jd-sports": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:31:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T05:31:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:31:49Z",
+  "last_status": "ok",
+  "name": "JD Sports",
+  "no_rate_count": 0
  },
  "jetpac": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:32:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "บริการ ซ่อมแซม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T05:32:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:32:28Z",
+  "last_status": "ok",
+  "name": "Jetpac",
+  "no_rate_count": 0
  },
  "kaspersky": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:33:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "บริการ ซ่อมแซม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T05:33:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:33:06Z",
+  "last_status": "ok",
+  "name": "Kaspersky",
+  "no_rate_count": 0
  },
  "keeper-security": {
   "best": {
@@ -1635,13 +2265,76 @@
   "no_rate_count": 0
  },
  "kickscrew": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:33:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T05:33:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:33:45Z",
+  "last_status": "ok",
+  "name": "Kicks Crew",
+  "no_rate_count": 0
  },
  "kids21": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:34:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "แม่และเด็ก",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T05:34:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:34:24Z",
+  "last_status": "ok",
+  "name": "Kids 21",
+  "no_rate_count": 0
  },
  "kiwi": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:35:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T05:35:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:35:03Z",
+  "last_status": "ok",
+  "name": "Kiwi.com",
+  "no_rate_count": 0
  },
  "kkday": {
   "best": {
@@ -1751,7 +2444,28 @@
   "no_rate_count": 0
  },
  "laters": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:35:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T05:35:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:35:41Z",
+  "last_status": "ok",
+  "name": "Laters.com",
+  "no_rate_count": 0
  },
  "lazada-lazmall": {
   "best": {
@@ -1778,16 +2492,100 @@
   "no_rate_count": 0
  },
  "lenovo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:36:20Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "อุปกรณ์ อิเล็กทรอนิกส์",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T05:36:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:36:20Z",
+  "last_status": "ok",
+  "name": "Lenovo TH",
+  "no_rate_count": 0
  },
  "lg": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:36:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "อุปกรณ์ อิเล็กทรอนิกส์",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T05:36:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:36:59Z",
+  "last_status": "ok",
+  "name": "LG Thailand",
+  "no_rate_count": 0
  },
  "liforme": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:37:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "ฟิตเนส",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T05:37:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:37:38Z",
+  "last_status": "ok",
+  "name": "Liforme",
+  "no_rate_count": 0
  },
  "look-fantastic": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:38:16Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "เครื่องสำอาง",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T05:38:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:38:16Z",
+  "last_status": "ok",
+  "name": "Lookfantastic",
+  "no_rate_count": 0
  },
  "lotuss": {
   "best": {
@@ -1814,10 +2612,52 @@
   "no_rate_count": 0
  },
  "lululemon": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:38:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T05:38:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:38:55Z",
+  "last_status": "ok",
+  "name": "Lululemon",
+  "no_rate_count": 0
  },
  "madame-tussauds-bangkok": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T05:39:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "ท่องเที่ยว",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T05:39:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T05:39:34Z",
+  "last_status": "ok",
+  "name": "Madame Tussauds Bangkok",
+  "no_rate_count": 0
  },
  "makropro": {
   "best": {
