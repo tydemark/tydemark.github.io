@@ -1,0 +1,42 @@
+[
+ {
+  "from": "2026-12-21T03:54:25Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 18.0
+  },
+  "tiers": [
+   {
+    "label": "Airport Transfer",
+    "rate": {
+     "unit": "%",
+     "value": 18.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 16.0
+    }
+   },
+   {
+    "label": "Rental Mobil",
+    "rate": {
+     "unit": "%",
+     "value": 13.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:54:25Z"
+ }
+]

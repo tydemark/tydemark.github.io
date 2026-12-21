@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T03:51:09Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "tiers": [
+   {
+    "label": "Airport Transfer",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Hotel",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 7.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:51:09Z"
+ }
+]

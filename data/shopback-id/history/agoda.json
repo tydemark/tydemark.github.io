@@ -1,0 +1,34 @@
+[
+ {
+  "from": "2026-12-21T03:55:43Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "tiers": [
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    }
+   },
+   {
+    "label": "Hotel",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    }
+   },
+   {
+    "label": "Aktivitas (termasuk antar-jemput bandara)",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:55:43Z"
+ }
+]
