@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T03:54:21Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "tiers": [
+   {
+    "label": "全部商品（下列商品除外）",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   },
+   {
+    "label": "特選客戶",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "美妝產品",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-21T03:54:21Z"
+ }
+]

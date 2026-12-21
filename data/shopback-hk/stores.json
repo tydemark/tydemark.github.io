@@ -1,0 +1,2245 @@
+{
+ "3721": {
+  "best": {
+   "at": "2026-12-21T03:58:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T03:58:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:58:13Z",
+  "last_status": "ok",
+  "name": "3721 Nutrition 叁七廿一",
+  "no_rate_count": 0
+ },
+ "4s-esim": {
+  "best": {
+   "at": "2026-12-21T03:58:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-21T03:58:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:58:52Z",
+  "last_status": "ok",
+  "name": "4S eSim",
+  "no_rate_count": 0
+ },
+ "accor": {
+  "best": {
+   "at": "2026-12-21T03:59:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T03:59:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:59:31Z",
+  "last_status": "ok",
+  "name": "Accor Greater China",
+  "no_rate_count": 0
+ },
+ "accor-plus": {
+  "best": {
+   "at": "2026-12-21T04:00:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:00:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:00:09Z",
+  "last_status": "ok",
+  "name": "ALL Accor+",
+  "no_rate_count": 0
+ },
+ "adidas": {
+  "best": {
+   "at": "2026-12-21T04:00:48Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:00:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:00:48Z",
+  "last_status": "ok",
+  "name": "Adidas",
+  "no_rate_count": 0
+ },
+ "ador": {
+  "best": {
+   "at": "2026-12-21T04:01:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-21T04:01:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:01:27Z",
+  "last_status": "ok",
+  "name": "Ador",
+  "no_rate_count": 0
+ },
+ "afontane": {
+  "best": {
+   "at": "2026-12-21T04:02:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "家品傢俬",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:02:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:02:05Z",
+  "last_status": "ok",
+  "name": "afontane 雅芳婷",
+  "no_rate_count": 0
+ },
+ "agoda": {
+  "best": {
+   "at": "2026-12-21T03:44:02Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   },
+   "tiers": [
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 20.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "活動（含機場接送）",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "酒店",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:44:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:44:02Z",
+  "last_status": "ok",
+  "name": "Agoda",
+  "no_rate_count": 0
+ },
+ "ahaa": {
+  "best": {
+   "at": "2026-12-21T04:02:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T04:02:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:02:45Z",
+  "last_status": "ok",
+  "name": "ahaa",
+  "no_rate_count": 0
+ },
+ "airalo": {
+  "best": {
+   "at": "2026-12-21T04:03:24Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-21T04:03:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:03:24Z",
+  "last_status": "ok",
+  "name": "Airalo",
+  "no_rate_count": 0
+ },
+ "airpaz": {
+  "best": {
+   "at": "2026-12-21T04:04:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T04:04:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:04:03Z",
+  "last_status": "ok",
+  "name": "Airpaz",
+  "no_rate_count": 0
+ },
+ "airwallex": {
+  "best": {
+   "at": "2026-12-21T04:04:42Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 750.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 750.0
+   }
+  },
+  "current_since": "2026-12-21T04:04:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:04:42Z",
+  "last_status": "ok",
+  "name": "Airwallex",
+  "no_rate_count": 0
+ },
+ "aliexpress": {
+  "best": {
+   "at": "2026-12-21T04:05:20Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 13.5
+  },
+  "category": "超級市場",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 13.5
+   }
+  },
+  "current_since": "2026-12-21T04:05:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:05:20Z",
+  "last_status": "ok",
+  "name": "Aliexpress (全球速賣通)",
+  "no_rate_count": 0
+ },
+ "amoremall": {
+  "best": {
+   "at": "2026-12-21T04:05:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "美容服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:05:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:05:59Z",
+  "last_status": "ok",
+  "name": "Amore Mall",
+  "no_rate_count": 0
+ },
+ "anantara": {
+  "best": {
+   "at": "2026-12-21T04:06:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:06:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:06:38Z",
+  "last_status": "ok",
+  "name": "Anantara Hotels & Resorts (GLOBAL)",
+  "no_rate_count": 0
+ },
+ "anlander": {
+  "best": {
+   "at": "2026-12-21T04:07:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:07:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:07:18Z",
+  "last_status": "ok",
+  "name": "anlander (好貨加)",
+  "no_rate_count": 0
+ },
+ "aomi": {
+  "best": {
+   "at": "2026-12-21T03:52:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "外賣",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T03:52:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:52:26Z",
+  "last_status": "ok",
+  "name": "澳覓 Aomi",
+  "no_rate_count": 0
+ },
+ "apple": {
+  "best": {
+   "at": "2026-12-21T03:56:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T03:56:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:56:17Z",
+  "last_status": "ok",
+  "name": "Apple",
+  "no_rate_count": 0
+ },
+ "apple-music": {
+  "best": {
+   "at": "2026-12-21T03:56:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 200.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 200.0
+   }
+  },
+  "current_since": "2026-12-21T03:56:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:56:56Z",
+  "last_status": "ok",
+  "name": "Apple Music",
+  "no_rate_count": 0
+ },
+ "arabianadventures": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "arena": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "ashford": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "asus": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "auras": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "ausupreme": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "avene": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "axa-home": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "axa-travel": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "babbel": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "banyantreebintan": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "base-blu": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "bauhaus": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "berjayahotel": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "bernardellistores": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "bhk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "bloomingdale": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "bobbi-brown": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "bocgi": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "bocgi-gostudy": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "bocgi-house": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "bocgi-smarthelper": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "bonjour-global": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "booking-com": {
+  "best": {
+   "at": "2026-12-21T03:48:33Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T03:48:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:48:33Z",
+  "last_status": "ok",
+  "name": "Booking.com",
+  "no_rate_count": 0
+ },
+ "bowtie": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "calvin-klein": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "camper": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "carrie-elizabeth": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "casablanca": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "casetify": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "catalo": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "catalog": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "cath-kidston": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "caudalie": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "ccbadxq": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "ccbahxj": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "champion": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "charles-and-keith": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "cheapoair": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "chemist-warehouse": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "chevignon": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "chickslifestyle": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "chubb": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "chubbhealth": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "citi-cashback": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "citi-octopus": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "citi-premiermiles": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "citi-reward-unionpay": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "citi-rewards": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "citic-currency": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "citic-hkairlines-mastercard": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "citic-motion": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "citic-smart-plus": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "city-super": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "cj-onstyle": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "clarins": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "clothk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "club-21": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "cmhk-fibre": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "cmhk-mobileplan": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "coca-cola": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "codashop": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "coffee-solution": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "cole-haan": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "columbia-sportswear": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "comvita": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "coshk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "cosmart": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "cotton-on": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "coursera": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "crocs": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "cyberghost-vpn": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "dbs-black-world": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "dbs-eminent-platinum": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "dbs-eminent-signature": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "dbs-livefresh": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "dbs-livefresh-student": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "dbs-loan": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "decathlonhk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "direct-ferries": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "discovercars": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "dji": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "dokodemo": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "donotage": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "doughnut": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "dyson": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "eatigo": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "ebay": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "elecboy": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "emergent": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "emirates": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "emmasleephk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "end-clothing": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "eraldo": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "eric-javits": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "esdlife": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "esteelauder": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "esther-formula": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "etihad-airways": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "etravelsim": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "europcar": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "expedia": {
+  "best": {
+   "at": "2026-12-21T03:50:29Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T03:50:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:50:29Z",
+  "last_status": "ok",
+  "name": "Expedia",
+  "no_rate_count": 0
+ },
+ "expressvpn": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "f1store": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "fanka": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "farfetch": {
+  "best": {
+   "at": "2026-12-21T03:54:21Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   },
+   "tiers": [
+    {
+     "label": "全部商品（下列商品除外）",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    },
+    {
+     "label": "特選客戶",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    },
+    {
+     "label": "美妝產品",
+     "rate": {
+      "unit": "%",
+      "value": 1.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:54:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:54:21Z",
+  "last_status": "ok",
+  "name": "Farfetch",
+  "no_rate_count": 0
+ },
+ "fila": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "flavour-of-life": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "flexiroam": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "foodpanda": {
+  "best": {
+   "at": "2026-12-21T03:42:43Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 50.0
+  },
+  "category": "外賣",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 50.0
+   },
+   "tiers": [
+    {
+     "label": "新用戶",
+     "rate": {
+      "unit": "$",
+      "value": 50.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 50.0
+     }
+    },
+    {
+     "label": "現有用戶",
+     "rate": {
+      "unit": "%",
+      "value": 0.3
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.3
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:42:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:42:43Z",
+  "last_status": "ok",
+  "name": "foodpanda",
+  "no_rate_count": 0
+ },
+ "foreo": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "fortress": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "frank-darling": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "fubon-in-shopback": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "funnow": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "futubull": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "fwrd": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "getsmarter": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "getyourguide": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "gigasports": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "giglio": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "giorgioarmanibeauty": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "go-wild-mall": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "godaddy": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "gogox": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "gohub": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "goodsofdesire": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "gopopstation": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "grand-hyatt-hong-kong": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "gu": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "gym-aesthetics": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "harrods": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hbx": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "helena-rubinstein": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hellotickets": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hermanmiller": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hertz": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hk-test-store-3": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hkdecoman-mall": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hopegoo": {
+  "best": {
+   "at": "2026-12-21T03:45:58Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 10.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-21T03:45:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:45:58Z",
+  "last_status": "ok",
+  "name": "HopeGoo",
+  "no_rate_count": 0
+ },
+ "hostinger": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hotels-com": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hsbc-everymile": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hsbc-pulse-currency": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hsbc-unionpay-currency": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hsbc-visa-signature": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hsbc-visagold": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hsbc-visagold-student": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hsbcred": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hugo-boss": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hyatt-centric-victoria-harbour": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hyatt-regency-sha-tin": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hyatt-regency-tsim-sha-tsui": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "hypershell": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "i-news-uk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "iherb": {
+  "best": {
+   "at": "2026-12-21T03:44:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T03:44:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:44:40Z",
+  "last_status": "ok",
+  "name": "iHerb",
+  "no_rate_count": 0
+ },
+ "ihg": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "indicaid": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "initial-fashion": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "insta360": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "isabel-marant": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "iteshop": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "j-crew": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "jebsen-wine": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "jo-malone-london": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "jomashop": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "joox": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "kanebo": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "keeper-security": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "kent-brushes": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "kerastase": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "kfc": {
+  "best": {
+   "at": "2026-12-21T03:49:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "餐廳",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T03:49:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:49:12Z",
+  "last_status": "ok",
+  "name": "肯德基 KFC",
+  "no_rate_count": 0
+ },
+ "kicks-crew": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "kids21": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "kiwi-com": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "kkbox": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "kkday": {
+  "best": {
+   "at": "2026-12-21T03:46:37Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T03:46:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:46:37Z",
+  "last_status": "ok",
+  "name": "KKday",
+  "no_rate_count": 0
+ },
+ "klaiyi": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "klook": {
+  "best": {
+   "at": "2026-12-21T03:43:22Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 25.0
+   },
+   "tiers": [
+    {
+     "label": "Klook旅遊保險",
+     "rate": {
+      "unit": "%",
+      "value": 25.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 25.0
+     }
+    },
+    {
+     "label": "限定Klook eSIM(詳見條款)",
+     "rate": {
+      "unit": "%",
+      "value": 20.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 20.0
+     }
+    },
+    {
+     "label": "酒店住宿",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 7.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:43:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:43:22Z",
+  "last_status": "ok",
+  "name": "Klook",
+  "no_rate_count": 0
+ },
+ "la-mer": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "lacolline": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "lancome": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "lane-crawford": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "laters": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "latestbuy": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "leam": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "learnworlds": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "legoland": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "lenovo": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "levis": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "lghk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "life-club": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "liforme": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "log-on": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "longbridge-ai": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "lookfantastic": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "love-bonito": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "lululemon": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "lumin": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "luxury-escapes": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "madame-tussauds": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "magniflex": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "majormade": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "malaysia-airlines": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "mandai-wildlife": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "maqohotel": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "marathon-sports": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "marcopolohotel": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "marhaba": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "marshall-headphones": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "mayfeyr": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "meiriki-japan": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "mercari": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "meta": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "millennium-hotels": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "mindvalley": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "momax": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "montblanc": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "moretickets": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "mr-porter": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "msi": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "myprotein": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "mytheresa": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "nadula": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "native-union": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "nespresso": {
+  "best": {
+   "at": "2026-12-21T03:57:34Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "category": "零食雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T03:57:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:57:34Z",
+  "last_status": "ok",
+  "name": "Nespresso",
+  "no_rate_count": 0
+ },
+ "nestle-e-shop": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "net-a-porter": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "niccolohotel": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "nomad-esim": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "nordpass": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "nordvpn": {
+  "best": {
+   "at": "2026-12-21T03:55:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 80.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 80.0
+   }
+  },
+  "current_since": "2026-12-21T03:55:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:55:00Z",
+  "last_status": "ok",
+  "name": "NordVPN",
+  "no_rate_count": 0
+ },
+ "nowtv": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "nugnes1920": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "obselect": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "okinawa-market": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "olaplex": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "olive-young": {
+  "best": {
+   "at": "2026-12-21T03:53:43Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T03:53:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:53:43Z",
+  "last_status": "ok",
+  "name": "OLIVE YOUNG",
+  "no_rate_count": 0
+ },
+ "onyx": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "orelia": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "otterbox": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "pan-pacific": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "panashop": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "park-hotel-group": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "parknshop": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "pdffiller": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "pelago": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "phd": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "philips": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "philips-lighting": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "pinkoi": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "pippithk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "pizzahut": {
+  "best": {
+   "at": "2026-12-21T03:51:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "外賣",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T03:51:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:51:08Z",
+  "last_status": "ok",
+  "name": "必勝客 Pizza Hut",
+  "no_rate_count": 0
+ },
+ "plaud": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "plaza-premium": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "polo-ralph-lauren": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "popchill": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "pots-pans": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "powerliving": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "preply-learners": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "prettyme": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "pricerite": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "primecredit-earnmore": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "primecredit-wewa": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "private-internet-access-vpn": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "proton": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "puma": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "purevpn": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "qatar-airways": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "qmomo": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "qpets": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "quico": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "radissonhotelshk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "rakuten-global-express": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "rakuten-travel": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "rasonic": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "red-box-storage": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "regal-airport-hotel": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "revolve": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "rmk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "sabon": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "saiiresorts": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "saily": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "sakuramobile": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "samsung-hk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "sasa": {
+  "best": {
+   "at": "2026-12-21T03:47:55Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 17.0
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 17.0
+   },
+   "tiers": [
+    {
+     "label": "莎莎獨家品牌回贈升級 (請到下方連結查看)",
+     "rate": {
+      "unit": "%",
+      "value": 17.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "全部商品 (排除商品除外)",
+     "rate": {
+      "unit": "%",
+      "value": 2.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "排除商品",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:47:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:47:55Z",
+  "last_status": "ok",
+  "name": "Sasa (莎莎)",
+  "no_rate_count": 0
+ },
+ "scb-cathay-banking": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "scb-cathay-private": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "scb-cx": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "scb-simply": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "selfridges": {
+  "best": {
+   "at": "2026-12-21T03:55:39Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 10.0
+   },
+   "tiers": [
+    {
+     "label": "Jacquemus, Vivienne Westwood (RTW), Mulberry, Bottega Veneta, Chloe 產品",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "全部商品 (部分商品除外)",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "聖誕倒數月曆",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:55:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:55:39Z",
+  "last_status": "ok",
+  "name": "Selfridges",
+  "no_rate_count": 0
+ },
+ "sephora": {
+  "best": {
+   "at": "2026-12-21T03:53:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T03:53:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:53:04Z",
+  "last_status": "ok",
+  "name": "Sephora",
+  "no_rate_count": 0
+ },
+ "shopbop": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "shopdisney": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "shuuemura": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "singapore-airlines": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "skechers": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "skyscanner": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "smartbuyglasses": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "smartone-mobile": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "speedo-hk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "spinnaker": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "ssense": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "starr-holiday": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "starr-student": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "starr-travelead": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "steak-king": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "strawberrynet": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "stress-free-car-renta": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "stylevana": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "sugar": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "sunsiyam": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "superalink": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "surfshark": {
+  "best": {
+   "at": "2026-12-21T03:49:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 80.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 80.0
+   }
+  },
+  "current_since": "2026-12-21T03:49:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:49:51Z",
+  "last_status": "ok",
+  "name": "Surfshark",
+  "no_rate_count": 0
+ },
+ "survey-wall": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "swarovski": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "syncabhk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "taihang": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "taobao": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "teva": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "the-future-rocks": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "the-vitamin-shoppe": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "thearca": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "thedoublef": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "theemperorhotel": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "tiger-brokers": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "tommy-hilfiger": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "trainpal": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "transunion": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "traveloka": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "trip-com": {
+  "best": {
+   "at": "2026-12-21T03:42:05Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 18.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 18.0
+   },
+   "tiers": [
+    {
+     "label": "機場接送",
+     "rate": {
+      "unit": "%",
+      "value": 18.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 18.0
+     }
+    },
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 16.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 16.0
+     }
+    },
+    {
+     "label": "租車",
+     "rate": {
+      "unit": "%",
+      "value": 13.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 13.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:42:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:42:05Z",
+  "last_status": "ok",
+  "name": "Trip.com",
+  "no_rate_count": 0
+ },
+ "tripadvisor": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "tripo": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "trivago": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "tumi": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "turkishairlinehk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "twisthk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "typo": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "ubigi": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "ugg": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "under-armour": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "uniqlo": {
+  "best": {
+   "at": "2026-12-21T03:45:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T03:45:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:45:19Z",
+  "last_status": "ok",
+  "name": "Uniqlo",
+  "no_rate_count": 0
+ },
+ "veritickets": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "vtgtestmerchanthk": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "waiyuentong": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "watsons": {
+  "best": {
+   "at": "2026-12-21T03:51:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T03:51:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:51:47Z",
+  "last_status": "ok",
+  "name": "Watsons (屈臣氏)",
+  "no_rate_count": 0
+ },
+ "watsons-wine": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "wego-travel": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "wild-cosmetics": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "wing-on-travel": {
+  "best": {
+   "at": "2026-12-21T03:47:16Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 420.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 420.0
+   },
+   "tiers": [
+    {
+     "label": "迪士尼探險號郵輪假期 (只適用於 2 人或以上的訂單）",
+     "rate": {
+      "unit": "$",
+      "value": 420.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "迪士尼探險號郵輪套票(只適用於 2 人或以上的訂單)",
+     "rate": {
+      "unit": "$",
+      "value": 250.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "迪士尼探險號郵輪假期使用優惠碼(只適用於 2 人或以上的訂單）",
+     "rate": {
+      "unit": "$",
+      "value": 200.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 0.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:47:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T03:47:16Z",
+  "last_status": "ok",
+  "name": "Wing On Travel (永安旅遊)",
+  "no_rate_count": 0
+ },
+ "xandro-lab": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "xiaomi": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "ya-man": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "yesstyle": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "yoox": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "ysl-beauty": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "yves-rocher": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "zalora": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ },
+ "zinomall": {
+  "first_seen": "2026-12-21T03:39:45Z"
+ }
+}

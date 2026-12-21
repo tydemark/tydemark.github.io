@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T03:42:43Z",
+  "headline": {
+   "unit": "$",
+   "up_to": true,
+   "value": 50.0
+  },
+  "tiers": [
+   {
+    "label": "新用戶",
+    "rate": {
+     "unit": "$",
+     "value": 50.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 50.0
+    }
+   },
+   {
+    "label": "現有用戶",
+    "rate": {
+     "unit": "%",
+     "value": 0.3
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.3
+    }
+   }
+  ],
+  "to": "2026-12-21T03:42:43Z"
+ }
+]

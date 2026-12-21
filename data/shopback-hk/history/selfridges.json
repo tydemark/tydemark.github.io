@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T03:55:39Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "tiers": [
+   {
+    "label": "Jacquemus, Vivienne Westwood (RTW), Mulberry, Bottega Veneta, Chloe 產品",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "全部商品 (部分商品除外)",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "聖誕倒數月曆",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:55:39Z"
+ }
+]

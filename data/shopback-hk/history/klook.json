@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T03:43:22Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "tiers": [
+   {
+    "label": "Klook旅遊保險",
+    "rate": {
+     "unit": "%",
+     "value": 25.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 25.0
+    }
+   },
+   {
+    "label": "限定Klook eSIM(詳見條款)",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 20.0
+    }
+   },
+   {
+    "label": "酒店住宿",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 7.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:43:22Z"
+ }
+]
