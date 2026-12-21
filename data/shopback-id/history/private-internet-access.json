@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T05:34:19Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 84.0
+  },
+  "tiers": [
+   {
+    "label": "Monthly Plan",
+    "rate": {
+     "unit": "%",
+     "value": 84.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 49.0
+    }
+   },
+   {
+    "label": "Paket 1 Tahun",
+    "rate": {
+     "unit": "%",
+     "value": 84.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 49.0
+    }
+   },
+   {
+    "label": "Paket 2 Tahun",
+    "rate": {
+     "unit": "%",
+     "value": 84.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 49.0
+    }
+   }
+  ],
+  "to": "2026-12-21T05:34:19Z"
+ }
+]
