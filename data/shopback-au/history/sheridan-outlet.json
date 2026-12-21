@@ -10,7 +10,31 @@
    "unit": "%",
    "value": 0.0
   },
-  "to": "2026-12-20T01:41:27Z",
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Clearance Items",
+    "rate": {
+     "unit": "%",
+     "value": 0.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:22:29Z",
   "upsized": {
    "unit": "%",
    "value": 8.4
