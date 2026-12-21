@@ -7,5 +7,38 @@
    "value": 5.0
   },
   "to": "2026-12-20T16:18:22Z"
+ },
+ {
+  "from": "2026-12-21T18:06:07Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "tiers": [
+   {
+    "label": "Purchase Over $350",
+    "rate": {
+     "unit": "%",
+     "value": 15.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Purchase Under $350",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-21T18:06:07Z"
  }
 ]
