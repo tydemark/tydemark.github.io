@@ -475,9 +475,14 @@
   "status": "ok"
  },
  "autodesk": {
-  "checked": "2026-12-20T14:02:13Z",
+  "checked": "2026-12-20T23:46:36Z",
   "name": "Autodesk",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.autodesk.co.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "autoeurope": {
   "checked": "2026-12-20T17:01:18Z",
@@ -488,15 +493,37 @@
   "status": "ok"
  },
  "avastsoftware": {
-  "checked": "2026-12-20T14:02:19Z",
-  "domain": "www.avastsoftware.com",
+  "checked": "2026-12-20T23:46:40Z",
+  "domain": "www.avast.com",
+  "file": "avastsoftware.png",
   "name": "Avast Software",
-  "status": "none"
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.avast.com 200"
+  ]
  },
  "avgtechnologies": {
-  "checked": "2026-12-20T14:03:03Z",
+  "checked": "2026-12-20T23:48:08Z",
   "name": "AVG Technologies",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.avg.com robots",
+   "www.avgtechnologies.co.nz 0",
+   "avgtechnologies.co.nz 0",
+   "www.avgtechnologies.com 0",
+   "avgtechnologies.com 0",
+   "www.avgtechnologies.nz 0",
+   "avgtechnologies.nz 0",
+   "www.avg-technologies.co.nz 0",
+   "avg-technologies.co.nz 0",
+   "www.avg-technologies.com 0",
+   "avg-technologies.com 0",
+   "www.avg-technologies.nz 0"
+  ],
+  "why": "store site refused"
  },
  "avidhotels": {
   "checked": "2026-12-20T17:01:55Z",
@@ -528,9 +555,25 @@
   "status": "ok"
  },
  "banyantreebintan": {
-  "checked": "2026-12-20T14:03:17Z",
+  "checked": "2026-12-20T23:48:40Z",
   "name": "Banyan Tree Bintan",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.banyantreebintan.co.nz 0",
+   "banyantreebintan.co.nz 0",
+   "www.banyantreebintan.com 403",
+   "www.banyantreebintan.nz 0",
+   "banyantreebintan.nz 0",
+   "www.banyan-tree-bintan.co.nz 0",
+   "banyan-tree-bintan.co.nz 0",
+   "www.banyan-tree-bintan.com 0",
+   "banyan-tree-bintan.com 0",
+   "www.banyan-tree-bintan.nz 0",
+   "banyan-tree-bintan.nz 0",
+   "www.banyantree.co.nz 0"
+  ],
+  "why": "store site refused"
  },
  "bardot": {
   "checked": "2026-12-20T17:02:19Z",
@@ -596,12 +639,16 @@
   "status": "none"
  },
  "bestdeals": {
-  "checked": "2026-12-20T14:03:21Z",
+  "checked": "2026-12-20T23:48:45Z",
   "domain": "www.bestdeals.co.nz",
   "file": "bestdeals.ico",
   "name": "BestDeals",
   "px": 16,
-  "status": "ok"
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.bestdeals.co.nz 200"
+  ]
  },
  "biglittlecampers": {
   "checked": "2026-12-20T17:04:28Z",
@@ -690,14 +737,35 @@
   "status": "ok"
  },
  "bookabach": {
-  "checked": "2026-12-20T14:03:36Z",
+  "checked": "2026-12-20T23:48:47Z",
   "name": "Bookabach",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.bookabach.co.nz 429"
+  ],
+  "why": "store site answered 429"
  },
  "bookingcom": {
-  "checked": "2026-12-20T14:03:52Z",
+  "checked": "2026-12-20T23:49:19Z",
   "name": "Booking.com",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.booking.com 202",
+   "www.bookingcom.co.nz 0",
+   "bookingcom.co.nz 0",
+   "www.bookingcom.com robots",
+   "www.bookingcom.nz 0",
+   "bookingcom.nz 0",
+   "www.booking-com.co.nz 0",
+   "booking-com.co.nz 0",
+   "www.booking-com.com 200 other",
+   "www.booking-com.nz 0",
+   "booking-com.nz 0",
+   "www.booking.co.nz 0"
+  ],
+  "why": "store site refused"
  },
  "booktopia": {
   "checked": "2026-12-20T17:05:19Z",
@@ -761,10 +829,14 @@
   "status": "ok"
  },
  "camper": {
-  "checked": "2026-12-20T21:58:28Z",
+  "checked": "2026-12-20T23:49:20Z",
   "name": "Camper",
-  "rule": 2,
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.camper.co.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "camplify": {
   "checked": "2026-12-20T14:04:07Z",
@@ -775,13 +847,18 @@
   "status": "ok"
  },
  "canningvale": {
-  "checked": "2026-12-20T21:58:54Z",
+  "checked": "2026-12-20T23:50:11Z",
   "domain": "www.canningvale.com",
   "file": "canningvale.png",
   "name": "Canningvale",
   "px": 16,
-  "rule": 2,
-  "status": "ok"
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.canningvale.co.nz 0",
+   "canningvale.co.nz 0",
+   "www.canningvale.com 200"
+  ]
  },
  "casetify": {
   "checked": "2026-12-20T22:53:26Z",
@@ -824,9 +901,25 @@
   "status": "ok"
  },
  "charleskeith": {
-  "checked": "2026-12-20T14:05:48Z",
+  "checked": "2026-12-20T23:52:43Z",
   "name": "Charles & Keith",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.charlesandkeith.co.nz 0",
+   "charlesandkeith.co.nz 0",
+   "www.charlesandkeith.com robots",
+   "www.charlesandkeith.nz 0",
+   "charlesandkeith.nz 0",
+   "www.charles-and-keith.co.nz 0",
+   "charles-and-keith.co.nz 0",
+   "www.charles-and-keith.com 0",
+   "charles-and-keith.com 0",
+   "www.charles-and-keith.nz 0",
+   "charles-and-keith.nz 0",
+   "www.charlesand.co.nz 0"
+  ],
+  "why": "store site refused"
  },
  "charlestyrwhitt": {
   "checked": "2026-12-20T21:58:59Z",
@@ -838,9 +931,14 @@
   "status": "ok"
  },
  "chemistwarehouse": {
-  "checked": "2026-12-20T14:06:04Z",
+  "checked": "2026-12-20T23:52:44Z",
   "name": "Chemist Warehouse",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chemistwarehouse.co.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "chicme": {
   "checked": "2026-12-20T17:08:34Z",
@@ -882,14 +980,32 @@
   "status": "none"
  },
  "citybeach": {
-  "checked": "2026-12-20T14:06:25Z",
+  "checked": "2026-12-20T23:53:08Z",
   "name": "City Beach",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.citybeach.co.nz 200 other",
+   "www.citybeach.com 200 other",
+   "www.citybeach.nz 200 other",
+   "www.city-beach.co.nz 0",
+   "city-beach.co.nz 0",
+   "www.city-beach.com 0",
+   "city-beach.com 0",
+   "www.city-beach.nz 0",
+   "city-beach.nz 0"
+  ],
+  "why": "no site found"
  },
  "citychic": {
-  "checked": "2026-12-20T14:06:36Z",
+  "checked": "2026-12-20T23:53:09Z",
   "name": "City Chic",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.citychic.co.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "clearly": {
   "checked": "2026-12-20T17:09:55Z",
@@ -898,12 +1014,16 @@
   "status": "none"
  },
  "clinique": {
-  "checked": "2026-12-20T14:06:40Z",
+  "checked": "2026-12-20T23:53:14Z",
   "domain": "www.clinique.co.nz",
   "file": "clinique.ico",
   "name": "Clinique",
-  "px": 16,
-  "status": "ok"
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clinique.co.nz 200"
+  ]
  },
  "club21": {
   "checked": "2026-12-20T17:10:33Z",
@@ -930,10 +1050,14 @@
   "status": "ok"
  },
  "connor": {
-  "checked": "2026-12-20T14:06:46Z",
-  "domain": "www.connor.com",
+  "checked": "2026-12-20T23:53:15Z",
   "name": "Connor",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.connor.co.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "conservingbeauty": {
   "checked": "2026-12-20T17:10:53Z",
@@ -952,9 +1076,18 @@
   "status": "ok"
  },
  "converse": {
-  "checked": "2026-12-20T14:06:54Z",
+  "checked": "2026-12-20T23:53:30Z",
   "name": "Converse",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.converse.co.nz 0",
+   "converse.co.nz 0",
+   "www.converse.com robots",
+   "www.converse.nz 0",
+   "converse.nz 0"
+  ],
+  "why": "store site refused"
  },
  "coohom": {
   "checked": "2026-12-20T17:11:08Z",
@@ -986,10 +1119,14 @@
   "status": "ok"
  },
  "cottonon": {
-  "checked": "2026-12-20T21:59:02Z",
+  "checked": "2026-12-20T23:53:33Z",
   "name": "Cotton On",
-  "rule": 2,
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cottonon.co.nz 429"
+  ],
+  "why": "store site answered 429"
  },
  "cottononbody": {
   "checked": "2026-12-20T17:12:30Z",
@@ -1011,9 +1148,16 @@
   "status": "ok"
  },
  "covermoretravelinsurance": {
-  "checked": "2026-12-20T14:07:56Z",
+  "checked": "2026-12-20T23:53:38Z",
+  "domain": "www.covermore.co.nz",
+  "file": "covermoretravelinsurance.ico",
   "name": "Cover-More Travel Insurance",
-  "status": "none"
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.covermore.co.nz 200"
+  ]
  },
  "crazysales": {
   "checked": "2026-12-20T17:13:21Z",
@@ -1275,14 +1419,34 @@
   "status": "ok"
  },
  "emirates": {
-  "checked": "2026-12-20T14:09:56Z",
+  "checked": "2026-12-20T23:53:40Z",
   "name": "Emirates",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.emirates.co.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "endclothing": {
-  "checked": "2026-12-20T14:10:10Z",
+  "checked": "2026-12-20T23:54:03Z",
   "name": "END. Clothing",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.endclothing.co.nz 0",
+   "endclothing.co.nz 0",
+   "www.endclothing.com 200 other",
+   "www.endclothing.nz 0",
+   "endclothing.nz 0",
+   "www.end-clothing.co.nz 0",
+   "end-clothing.co.nz 0",
+   "www.end-clothing.com 0",
+   "end-clothing.com 0",
+   "www.end-clothing.nz 0",
+   "end-clothing.nz 0"
+  ],
+  "why": "no site found"
  },
  "enjoytravel": {
   "checked": "2026-12-20T17:56:55Z",
@@ -1323,9 +1487,25 @@
   "status": "none"
  },
  "esteelauder": {
-  "checked": "2026-12-20T14:10:25Z",
+  "checked": "2026-12-20T23:56:38Z",
   "name": "Estee Lauder",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.esteelauder.co.nz 200 other",
+   "www.esteelauder.com 403",
+   "www.esteelauder.nz 0",
+   "esteelauder.nz 0",
+   "www.estee-lauder.co.nz 0",
+   "estee-lauder.co.nz 0",
+   "www.estee-lauder.com 0",
+   "estee-lauder.com 0",
+   "www.estee-lauder.nz 0",
+   "estee-lauder.nz 0",
+   "www.estee.co.nz 0",
+   "estee.co.nz 0"
+  ],
+  "why": "store site refused"
  },
  "etihadairways": {
   "checked": "2026-12-20T22:56:16Z",
@@ -1366,9 +1546,17 @@
   "status": "ok"
  },
  "etsy": {
-  "checked": "2026-12-20T14:10:41Z",
+  "checked": "2026-12-20T23:56:48Z",
   "name": "Etsy",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.etsy.co.nz 0",
+   "etsy.co.nz 0",
+   "www.etsy.com 403",
+   "www.etsy.nz 200 other"
+  ],
+  "why": "store site refused"
  },
  "ettitude": {
   "checked": "2026-12-20T17:58:38Z",
@@ -1379,12 +1567,16 @@
   "status": "ok"
  },
  "europcar": {
-  "checked": "2026-12-20T14:10:45Z",
+  "checked": "2026-12-20T23:56:53Z",
   "domain": "www.europcar.co.nz",
   "file": "europcar.ico",
   "name": "Europcar",
   "px": 16,
-  "status": "ok"
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.europcar.co.nz 200"
+  ]
  },
  "euyansang": {
   "checked": "2026-12-20T17:58:46Z",
@@ -1414,9 +1606,14 @@
   "status": "ok"
  },
  "everythingnewzealand": {
-  "checked": "2026-12-20T14:10:51Z",
+  "checked": "2026-12-20T23:56:54Z",
   "name": "Everything New Zealand",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.everything.co.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "evolveskateboards": {
   "checked": "2026-12-20T17:59:46Z",
@@ -1436,9 +1633,14 @@
   "status": "ok"
  },
  "expedia": {
-  "checked": "2026-12-20T14:11:05Z",
+  "checked": "2026-12-20T23:56:56Z",
   "name": "Expedia",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.expedia.co.nz 429"
+  ],
+  "why": "store site answered 429"
  },
  "expressvpn": {
   "checked": "2026-12-20T17:59:51Z",
@@ -1467,9 +1669,14 @@
   "status": "none"
  },
  "farfetch": {
-  "checked": "2026-12-20T14:11:26Z",
+  "checked": "2026-12-20T23:56:57Z",
   "name": "Farfetch",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.farfetch.co.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "fashion": {
   "checked": "2026-12-20T18:00:30Z",
@@ -1480,9 +1687,18 @@
   "status": "ok"
  },
  "fever": {
-  "checked": "2026-12-20T14:11:34Z",
+  "checked": "2026-12-20T23:57:10Z",
   "name": "Fever",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fever.co.nz 0",
+   "fever.co.nz 0",
+   "www.fever.com 200 other",
+   "www.fever.nz 0",
+   "fever.nz 0"
+  ],
+  "why": "no site found"
  },
  "fila": {
   "checked": "2026-12-20T18:00:35Z",
@@ -1633,9 +1849,18 @@
   "status": "ok"
  },
  "gocity": {
-  "checked": "2026-12-20T14:12:01Z",
+  "checked": "2026-12-20T23:57:19Z",
   "name": "GoCity",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gocity.co.nz 0",
+   "gocity.co.nz 0",
+   "www.gocity.com robots",
+   "www.gocity.nz 0",
+   "gocity.nz 0"
+  ],
+  "why": "store site refused"
  },
  "godaddy": {
   "checked": "2026-12-20T18:02:38Z",
@@ -1648,13 +1873,18 @@
   "status": "none"
  },
  "gohub": {
-  "checked": "2026-12-20T22:00:40Z",
+  "checked": "2026-12-20T23:57:34Z",
   "domain": "gohub.com",
   "file": "gohub.ico",
   "name": "Gohub",
   "px": 19,
-  "rule": 2,
-  "status": "ok"
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gohub.co.nz 0",
+   "gohub.co.nz 0",
+   "www.gohub.com 200"
+  ]
  },
  "googleworkspace": {
   "checked": "2026-12-20T18:03:24Z",
@@ -1780,9 +2010,18 @@
   "status": "ok"
  },
  "hellotickets": {
-  "checked": "2026-12-20T14:12:55Z",
+  "checked": "2026-12-20T23:58:24Z",
   "name": "Hellotickets",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hellotickets.co.nz 0",
+   "hellotickets.co.nz 0",
+   "www.hellotickets.com 403",
+   "www.hellotickets.nz 0",
+   "hellotickets.nz 0"
+  ],
+  "why": "store site refused"
  },
  "hm": {
   "checked": "2026-12-20T18:07:56Z",
@@ -1851,14 +2090,32 @@
   "why": "store site refused"
  },
  "hp": {
-  "checked": "2026-12-20T14:13:04Z",
+  "checked": "2026-12-20T23:58:24Z",
   "name": "HP",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
  },
  "hypedc": {
-  "checked": "2026-12-20T14:14:17Z",
+  "checked": "2026-12-21T00:01:47Z",
   "name": "Hype DC",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hypedc.co.nz 0",
+   "hypedc.co.nz 0",
+   "www.hypedc.com robots",
+   "www.hypedc.nz 0",
+   "hypedc.nz 0",
+   "www.hype-dc.co.nz 0",
+   "hype-dc.co.nz 0",
+   "www.hype-dc.com 0",
+   "hype-dc.com 0",
+   "www.hype-dc.nz 0",
+   "hype-dc.nz 0"
+  ],
+  "why": "store site refused"
  },
  "hypershell": {
   "checked": "2026-12-20T18:08:40Z",
