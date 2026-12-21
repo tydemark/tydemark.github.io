@@ -39,5 +39,37 @@
    "unit": "%",
    "value": 9.0
   }
+ },
+ {
+  "from": "2026-12-21T14:36:28Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "tiers": [
+   {
+    "label": "New Customer with NonSale Order",
+    "rate": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "New Customer with Sale Order",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "Existing Customer with NonSale Order",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-21T14:36:28Z"
  }
 ]

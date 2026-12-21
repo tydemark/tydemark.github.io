@@ -3980,14 +3980,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 4.9
    }
   },
   "current_since": "2026-12-19T08:09:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T11:54:31Z",
+  "last_checked": "2026-12-21T14:17:10Z",
   "last_status": "ok",
   "name": "Bevilles Jewellers",
   "no_rate_count": 0
@@ -4000,18 +4000,18 @@
    "value": 15.0
   },
   "category": "Tech",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
-    "value": 15.0
+    "value": 7.5
    }
   },
-  "current_since": "2026-12-19T08:10:09Z",
+  "current_since": "2026-12-21T14:17:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T11:55:02Z",
+  "last_checked": "2026-12-21T14:17:42Z",
   "last_status": "ok",
   "name": "BidSlam",
   "no_rate_count": 0
@@ -4035,7 +4035,7 @@
   "current_since": "2026-12-19T08:10:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T11:55:33Z",
+  "last_checked": "2026-12-21T14:18:14Z",
   "last_status": "ok",
   "name": "Big Bat Box",
   "no_rate_count": 0
@@ -4048,26 +4048,18 @@
    "value": 5.6
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 5.6
-   },
-   "standard": {
-    "unit": "%",
     "value": 3.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 5.6
    }
   },
-  "current_since": "2026-12-19T08:11:11Z",
+  "current_since": "2026-12-21T14:18:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T11:56:04Z",
+  "last_checked": "2026-12-21T14:18:45Z",
   "last_status": "ok",
   "name": "Big Little Campers",
   "no_rate_count": 0
@@ -4080,60 +4072,29 @@
    "value": 7.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 7.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
-   },
-   "tiers": [
-    {
-     "label": "Standard Cashback",
-     "rate": {
-      "unit": "%",
-      "value": 7.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 0.0
-     }
-    },
-    {
-     "label": "Existing Billini Customers",
-     "rate": {
-      "unit": "%",
-      "value": 2.8
-     },
-     "standard": {
-      "unit": "%",
-      "value": 1.2
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 7.0
+    "up_to": true,
+    "value": 3.0
    }
   },
-  "current_since": "2026-12-19T08:11:42Z",
+  "current_since": "2026-12-21T14:19:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T11:56:35Z",
+  "last_checked": "2026-12-21T14:19:16Z",
   "last_status": "ok",
   "name": "Billini",
   "no_rate_count": 0
  },
  "billy-guyatts": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T11:57:07Z",
+  "last_checked": "2026-12-21T14:19:47Z",
   "last_status": "no_rate",
   "name": "Billy Guyatts",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T14:19:47Z"
  },
  "bing-lee": {
   "best": {
@@ -4154,7 +4115,7 @@
   "current_since": "2026-12-19T08:12:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T11:57:38Z",
+  "last_checked": "2026-12-21T14:20:18Z",
   "last_status": "ok",
   "name": "Bing Lee",
   "no_rate_count": 0
@@ -4171,14 +4132,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 1.8
    }
   },
   "current_since": "2026-12-19T08:13:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T11:58:09Z",
+  "last_checked": "2026-12-21T14:20:49Z",
   "last_status": "ok",
   "name": "Binge",
   "no_rate_count": 0
@@ -4195,14 +4156,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 6.0
    }
   },
   "current_since": "2026-12-19T08:13:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T11:58:40Z",
+  "last_checked": "2026-12-21T14:21:20Z",
   "last_status": "ok",
   "name": "Biome Eco Stores",
   "no_rate_count": 0
@@ -4219,14 +4180,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.6
    }
   },
   "current_since": "2026-12-19T08:14:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T11:59:12Z",
+  "last_checked": "2026-12-21T14:21:51Z",
   "last_status": "ok",
   "name": "Biotherm",
   "no_rate_count": 0
@@ -4250,7 +4211,7 @@
   "current_since": "2026-12-19T08:14:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T11:59:43Z",
+  "last_checked": "2026-12-21T14:22:23Z",
   "last_status": "ok",
   "name": "Biovea",
   "no_rate_count": 0
@@ -4274,7 +4235,7 @@
   "current_since": "2026-12-19T08:15:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:00:14Z",
+  "last_checked": "2026-12-21T14:22:54Z",
   "last_status": "ok",
   "name": "Birdsnest",
   "no_rate_count": 0
@@ -4287,26 +4248,18 @@
    "value": 7.0
   },
   "category": "Tech",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 1.4
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 7.0
    }
   },
-  "current_since": "2026-12-19T08:15:51Z",
+  "current_since": "2026-12-21T14:23:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:00:45Z",
+  "last_checked": "2026-12-21T14:23:25Z",
   "last_status": "ok",
   "name": "BISSELL",
   "no_rate_count": 0
@@ -4330,7 +4283,7 @@
   "current_since": "2026-12-19T08:16:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:01:16Z",
+  "last_checked": "2026-12-21T14:23:56Z",
   "last_status": "ok",
   "name": "Bistara Linen",
   "no_rate_count": 0
@@ -4354,7 +4307,7 @@
   "current_since": "2026-12-19T08:16:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:01:47Z",
+  "last_checked": "2026-12-21T14:24:28Z",
   "last_status": "ok",
   "name": "Bitcoin.com.au",
   "no_rate_count": 0
@@ -4378,7 +4331,7 @@
   "current_since": "2026-12-19T08:17:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:02:19Z",
+  "last_checked": "2026-12-21T14:25:00Z",
   "last_status": "ok",
   "name": "Black Label Sex Toys",
   "no_rate_count": 0
@@ -4391,26 +4344,18 @@
    "value": 10.5
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.5
-   },
-   "standard": {
-    "unit": "%",
     "value": 2.8
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.5
    }
   },
-  "current_since": "2026-12-19T08:17:57Z",
+  "current_since": "2026-12-21T14:25:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:02:50Z",
+  "last_checked": "2026-12-21T14:25:31Z",
   "last_status": "ok",
   "name": "Black Pepper",
   "no_rate_count": 0
@@ -4434,7 +4379,7 @@
   "current_since": "2026-12-19T08:18:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:03:22Z",
+  "last_checked": "2026-12-21T14:26:03Z",
   "last_status": "ok",
   "name": "Blackmores",
   "no_rate_count": 0
@@ -4458,7 +4403,7 @@
   "current_since": "2026-12-19T08:19:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:03:53Z",
+  "last_checked": "2026-12-21T14:26:34Z",
   "last_status": "ok",
   "name": "BLANCA",
   "no_rate_count": 0
@@ -4482,7 +4427,7 @@
   "current_since": "2026-12-19T08:19:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:04:25Z",
+  "last_checked": "2026-12-21T14:27:05Z",
   "last_status": "ok",
   "name": "Blinkist",
   "no_rate_count": 0
@@ -4506,7 +4451,7 @@
   "current_since": "2026-12-19T08:20:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:04:56Z",
+  "last_checked": "2026-12-21T14:27:36Z",
   "last_status": "ok",
   "name": "Bloomeroo",
   "no_rate_count": 0
@@ -4530,7 +4475,7 @@
   "current_since": "2026-12-19T08:20:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:05:28Z",
+  "last_checked": "2026-12-21T14:28:07Z",
   "last_status": "ok",
   "name": "Blue Bay Resorts",
   "no_rate_count": 0
@@ -4547,14 +4492,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.0
    }
   },
   "current_since": "2026-12-19T08:21:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:05:58Z",
+  "last_checked": "2026-12-21T14:28:39Z",
   "last_status": "ok",
   "name": "Blue Illusion",
   "no_rate_count": 0
@@ -4571,14 +4516,14 @@
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
     "value": 80.0
    }
   },
   "current_since": "2026-12-19T08:21:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:06:29Z",
+  "last_checked": "2026-12-21T14:29:10Z",
   "last_status": "ok",
   "name": "Blue NRG (Compare)",
   "no_rate_count": 0,
@@ -4591,24 +4536,32 @@
  },
  "blue-travel-insurance": {
   "best": {
-   "at": "2026-12-19T08:22:07Z",
+   "at": "2026-12-21T14:29:42Z",
    "unit": "%",
    "up_to": false,
-   "value": 5.0
+   "value": 16.0
   },
   "category": "Insurance",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 16.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 16.0
    }
   },
-  "current_since": "2026-12-19T08:22:07Z",
+  "current_since": "2026-12-21T14:29:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:07:01Z",
+  "last_checked": "2026-12-21T14:29:42Z",
   "last_status": "ok",
   "name": "Blue Travel Insurance",
   "no_rate_count": 0
@@ -4621,26 +4574,18 @@
    "value": 8.4
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 8.4
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
+    "up_to": true,
+    "value": 4.0
    }
   },
-  "current_since": "2026-12-19T08:22:37Z",
+  "current_since": "2026-12-21T14:30:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:07:32Z",
+  "last_checked": "2026-12-21T14:30:13Z",
   "last_status": "ok",
   "name": "Bluebella",
   "no_rate_count": 0
@@ -4657,14 +4602,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 35.0
    }
   },
   "current_since": "2026-12-19T08:23:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:08:03Z",
+  "last_checked": "2026-12-21T14:30:44Z",
   "last_status": "ok",
   "name": "BlueHost",
   "no_rate_count": 0
@@ -4688,31 +4633,39 @@
   "current_since": "2026-12-19T08:23:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:08:34Z",
+  "last_checked": "2026-12-21T14:31:16Z",
   "last_status": "ok",
   "name": "Bluethumb Art",
   "no_rate_count": 0
  },
  "bluetti-au": {
   "best": {
-   "at": "2026-12-19T08:48:31Z",
+   "at": "2026-12-21T14:31:48Z",
    "unit": "%",
    "up_to": false,
-   "value": 3.5
+   "value": 5.6
   },
   "category": "Tech",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
    }
   },
-  "current_since": "2026-12-19T08:48:31Z",
+  "current_since": "2026-12-21T14:31:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:09:05Z",
+  "last_checked": "2026-12-21T14:31:48Z",
   "last_status": "ok",
   "name": "Bluetti",
   "no_rate_count": 0
@@ -4736,7 +4689,7 @@
   "current_since": "2026-12-19T08:49:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:09:36Z",
+  "last_checked": "2026-12-21T14:32:19Z",
   "last_status": "ok",
   "name": "BLUNT Umbrellas",
   "no_rate_count": 0
@@ -4760,7 +4713,7 @@
   "current_since": "2026-12-19T08:49:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:10:07Z",
+  "last_checked": "2026-12-21T14:32:50Z",
   "last_status": "ok",
   "name": "Blys",
   "no_rate_count": 0
@@ -4773,26 +4726,18 @@
    "value": 12.0
   },
   "category": "Cosmetics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 12.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 12.0
+    "up_to": true,
+    "value": 4.8
    }
   },
-  "current_since": "2026-12-19T08:50:04Z",
+  "current_since": "2026-12-21T14:33:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:10:38Z",
+  "last_checked": "2026-12-21T14:33:20Z",
   "last_status": "ok",
   "name": "Bobbi Brown",
   "no_rate_count": 0
@@ -4809,14 +4754,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 1.0
    }
   },
   "current_since": "2026-12-19T08:50:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:11:09Z",
+  "last_checked": "2026-12-21T14:33:51Z",
   "last_status": "ok",
   "name": "Bodybuilding.Com",
   "no_rate_count": 0
@@ -4840,7 +4785,7 @@
   "current_since": "2026-12-19T08:51:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:11:40Z",
+  "last_checked": "2026-12-21T14:34:23Z",
   "last_status": "ok",
   "name": "Bogs Footwear",
   "no_rate_count": 0
@@ -4857,14 +4802,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.0
    }
   },
   "current_since": "2026-12-19T08:51:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:12:12Z",
+  "last_checked": "2026-12-21T14:34:54Z",
   "last_status": "ok",
   "name": "Bohemian Traders",
   "no_rate_count": 0
@@ -4881,14 +4826,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 4.8
    }
   },
   "current_since": "2026-12-19T08:52:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:12:43Z",
+  "last_checked": "2026-12-21T14:35:25Z",
   "last_status": "ok",
   "name": "Bondi Sands",
   "no_rate_count": 0
@@ -4936,7 +4881,7 @@
   "current_since": "2026-12-19T08:53:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:13:45Z",
+  "last_checked": "2026-12-21T14:35:56Z",
   "last_status": "ok",
   "name": "Bonny",
   "no_rate_count": 0
@@ -4949,50 +4894,41 @@
    "value": 9.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 9.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
+    "up_to": true,
+    "value": 6.0
    },
    "tiers": [
     {
-     "label": "New Customers",
+     "label": "New Customer with NonSale Order",
      "rate": {
       "unit": "%",
-      "value": 9.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 0.0
+      "value": 6.0
      }
     },
     {
-     "label": "Existing Customers",
+     "label": "New Customer with Sale Order",
      "rate": {
       "unit": "%",
-      "value": 4.2
-     },
-     "standard": {
+      "value": 3.0
+     }
+    },
+    {
+     "label": "Existing Customer with NonSale Order",
+     "rate": {
       "unit": "%",
-      "value": 0.0
+      "value": 1.5
      }
     }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 9.0
-   }
+   ]
   },
-  "current_since": "2026-12-19T08:53:44Z",
+  "current_since": "2026-12-21T14:36:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:14:17Z",
+  "last_checked": "2026-12-21T14:36:28Z",
   "last_status": "ok",
   "name": "Boody",
   "no_rate_count": 0
@@ -5005,26 +4941,18 @@
    "value": 10.5
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.5
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.5
+    "value": 3.0
    }
   },
-  "current_since": "2026-12-19T08:54:15Z",
+  "current_since": "2026-12-21T14:36:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:14:48Z",
+  "last_checked": "2026-12-21T14:36:59Z",
   "last_status": "ok",
   "name": "boohoo",
   "no_rate_count": 0
@@ -5037,26 +4965,18 @@
    "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 10.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.0
+    "up_to": true,
+    "value": 3.6
    }
   },
-  "current_since": "2026-12-19T08:54:47Z",
+  "current_since": "2026-12-21T14:37:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:15:19Z",
+  "last_checked": "2026-12-21T14:37:31Z",
   "last_status": "ok",
   "name": "BoohooMan",
   "no_rate_count": 0
@@ -5080,7 +5000,7 @@
   "current_since": "2026-12-19T08:55:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:15:49Z",
+  "last_checked": "2026-12-21T14:38:02Z",
   "last_status": "ok",
   "name": "Bookabach",
   "no_rate_count": 0
@@ -5121,14 +5041,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 10.0
    }
   },
   "current_since": "2026-12-19T08:56:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:16:52Z",
+  "last_checked": "2026-12-21T14:38:34Z",
   "last_status": "ok",
   "name": "Booktopia",
   "no_rate_count": 0
@@ -5141,53 +5061,18 @@
    "value": 58.0
   },
   "category": "Telco",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
-    "value": 58.0
-   },
-   "tiers": [
-    {
-     "label": "$365 Prepaid SIM",
-     "rate": {
-      "unit": "$",
-      "value": 58.0
-     },
-     "standard": {
-      "unit": "$",
-      "value": 5.5
-     }
-    },
-    {
-     "label": "$39 Prepaid SIM",
-     "rate": {
-      "unit": "$",
-      "value": 23.0
-     },
-     "standard": {
-      "unit": "$",
-      "value": 3.25
-     }
-    },
-    {
-     "label": "$300 Prepaid SIM",
-     "rate": {
-      "unit": "$",
-      "value": 13.0
-     },
-     "standard": {
-      "unit": "$",
-      "value": 5.5
-     }
-    }
-   ]
+    "up_to": true,
+    "value": 5.5
+   }
   },
-  "current_since": "2026-12-19T08:56:52Z",
+  "current_since": "2026-12-21T14:39:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:17:24Z",
+  "last_checked": "2026-12-21T14:39:05Z",
   "last_status": "ok",
   "name": "Boost Mobile",
   "no_rate_count": 0,
@@ -5217,24 +5102,26 @@
   "current_since": "2026-12-19T08:57:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T12:17:56Z",
+  "last_checked": "2026-12-21T14:39:37Z",
   "last_status": "ok",
   "name": "Boost - The Refurb Shop",
   "no_rate_count": 0
  },
  "boozebud": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:06:50Z",
+  "last_checked": "2026-12-21T14:40:08Z",
   "last_status": "no_rate",
   "name": "Bottle Stop",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T14:40:08Z"
  },
  "bose": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:07:21Z",
+  "last_checked": "2026-12-21T14:40:40Z",
   "last_status": "no_rate",
   "name": "Bose",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T14:40:40Z"
  },
  "bow-wow-meow": {
   "best": {
@@ -5255,7 +5142,7 @@
   "current_since": "2026-12-19T08:58:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:07:53Z",
+  "last_checked": "2026-12-21T14:41:11Z",
   "last_status": "ok",
   "name": "Bow Wow Meow",
   "no_rate_count": 0
@@ -5272,14 +5159,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.7
    }
   },
   "current_since": "2026-12-19T08:59:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:08:24Z",
+  "last_checked": "2026-12-21T14:41:42Z",
   "last_status": "ok",
   "name": "Bras n Things",
   "no_rate_count": 0
@@ -5303,7 +5190,7 @@
   "current_since": "2026-12-19T08:59:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:08:55Z",
+  "last_checked": "2026-12-21T14:42:13Z",
   "last_status": "ok",
   "name": "Braun Household",
   "no_rate_count": 0
@@ -5320,14 +5207,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.0
    }
   },
   "current_since": "2026-12-19T09:00:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:09:27Z",
+  "last_checked": "2026-12-21T14:42:44Z",
   "last_status": "ok",
   "name": "Bravofly",
   "no_rate_count": 0
@@ -5340,26 +5227,18 @@
    "value": 7.0
   },
   "category": "Home & Living",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 2.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 7.0
    }
   },
-  "current_since": "2026-12-19T09:01:02Z",
+  "current_since": "2026-12-21T14:43:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:09:58Z",
+  "last_checked": "2026-12-21T14:43:15Z",
   "last_status": "ok",
   "name": "Breville",
   "no_rate_count": 0
@@ -5383,7 +5262,7 @@
   "current_since": "2026-12-19T09:01:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:10:29Z",
+  "last_checked": "2026-12-21T14:43:46Z",
   "last_status": "ok",
   "name": "Brewquets",
   "no_rate_count": 0
@@ -5407,7 +5286,7 @@
   "current_since": "2026-12-19T09:02:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:11:01Z",
+  "last_checked": "2026-12-21T14:44:18Z",
   "last_status": "ok",
   "name": "BRITA",
   "no_rate_count": 0
@@ -5431,7 +5310,7 @@
   "current_since": "2026-12-19T09:02:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:11:32Z",
+  "last_checked": "2026-12-21T14:44:50Z",
   "last_status": "ok",
   "name": "British & Irish Lions",
   "no_rate_count": 0
@@ -5487,7 +5366,7 @@
   "current_since": "2026-12-19T09:03:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:12:36Z",
+  "last_checked": "2026-12-21T14:45:21Z",
   "last_status": "ok",
   "name": "Brooks Running",
   "no_rate_count": 0
@@ -5504,14 +5383,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 6.0
    }
   },
   "current_since": "2026-12-19T09:04:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:13:07Z",
+  "last_checked": "2026-12-21T14:45:52Z",
   "last_status": "ok",
   "name": "BSTN",
   "no_rate_count": 0
@@ -5528,14 +5407,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.5
    }
   },
   "current_since": "2026-12-19T09:04:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:13:39Z",
+  "last_checked": "2026-12-21T14:46:24Z",
   "last_status": "ok",
   "name": "Budget",
   "no_rate_count": 0
@@ -5548,61 +5427,18 @@
    "value": 6.3
   },
   "category": "Baby & Kids",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 6.3
-   },
-   "standard": {
-    "unit": "%",
+    "up_to": true,
     "value": 4.2
-   },
-   "tiers": [
-    {
-     "label": "Accessories",
-     "rate": {
-      "unit": "%",
-      "value": 6.3
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.2
-     }
-    },
-    {
-     "label": "Strollers",
-     "rate": {
-      "unit": "%",
-      "value": 4.9
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.8
-     }
-    },
-    {
-     "label": "Adjacencies",
-     "rate": {
-      "unit": "%",
-      "value": 4.2
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.1
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 6.3
    }
   },
-  "current_since": "2026-12-19T09:05:11Z",
+  "current_since": "2026-12-21T14:46:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:14:10Z",
+  "last_checked": "2026-12-21T14:46:54Z",
   "last_status": "ok",
   "name": "Bugaboo",
   "no_rate_count": 0
@@ -5619,14 +5455,14 @@
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
     "value": 65.0
    }
   },
   "current_since": "2026-12-19T09:05:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:14:41Z",
+  "last_checked": "2026-12-21T14:47:25Z",
   "last_status": "ok",
   "name": "Bupa via Compare Club",
   "no_rate_count": 0
@@ -5643,7 +5479,7 @@
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
     "value": 480.0
    },
    "tiers": [
@@ -5673,7 +5509,7 @@
   "current_since": "2026-12-19T09:06:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T13:15:12Z",
+  "last_checked": "2026-12-21T14:47:57Z",
   "last_status": "ok",
   "name": "Bupa Health Insurance",
   "no_rate_count": 0
