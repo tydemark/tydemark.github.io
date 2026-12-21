@@ -5371,124 +5371,792 @@
   ]
  },
  "glassesshop": {
+  "best": {
+   "at": "2026-12-21T11:02:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T11:02:39Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GlassesShop/"
+  "last_checked": "2026-12-21T11:02:39Z",
+  "last_status": "ok",
+  "name": "GlassesShop",
+  "no_rate_count": 0,
+  "path": "/shopping/GlassesShop/",
+  "terms": [
+   "Earn 6% cash back on purchases."
+  ]
  },
  "globein": {
+  "best": {
+   "at": "2026-12-21T11:03:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T11:03:29Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GlobeIn/"
+  "last_checked": "2026-12-21T11:03:29Z",
+  "last_status": "ok",
+  "name": "GlobeIn",
+  "no_rate_count": 0,
+  "path": "/shopping/GlobeIn/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "gnc": {
+  "best": {
+   "at": "2026-12-21T11:04:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T11:04:20Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GNC/"
+  "last_checked": "2026-12-21T11:04:20Z",
+  "last_status": "ok",
+  "name": "GNC",
+  "no_rate_count": 0,
+  "path": "/shopping/GNC/",
+  "terms": [
+   "Earn 2% back on purchases. Use of coupon/promotional codes not found on SR may void Cash Back. Cash Back is not eligible on the purchase of gift certificates or St Jude donations.\""
+  ]
  },
  "godaddy": {
   "first_seen": "2026-12-21T03:39:53Z",
+  "last_checked": "2026-12-21T11:05:10Z",
+  "last_status": "no_rate",
+  "name": "GoDaddy.com",
+  "no_rate_count": 1,
   "path": "/shopping/GoDaddy/"
  },
  "godiva": {
+  "best": {
+   "at": "2026-12-21T11:06:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T11:06:01Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Godiva/"
+  "last_checked": "2026-12-21T11:06:01Z",
+  "last_status": "ok",
+  "name": "Godiva",
+  "no_rate_count": 0,
+  "path": "/shopping/Godiva/",
+  "terms": [
+   "Earn 1% back on purchases."
+  ]
  },
  "goldbelly": {
+  "best": {
+   "at": "2026-12-21T11:06:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T11:06:51Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Goldbelly/"
+  "last_checked": "2026-12-21T11:06:51Z",
+  "last_status": "ok",
+  "name": "Goldbelly",
+  "no_rate_count": 0,
+  "path": "/shopping/Goldbelly/",
+  "terms": [
+   "Earn 1% cash back on purchases."
+  ]
  },
  "goodmorningsnoresolution": {
+  "best": {
+   "at": "2026-12-21T11:07:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 13.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 13.0
+   }
+  },
+  "current_since": "2026-12-21T11:07:42Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GoodMorningSnoreSolution/"
+  "last_checked": "2026-12-21T11:07:42Z",
+  "last_status": "ok",
+  "name": "Good Morning Snore Solution",
+  "no_rate_count": 0,
+  "path": "/shopping/GoodMorningSnoreSolution/",
+  "terms": [
+   "Earn 13% back on purchases."
+  ]
  },
  "gourmetfoodstore": {
+  "best": {
+   "at": "2026-12-21T11:08:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T11:08:32Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GourmetFoodStore/"
+  "last_checked": "2026-12-21T11:08:32Z",
+  "last_status": "ok",
+  "name": "Gourmet Food Store",
+  "no_rate_count": 0,
+  "path": "/shopping/GourmetFoodStore/",
+  "terms": [
+   "Earn 6% cash back on purchases."
+  ]
  },
  "gourmetgiftbaskets": {
+  "best": {
+   "at": "2026-12-21T11:09:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T11:09:22Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GourmetGiftBaskets/"
+  "last_checked": "2026-12-21T11:09:22Z",
+  "last_status": "ok",
+  "name": "GourmetGiftBaskets.com",
+  "no_rate_count": 0,
+  "path": "/shopping/GourmetGiftBaskets/",
+  "terms": [
+   "Earn 3% cash back on purchases. (Excludes flowers and single bottles of alcohol.)"
+  ]
  },
  "graciousstyle": {
+  "best": {
+   "at": "2026-12-21T11:10:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T11:10:13Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GraciousStyle/"
+  "last_checked": "2026-12-21T11:10:13Z",
+  "last_status": "ok",
+  "name": "Gracious Style",
+  "no_rate_count": 0,
+  "path": "/shopping/GraciousStyle/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "graflantz": {
+  "best": {
+   "at": "2026-12-21T11:11:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T11:11:03Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GrafLantz/"
+  "last_checked": "2026-12-21T11:11:03Z",
+  "last_status": "ok",
+  "name": "Graf Lantz",
+  "no_rate_count": 0,
+  "path": "/shopping/GrafLantz/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "grillmastersclub": {
+  "best": {
+   "at": "2026-12-21T11:11:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T11:11:54Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GrillMastersClub/"
+  "last_checked": "2026-12-21T11:11:54Z",
+  "last_status": "ok",
+  "name": "Grill Masters Club",
+  "no_rate_count": 0,
+  "path": "/shopping/GrillMastersClub/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "grokker": {
+  "best": {
+   "at": "2026-12-21T11:12:44Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T11:12:44Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Grokker/"
+  "last_checked": "2026-12-21T11:12:44Z",
+  "last_status": "ok",
+  "name": "Grokker",
+  "no_rate_count": 0,
+  "path": "/shopping/Grokker/",
+  "terms": [
+   "Earn $4 cash back when you purchase a membership."
+  ]
  },
  "halegroves": {
+  "best": {
+   "at": "2026-12-21T11:13:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T11:13:35Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HaleGroves/"
+  "last_checked": "2026-12-21T11:13:35Z",
+  "last_status": "ok",
+  "name": "Hale Groves",
+  "no_rate_count": 0,
+  "path": "/shopping/HaleGroves/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "halloweencostumes": {
+  "best": {
+   "at": "2026-12-21T11:14:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T11:14:25Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HalloweenCostumes/"
+  "last_checked": "2026-12-21T11:14:25Z",
+  "last_status": "ok",
+  "name": "HalloweenCostumes.com",
+  "no_rate_count": 0,
+  "path": "/shopping/HalloweenCostumes/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "handmadepiece": {
+  "best": {
+   "at": "2026-12-21T11:15:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T11:15:16Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HandmadePiece/"
+  "last_checked": "2026-12-21T11:15:16Z",
+  "last_status": "ok",
+  "name": "Handmade Piece",
+  "no_rate_count": 0,
+  "path": "/shopping/HandmadePiece/",
+  "terms": [
+   "Earn 5% cash back on purchases."
+  ]
  },
  "hannaandersson": {
+  "best": {
+   "at": "2026-12-21T11:16:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T11:16:06Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HannaAndersson/"
+  "last_checked": "2026-12-21T11:16:06Z",
+  "last_status": "ok",
+  "name": "Hanna Andersson",
+  "no_rate_count": 0,
+  "path": "/shopping/HannaAndersson/",
+  "terms": [
+   "Earn 1% back on purchases."
+  ]
  },
  "hansenssurfboards": {
+  "best": {
+   "at": "2026-12-21T11:16:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T11:16:56Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HansensSurfboards/"
+  "last_checked": "2026-12-21T11:16:56Z",
+  "last_status": "ok",
+  "name": "Hansen Surfboards",
+  "no_rate_count": 0,
+  "path": "/shopping/HansensSurfboards/",
+  "terms": [
+   "Earn 3% cash back on purchases."
+  ]
  },
  "happyninja": {
+  "best": {
+   "at": "2026-12-21T11:17:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T11:17:47Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HappyNinja/"
+  "last_checked": "2026-12-21T11:17:47Z",
+  "last_status": "ok",
+  "name": "Happy Ninja",
+  "no_rate_count": 0,
+  "path": "/shopping/HappyNinja/",
+  "terms": [
+   "Earn 7% back on purchases."
+  ]
  },
  "harneysons": {
+  "best": {
+   "at": "2026-12-21T11:18:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T11:18:37Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HarneySons/"
+  "last_checked": "2026-12-21T11:18:37Z",
+  "last_status": "ok",
+  "name": "Harney & Sons",
+  "no_rate_count": 0,
+  "path": "/shopping/HarneySons/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "harrahsentertainmentreservations": {
+  "best": {
+   "at": "2026-12-21T11:19:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T11:19:29Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HarrahsEntertainmentReservations/"
+  "last_checked": "2026-12-21T11:19:29Z",
+  "last_status": "ok",
+  "name": "Harrah's Entertainment Reservations",
+  "no_rate_count": 0,
+  "path": "/shopping/HarrahsEntertainmentReservations/",
+  "terms": [
+   "Earn 1% back on purchases."
+  ]
  },
  "hatley": {
+  "best": {
+   "at": "2026-12-21T11:20:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T11:20:19Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Hatley/"
+  "last_checked": "2026-12-21T11:20:19Z",
+  "last_status": "ok",
+  "name": "Hatley",
+  "no_rate_count": 0,
+  "path": "/shopping/Hatley/",
+  "terms": [
+   "Earn 2% cash back on purchases."
+  ]
  },
  "healthlabs": {
+  "best": {
+   "at": "2026-12-21T11:21:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T11:21:10Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HealthLabs/"
+  "last_checked": "2026-12-21T11:21:10Z",
+  "last_status": "ok",
+  "name": "HealthLabs",
+  "no_rate_count": 0,
+  "path": "/shopping/HealthLabs/",
+  "terms": [
+   "Earn 15% cash back on purchases. (We Cannot Pay Cash Back On COVID-19 Antibody Test As Restricted By Health Labs)"
+  ]
  },
  "hempbombs": {
+  "best": {
+   "at": "2026-12-21T11:22:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T11:22:00Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
+  "last_checked": "2026-12-21T11:22:00Z",
+  "last_status": "ok",
+  "name": "Hemp Bombs",
+  "no_rate_count": 0,
   "path": "/shopping/HempBombs/"
  },
  "hertz": {
+  "best": {
+   "at": "2026-12-21T11:22:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T11:22:51Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Hertz/"
+  "last_checked": "2026-12-21T11:22:51Z",
+  "last_status": "ok",
+  "name": "Hertz",
+  "no_rate_count": 0,
+  "path": "/shopping/Hertz/",
+  "terms": [
+   "Earn 1.5% cash back on purchases."
+  ]
  },
  "highlights": {
+  "best": {
+   "at": "2026-12-21T11:23:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T11:23:41Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Highlights/"
+  "last_checked": "2026-12-21T11:23:41Z",
+  "last_status": "ok",
+  "name": "Highlights",
+  "no_rate_count": 0,
+  "path": "/shopping/Highlights/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "holidayinn": {
+  "best": {
+   "at": "2026-12-21T11:24:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T11:24:31Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HolidayInn/"
+  "last_checked": "2026-12-21T11:24:31Z",
+  "last_status": "ok",
+  "name": "Holiday Inn",
+  "no_rate_count": 0,
+  "path": "/shopping/HolidayInn/",
+  "terms": [
+   "Earn 2% back on most completed reservations (excludes Group meetings, Employee rates, and Friends and Family)"
+  ]
  },
  "holmesstampandsign": {
+  "best": {
+   "at": "2026-12-21T11:25:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T11:25:22Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HolmesStampandSign/"
+  "last_checked": "2026-12-21T11:25:22Z",
+  "last_status": "ok",
+  "name": "Holmes Stamp and Sign",
+  "no_rate_count": 0,
+  "path": "/shopping/HolmesStampandSign/",
+  "terms": [
+   "Earn 5% cash back on purchases."
+  ]
  },
  "homeaircheck": {
+  "best": {
+   "at": "2026-12-21T11:26:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T11:26:12Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HomeAirCheck/"
+  "last_checked": "2026-12-21T11:26:12Z",
+  "last_status": "ok",
+  "name": "Home Air Check",
+  "no_rate_count": 0,
+  "path": "/shopping/HomeAirCheck/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "homechef": {
+  "best": {
+   "at": "2026-12-21T11:27:03Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T11:27:03Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/HomeChef/"
+  "last_checked": "2026-12-21T11:27:03Z",
+  "last_status": "ok",
+  "name": "Home Chef",
+  "no_rate_count": 0,
+  "path": "/shopping/HomeChef/",
+  "terms": [
+   "Earn $5 cash back on your NEW customer signup."
+  ]
  },
  "homedecortapestries": {
   "first_seen": "2026-12-21T03:39:53Z",
