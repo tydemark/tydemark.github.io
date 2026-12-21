@@ -39,6 +39,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import parse_kiwiwallet  # noqa: E402
+import parse_others  # noqa: E402
 import robots  # noqa: E402
 import parse_shopback  # noqa: E402
 
@@ -350,9 +351,15 @@ def main() -> int:
             if allowed(sm_url):
                 st, xml = fetch.get(sm_url)
                 if st == 200:
-                    for slug in parse_shopback.parse_sitemap(xml, base):
+                    if cfg.get("page_parser") == "sunshine":
+                        found = parse_others.sunshine_store_paths(xml)
+                    else:
+                        found = {slug: None for slug in parse_shopback.parse_sitemap(xml, base)}
+                    for slug, path in found.items():
                         if not is_skipped(slug, cfg) and slug not in stores:
                             stores[slug] = {"first_seen": iso(t0)}
+                            if path:
+                                stores[slug]["path"] = path
                             run["new_stores"] += 1
                     meta["sitemap_fetched"] = iso(t0)
 
@@ -364,6 +371,8 @@ def main() -> int:
             parked = parse_iso(stores[slug].get("parked_until"))
             return not parked or parked <= t0
 
+        page_parser = (parse_others.parse_sunshine_page if cfg.get("page_parser") == "sunshine"
+                       else parse_shopback.parse_store_page)
         rest = sorted((s for s in stores if s not in priority and is_due(stores[s], t0)),
                       key=lambda s: (not needs_details(stores[s]), stores[s].get("last_checked") or ""))
         cap = max(HOT_LIST_MAX, batch * 3 // 4)
@@ -374,8 +383,8 @@ def main() -> int:
         print(f"{len(queue)} stores due, {fetch.delay:.0f}s between requests")
 
         for slug in queue:
-            url = f"{base}/{slug}"
             store = stores[slug]
+            url = base + (store.get("path") or f"/{slug}")
             if not allowed(url):
                 store["parked_until"] = iso(t0 + dt.timedelta(days=NOT_STORE_PARK_DAYS))
                 store["last_status"] = "disallowed"
@@ -392,7 +401,7 @@ def main() -> int:
                 store["last_status"] = f"http_{st}"
                 run["errors"] += 1
                 continue
-            parsed = parse_shopback.parse_store_page(page)
+            parsed = page_parser(page)
             if parsed.get("name"):
                 store["name"] = parsed["name"]
             if parsed["status"] == "pay_only":
@@ -492,7 +501,8 @@ def _end(site_dir, run, meta, meta_path, stores, state_path, fetch, result):
 
 
 def collect_list_page(cfg, base, fetch, allowed, stores, site_dir, run, t0):
-    """Sites that list every store and rate on one page (Kiwiwallet)."""
+    """Sites that list every store and rate on list pages: Kiwiwallet and Refunder on one page,
+    Mr. Rebates on one page per letter."""
     last = parse_iso(max((s.get("last_checked") or "" for s in stores.values()), default="") or None)
     every = float(cfg.get("min_hours_between_checks", 20))
     if last and (t0 - last).total_seconds() < every * 3600:
@@ -506,7 +516,29 @@ def collect_list_page(cfg, base, fetch, allowed, stores, site_dir, run, t0):
     if st != 200:
         run["errors"] += 1
         return "ok"
-    found = parse_kiwiwallet.parse_all_retailers(page, base)
+    which = cfg.get("list_parser", "kiwiwallet")
+    complete = True
+    if which == "refunder":
+        found = parse_others.parse_refunder_list(page, base)
+    elif which == "mrrebates":
+        found = parse_others.parse_mrrebates_list(page, base)
+        pages = [p for p in parse_others.mrrebates_letter_paths(page) if p.split("=")[-1] != "a"]
+        for path in pages:
+            if not allowed(base + path):
+                complete = False
+                continue
+            st, more = fetch.get(base + path)
+            if st != 200:
+                run["errors"] += 1
+                complete = False
+                continue
+            for slug, item in parse_others.parse_mrrebates_list(more, base).items():
+                if slug in found and found[slug]["path"] != item["path"]:
+                    slug = f"{slug}-{item['path'].rsplit('=', 1)[-1]}"
+                found.setdefault(slug, item)
+        run["list_pages"] = 1 + len(pages)
+    else:
+        found = parse_kiwiwallet.parse_all_retailers(page, base)
     if len(found) < cfg.get("min_expected_stores", 50):
         return "layout"
     t = now()
@@ -519,7 +551,7 @@ def collect_list_page(cfg, base, fetch, allowed, stores, site_dir, run, t0):
         if record_observation(site_dir, store, slug, {"headline": item["headline"]}, t):
             run["changed"] += 1
     for slug, store in stores.items():
-        if slug not in found and store.get("last_status") == "ok":
+        if complete and slug not in found and store.get("last_status") == "ok":
             store["last_status"] = "not_listed"
     return "ok"
 

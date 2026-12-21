@@ -16,13 +16,28 @@
       "currency": "$",
       "base_url": "https://www.shopback.co.nz",
       "sitemap_path": "/sitemap.xml",
-      "listing_paths": ["/upsizes-today", "/all-stores"],
+      "listing_paths": [
+        "/upsizes-today",
+        "/all-stores"
+      ],
       "batch_size": 40,
       "min_delay_seconds": 30,
       "sitemap_refresh_days": 7,
-      "skip_slugs": ["travel", "all-stores", "raf-content-system", "deals", "luxury-escapes"],
-      "skip_slug_patterns": ["-survey$", "^sb-survey"],
-      "referral": {"url": "", "you_get": ""}
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals",
+        "luxury-escapes"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
     },
     "shopback-au": {
       "enabled": true,
@@ -33,13 +48,29 @@
       "currency": "A$",
       "base_url": "https://www.shopback.com.au",
       "sitemap_path": "/sitemap.xml",
-      "listing_paths": ["/", "/all-stores"],
+      "listing_paths": [
+        "/",
+        "/all-stores"
+      ],
       "batch_size": 60,
       "min_delay_seconds": 30,
       "sitemap_refresh_days": 7,
-      "skip_slugs": ["travel", "all-stores", "raf-content-system", "deals"],
-      "skip_slug_patterns": ["-survey$", "^sb-survey", "^guide$", "^blog$"],
-      "referral": {"url": "", "you_get": ""}
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey",
+        "^guide$",
+        "^blog$"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
     },
     "shopback-sg": {
       "enabled": true,
@@ -50,13 +81,27 @@
       "currency": "S$",
       "base_url": "https://www.shopback.sg",
       "sitemap_path": "/sitemap.xml",
-      "listing_paths": ["/", "/all-stores"],
+      "listing_paths": [
+        "/",
+        "/all-stores"
+      ],
       "batch_size": 40,
       "min_delay_seconds": 30,
       "sitemap_refresh_days": 7,
-      "skip_slugs": ["travel", "all-stores", "raf-content-system", "deals"],
-      "skip_slug_patterns": ["-survey$", "^sb-survey"],
-      "referral": {"url": "", "you_get": ""}
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
     },
     "kiwiwallet-nz": {
       "enabled": true,
@@ -70,7 +115,391 @@
       "min_hours_between_checks": 20,
       "min_expected_stores": 100,
       "min_delay_seconds": 10,
-      "referral": {"url": "", "you_get": ""}
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "shopback-my": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "MY",
+      "country_name": "Malaysia",
+      "currency": "RM",
+      "base_url": "https://www.shopback.my",
+      "sitemap_path": "/sitemap.xml",
+      "listing_paths": [
+        "/",
+        "/all-stores"
+      ],
+      "batch_size": 40,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals",
+        "how-shopback-works",
+        "travel-deals",
+        "reisen"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey",
+        "^guide$",
+        "^blog$"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "shopback-id": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "ID",
+      "country_name": "Indonesia",
+      "currency": "Rp",
+      "base_url": "https://www.shopback.co.id",
+      "sitemap_path": "/sitemap.xml",
+      "listing_paths": [
+        "/",
+        "/all-stores"
+      ],
+      "batch_size": 40,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals",
+        "how-shopback-works",
+        "travel-deals",
+        "reisen"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey",
+        "^guide$",
+        "^blog$"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "shopback-ph": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "PH",
+      "country_name": "Philippines",
+      "currency": "₱",
+      "base_url": "https://www.shopback.ph",
+      "sitemap_path": "/sitemap.xml",
+      "listing_paths": [
+        "/",
+        "/all-stores"
+      ],
+      "batch_size": 40,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals",
+        "how-shopback-works",
+        "travel-deals",
+        "reisen"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey",
+        "^guide$",
+        "^blog$"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "shopback-th": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "TH",
+      "country_name": "Thailand",
+      "currency": "฿",
+      "base_url": "https://www.shopback.co.th",
+      "sitemap_path": "/sitemap.xml",
+      "listing_paths": [
+        "/",
+        "/all-stores"
+      ],
+      "batch_size": 40,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals",
+        "how-shopback-works",
+        "travel-deals",
+        "reisen"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey",
+        "^guide$",
+        "^blog$"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "shopback-tw": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "TW",
+      "country_name": "Taiwan",
+      "currency": "NT$",
+      "base_url": "https://www.shopback.com.tw",
+      "sitemap_path": "/sitemap.xml",
+      "listing_paths": [
+        "/",
+        "/all-stores"
+      ],
+      "batch_size": 40,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals",
+        "how-shopback-works",
+        "travel-deals",
+        "reisen"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey",
+        "^guide$",
+        "^blog$"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "shopback-hk": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "HK",
+      "country_name": "Hong Kong",
+      "currency": "HK$",
+      "base_url": "https://www.shopback.com.hk",
+      "sitemap_path": "/sitemap.xml",
+      "listing_paths": [
+        "/",
+        "/all-stores"
+      ],
+      "batch_size": 40,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals",
+        "how-shopback-works",
+        "travel-deals",
+        "reisen"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey",
+        "^guide$",
+        "^blog$"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "shopback-kr": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "KR",
+      "country_name": "South Korea",
+      "currency": "₩",
+      "base_url": "https://www.shopback.co.kr",
+      "sitemap_path": "/sitemap.xml",
+      "listing_paths": [
+        "/",
+        "/all-stores"
+      ],
+      "batch_size": 40,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals",
+        "how-shopback-works",
+        "travel-deals",
+        "reisen"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey",
+        "^guide$",
+        "^blog$"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "shopback-us": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "US",
+      "country_name": "United States",
+      "currency": "US$",
+      "base_url": "https://www.shopback.com",
+      "sitemap_path": "/sitemap.xml",
+      "listing_paths": [
+        "/",
+        "/all-stores"
+      ],
+      "batch_size": 45,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals",
+        "how-shopback-works",
+        "travel-deals",
+        "reisen"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey",
+        "^guide$",
+        "^blog$"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "mrrebates-us": {
+      "enabled": true,
+      "kind": "list_page",
+      "list_parser": "mrrebates",
+      "portal": "Mr. Rebates",
+      "country": "US",
+      "country_name": "United States",
+      "currency": "US$",
+      "base_url": "https://www.mrrebates.com",
+      "list_path": "/merchants/all_merchants.asp",
+      "min_hours_between_checks": 6,
+      "min_expected_stores": 100,
+      "min_delay_seconds": 30,
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "sunshinerewards-us": {
+      "enabled": true,
+      "kind": "store_pages",
+      "page_parser": "sunshine",
+      "portal": "Sunshine Rewards",
+      "country": "US",
+      "country_name": "United States",
+      "currency": "US$",
+      "base_url": "https://www.sunshinerewards.com",
+      "sitemap_path": "/sitemap.php",
+      "listing_paths": [],
+      "batch_size": 30,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": [],
+      "skip_slug_patterns": [],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "shopback-de": {
+      "enabled": true,
+      "kind": "store_pages",
+      "portal": "ShopBack",
+      "country": "DE",
+      "country_name": "Germany",
+      "currency": "€",
+      "base_url": "https://www.shopback.de",
+      "sitemap_path": "/sitemap.xml",
+      "listing_paths": [
+        "/",
+        "/all-stores"
+      ],
+      "batch_size": 45,
+      "min_delay_seconds": 30,
+      "sitemap_refresh_days": 7,
+      "skip_slugs": [
+        "travel",
+        "all-stores",
+        "raf-content-system",
+        "deals",
+        "how-shopback-works",
+        "travel-deals",
+        "reisen"
+      ],
+      "skip_slug_patterns": [
+        "-survey$",
+        "^sb-survey",
+        "^guide$",
+        "^blog$"
+      ],
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
+    },
+    "refunder-se": {
+      "enabled": true,
+      "kind": "list_page",
+      "list_parser": "refunder",
+      "portal": "Refunder",
+      "country": "SE",
+      "country_name": "Sweden",
+      "currency": "kr",
+      "base_url": "https://www.refunder.se",
+      "list_path": "/butiker",
+      "min_hours_between_checks": 20,
+      "min_expected_stores": 300,
+      "min_delay_seconds": 30,
+      "referral": {
+        "url": "",
+        "you_get": ""
+      }
     }
   },
   "user_agent": "TydemarkBot/1.0 (+{site_url}/about.html; cashback rate history; honours robots.txt)"

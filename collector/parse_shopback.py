@@ -16,6 +16,17 @@ RATE_RE = re.compile(
     re.I,
 )
 TITLE_RE = re.compile(r"^\s*(?P<name>.+?)\s*\|\s*(?P<rest>.+)$", re.S)
+# ShopBack's other markets write the same rate in their own language and currency:
+# "< 18% 現金回贈", "최대 2만 9천원 캐시백", "รับเงินคืนสูงสุด 4%", "Cashback Rp250.000", "Bis zu 40€ Cashback".
+CB_WORD = r"(?:cash\s*back|現金回饋|現金回贈|现金回馈|캐시백|เงินคืน|返利)"
+UPTO_WORD = r"(?:<|up\s*to|upp\s+till|bis\s+zu|最多|最高|최대|สูงสุด|hingga|s/d|upto)"
+CUR_PRE = r"(?:US\$|NT\$|HK\$|S\$|A\$|NZ\$|RM|Rp\.?|PHP|₱|฿|€|₩|\$)"
+CUR_POST = r"(?:€|원|元|บาท|kr\b)"
+_AMOUNT = (r"(?P<up>" + UPTO_WORD + r")?\s*(?P<pre>" + CUR_PRE + r")?\s*(?P<n>\d[\d.,]*)\s*(?P<post>%|" + CUR_POST + r")?")
+INTL_BEFORE_RE = re.compile(_AMOUNT + r"\s*" + CB_WORD, re.I)
+INTL_AFTER_RE = re.compile(CB_WORD + r"(?:\s*พิเศษ)?\s*" + _AMOUNT, re.I)
+KR_MAN_RE = re.compile(r"(\d+)\s*만(?:\s*(\d+)\s*천)?\s*원")
+KR_CHEON_RE = re.compile(r"(\d+)\s*천\s*원")
 _N = r"(\$)?(\d+(?:\.\d+)?)\s*(%)?"
 # Tier table: header "Standard  Upsized", then rows like "Standard Cashback 1% 7%".
 TIER_TABLE_RE = re.compile(r"\bstandard\W+upsized\b\W+[A-Za-z][A-Za-z &'-]{0,40}?\s" + _N + r"\s+" + _N, re.I)
@@ -25,7 +36,7 @@ UPSIZED_RE = re.compile(r"\bupsized\b(?![^%$\d]*\bstandard\b)[^%$\d]{0,40}?(?P<c
 # ShopBack's generic advice ("check carefully for exclusions and caps") names no rule, so it does not match.
 TERMS_RE = re.compile(
     r"new (?:subscribers?|customers?|users?|members?|sign[- ]?ups?)|first[- ](?:time )?(?:purchase|order|transaction|booking|subscription)"
-    r"|capp?ed at\s*(?:[A-Z]{0,3}\$)?\d|max(?:imum)?\.? cashback (?:of |is |per \w+ )?(?:[A-Z]{0,3}\$)?\d"
+    r"|capp?ed at\s*(?:[A-Z]{0,3}\$|RM|PHP|₱|€)?\s*\d|begrenzt auf \d|max(?:imum)?\.? cashback (?:of |is |per \w+ )?(?:[A-Z]{0,3}\$)?\d"
     r"|only paid (?:upon|after|once)", re.I)
 # A list item in the terms area can state a rule in more ways than free text is trusted to.
 TERMS_ITEM_RE = re.compile(TERMS_RE.pattern +
@@ -57,6 +68,9 @@ class _TextAndMeta(HTMLParser):
         self.blocks: list[str] = []   # the same text with a line break at each block element
         self._last_text = ""          # last visible text seen so far
         self.before_h1: str | None = None  # the text just before the first <h1> (ShopBack's category label)
+        self.h1 = ""                       # the first <h1>'s text (the store name)
+        self._in_h1 = False
+        self.after_h1: list[str] = []      # the text blocks that follow the first <h1>
         self.tables: list[list[list[str]]] = []  # each table as rows of cell texts, top-level tables only
         self._table: list[list[str]] | None = None
         self._table_depth = 0
@@ -94,6 +108,7 @@ class _TextAndMeta(HTMLParser):
                 self._in_cell = True
         if tag == "h1" and self.before_h1 is None:
             self.before_h1 = self._last_text
+            self._in_h1 = True
         if tag in ("h1", "h2", "h3", "h4", "h5", "h6") and not self._items:
             self._heading = []
             self.seq.append(("heading",))
@@ -110,6 +125,9 @@ class _TextAndMeta(HTMLParser):
             self._items.append([])
 
     def handle_endtag(self, tag):
+        if tag == "h1" and self._in_h1:
+            self._in_h1 = False
+            self.after_h1.append("")
         if tag in ("h1", "h2", "h3", "h4", "h5", "h6") and self._heading is not None:
             self.seq.append(("section", " ".join("".join(self._heading).split())))
             self._heading = None
@@ -147,6 +165,10 @@ class _TextAndMeta(HTMLParser):
             return
         self.text.append(data)
         self.blocks.append(data)
+        if self._in_h1:
+            self.h1 += data
+        elif self.after_h1 and len(self.after_h1) < 12 and data.strip():
+            self.after_h1.append(" ".join(data.split()))
         if self._heading is not None:
             self._heading.append(data)
         if self._items:
@@ -162,7 +184,12 @@ class _TextAndMeta(HTMLParser):
 
 
 CELL_RATE_RE = re.compile(r"^(?:up\s+to\s+)?(?P<cur>\$)?(?P<num>\d+(?:\.\d+)?)\s*(?P<pct>%)?(?:\s*cash\s*back)?$", re.I)
-CAP_RE = re.compile(r"\b(?:capp?ed at|max(?:imum)?\.?(?: cashback)?(?: of| is)?)\s*(?:[A-Z]{0,3}\$)\s*(?P<num>\d+(?:\.\d+)?)", re.I)
+CAP_RE = re.compile(r"\b(?:capp?ed at|begrenzt auf|max(?:imum)?\.?(?: cashback)?(?: of| is)?)\s*"
+                    r"(?:(?:[A-Z]{0,3}\$|RM|PHP|₱|฿|€)\s*(?P<num>\d+(?:\.\d+)?)|(?P<num2>\d+(?:[.,]\d+)?)\s*€)", re.I)
+
+
+def cap_number(m) -> float:
+    return float((m.group("num") or m.group("num2")).replace(",", "."))
 
 
 def parse_tiers(tables: list[list[list[str]]], headline: dict | None) -> list[dict]:
@@ -198,7 +225,7 @@ def parse_tiers(tables: list[list[list[str]]], headline: dict | None) -> list[di
                 tiers.append(tier)
             elif len(cells) == 1 and tiers and CAP_RE.search(cells[0]) and "cap" not in tiers[-1]:
                 tiers[-1]["cap"] = cells[0]
-                tiers[-1]["cap_amount"] = float(CAP_RE.search(cells[0]).group("num"))
+                tiers[-1]["cap_amount"] = cap_number(CAP_RE.search(cells[0]))
         if any(t["rate"]["value"] == headline["value"] and t["rate"]["unit"] == headline["unit"] for t in tiers):
             if len(tiers) >= 2 or any("cap" in t for t in tiers):
                 return tiers
@@ -289,8 +316,52 @@ def _num(m) -> tuple[float, str]:
     return float(m.group("num")), unit
 
 
+def _intl_number(raw: str) -> float | None:
+    """Read 6,5 or 1.4 as a decimal and 250.000 or 15,000 as thousands."""
+    raw = raw.rstrip(".,")
+    if not raw:
+        return None
+    if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+", raw):
+        raw = re.sub(r"[.,]", "", raw)
+    elif "," in raw and "." not in raw:
+        raw = raw.replace(",", ".")
+    else:
+        raw = raw.replace(",", "")
+    try:
+        return float(raw)
+    except ValueError:
+        return None
+
+
+def parse_intl_rate(text: str) -> dict | None:
+    """A rate written in a ShopBack market's own language and currency, or None."""
+    text = KR_MAN_RE.sub(lambda m: f"{int(m.group(1)) * 10000 + int(m.group(2) or 0) * 1000}원", text or "")
+    text = KR_CHEON_RE.sub(lambda m: f"{int(m.group(1)) * 1000}원", text)
+    found = []
+    for rx in (INTL_BEFORE_RE, INTL_AFTER_RE):
+        for m in rx.finditer(text):
+            pct = m.group("post") == "%"
+            money = bool(m.group("pre") or (m.group("post") and not pct))
+            if pct == money:          # a bare number, or a number with both % and a currency
+                continue
+            value = _intl_number(m.group("n"))
+            if value is None:
+                continue
+            found.append((m.start(), {"value": value, "unit": "%" if pct else "$", "up_to": bool(m.group("up"))}))
+    if not found:
+        return None
+    return min(found, key=lambda f: f[0])[1]
+
+
 def parse_rate_text(text: str) -> dict | None:
-    """Turn "Up to 8% Cashback" into {"value": 8.0, "unit": "%", "up_to": True}."""
+    """Turn "Up to 8% Cashback" into {"value": 8.0, "unit": "%", "up_to": True}.
+
+    Reads every ShopBack market's wording and currency ("< 18% 現金回贈", "Bis zu 40€ Cashback"),
+    then falls back to the plain English pattern.
+    """
+    rate = parse_intl_rate(text)
+    if rate:
+        return rate
     m = RATE_RE.search(text or "")
     if not m:
         return None
@@ -317,9 +388,18 @@ def parse_store_page(raw_html: str) -> dict:
             if rate:
                 name, headline = tm.group("name").strip(), rate
                 break
+    h1 = " ".join(p.h1.split())
+    if headline is None and h1:
+        # Some markets (ShopBack DE) write a title with no rate: the rate is the first line under the store name
+        for line in p.after_h1[1:]:
+            rate = parse_rate_text(line)
+            if rate and re.fullmatch(r"\W*(?:" + UPTO_WORD + r"|cashback|\s|[\d.,%€$]|" + CB_WORD + "|" + CUR_PRE + "|" + CUR_POST
+                                     + r")+\W*", line, re.I):
+                name, headline = h1, rate
+                break
     if name is None:
         tm = TITLE_RE.match(title) or TITLE_RE.match(og)
-        name = tm.group("name").strip() if tm else (title or og or None)
+        name = h1 or (tm.group("name").strip() if tm else (title or og or None))
 
     body = " ".join("".join(p.text).split())
     status = "ok" if headline else "no_rate"

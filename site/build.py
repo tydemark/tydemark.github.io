@@ -81,10 +81,15 @@ def money(v):
     return f"{v:,.0f}" if float(v).is_integer() else f"{v:,.2f}"
 
 
+def amt(v, cur="$"):
+    """An amount with its currency: $40, RM2, 50 kr (Swedish kronor go after the number)."""
+    return f"{money(v)} {cur}" if cur == "kr" else f"{cur}{money(v)}"
+
+
 def fmt(rate, cur="$", plain=False):
     if not rate:
         return "No cashback"
-    v = f"{cur}{num(rate['value'])}" if rate["unit"] == "$" else f"{num(rate['value'])}%"
+    v = f"{amt(rate['value'], cur)}" if rate["unit"] == "$" else f"{num(rate['value'])}%"
     if rate.get("up_to") and not plain:
         return f"Up to {v}"
     return v
@@ -153,9 +158,9 @@ def free_label(r, sym):
     t = r.get("free_tier")
     if not t:
         c = r.get("cap")
-        return f"Free after cashback up to {sym}{money(c['amount'])}" if c else "Free after cashback"
+        return f"Free after cashback up to {amt(c['amount'], sym)}" if c else "Free after cashback"
     who = tier_who(t["label"])
-    cap = f" up to {sym}{money(t['cap_amount'])}" if t.get("cap_amount") else ""
+    cap = f" up to {amt(t['cap_amount'], sym)}" if t.get("cap_amount") else ""
     if who == "new":
         return f"Free for new customers{cap}"
     if who == "existing":
@@ -256,7 +261,7 @@ def term_shown(t):
     return bool(CAP_LINE.search(t)) or (len(t) <= 100 and t.endswith((".", "!")))
 
 
-CAP_ONLY = re.compile(r"^(?:note:\s*)?(?:cashback\s+(?:is\s+)?)?capp?ed\s+at\s+\$\s?(?P<num>\d[\d,]*(?:\.\d+)?)"
+CAP_ONLY = re.compile(r"^(?:note:\s*)?(?:cashback\s+(?:is\s+)?)?capp?ed\s+at\s+(?:[A-Z]{0,3}\$|RM|PHP|₱|฿|€)\s?(?P<num>\d[\d,]*(?:\.\d+)?)"
                       r"(?:\s+(?:cashback\s+)?(?P<per>per\s+[a-z ]{2,20}?))?\s*\.?$", re.I)
 
 
@@ -293,10 +298,10 @@ def cap_text(cap, sym):
     """"capped at $33.33 per order", or "capped at $2.47 to $5" where the site lists more than one cap."""
     if not cap:
         return ""
-    amt = f"{sym}{money(cap['amount'])}"
+    text = amt(cap['amount'], sym)
     if cap["high"] != cap["amount"]:
-        amt += f" to {sym}{money(cap['high'])}"
-    return f"capped at {amt}{cap['per']}"
+        text += f" to {amt(cap['high'], sym)}"
+    return f"capped at {text}{cap['per']}"
 
 
 def cap_small(cap, sym):
@@ -504,11 +509,14 @@ FALLBACK_REGION = "ALL"  # visitors outside the tracked countries see every regi
 
 REGION_JS = """<script>(function(){var R=%s,F=%s,K='tdRegion',sel=document.getElementById('region');
 function detect(){var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}
-if(/^(Pacific\\/(Auckland|Chatham)|NZ|NZ-CHAT)$/.test(tz))return'NZ';
-if(/^Australia\\//.test(tz))return'AU';
-if(/^(Asia\\/Singapore|Singapore)$/.test(tz))return'SG';
+var Z=[[/^(Pacific\\/(Auckland|Chatham)|NZ|NZ-CHAT)$/,'NZ'],[/^Australia\\//,'AU'],[/^(Asia\\/Singapore|Singapore)$/,'SG'],
+[/^Asia\\/(Kuala_Lumpur|Kuching)$/,'MY'],[/^Asia\\/(Jakarta|Pontianak|Makassar|Jayapura)$/,'ID'],[/^Asia\\/Manila$/,'PH'],
+[/^Asia\\/Bangkok$/,'TH'],[/^(Asia\\/Taipei|ROC)$/,'TW'],[/^(Asia\\/(Hong_Kong|Macau)|Hongkong)$/,'HK'],[/^(Asia\\/Seoul|ROK)$/,'KR'],
+[/^(America\\/(New_York|Chicago|Denver|Phoenix|Los_Angeles|Anchorage|Juneau|Sitka|Nome|Adak|Yakutat|Metlakatla|Boise|Detroit|Menominee|Indiana\\/.+|Kentucky\\/.+|North_Dakota\\/.+)|Pacific\\/Honolulu|US\\/.+)$/,'US'],
+[/^Europe\\/(Berlin|Busingen)$/,'DE'],[/^Europe\\/Stockholm$/,'SE']];
+for(var z=0;z<Z.length;z++)if(Z[z][0].test(tz))return Z[z][1];
 var ls=navigator.languages||[navigator.language||''];
-for(var i=0;i<ls.length;i++){var m=/-(NZ|AU|SG)$/i.exec(ls[i]||'');if(m)return m[1].toUpperCase()}return F}
+for(var i=0;i<ls.length;i++){var m=/-([A-Z]{2})$/i.exec(ls[i]||'');if(m&&R.indexOf(m[1].toUpperCase())>-1)return m[1].toUpperCase()}return F}
 function ok(c){return c==='ALL'||R.indexOf(c)>-1}
 var cur;try{cur=sessionStorage.getItem(K)}catch(e){}if(!cur||!ok(cur))cur=detect();if(!ok(cur))cur='ALL';
 function apply(){document.documentElement.setAttribute('data-region',cur);if(sel)sel.value=cur;
@@ -777,7 +785,7 @@ def main():
                 trows = "".join(
                     f'<tr><td>{E(t["label"])}</td><td class="r"><b>{E(fmt(t["rate"], sym, plain=True))}</b></td>'
                     f'<td class="r dim">{E(fmt(t["standard"], sym, plain=True)) if t.get("standard") else ""}</td>'
-                    f'<td class="dim">{E(sym + money(t["cap_amount"]) + cap_unit(t["cap"])) if t.get("cap_amount") else "No cap listed"}</td></tr>'
+                    f'<td class="dim">{E(amt(t["cap_amount"], sym) + cap_unit(t["cap"])) if t.get("cap_amount") else "No cap listed"}</td></tr>'
                     for t in r["tiers"])
                 tiers += ('<div class="box breakdown"><h2 class="box-title">Rate breakdown</h2><table><thead><tr><th>Applies to</th>'
                           '<th class="r">Cashback</th><th class="r">Standard</th><th>Cap</th></tr></thead>'
@@ -996,7 +1004,8 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
                 f'<span class="go">{icon("arrow", 20)}</span></a>')
     site_cards = "".join(site_card(sid, s) for sid, s in sites.items())
     total = sum(len(r) for r in rows.values())
-    portal_names = " and ".join(sorted(set(portals)))
+    names = sorted(set(portals))
+    portal_names = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else "".join(names)
     countries = []
     for s_ in sites.values():
         if s_["country_name"] not in countries:
@@ -1101,12 +1110,12 @@ if(!isNaN(d))t[i].textContent=d.toLocaleString('en-NZ',{day:'numeric',month:'sho
             elif len(r["tiers"]) > 1:
                 items.append(f"Applies to {ft['label']} only.")
             if ft.get("cap_amount"):
-                cap = f"{sym}{money(ft['cap_amount'])}"
+                cap = f"{amt(ft['cap_amount'], sym)}"
                 items.append(f"Cashback is capped at {cap}{cap_unit(ft['cap'])}, so spending above {cap} is not paid back.")
             for t in r["tiers"]:
                 if t is ft:
                     continue
-                capped = f", capped at {sym}{money(t['cap_amount'])}{cap_unit(t['cap'])}" if t.get("cap_amount") else ""
+                capped = f", capped at {amt(t['cap_amount'], sym)}{cap_unit(t['cap'])}" if t.get("cap_amount") else ""
                 items.append(f"{tier_name(t['label'])} get {fmt(t['rate'], sym, plain=True)}{capped}.")
         rest = other_terms(r["store"], r["tiers"])
         if items or rest:
@@ -1116,9 +1125,9 @@ if(!isNaN(d))t[i].textContent=d.toLocaleString('en-NZ',{day:'numeric',month:'sho
     def free_rate(r):
         ft = r.get("free_tier")
         if ft and ft.get("cap_amount"):
-            return f'{fmt(ft["rate"], sym_of(r), plain=True)} up to {sym_of(r)}{money(ft["cap_amount"])}'
+            return f'{fmt(ft["rate"], sym_of(r), plain=True)} up to {amt(ft["cap_amount"], sym_of(r))}'
         if not ft and r["cap"]:
-            return f'{fmt(r["cur"], sym_of(r), plain=True)} up to {sym_of(r)}{money(r["cap"]["amount"])}'
+            return f'{fmt(r["cur"], sym_of(r), plain=True)} up to {amt(r["cap"]["amount"], sym_of(r))}'
         return fmt(ft["rate"] if ft else r["cur"], sym_of(r), plain=bool(ft))
     free_table = "".join(
         f'<tr><td>{store_cell(r, store_href(r))}'
