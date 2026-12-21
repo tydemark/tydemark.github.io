@@ -9063,14 +9063,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 1.0
    }
   },
   "current_since": "2026-12-19T18:49:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T19:05:48Z",
+  "last_checked": "2026-12-21T20:00:40Z",
   "last_status": "ok",
   "name": "Malaysia Airlines",
   "no_rate_count": 0
@@ -9094,14 +9094,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 7.5
    }
   },
   "current_since": "2026-12-19T18:50:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T19:08:21Z",
+  "last_checked": "2026-12-21T20:02:58Z",
   "last_status": "ok",
   "name": "Mandai Wildlife Reserve",
   "no_rate_count": 0
@@ -9156,7 +9156,7 @@
   "current_since": "2026-12-19T18:51:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T19:10:52Z",
+  "last_checked": "2026-12-21T20:05:17Z",
   "last_status": "ok",
   "name": "Maqo Hotels",
   "no_rate_count": 0
@@ -9180,7 +9180,7 @@
   "current_since": "2026-12-19T18:52:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T19:13:23Z",
+  "last_checked": "2026-12-21T20:07:34Z",
   "last_status": "ok",
   "name": "Marco Polo Hotels",
   "no_rate_count": 0
@@ -9211,17 +9211,18 @@
   "current_since": "2026-12-19T18:53:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T19:15:55Z",
+  "last_checked": "2026-12-21T20:09:52Z",
   "last_status": "ok",
   "name": "marhaba Services",
   "no_rate_count": 0
  },
  "marketplace": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T19:18:27Z",
+  "last_checked": "2026-12-21T20:12:10Z",
   "last_status": "no_rate",
   "name": "Marketplace",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T20:12:10Z"
  },
  "marksspencer-sg": {
   "best": {
@@ -9287,7 +9288,7 @@
   "current_since": "2026-12-19T18:56:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T19:20:58Z",
+  "last_checked": "2026-12-21T20:14:28Z",
   "last_status": "ok",
   "name": "McAfee",
   "no_rate_count": 0
@@ -9339,10 +9340,11 @@
  },
  "melcee-artistry": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T19:23:29Z",
+  "last_checked": "2026-12-21T20:16:45Z",
   "last_status": "no_rate",
   "name": "Melcee Artistry",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T20:16:45Z"
  },
  "meta": {
   "best": {
@@ -9363,7 +9365,7 @@
   "current_since": "2026-12-19T18:59:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T19:26:01Z",
+  "last_checked": "2026-12-21T20:19:03Z",
   "last_status": "ok",
   "name": "Meta",
   "no_rate_count": 0
@@ -9387,7 +9389,7 @@
   "current_since": "2026-12-19T19:00:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T19:28:32Z",
+  "last_checked": "2026-12-21T20:21:21Z",
   "last_status": "ok",
   "name": "METAPOD",
   "no_rate_count": 0
@@ -9439,7 +9441,7 @@
   "current_since": "2026-12-19T19:02:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T19:52:42Z",
+  "last_checked": "2026-12-21T20:23:39Z",
   "last_status": "ok",
   "name": "Millennium Hotels and Resorts",
   "no_rate_count": 0
