@@ -4934,37 +4934,268 @@
   "no_rate_count": 0
  },
  "trivago": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:19:41Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 300.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 300.0
+   }
+  },
+  "current_since": "2026-12-21T09:19:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:19:41Z",
+  "last_status": "ok",
+  "name": "트리바고 (Trivago)",
+  "no_rate_count": 0
  },
  "tstation": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:21:31Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "액티비티",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T09:21:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:21:31Z",
+  "last_status": "ok",
+  "name": "티스테이션 (tstation)",
+  "no_rate_count": 0
  },
  "ttang": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:23:20Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T09:23:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:23:20Z",
+  "last_status": "ok",
+  "name": "땡처리닷컴 (072com)",
+  "no_rate_count": 0
  },
  "turkishairlines": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:25:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.4
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.4
+   }
+  },
+  "current_since": "2026-12-21T09:25:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:25:09Z",
+  "last_status": "ok",
+  "name": "터키항공 (Turkish Airlines)",
+  "no_rate_count": 0
  },
  "ubigi": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:26:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:26:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:26:59Z",
+  "last_status": "ok",
+  "name": "우비지 (Ubigi)",
+  "no_rate_count": 0
  },
  "ugg": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:28:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T09:28:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:28:48Z",
+  "last_status": "ok",
+  "name": "어그 (Ugg)",
+  "no_rate_count": 0
  },
  "usimsa": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:30:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 11.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 11.0
+   }
+  },
+  "current_since": "2026-12-21T09:30:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:30:37Z",
+  "last_status": "ok",
+  "name": "유심사 (Usimsa)",
+  "no_rate_count": 0
  },
  "virgin-atlantic-airways": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:32:26Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T09:32:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:32:26Z",
+  "last_status": "ok",
+  "name": "버진애틀랜틱항공 (Virgin Atlantic Airways)",
+  "no_rate_count": 0
  },
  "w-concept": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:34:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T09:34:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:34:16Z",
+  "last_status": "ok",
+  "name": "더블유컨셉 (WConcept)",
+  "no_rate_count": 0
  },
  "wine-com": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:36:05Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:36:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:36:05Z",
+  "last_status": "ok",
+  "name": "와인닷컴 (Wine.com)",
+  "no_rate_count": 0
  },
  "xiaomi": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:37:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "가전",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T09:37:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:37:55Z",
+  "last_status": "ok",
+  "name": "샤오미 (Xiaomi)",
+  "no_rate_count": 0
  },
  "yanolja": {
   "first_seen": "2026-12-21T03:39:41Z",
@@ -4975,12 +5206,75 @@
   "parked_until": "2027-01-20T05:08:09Z"
  },
  "yes24": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:39:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "라이프스타일",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T09:39:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:39:44Z",
+  "last_status": "ok",
+  "name": "예스24 (Yes24)",
+  "no_rate_count": 0
  },
  "yoox-asia": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:41:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:41:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:41:34Z",
+  "last_status": "ok",
+  "name": "육스 아시아 (YOOX ASIA)",
+  "no_rate_count": 0
  },
  "zadig-et-voltaire-com": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T09:43:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:43:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T09:43:23Z",
+  "last_status": "ok",
+  "name": "쟈딕 앤 볼테르 (Zadig & Voltaire)",
+  "no_rate_count": 0
  }
 }
