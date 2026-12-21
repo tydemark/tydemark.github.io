@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T06:36:17Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "tiers": [
+   {
+    "label": "非品牌商品",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "品牌商品",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-21T06:36:17Z"
+ }
+]

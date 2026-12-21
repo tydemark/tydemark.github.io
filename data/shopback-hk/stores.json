@@ -2511,64 +2511,484 @@
   "no_rate_count": 0
  },
  "dji": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:13:29Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T06:13:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:13:29Z",
+  "last_status": "ok",
+  "name": "DJI",
+  "no_rate_count": 0
  },
  "dokodemo": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:14:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "超級市場",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:14:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:14:08Z",
+  "last_status": "ok",
+  "name": "DOKODEMO",
+  "no_rate_count": 0
  },
  "donotage": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:14:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T06:14:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:14:47Z",
+  "last_status": "ok",
+  "name": "DoNotAge",
+  "no_rate_count": 0
  },
  "doughnut": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:15:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:15:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:15:26Z",
+  "last_status": "ok",
+  "name": "Doughnut",
+  "no_rate_count": 0
  },
  "dyson": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:16:05Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:16:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:16:05Z",
+  "last_status": "ok",
+  "name": "Dyson",
+  "no_rate_count": 0
  },
  "eatigo": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:16:44Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "餐廳",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:16:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:16:44Z",
+  "last_status": "ok",
+  "name": "Eatigo",
+  "no_rate_count": 0
  },
  "ebay": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:17:23Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.8
+  },
+  "category": "超級市場",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-21T06:17:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:17:23Z",
+  "last_status": "ok",
+  "name": "eBay",
+  "no_rate_count": 0
  },
  "elecboy": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:18:02Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:18:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:18:02Z",
+  "last_status": "ok",
+  "name": "ElecBoy (電器幫)",
+  "no_rate_count": 0
  },
  "emergent": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:18:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T06:18:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:18:41Z",
+  "last_status": "ok",
+  "name": "Emergent",
+  "no_rate_count": 0
  },
  "emirates": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:19:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:19:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:19:20Z",
+  "last_status": "ok",
+  "name": "Emirates",
+  "no_rate_count": 0
  },
  "emmasleephk": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:19:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "家品傢俬",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:19:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:19:58Z",
+  "last_status": "ok",
+  "name": "Emma Sleep HK",
+  "no_rate_count": 0
  },
  "end-clothing": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:20:37Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:20:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:20:37Z",
+  "last_status": "ok",
+  "name": "END. Clothing",
+  "no_rate_count": 0
  },
  "eraldo": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:21:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:21:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:21:16Z",
+  "last_status": "ok",
+  "name": "Eraldo",
+  "no_rate_count": 0
  },
  "eric-javits": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:21:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T06:21:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:21:55Z",
+  "last_status": "ok",
+  "name": "Eric Javits",
+  "no_rate_count": 0
  },
  "esdlife": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:22:33Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:22:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:22:33Z",
+  "last_status": "ok",
+  "name": "ESDlife (健康網購)",
+  "no_rate_count": 0
  },
  "esteelauder": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:23:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:23:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:23:12Z",
+  "last_status": "ok",
+  "name": "Estée Lauder",
+  "no_rate_count": 0
  },
  "esther-formula": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:23:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T06:23:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:23:51Z",
+  "last_status": "ok",
+  "name": "Esther Formula",
+  "no_rate_count": 0
  },
  "etihad-airways": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:24:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.6
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.6
+   }
+  },
+  "current_since": "2026-12-21T06:24:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:24:30Z",
+  "last_status": "ok",
+  "name": "Etihad Airways",
+  "no_rate_count": 0
  },
  "etravelsim": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:25:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T06:25:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:25:10Z",
+  "last_status": "ok",
+  "name": "ETravelSim",
+  "no_rate_count": 0
  },
  "europcar": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:25:49Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.8
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.8
+   }
+  },
+  "current_since": "2026-12-21T06:25:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:25:49Z",
+  "last_status": "ok",
+  "name": "Europcar",
+  "no_rate_count": 0
  },
  "expedia": {
   "best": {
@@ -2595,13 +3015,76 @@
   "no_rate_count": 0
  },
  "expressvpn": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:26:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T06:26:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:26:28Z",
+  "last_status": "ok",
+  "name": "ExpressVPN",
+  "no_rate_count": 0
  },
  "f1store": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:27:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.75
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.75
+   }
+  },
+  "current_since": "2026-12-21T06:27:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:27:07Z",
+  "last_status": "ok",
+  "name": "F1 Store",
+  "no_rate_count": 0
  },
  "fanka": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:27:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:27:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:27:47Z",
+  "last_status": "ok",
+  "name": "Fanka INT",
+  "no_rate_count": 0
  },
  "farfetch": {
   "best": {
@@ -2663,13 +3146,76 @@
   "no_rate_count": 0
  },
  "fila": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:28:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:28:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:28:26Z",
+  "last_status": "ok",
+  "name": "FILA",
+  "no_rate_count": 0
  },
  "flavour-of-life": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:29:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "酒類飲品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:29:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:29:05Z",
+  "last_status": "ok",
+  "name": "Flavour of Life",
+  "no_rate_count": 0
  },
  "flexiroam": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:29:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T06:29:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:29:45Z",
+  "last_status": "ok",
+  "name": "Flexiroam",
+  "no_rate_count": 0
  },
  "foodpanda": {
   "best": {
@@ -2720,46 +3266,364 @@
   "no_rate_count": 0
  },
  "foreo": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:30:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T06:30:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:30:24Z",
+  "last_status": "ok",
+  "name": "Foreo",
+  "no_rate_count": 0
  },
  "fortress": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:31:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:31:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:31:02Z",
+  "last_status": "ok",
+  "name": "Fortress 豐澤",
+  "no_rate_count": 0
  },
  "frank-darling": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:31:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "生活用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T06:31:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:31:42Z",
+  "last_status": "ok",
+  "name": "Frank Darling",
+  "no_rate_count": 0
  },
  "fubon-in-shopback": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:32:21Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 200.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 200.0
+   }
+  },
+  "current_since": "2026-12-21T06:32:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:32:21Z",
+  "last_status": "ok",
+  "name": "申請富邦 iN ShopBack Visa 白金卡",
+  "no_rate_count": 0
  },
  "funnow": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:33:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T06:33:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:33:01Z",
+  "last_status": "ok",
+  "name": "FunNow",
+  "no_rate_count": 0
  },
  "futubull": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:33:41Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 400.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 400.0
+   }
+  },
+  "current_since": "2026-12-21T06:33:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:33:41Z",
+  "last_status": "ok",
+  "name": "Futubull (富途牛牛)",
+  "no_rate_count": 0
  },
  "fwrd": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:34:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:34:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:34:19Z",
+  "last_status": "ok",
+  "name": "FWRD",
+  "no_rate_count": 0
  },
  "getsmarter": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:34:59Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "網上學習",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:34:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:34:59Z",
+  "last_status": "ok",
+  "name": "GetSmarter",
+  "no_rate_count": 0
  },
  "getyourguide": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:35:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T06:35:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:35:38Z",
+  "last_status": "ok",
+  "name": "GetYourGuide",
+  "no_rate_count": 0
  },
  "gigasports": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:36:17Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   },
+   "tiers": [
+    {
+     "label": "非品牌商品",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "品牌商品",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T06:36:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:36:17Z",
+  "last_status": "ok",
+  "name": "GigaSports",
+  "no_rate_count": 0
  },
  "giglio": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:36:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T06:36:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:36:56Z",
+  "last_status": "ok",
+  "name": "GIGLIO.COM",
+  "no_rate_count": 0
  },
  "giorgioarmanibeauty": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:37:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T06:37:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:37:35Z",
+  "last_status": "ok",
+  "name": "Armani Beauty",
+  "no_rate_count": 0
  },
  "go-wild-mall": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:38:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:38:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:38:14Z",
+  "last_status": "ok",
+  "name": "Go Wild Mall",
+  "no_rate_count": 0
  },
  "godaddy": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T06:38:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T06:38:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T06:38:54Z",
+  "last_status": "ok",
+  "name": "GoDaddy",
+  "no_rate_count": 0
  },
  "gogox": {
   "first_seen": "2026-12-21T03:39:45Z"
