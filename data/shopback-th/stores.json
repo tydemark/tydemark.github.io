@@ -5080,15 +5080,99 @@
   "no_rate_count": 0
  },
  "worldfirst": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T09:20:20Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 80.0
+  },
+  "category": "บริการ ซ่อมแซม",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 80.0
+   }
+  },
+  "current_since": "2026-12-21T09:20:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T09:20:20Z",
+  "last_status": "ok",
+  "name": "WorldFirst",
+  "no_rate_count": 0
  },
  "xandro-lab": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T09:25:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "สุขภาพ",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:25:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T09:25:21Z",
+  "last_status": "ok",
+  "name": "Xandro Lab",
+  "no_rate_count": 0
  },
  "xiaomi": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T09:30:23Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.1
+  },
+  "category": "อุปกรณ์ อิเล็กทรอนิกส์",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.1
+   }
+  },
+  "current_since": "2026-12-21T09:30:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T09:30:23Z",
+  "last_status": "ok",
+  "name": "Xiaomi",
+  "no_rate_count": 0
  },
  "yoox": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T09:35:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "แฟชั่น",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T09:35:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T09:35:24Z",
+  "last_status": "ok",
+  "name": "YOOX Asia Limited",
+  "no_rate_count": 0
  }
 }
