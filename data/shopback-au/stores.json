@@ -9068,10 +9068,11 @@
  },
  "digital-goods": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:19:48Z",
+  "last_checked": "2026-12-21T17:03:58Z",
   "last_status": "no_rate",
   "name": "Digital & VPNs",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T17:03:58Z"
  },
  "direct-ferries": {
   "best": {
@@ -9092,7 +9093,7 @@
   "current_since": "2026-12-19T11:46:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:20:19Z",
+  "last_checked": "2026-12-21T17:04:30Z",
   "last_status": "ok",
   "name": "Direct Ferries",
   "no_rate_count": 0
@@ -9116,7 +9117,7 @@
   "current_since": "2026-12-19T11:47:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:20:50Z",
+  "last_checked": "2026-12-21T17:05:01Z",
   "last_status": "ok",
   "name": "Discover Cars",
   "no_rate_count": 0
@@ -9207,7 +9208,7 @@
   "current_since": "2026-12-19T11:48:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:21:21Z",
+  "last_checked": "2026-12-21T17:05:32Z",
   "last_status": "ok",
   "name": "Divano",
   "no_rate_count": 0
@@ -9224,14 +9225,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.5
    }
   },
   "current_since": "2026-12-19T11:48:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:21:52Z",
+  "last_checked": "2026-12-21T17:06:03Z",
   "last_status": "ok",
   "name": "DJI",
   "no_rate_count": 0
@@ -9255,7 +9256,7 @@
   "current_since": "2026-12-19T11:49:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:22:23Z",
+  "last_checked": "2026-12-21T17:06:34Z",
   "last_status": "ok",
   "name": "DL Chic",
   "no_rate_count": 0
@@ -9279,7 +9280,7 @@
   "current_since": "2026-12-19T11:49:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:22:55Z",
+  "last_checked": "2026-12-21T17:07:05Z",
   "last_status": "ok",
   "name": "DoNotAge",
   "no_rate_count": 0
@@ -9370,7 +9371,7 @@
   "current_since": "2026-12-19T12:54:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:23:26Z",
+  "last_checked": "2026-12-21T17:07:37Z",
   "last_status": "ok",
   "name": "Dog Friendly Co",
   "no_rate_count": 0
@@ -9394,7 +9395,7 @@
   "current_since": "2026-12-19T12:55:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:23:56Z",
+  "last_checked": "2026-12-21T17:08:08Z",
   "last_status": "ok",
   "name": "DOKODEMO",
   "no_rate_count": 0
@@ -9458,7 +9459,7 @@
   "current_since": "2026-12-19T12:56:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:24:28Z",
+  "last_checked": "2026-12-21T17:08:39Z",
   "last_status": "ok",
   "name": "Dooxi",
   "no_rate_count": 0
@@ -9482,7 +9483,7 @@
   "current_since": "2026-12-19T12:56:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:24:59Z",
+  "last_checked": "2026-12-21T17:09:10Z",
   "last_status": "ok",
   "name": "Doughnut",
   "no_rate_count": 0
@@ -9506,7 +9507,7 @@
   "current_since": "2026-12-19T12:57:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:25:30Z",
+  "last_checked": "2026-12-21T17:09:42Z",
   "last_status": "ok",
   "name": "Dozen Deals",
   "no_rate_count": 0
@@ -9519,50 +9520,18 @@
    "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 10.0
-   },
-   "standard": {
-    "unit": "%",
+    "up_to": true,
     "value": 2.8
-   },
-   "tiers": [
-    {
-     "label": "Full Priced Items",
-     "rate": {
-      "unit": "%",
-      "value": 10.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.8
-     }
-    },
-    {
-     "label": "Sale Items",
-     "rate": {
-      "unit": "%",
-      "value": 7.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 1.4
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 10.0
    }
   },
-  "current_since": "2026-12-19T12:57:53Z",
+  "current_since": "2026-12-21T17:10:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:26:02Z",
+  "last_checked": "2026-12-21T17:10:14Z",
   "last_status": "ok",
   "name": "Dr Martens",
   "no_rate_count": 0
@@ -9586,7 +9555,7 @@
   "current_since": "2026-12-19T12:58:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:26:33Z",
+  "last_checked": "2026-12-21T17:10:44Z",
   "last_status": "ok",
   "name": "Dreame",
   "no_rate_count": 0
@@ -9610,7 +9579,7 @@
   "current_since": "2026-12-19T12:58:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:27:03Z",
+  "last_checked": "2026-12-21T17:11:15Z",
   "last_status": "ok",
   "name": "Dreamworld",
   "no_rate_count": 0
@@ -9634,7 +9603,7 @@
   "current_since": "2026-12-19T12:59:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:27:35Z",
+  "last_checked": "2026-12-21T17:11:47Z",
   "last_status": "ok",
   "name": "Drink Hyro",
   "no_rate_count": 0
@@ -9651,14 +9620,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 6.3
    }
   },
   "current_since": "2026-12-19T12:59:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:28:06Z",
+  "last_checked": "2026-12-21T17:12:19Z",
   "last_status": "ok",
   "name": "Duca del Cosma",
   "no_rate_count": 0
@@ -9675,14 +9644,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 4.2
    }
   },
   "current_since": "2026-12-19T13:00:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:28:37Z",
+  "last_checked": "2026-12-21T17:12:50Z",
   "last_status": "ok",
   "name": "Dusit International",
   "no_rate_count": 0
@@ -9706,7 +9675,7 @@
   "current_since": "2026-12-19T13:01:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:29:09Z",
+  "last_checked": "2026-12-21T17:13:21Z",
   "last_status": "ok",
   "name": "Dusk",
   "no_rate_count": 0
@@ -9761,10 +9730,11 @@
  },
  "dyson-beauty": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:29:40Z",
+  "last_checked": "2026-12-21T17:13:52Z",
   "last_status": "no_rate",
   "name": "Dyson Beauty",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T17:13:52Z"
  },
  "eands": {
   "best": {
@@ -9785,7 +9755,7 @@
   "current_since": "2026-12-19T13:03:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:30:10Z",
+  "last_checked": "2026-12-21T17:14:22Z",
   "last_status": "ok",
   "name": "E&S Australia",
   "no_rate_count": 0
@@ -9809,7 +9779,7 @@
   "current_since": "2026-12-19T13:03:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:30:42Z",
+  "last_checked": "2026-12-21T17:14:53Z",
   "last_status": "ok",
   "name": "Early Settler",
   "no_rate_count": 0
@@ -9833,7 +9803,7 @@
   "current_since": "2026-12-19T13:04:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:31:12Z",
+  "last_checked": "2026-12-21T17:15:25Z",
   "last_status": "ok",
   "name": "East Coast Car Rentals",
   "no_rate_count": 0
@@ -9865,7 +9835,7 @@
   "current_since": "2026-12-19T13:04:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:31:43Z",
+  "last_checked": "2026-12-21T17:15:56Z",
   "last_status": "ok",
   "name": "Easyflowers",
   "no_rate_count": 0
@@ -9889,7 +9859,7 @@
   "current_since": "2026-12-19T13:05:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:32:15Z",
+  "last_checked": "2026-12-21T17:16:28Z",
   "last_status": "ok",
   "name": "Eaton (Hong Kong)",
   "no_rate_count": 0
@@ -9949,26 +9919,18 @@
    "value": 8.4
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.4
-   },
-   "standard": {
-    "unit": "%",
     "value": 3.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
    }
   },
-  "current_since": "2026-12-19T13:06:11Z",
+  "current_since": "2026-12-21T17:16:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:32:45Z",
+  "last_checked": "2026-12-21T17:16:59Z",
   "last_status": "ok",
   "name": "ECCO",
   "no_rate_count": 0
@@ -9992,7 +9954,7 @@
   "current_since": "2026-12-19T13:06:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:33:16Z",
+  "last_checked": "2026-12-21T17:17:30Z",
   "last_status": "ok",
   "name": "Eco Kids",
   "no_rate_count": 0
@@ -10016,7 +9978,7 @@
   "current_since": "2026-12-19T13:07:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:33:48Z",
+  "last_checked": "2026-12-21T17:18:01Z",
   "last_status": "ok",
   "name": "Eco Modern Essentials",
   "no_rate_count": 0
@@ -10029,26 +9991,18 @@
    "value": 3.5
   },
   "category": "Home & Living",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 3.5
-   },
-   "standard": {
-    "unit": "%",
     "value": 1.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 3.5
    }
   },
-  "current_since": "2026-12-19T13:07:45Z",
+  "current_since": "2026-12-21T17:18:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:34:19Z",
+  "last_checked": "2026-12-21T17:18:32Z",
   "last_status": "ok",
   "name": "Ecosa",
   "no_rate_count": 0
@@ -10072,7 +10026,7 @@
   "current_since": "2026-12-19T13:08:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:50:29Z",
+  "last_checked": "2026-12-21T17:19:03Z",
   "last_status": "ok",
   "name": "Ecovacs",
   "no_rate_count": 0
@@ -10096,7 +10050,7 @@
   "current_since": "2026-12-19T13:08:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:51:00Z",
+  "last_checked": "2026-12-21T17:19:35Z",
   "last_status": "ok",
   "name": "Edible Beauty",
   "no_rate_count": 0
@@ -10120,7 +10074,7 @@
   "current_since": "2026-12-19T13:09:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:51:31Z",
+  "last_checked": "2026-12-21T17:20:06Z",
   "last_status": "ok",
   "name": "Edible Blooms",
   "no_rate_count": 0
@@ -10144,7 +10098,7 @@
   "current_since": "2026-12-19T13:09:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:52:02Z",
+  "last_checked": "2026-12-21T17:20:37Z",
   "last_status": "ok",
   "name": "Edisons",
   "no_rate_count": 0
@@ -10161,14 +10115,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.0
    }
   },
   "current_since": "2026-12-19T13:10:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:52:33Z",
+  "last_checked": "2026-12-21T17:21:08Z",
   "last_status": "ok",
   "name": "eDreams",
   "no_rate_count": 0
@@ -10192,7 +10146,7 @@
   "current_since": "2026-12-19T13:10:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:53:04Z",
+  "last_checked": "2026-12-21T17:21:39Z",
   "last_status": "ok",
   "name": "EDX",
   "no_rate_count": 0
@@ -10209,14 +10163,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 17.5
    }
   },
   "current_since": "2026-12-19T13:11:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:53:34Z",
+  "last_checked": "2026-12-21T17:22:10Z",
   "last_status": "ok",
   "name": "eharmony",
   "no_rate_count": 0
@@ -10240,7 +10194,7 @@
   "current_since": "2026-12-19T13:11:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:54:06Z",
+  "last_checked": "2026-12-21T17:22:41Z",
   "last_status": "ok",
   "name": "EHPLabs",
   "no_rate_count": 0
@@ -10264,7 +10218,7 @@
   "current_since": "2026-12-19T13:12:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:54:36Z",
+  "last_checked": "2026-12-21T17:23:12Z",
   "last_status": "ok",
   "name": "Eiderdown Australia",
   "no_rate_count": 0
@@ -10288,7 +10242,7 @@
   "current_since": "2026-12-19T13:12:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:55:07Z",
+  "last_checked": "2026-12-21T17:23:44Z",
   "last_status": "ok",
   "name": "El Cid Resorts",
   "no_rate_count": 0
@@ -10312,7 +10266,7 @@
   "current_since": "2026-12-19T13:13:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:55:38Z",
+  "last_checked": "2026-12-21T17:24:15Z",
   "last_status": "ok",
   "name": "ELEGOO",
   "no_rate_count": 0
@@ -10336,7 +10290,7 @@
   "current_since": "2026-12-19T13:14:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:56:09Z",
+  "last_checked": "2026-12-21T17:24:46Z",
   "last_status": "ok",
   "name": "Element14",
   "no_rate_count": 0
@@ -10360,7 +10314,7 @@
   "current_since": "2026-12-19T13:14:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:56:40Z",
+  "last_checked": "2026-12-21T17:25:18Z",
   "last_status": "ok",
   "name": "Elinz",
   "no_rate_count": 0
@@ -10432,7 +10386,7 @@
   "current_since": "2026-12-19T13:16:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:57:11Z",
+  "last_checked": "2026-12-21T17:25:49Z",
   "last_status": "ok",
   "name": "Elka Collective",
   "no_rate_count": 0
@@ -10456,7 +10410,7 @@
   "current_since": "2026-12-19T13:16:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:57:43Z",
+  "last_checked": "2026-12-21T17:26:21Z",
   "last_status": "ok",
   "name": "Ella Baché",
   "no_rate_count": 0
@@ -10480,7 +10434,7 @@
   "current_since": "2026-12-19T13:17:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:58:14Z",
+  "last_checked": "2026-12-21T17:26:52Z",
   "last_status": "ok",
   "name": "Elvi",
   "no_rate_count": 0
@@ -10504,7 +10458,7 @@
   "current_since": "2026-12-19T13:17:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:58:45Z",
+  "last_checked": "2026-12-21T17:27:23Z",
   "last_status": "ok",
   "name": "Emamaco",
   "no_rate_count": 0
@@ -10579,26 +10533,18 @@
    "value": 13.0
   },
   "category": "Home & Living",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 13.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 3.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 13.0
    }
   },
-  "current_since": "2026-12-19T13:19:15Z",
+  "current_since": "2026-12-21T17:27:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T15:59:47Z",
+  "last_checked": "2026-12-21T17:27:54Z",
   "last_status": "ok",
   "name": "Emma",
   "no_rate_count": 0
@@ -10622,7 +10568,7 @@
   "current_since": "2026-12-19T13:19:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:00:18Z",
+  "last_checked": "2026-12-21T17:28:25Z",
   "last_status": "ok",
   "name": "Emmiol",
   "no_rate_count": 0
@@ -10663,14 +10609,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.0
    }
   },
   "current_since": "2026-12-19T13:20:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:00:49Z",
+  "last_checked": "2026-12-21T17:28:56Z",
   "last_status": "ok",
   "name": "EMU Australia",
   "no_rate_count": 0
@@ -10687,14 +10633,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.0
    }
   },
   "current_since": "2026-12-19T13:21:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:01:19Z",
+  "last_checked": "2026-12-21T17:29:27Z",
   "last_status": "ok",
   "name": "END. Clothing",
   "no_rate_count": 0
@@ -10711,14 +10657,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 4.2
    }
   },
   "current_since": "2026-12-19T13:21:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:01:50Z",
+  "last_checked": "2026-12-21T17:29:59Z",
   "last_status": "ok",
   "name": "endota spa",
   "no_rate_count": 0
@@ -10882,7 +10828,7 @@
   "current_since": "2026-12-19T13:23:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:02:21Z",
+  "last_checked": "2026-12-21T17:30:29Z",
   "last_status": "ok",
   "name": "England Rugby Store",
   "no_rate_count": 0
@@ -10906,7 +10852,7 @@
   "current_since": "2026-12-19T13:23:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:02:52Z",
+  "last_checked": "2026-12-21T17:31:01Z",
   "last_status": "ok",
   "name": "England Store Official Merchandise",
   "no_rate_count": 0
@@ -10923,14 +10869,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 24.5
    }
   },
   "current_since": "2026-12-19T13:24:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:03:22Z",
+  "last_checked": "2026-12-21T17:31:33Z",
   "last_status": "ok",
   "name": "Enjoy Travel",
   "no_rate_count": 0
@@ -10954,7 +10900,7 @@
   "current_since": "2026-12-19T13:24:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:03:53Z",
+  "last_checked": "2026-12-21T17:32:03Z",
   "last_status": "ok",
   "name": "ENNI",
   "no_rate_count": 0
@@ -10978,7 +10924,7 @@
   "current_since": "2026-12-19T13:47:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:04:24Z",
+  "last_checked": "2026-12-21T17:32:34Z",
   "last_status": "ok",
   "name": "Ensana hotels",
   "no_rate_count": 0
@@ -11002,7 +10948,7 @@
   "current_since": "2026-12-19T13:47:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:04:56Z",
+  "last_checked": "2026-12-21T17:33:05Z",
   "last_status": "ok",
   "name": "Ergobaby",
   "no_rate_count": 0
@@ -11034,7 +10980,7 @@
   "current_since": "2026-12-19T13:48:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:05:27Z",
+  "last_checked": "2026-12-21T17:33:36Z",
   "last_status": "ok",
   "name": "Ergoflex",
   "no_rate_count": 0
@@ -11082,7 +11028,7 @@
   "current_since": "2026-12-19T13:49:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:05:58Z",
+  "last_checked": "2026-12-21T17:34:07Z",
   "last_status": "ok",
   "name": "Erstwilder",
   "no_rate_count": 0
@@ -11106,7 +11052,7 @@
   "current_since": "2026-12-19T13:49:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T16:06:29Z",
+  "last_checked": "2026-12-21T17:34:38Z",
   "last_status": "ok",
   "name": "ESET",
   "no_rate_count": 0
