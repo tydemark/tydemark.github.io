@@ -18,31 +18,74 @@
   "current_since": "2026-12-19T03:24:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:16:05Z",
+  "last_checked": "2026-12-21T11:11:58Z",
   "last_status": "ok",
   "name": "1byone Audio",
   "no_rate_count": 0
  },
  "1st-energy": {
   "best": {
-   "at": "2026-12-19T05:45:56Z",
+   "at": "2026-12-21T11:12:28Z",
    "unit": "$",
-   "up_to": false,
-   "value": 75.0
+   "up_to": true,
+   "value": 250.0
   },
   "category": "Utilities",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
+    "value": 250.0
+   },
+   "standard": {
+    "unit": "$",
     "value": 75.0
+   },
+   "tiers": [
+    {
+     "label": "New Gas & Electricity Signups",
+     "rate": {
+      "unit": "$",
+      "value": 250.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 75.0
+     }
+    },
+    {
+     "label": "New Electricity Signups",
+     "rate": {
+      "unit": "$",
+      "value": 140.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 45.0
+     }
+    },
+    {
+     "label": "New Gas Signups",
+     "rate": {
+      "unit": "$",
+      "value": 110.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 30.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "$",
+    "value": 250.0
    }
   },
-  "current_since": "2026-12-19T03:25:18Z",
+  "current_since": "2026-12-21T11:12:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:16:36Z",
+  "last_checked": "2026-12-21T11:12:28Z",
   "last_status": "ok",
   "name": "1st Energy (Econnex)",
   "no_rate_count": 0
@@ -66,7 +109,7 @@
   "current_since": "2026-12-19T03:25:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:17:08Z",
+  "last_checked": "2026-12-21T11:12:59Z",
   "last_status": "ok",
   "name": "2XU",
   "no_rate_count": 0
@@ -90,16 +133,10 @@
   "current_since": "2026-12-19T03:26:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:17:39Z",
+  "last_checked": "2026-12-21T11:13:30Z",
   "last_status": "ok",
   "name": "4S eSim",
-  "no_rate_count": 0,
-  "terms": [
-   {
-    "lead": "Take note",
-    "text": "Use promo code 4SLIPOL to enjoy 15% off on your first order."
-   }
-  ]
+  "no_rate_count": 0
  },
  "4wd-supacentre": {
   "best": {
@@ -120,7 +157,7 @@
   "current_since": "2026-12-19T03:26:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:18:10Z",
+  "last_checked": "2026-12-21T11:14:02Z",
   "last_status": "ok",
   "name": "4WD Supacentre",
   "no_rate_count": 0
@@ -144,7 +181,7 @@
   "current_since": "2026-12-19T03:27:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:18:41Z",
+  "last_checked": "2026-12-21T11:14:33Z",
   "last_status": "ok",
   "name": "Above the Clouds",
   "no_rate_count": 0
@@ -161,20 +198,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 4.9
    }
   },
   "current_since": "2026-12-19T03:27:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:19:13Z",
+  "last_checked": "2026-12-21T11:15:04Z",
   "last_status": "ok",
   "name": "Above The Collar",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customer"
-  ]
+  "no_rate_count": 0
  },
  "abrand": {
   "best": {
@@ -195,7 +229,7 @@
   "current_since": "2026-12-19T05:49:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:19:44Z",
+  "last_checked": "2026-12-21T11:15:35Z",
   "last_status": "ok",
   "name": "Abrand Jeans",
   "no_rate_count": 0
@@ -212,21 +246,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.0
    }
   },
   "current_since": "2026-12-19T05:49:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:20:15Z",
+  "last_checked": "2026-12-21T11:16:06Z",
   "last_status": "ok",
   "name": "Accor Live Limitless",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customer (Luxury, Lifestyle by Ennismore & Premium Hotels)",
-   "New Customer (Midscale & Economy Hotels)"
-  ]
+  "no_rate_count": 0
  },
  "accor-plus": {
   "best": {
@@ -247,7 +277,7 @@
   "current_since": "2026-12-19T05:50:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:20:46Z",
+  "last_checked": "2026-12-21T11:16:37Z",
   "last_status": "ok",
   "name": "ALL Accor+",
   "no_rate_count": 0
@@ -271,31 +301,74 @@
   "current_since": "2026-12-19T05:50:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:21:17Z",
+  "last_checked": "2026-12-21T11:17:09Z",
   "last_status": "ok",
   "name": "Acler",
   "no_rate_count": 0
  },
  "actewagl": {
   "best": {
-   "at": "2026-12-19T05:51:06Z",
+   "at": "2026-12-21T11:17:40Z",
    "unit": "$",
-   "up_to": false,
-   "value": 75.0
+   "up_to": true,
+   "value": 250.0
   },
   "category": "Utilities",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
+    "value": 250.0
+   },
+   "standard": {
+    "unit": "$",
     "value": 75.0
+   },
+   "tiers": [
+    {
+     "label": "New Gas & Electricity Signups",
+     "rate": {
+      "unit": "$",
+      "value": 250.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 75.0
+     }
+    },
+    {
+     "label": "New Electricity Signups",
+     "rate": {
+      "unit": "$",
+      "value": 140.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 45.0
+     }
+    },
+    {
+     "label": "New Gas Signups",
+     "rate": {
+      "unit": "$",
+      "value": 110.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 30.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "$",
+    "value": 250.0
    }
   },
-  "current_since": "2026-12-19T05:51:06Z",
+  "current_since": "2026-12-21T11:17:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:21:48Z",
+  "last_checked": "2026-12-21T11:17:40Z",
   "last_status": "ok",
   "name": "ActewAGL (Econnex)",
   "no_rate_count": 0
@@ -319,7 +392,7 @@
   "current_since": "2026-12-19T05:51:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:22:19Z",
+  "last_checked": "2026-12-21T11:18:11Z",
   "last_status": "ok",
   "name": "Adairs",
   "no_rate_count": 0
@@ -343,7 +416,7 @@
   "current_since": "2026-12-19T05:52:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:22:50Z",
+  "last_checked": "2026-12-21T11:18:41Z",
   "last_status": "ok",
   "name": "Adam & Eve",
   "no_rate_count": 0
@@ -367,7 +440,7 @@
   "current_since": "2026-12-19T05:52:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:23:21Z",
+  "last_checked": "2026-12-21T11:19:12Z",
   "last_status": "ok",
   "name": "adidas",
   "no_rate_count": 0,
@@ -394,7 +467,7 @@
   "current_since": "2026-12-19T05:53:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:23:53Z",
+  "last_checked": "2026-12-21T11:19:44Z",
   "last_status": "ok",
   "name": "Adina Hotels",
   "no_rate_count": 0
@@ -411,14 +484,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 50.0
    }
   },
   "current_since": "2026-12-19T05:53:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:24:24Z",
+  "last_checked": "2026-12-21T11:20:15Z",
   "last_status": "ok",
   "name": "Adobe",
   "no_rate_count": 0
@@ -435,20 +508,33 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "New Adore Beauty Customers",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     }
+    },
+    {
+     "label": "Existing Adore Beauty Customers",
+     "rate": {
+      "unit": "%",
+      "value": 0.5
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T05:54:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:24:55Z",
+  "last_checked": "2026-12-21T11:20:46Z",
   "last_status": "ok",
   "name": "Adore Beauty",
-  "no_rate_count": 0,
-  "terms": [
-   "For a first purchase, sign up to Adore Rewards, check for a live gift-with-purchase minimum, and go through ShopBack Australia before you pay so part of what you spend comes back as Cashback."
-  ]
+  "no_rate_count": 0
  },
  "adrenaline": {
   "best": {
@@ -477,7 +563,7 @@
   "current_since": "2026-12-19T05:54:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:49:59Z",
+  "last_checked": "2026-12-21T11:21:17Z",
   "last_status": "ok",
   "name": "Adrenaline",
   "no_rate_count": 0
@@ -501,7 +587,7 @@
   "current_since": "2026-12-19T05:55:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:50:30Z",
+  "last_checked": "2026-12-21T11:21:48Z",
   "last_status": "ok",
   "name": "Adventure Kings",
   "no_rate_count": 0
@@ -525,7 +611,7 @@
   "current_since": "2026-12-19T05:55:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:51:02Z",
+  "last_checked": "2026-12-21T11:22:19Z",
   "last_status": "ok",
   "name": "Advwin",
   "no_rate_count": 0
@@ -542,20 +628,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.0
    }
   },
   "current_since": "2026-12-19T05:56:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:51:32Z",
+  "last_checked": "2026-12-21T11:22:51Z",
   "last_status": "ok",
   "name": "Aerre",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customer"
-  ]
+  "no_rate_count": 0
  },
  "aesop": {
   "best": {
@@ -576,7 +659,7 @@
   "current_since": "2026-12-19T05:56:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:52:03Z",
+  "last_checked": "2026-12-21T11:23:22Z",
   "last_status": "ok",
   "name": "Aesop",
   "no_rate_count": 0
@@ -608,7 +691,7 @@
   "current_since": "2026-12-19T05:57:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:52:35Z",
+  "last_checked": "2026-12-21T11:23:53Z",
   "last_status": "ok",
   "name": "Aesthetics Rx",
   "no_rate_count": 0
@@ -625,7 +708,7 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 20.0
    },
    "upsized": {
@@ -636,7 +719,7 @@
   "current_since": "2026-12-19T05:57:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:53:05Z",
+  "last_checked": "2026-12-21T11:24:24Z",
   "last_status": "ok",
   "name": "Agoda",
   "no_rate_count": 0
@@ -653,14 +736,14 @@
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
     "value": 65.0
    }
   },
   "current_since": "2026-12-19T05:58:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:53:37Z",
+  "last_checked": "2026-12-21T11:24:55Z",
   "last_status": "ok",
   "name": "ahm via Compare Club",
   "no_rate_count": 0
@@ -677,21 +760,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.0
    }
   },
   "current_since": "2026-12-19T05:58:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:54:08Z",
+  "last_checked": "2026-12-21T11:25:26Z",
   "last_status": "ok",
   "name": "Aid Station",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customer (Non-Tech Products)",
-   "New Customer (Tech Products)"
-  ]
+  "no_rate_count": 0
  },
  "aimn": {
   "best": {
@@ -712,10 +791,10 @@
   "current_since": "2026-12-19T05:59:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:54:40Z",
-  "last_status": "ok",
-  "name": "AIMN",
-  "no_rate_count": 0
+  "last_checked": "2026-12-21T11:25:58Z",
+  "last_status": "no_rate",
+  "name": "Fashion",
+  "no_rate_count": 1
  },
  "aiper": {
   "best": {
@@ -736,7 +815,7 @@
   "current_since": "2026-12-19T05:59:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:55:11Z",
+  "last_checked": "2026-12-21T11:26:29Z",
   "last_status": "ok",
   "name": "Aiper",
   "no_rate_count": 0
@@ -760,7 +839,7 @@
   "current_since": "2026-12-19T06:00:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:55:42Z",
+  "last_checked": "2026-12-21T11:27:00Z",
   "last_status": "ok",
   "name": "Air India",
   "no_rate_count": 0
@@ -784,7 +863,7 @@
   "current_since": "2026-12-19T06:00:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:56:13Z",
+  "last_checked": "2026-12-21T11:27:31Z",
   "last_status": "ok",
   "name": "Air New Zealand",
   "no_rate_count": 0
@@ -801,7 +880,7 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 28.0
    },
    "standard": {
@@ -844,22 +923,21 @@
   "current_since": "2026-12-19T06:01:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:56:43Z",
+  "last_checked": "2026-12-21T11:28:02Z",
   "last_status": "ok",
   "name": "Airalo",
   "no_rate_count": 0,
   "terms": [
-   "New Customer",
-   "Capped at $30 per order",
-   "Airmoney is in-app credit for future Airalo purchases, applied at checkout, with a minimum balance of US$1.00 to use it, and it cannot be used for eSIM renewals."
+   "Capped at $30 per order"
   ]
  },
  "airasiatravel": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:57:14Z",
+  "last_checked": "2026-12-21T11:28:33Z",
   "last_status": "no_rate",
   "name": "AirAsia Travel",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T11:28:33Z"
  },
  "airhub": {
   "best": {
@@ -880,7 +958,7 @@
   "current_since": "2026-12-19T06:02:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:57:45Z",
+  "last_checked": "2026-12-21T11:29:04Z",
   "last_status": "ok",
   "name": "Airhub App",
   "no_rate_count": 0
@@ -904,7 +982,7 @@
   "current_since": "2026-12-19T06:02:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:58:17Z",
+  "last_checked": "2026-12-21T11:29:35Z",
   "last_status": "ok",
   "name": "Airpaz",
   "no_rate_count": 0
@@ -928,17 +1006,10 @@
   "current_since": "2026-12-19T06:03:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:58:47Z",
+  "last_checked": "2026-12-21T11:30:06Z",
   "last_status": "ok",
   "name": "Airtasker",
-  "no_rate_count": 0,
-  "terms": [
-   "Capped at $17.50 per order",
-   {
-    "lead": "Take note",
-    "text": "Earn up to 2.5% cashback on tasks of $100 or more (excluding fees), capped at $17.50 cashback per task."
-   }
-  ]
+  "no_rate_count": 0
  },
  "airwallex": {
   "best": {
@@ -959,7 +1030,7 @@
   "current_since": "2026-12-19T06:03:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:59:19Z",
+  "last_checked": "2026-12-21T11:30:37Z",
   "last_status": "ok",
   "name": "Airwallex",
   "no_rate_count": 0,
@@ -971,10 +1042,7 @@
    {
     "lead": "Deposit & Minimum Balance Requirements:",
     "text": "Maintain a minimum balance of USD 200 (or equivalent value) for at least 30 consecutive calendar days following the qualifying deposit."
-   },
-   "Click through from the ShopBack Airwallex merchant page before signing up so an eligible first transaction earns cashback at the current published amount.",
-   "To qualify you must be a business entity legally incorporated in Australia or New Zealand, start the sign-up from the ShopBack Airwallex page, complete sign-up and KYC approval, and then make a valid first transaction.",
-   "Cashback is listed against the first transaction after sign-up, and the ShopBack exclusions name KYC Submit and KYC Approved as steps that do not pay on their own."
+   }
   ]
  },
  "aje": {
@@ -996,17 +1064,18 @@
   "current_since": "2026-12-19T06:04:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:59:50Z",
+  "last_checked": "2026-12-21T11:31:08Z",
   "last_status": "ok",
   "name": "Aje.",
   "no_rate_count": 0
  },
  "alcohol": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T10:00:21Z",
+  "last_checked": "2026-12-21T11:31:39Z",
   "last_status": "no_rate",
   "name": "Alcohol",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T11:31:39Z"
  },
  "alexandra": {
   "best": {
@@ -1027,7 +1096,7 @@
   "current_since": "2026-12-19T06:05:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T10:00:51Z",
+  "last_checked": "2026-12-21T11:32:10Z",
   "last_status": "ok",
   "name": "Alexandra",
   "no_rate_count": 0
@@ -1044,19 +1113,18 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.0
    }
   },
   "current_since": "2026-12-19T06:06:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T10:01:22Z",
+  "last_checked": "2026-12-21T11:32:41Z",
   "last_status": "ok",
   "name": "AliExpress",
   "no_rate_count": 0,
   "terms": [
-   "Capped at $50 per order",
    {
     "lead": "AliExpress terms and conditions",
     "text": "Cashback is capped at $50 per transaction."
@@ -1064,9 +1132,7 @@
    {
     "lead": "AliExpress terms and conditions",
     "text": "Ensure that you confirm your order is received to get Cashback within 90 days."
-   },
-   "Does AliExpress offer new user discounts for Australian buyers?",
-   "A good first order pairs the new-user coupon with a live platform coupon during a sale window (11.11, 6.18, Black Friday)."
+   }
   ]
  },
  "alinta-energy": {
@@ -37279,7 +37345,7 @@
   "current_since": "2026-12-20T09:06:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:06:05Z",
+  "last_checked": "2026-12-21T11:02:06Z",
   "last_status": "ok",
   "name": "Yamazaki Home",
   "no_rate_count": 0
@@ -37311,7 +37377,7 @@
   "current_since": "2026-12-20T09:06:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:06:36Z",
+  "last_checked": "2026-12-21T11:02:38Z",
   "last_status": "ok",
   "name": "Yarra Trail",
   "no_rate_count": 0
@@ -37335,7 +37401,7 @@
   "current_since": "2026-12-20T09:07:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:07:08Z",
+  "last_checked": "2026-12-21T11:03:09Z",
   "last_status": "ok",
   "name": "yd AU",
   "no_rate_count": 0
@@ -37352,14 +37418,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 6.0
    }
   },
   "current_since": "2026-12-20T09:07:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:07:39Z",
+  "last_checked": "2026-12-21T11:03:40Z",
   "last_status": "ok",
   "name": "Yeltuor",
   "no_rate_count": 0
@@ -37376,20 +37442,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 12.0
    }
   },
   "current_since": "2026-12-20T09:08:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:08:11Z",
+  "last_checked": "2026-12-21T11:04:11Z",
   "last_status": "ok",
   "name": "Yes Chef Meals",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customer"
-  ]
+  "no_rate_count": 0
  },
  "yesstyle-com": {
   "best": {
@@ -37403,20 +37466,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.0
    }
   },
   "current_since": "2026-12-20T09:08:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:08:42Z",
+  "last_checked": "2026-12-21T11:04:42Z",
   "last_status": "ok",
   "name": "YesStyle.com",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customer"
-  ]
+  "no_rate_count": 0
  },
  "yinahla": {
   "best": {
@@ -37437,7 +37497,7 @@
   "current_since": "2026-12-20T09:09:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:09:14Z",
+  "last_checked": "2026-12-21T11:05:12Z",
   "last_status": "ok",
   "name": "Yinahla",
   "no_rate_count": 0
@@ -37461,7 +37521,7 @@
   "current_since": "2026-12-20T09:09:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:09:45Z",
+  "last_checked": "2026-12-21T11:05:44Z",
   "last_status": "ok",
   "name": "Ying'nFlo (Hong Kong)",
   "no_rate_count": 0
@@ -37484,7 +37544,7 @@
   "current_since": "2026-12-20T09:10:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:10:17Z",
+  "last_checked": "2026-12-21T11:06:15Z",
   "last_status": "ok",
   "name": "Yolova",
   "no_rate_count": 0
@@ -37508,7 +37568,7 @@
   "current_since": "2026-12-20T09:10:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:10:48Z",
+  "last_checked": "2026-12-21T11:06:47Z",
   "last_status": "ok",
   "name": "YOOX",
   "no_rate_count": 0
@@ -37532,7 +37592,7 @@
   "current_since": "2026-12-20T09:11:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:11:19Z",
+  "last_checked": "2026-12-21T11:07:18Z",
   "last_status": "ok",
   "name": "Yosuda Bikes",
   "no_rate_count": 0
@@ -37549,23 +37609,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 18.0
    }
   },
   "current_since": "2026-12-20T09:11:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:11:51Z",
+  "last_checked": "2026-12-21T11:07:48Z",
   "last_status": "ok",
   "name": "Youfoodz",
-  "no_rate_count": 0,
-  "terms": [
-   "Orders through duplicate accounts are reversed immediately, so do not open a second account to chase the new customer rate.",
-   "HelloFresh sends ingredients and recipe cards to cook, and its ShopBack Cashback is first box only on Classic, Family and Veggie boxes for new customers or those cancelled at least 6 months.",
-   "QuiteLike is Aussie-owned and mixes Cook meal kits with Heat ready-to-heat meals in one box, with Flybuys points on every dollar and ShopBack Cashback for new customers or accounts inactive for more than twelve months.",
-   "Can I open a second Youfoodz account to get the new customer rate?"
-  ]
+  "no_rate_count": 0
  },
  "youi": {
   "best": {
@@ -37586,7 +37640,7 @@
   "current_since": "2026-12-20T09:12:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:12:23Z",
+  "last_checked": "2026-12-21T11:08:19Z",
   "last_status": "ok",
   "name": "Youi Insurance",
   "no_rate_count": 0
@@ -37633,7 +37687,7 @@
   "current_since": "2026-12-20T09:12:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:12:54Z",
+  "last_checked": "2026-12-21T11:08:50Z",
   "last_status": "ok",
   "name": "YSL Beauty",
   "no_rate_count": 0,
@@ -37668,7 +37722,7 @@
   "current_since": "2026-12-20T09:13:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:13:26Z",
+  "last_checked": "2026-12-21T11:09:22Z",
   "last_status": "ok",
   "name": "Zamels",
   "no_rate_count": 0
@@ -37692,7 +37746,7 @@
   "current_since": "2026-12-20T09:13:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:13:57Z",
+  "last_checked": "2026-12-21T11:09:53Z",
   "last_status": "ok",
   "name": "Zeelool",
   "no_rate_count": 0
@@ -37716,17 +37770,17 @@
   "current_since": "2026-12-20T09:14:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:14:30Z",
+  "last_checked": "2026-12-21T11:10:24Z",
   "last_status": "ok",
   "name": "Ziera",
   "no_rate_count": 0
  },
  "zoom-lite": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:15:02Z",
+  "last_checked": "2026-12-21T11:10:55Z",
   "last_status": "no_rate",
   "name": "Zoomlite",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "zoom-travel-insurance": {
   "best": {
@@ -37747,7 +37801,7 @@
   "current_since": "2026-12-20T09:15:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-20T09:15:34Z",
+  "last_checked": "2026-12-21T11:11:26Z",
   "last_status": "ok",
   "name": "Zoom Travel Insurance",
   "no_rate_count": 0
