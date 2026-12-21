@@ -3846,124 +3846,795 @@
   ]
  },
  "ebay": {
+  "best": {
+   "at": "2026-12-21T09:10:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T09:10:45Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/eBay/"
+  "last_checked": "2026-12-21T09:10:45Z",
+  "last_status": "ok",
+  "name": "eBay",
+  "no_rate_count": 0,
+  "path": "/shopping/eBay/",
+  "terms": [
+   "Earn 1% back on most winning bids and BINs (excludes eBay Motors, gold, coins, bullion, cash, some gift cards and electronics, eBay Real Estate, eBay Charity items, eBay Business, and bids placed with a sniping service) "
+  ]
  },
  "ecampus": {
+  "best": {
+   "at": "2026-12-21T09:11:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:11:36Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ecampus/"
+  "last_checked": "2026-12-21T09:11:36Z",
+  "last_status": "ok",
+  "name": "eCampus.com",
+  "no_rate_count": 0,
+  "path": "/shopping/ecampus/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "ecotricbike": {
+  "best": {
+   "at": "2026-12-21T09:12:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:12:26Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/EcotricBike/"
+  "last_checked": "2026-12-21T09:12:26Z",
+  "last_status": "ok",
+  "name": "Ecotric Bike",
+  "no_rate_count": 0,
+  "path": "/shopping/EcotricBike/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "ecreamery": {
+  "best": {
+   "at": "2026-12-21T09:13:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:13:17Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/eCreamery/"
+  "last_checked": "2026-12-21T09:13:17Z",
+  "last_status": "ok",
+  "name": "eCreamery",
+  "no_rate_count": 0,
+  "path": "/shopping/eCreamery/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "ecresearch": {
+  "best": {
+   "at": "2026-12-21T09:14:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T09:14:07Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ECResearch/"
+  "last_checked": "2026-12-21T09:14:07Z",
+  "last_status": "ok",
+  "name": "EC Research",
+  "no_rate_count": 0,
+  "path": "/shopping/ECResearch/",
+  "terms": [
+   "Earn 10% cash back on purchases."
+  ]
  },
  "elephantstock": {
   "first_seen": "2026-12-21T03:39:53Z",
+  "last_checked": "2026-12-21T09:14:58Z",
+  "last_status": "no_rate",
+  "name": "ElephantStock",
+  "no_rate_count": 1,
   "path": "/shopping/ElephantStock/"
  },
  "elfcosmetics": {
+  "best": {
+   "at": "2026-12-21T09:15:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:15:48Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ElfCosmetics/"
+  "last_checked": "2026-12-21T09:15:48Z",
+  "last_status": "ok",
+  "name": "E.L.F. Cosmetics",
+  "no_rate_count": 0,
+  "path": "/shopping/ElfCosmetics/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "elimidrol": {
+  "best": {
+   "at": "2026-12-21T09:16:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:16:39Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Elimidrol/"
+  "last_checked": "2026-12-21T09:16:39Z",
+  "last_status": "ok",
+  "name": "Elimidrol",
+  "no_rate_count": 0,
+  "path": "/shopping/Elimidrol/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "entertainmentbook": {
+  "best": {
+   "at": "2026-12-21T09:17:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T09:17:29Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/EntertainmentBook/"
+  "last_checked": "2026-12-21T09:17:29Z",
+  "last_status": "ok",
+  "name": "Entertainment Book",
+  "no_rate_count": 0,
+  "path": "/shopping/EntertainmentBook/",
+  "terms": [
+   "Earn 8% back on purchases."
+  ]
  },
  "epres": {
+  "best": {
+   "at": "2026-12-21T09:18:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:18:20Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Epres/"
+  "last_checked": "2026-12-21T09:18:20Z",
+  "last_status": "ok",
+  "name": "Epres",
+  "no_rate_count": 0,
+  "path": "/shopping/Epres/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "epson": {
+  "best": {
+   "at": "2026-12-21T09:19:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T09:19:10Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Epson/"
+  "last_checked": "2026-12-21T09:19:10Z",
+  "last_status": "ok",
+  "name": "Epson",
+  "no_rate_count": 0,
+  "path": "/shopping/Epson/",
+  "terms": [
+   "Earn 1% back on purchases."
+  ]
  },
  "equestriancollections": {
+  "best": {
+   "at": "2026-12-21T09:20:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T09:20:01Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/EquestrianCollections/"
+  "last_checked": "2026-12-21T09:20:01Z",
+  "last_status": "ok",
+  "name": "Equestrian Collections",
+  "no_rate_count": 0,
+  "path": "/shopping/EquestrianCollections/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "eraorganics": {
+  "best": {
+   "at": "2026-12-21T09:20:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:20:51Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/EraOrganics/"
+  "last_checked": "2026-12-21T09:20:51Z",
+  "last_status": "ok",
+  "name": "Era Organics",
+  "no_rate_count": 0,
+  "path": "/shopping/EraOrganics/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "erincondren": {
+  "best": {
+   "at": "2026-12-21T09:21:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:21:42Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/ErinCondren/"
+  "last_checked": "2026-12-21T09:21:42Z",
+  "last_status": "ok",
+  "name": "Erin Condren",
+  "no_rate_count": 0,
+  "path": "/shopping/ErinCondren/",
+  "terms": [
+   "Earn 3% cash back on purchases."
+  ]
  },
  "esigns": {
+  "best": {
+   "at": "2026-12-21T09:22:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:22:32Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/eSigns/"
+  "last_checked": "2026-12-21T09:22:32Z",
+  "last_status": "ok",
+  "name": "eSigns",
+  "no_rate_count": 0,
+  "path": "/shopping/eSigns/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "ethelmchocolates": {
+  "best": {
+   "at": "2026-12-21T09:23:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T09:23:23Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/EthelMChocolates/"
+  "last_checked": "2026-12-21T09:23:23Z",
+  "last_status": "ok",
+  "name": "Ethel M. Chocolates",
+  "no_rate_count": 0,
+  "path": "/shopping/EthelMChocolates/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "etnies": {
+  "best": {
+   "at": "2026-12-21T09:24:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T09:24:13Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/etnies/"
+  "last_checked": "2026-12-21T09:24:13Z",
+  "last_status": "ok",
+  "name": "Etnies",
+  "no_rate_count": 0,
+  "path": "/shopping/etnies/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "etudewines": {
+  "best": {
+   "at": "2026-12-21T09:25:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T09:25:04Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/EtudeWines/"
+  "last_checked": "2026-12-21T09:25:04Z",
+  "last_status": "ok",
+  "name": "Etude Wines",
+  "no_rate_count": 0,
+  "path": "/shopping/EtudeWines/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "eventticketscenter": {
+  "best": {
+   "at": "2026-12-21T09:25:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T09:25:54Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/EventTicketsCenter/"
+  "last_checked": "2026-12-21T09:25:54Z",
+  "last_status": "ok",
+  "name": "Event Tickets Center",
+  "no_rate_count": 0,
+  "path": "/shopping/EventTicketsCenter/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "evolvefitwear": {
+  "best": {
+   "at": "2026-12-21T09:26:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T09:26:45Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/EvolveFitWear/"
+  "last_checked": "2026-12-21T09:26:45Z",
+  "last_status": "ok",
+  "name": "Evolve Fit Wear",
+  "no_rate_count": 0,
+  "path": "/shopping/EvolveFitWear/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "expedia": {
+  "best": {
+   "at": "2026-12-21T09:27:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T09:27:35Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Expedia/"
+  "last_checked": "2026-12-21T09:27:35Z",
+  "last_status": "ok",
+  "name": "Expedia",
+  "no_rate_count": 0,
+  "path": "/shopping/Expedia/",
+  "terms": [
+   "Earn 2% back on completed hotels and activities, 1% on vacation rentals and packages."
+  ]
  },
  "eyebuydirect": {
+  "best": {
+   "at": "2026-12-21T09:28:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T09:28:26Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/EyeBuyDirect/"
+  "last_checked": "2026-12-21T09:28:26Z",
+  "last_status": "ok",
+  "name": "EyeBuyDirect",
+  "no_rate_count": 0,
+  "path": "/shopping/EyeBuyDirect/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "eyeglasses": {
+  "best": {
+   "at": "2026-12-21T09:29:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T09:29:16Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Eyeglasses/"
+  "last_checked": "2026-12-21T09:29:16Z",
+  "last_status": "ok",
+  "name": "Eyeglasses.com",
+  "no_rate_count": 0,
+  "path": "/shopping/Eyeglasses/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "fabcbd": {
+  "best": {
+   "at": "2026-12-21T09:30:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T09:30:06Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FABCBD/"
+  "last_checked": "2026-12-21T09:30:06Z",
+  "last_status": "ok",
+  "name": "FAB CBD",
+  "no_rate_count": 0,
+  "path": "/shopping/FABCBD/",
+  "terms": [
+   "Earn 20% back on purchases."
+  ]
  },
  "fabletics": {
+  "best": {
+   "at": "2026-12-21T09:30:57Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 10.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T09:30:57Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Fabletics/"
+  "last_checked": "2026-12-21T09:30:57Z",
+  "last_status": "ok",
+  "name": "Fabletics",
+  "no_rate_count": 0,
+  "path": "/shopping/Fabletics/",
+  "terms": [
+   "Earn $10 cash back with a VIP Signup purchase."
+  ]
  },
  "factoryoutletstore": {
+  "best": {
+   "at": "2026-12-21T09:31:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T09:31:48Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FactoryOutletStore/"
+  "last_checked": "2026-12-21T09:31:48Z",
+  "last_status": "ok",
+  "name": "FactoryOutletStore.com",
+  "no_rate_count": 0,
+  "path": "/shopping/FactoryOutletStore/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "fansedge": {
+  "best": {
+   "at": "2026-12-21T09:32:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T09:32:38Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FansEdge/"
+  "last_checked": "2026-12-21T09:32:38Z",
+  "last_status": "ok",
+  "name": "Fans Edge",
+  "no_rate_count": 0,
+  "path": "/shopping/FansEdge/",
+  "terms": [
+   "Earn 4% back on purchases. (excludes Topps Cards and clearance)"
+  ]
  },
  "fatbraintoys": {
+  "best": {
+   "at": "2026-12-21T09:33:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T09:33:28Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FatBrainToys/"
+  "last_checked": "2026-12-21T09:33:28Z",
+  "last_status": "ok",
+  "name": "Fat Brain Toys",
+  "no_rate_count": 0,
+  "path": "/shopping/FatBrainToys/",
+  "terms": [
+   "Earn 3% cash back on purchases!"
+  ]
  },
  "fathead": {
+  "best": {
+   "at": "2026-12-21T09:34:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T09:34:19Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Fathead/"
+  "last_checked": "2026-12-21T09:34:19Z",
+  "last_status": "ok",
+  "name": "Fathead",
+  "no_rate_count": 0,
+  "path": "/shopping/Fathead/",
+  "terms": [
+   "Earn 1% back on purchases."
+  ]
  },
  "favorsbyserendipity": {
+  "best": {
+   "at": "2026-12-21T09:35:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T09:35:09Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FavorsbySerendipity/"
+  "last_checked": "2026-12-21T09:35:09Z",
+  "last_status": "ok",
+  "name": "Favors by Serendipity",
+  "no_rate_count": 0,
+  "path": "/shopping/FavorsbySerendipity/",
+  "terms": [
+   "Earn 6% back on purchases."
+  ]
  },
  "fedexoffice": {
   "first_seen": "2026-12-21T03:39:53Z",
