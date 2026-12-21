@@ -4,16 +4,17 @@
  "hold_until": "2026-12-21T11:14:30Z",
  "last_ok": "2026-12-21T07:38:54Z",
  "last_run": {
-  "changed": 0,
-  "checked": 0,
-  "detail": "403 on https://www.shopback.my/robots.txt",
+  "changed": 5,
+  "checked": 40,
   "errors": 0,
-  "finished": "2026-12-21T10:14:30Z",
+  "finished": "2026-12-21T12:29:14Z",
+  "listed": 149,
+  "listed_moved": 2,
   "new_stores": 0,
-  "no_rate": 0,
-  "requests": 1,
-  "result": "blocked",
-  "started": "2026-12-21T10:14:30Z"
+  "no_rate": 35,
+  "requests": 43,
+  "result": "layout",
+  "started": "2026-12-21T12:02:21Z"
  },
  "refusals_in_a_row": 1,
  "sitemap_fetched": "2026-12-21T03:39:43Z"
