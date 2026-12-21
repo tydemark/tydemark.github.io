@@ -3651,67 +3651,235 @@
   "no_rate_count": 1
  },
  "famsy-mall": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:01:12Z",
+  "last_status": "no_rate",
+  "name": "FAMSY MALL",
+  "no_rate_count": 1
  },
  "fana-couture": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:01:51Z",
+  "last_status": "no_rate",
+  "name": "Fana Couture",
+  "no_rate_count": 1
  },
  "fanatical": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T15:02:30Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T15:02:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:02:30Z",
+  "last_status": "ok",
+  "name": "Fanatical",
+  "no_rate_count": 0
  },
  "fareastflora": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:03:09Z",
+  "last_status": "no_rate",
+  "name": "FarEastFlora",
+  "no_rate_count": 1
  },
  "farfallamode": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:03:48Z",
+  "last_status": "no_rate",
+  "name": "FarfallaMode",
+  "no_rate_count": 1
  },
  "farfetch": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T15:04:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.2
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-21T15:04:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:04:28Z",
+  "last_status": "ok",
+  "name": "Farfetch",
+  "no_rate_count": 0
  },
  "fashrevo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:05:07Z",
+  "last_status": "no_rate",
+  "name": "FashRevo",
+  "no_rate_count": 1
  },
  "fast-goods-group": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:05:45Z",
+  "last_status": "no_rate",
+  "name": "Fast Goods Group",
+  "no_rate_count": 1
  },
  "fatberry": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:06:25Z",
+  "last_status": "no_rate",
+  "name": "Stores Malaysia - Online Shopping Discounts & Vouchers",
+  "no_rate_count": 1
  },
  "fatina-couture": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:07:03Z",
+  "last_status": "no_rate",
+  "name": "Fatina Couture",
+  "no_rate_count": 1
  },
  "fatyra": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:07:42Z",
+  "last_status": "no_rate",
+  "name": "Fatyra",
+  "no_rate_count": 1
  },
  "favful": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T15:08:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T15:08:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:08:21Z",
+  "last_status": "ok",
+  "name": "Favful",
+  "no_rate_count": 0
  },
  "felancy-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:09:00Z",
+  "last_status": "no_rate",
+  "name": "Felancy",
+  "no_rate_count": 1
  },
  "fellas-store": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:09:39Z",
+  "last_status": "no_rate",
+  "name": "Fellas.Store",
+  "no_rate_count": 1
  },
  "femmenistamy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:10:18Z",
+  "last_status": "no_rate",
+  "name": "FemmenistaMY",
+  "no_rate_count": 1
  },
  "fever": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:10:57Z",
+  "last_status": "no_rate",
+  "name": "Fever",
+  "no_rate_count": 1
  },
  "fifarasol": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:11:35Z",
+  "last_status": "no_rate",
+  "name": "Fifarasol",
+  "no_rate_count": 1
  },
  "finest-touch": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:12:13Z",
+  "last_status": "no_rate",
+  "name": "Finest Touch",
+  "no_rate_count": 1
  },
  "fipper-slipper": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:12:52Z",
+  "last_status": "no_rate",
+  "name": "Fipper Slipper",
+  "no_rate_count": 1
  },
  "firefly": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T15:13:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T15:13:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:13:30Z",
+  "last_status": "ok",
+  "name": "Firefly Airlines",
+  "no_rate_count": 0
  },
  "fiziwoo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:14:09Z",
+  "last_status": "no_rate",
+  "name": "Fiziwoo",
+  "no_rate_count": 1
  },
  "flower-advisor": {
   "best": {
@@ -3738,7 +3906,44 @@
   "no_rate_count": 0
  },
  "focus-point": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T15:14:48Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T15:14:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:14:48Z",
+  "last_status": "ok",
+  "name": "Focus Point",
+  "no_rate_count": 0
  },
  "foodpanda": {
   "best": {
@@ -3768,46 +3973,136 @@
   ]
  },
  "foot-locker": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:15:27Z",
+  "last_status": "no_rate",
+  "name": "Foot Locker Malaysia Sdn Bhd",
+  "no_rate_count": 1
  },
  "foreo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T15:16:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T15:16:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:16:06Z",
+  "last_status": "ok",
+  "name": "FOREO",
+  "no_rate_count": 0
  },
  "fotile-marketing-sdn-bhd": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:16:45Z",
+  "last_status": "no_rate",
+  "name": "Fotile Marketing Sdn Bhd",
+  "no_rate_count": 1
  },
  "fruitsmore": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:17:24Z",
+  "last_status": "no_rate",
+  "name": "FruitsMore",
+  "no_rate_count": 1
  },
  "fugeelah": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:18:02Z",
+  "last_status": "no_rate",
+  "name": "Fugeelah",
+  "no_rate_count": 1
  },
  "fulry": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:18:41Z",
+  "last_status": "no_rate",
+  "name": "Fulry",
+  "no_rate_count": 1
  },
  "furniture-direct": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:19:20Z",
+  "last_status": "no_rate",
+  "name": "Furniture Direct",
+  "no_rate_count": 1
  },
  "fustaann": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:19:59Z",
+  "last_status": "no_rate",
+  "name": "FUSTAANN",
+  "no_rate_count": 1
  },
  "futuristic-lock": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:20:38Z",
+  "last_status": "no_rate",
+  "name": "Futuristic Lock",
+  "no_rate_count": 1
  },
  "fuzana-mokhtaza": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:21:16Z",
+  "last_status": "no_rate",
+  "name": "Fuzana Mokhtaza",
+  "no_rate_count": 1
  },
  "gaias-home": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:21:54Z",
+  "last_status": "no_rate",
+  "name": "Gaias Home",
+  "no_rate_count": 1
  },
  "gardenofwellness-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T15:22:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T15:22:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:22:33Z",
+  "last_status": "ok",
+  "name": "Garden of Wellness",
+  "no_rate_count": 0
  },
  "gastreaux": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:23:11Z",
+  "last_status": "no_rate",
+  "name": "Gastreaux",
+  "no_rate_count": 1
  },
  "gbu-jbl-harman": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:23:49Z",
+  "last_status": "no_rate",
+  "name": "GBU (JBL Harman)",
+  "no_rate_count": 1
  },
  "gdeal": {
   "best": {
@@ -3834,13 +4129,42 @@
   "no_rate_count": 0
  },
  "getyourguide": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T15:24:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T15:24:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:24:28Z",
+  "last_status": "ok",
+  "name": "GetYourGuide",
+  "no_rate_count": 0
  },
  "gintell": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:25:06Z",
+  "last_status": "no_rate",
+  "name": "Gintell",
+  "no_rate_count": 1
  },
  "gl-play-by-gamuda-land": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:25:45Z",
+  "last_status": "no_rate",
+  "name": "SplashMania Waterpark (GL Play by Gamuda Land)",
+  "no_rate_count": 1
  },
  "gmo-research": {
   "best": {
@@ -3867,7 +4191,11 @@
   "no_rate_count": 0
  },
  "gnubkins": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T15:26:24Z",
+  "last_status": "no_rate",
+  "name": "GNUBKINS",
+  "no_rate_count": 1
  },
  "go-city": {
   "first_seen": "2026-12-21T03:39:43Z"
