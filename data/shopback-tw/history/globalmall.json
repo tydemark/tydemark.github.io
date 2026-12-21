@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T11:13:17Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "tiers": [
+   {
+    "label": "居家生活、親子玩具、服飾配件、生活休閒、讀本好書",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   },
+   {
+    "label": "美食保健",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "美妝保養",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-21T11:13:17Z"
+ }
+]

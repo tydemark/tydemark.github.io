@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T11:25:05Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "tiers": [
+   {
+    "label": "Fashion & Shoes",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "全館商品 (部分商品除外)",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Jewellery & Watches",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.5
+    }
+   }
+  ],
+  "to": "2026-12-21T11:25:05Z"
+ }
+]
