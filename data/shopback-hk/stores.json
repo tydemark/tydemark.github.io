@@ -491,73 +491,556 @@
   "no_rate_count": 0
  },
  "arabianadventures": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:23:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:23:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:23:38Z",
+  "last_status": "ok",
+  "name": "Arabian Adventures",
+  "no_rate_count": 0
  },
  "arena": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:24:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:24:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:24:17Z",
+  "last_status": "ok",
+  "name": "Arena",
+  "no_rate_count": 0
  },
  "ashford": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:24:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:24:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:24:56Z",
+  "last_status": "ok",
+  "name": "Ashford",
+  "no_rate_count": 0
  },
  "asus": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:25:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "電子產品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:25:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:25:35Z",
+  "last_status": "ok",
+  "name": "ASUS 華碩",
+  "no_rate_count": 0
  },
  "auras": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:26:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "保險",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T04:26:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:26:14Z",
+  "last_status": "ok",
+  "name": "Auras Insurance",
+  "no_rate_count": 0
  },
  "ausupreme": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:26:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T04:26:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:26:52Z",
+  "last_status": "ok",
+  "name": "AUSupreme (澳至尊)",
+  "no_rate_count": 0
  },
  "avene": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:27:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "美容服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T04:27:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:27:31Z",
+  "last_status": "ok",
+  "name": "Avene",
+  "no_rate_count": 0
  },
  "axa-home": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:28:10Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "保險",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T04:28:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:28:10Z",
+  "last_status": "ok",
+  "name": "AXA Home Insurance (AXA家居保險購買)",
+  "no_rate_count": 0
  },
  "axa-travel": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:28:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T04:28:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:28:50Z",
+  "last_status": "ok",
+  "name": "AXA Travel Insurance (AXA安盛旅遊保險)",
+  "no_rate_count": 0
  },
  "babbel": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:29:28Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 340.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 340.0
+   }
+  },
+  "current_since": "2026-12-21T04:29:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:29:28Z",
+  "last_status": "ok",
+  "name": "Babbel",
+  "no_rate_count": 0
  },
  "banyantreebintan": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:30:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:30:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:30:07Z",
+  "last_status": "ok",
+  "name": "Banyan Tree Bintan",
+  "no_rate_count": 0
  },
  "base-blu": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:30:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:30:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:30:46Z",
+  "last_status": "ok",
+  "name": "BASE BLU",
+  "no_rate_count": 0
  },
  "bauhaus": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:31:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T04:31:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:31:25Z",
+  "last_status": "ok",
+  "name": "Bauhaus HK",
+  "no_rate_count": 0
  },
  "berjayahotel": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:32:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:32:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:32:04Z",
+  "last_status": "ok",
+  "name": "Berjaya Hotels & Resorts",
+  "no_rate_count": 0
  },
  "bernardellistores": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:32:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:32:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:32:42Z",
+  "last_status": "ok",
+  "name": "Bernardelli Store",
+  "no_rate_count": 0
  },
  "bhk": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:33:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.45
+  },
+  "category": "美容服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.45
+   }
+  },
+  "current_since": "2026-12-21T04:33:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:33:21Z",
+  "last_status": "ok",
+  "name": "BHK's",
+  "no_rate_count": 0
  },
  "bloomingdale": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:34:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T04:34:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:34:02Z",
+  "last_status": "ok",
+  "name": "Bloomingdale's",
+  "no_rate_count": 0
  },
  "bobbi-brown": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:34:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:34:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:34:41Z",
+  "last_status": "ok",
+  "name": "Bobbi Brown",
+  "no_rate_count": 0
  },
  "bocgi": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:35:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.0
+   }
+  },
+  "current_since": "2026-12-21T04:35:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:35:20Z",
+  "last_status": "ok",
+  "name": "BOCGI 環宇遨翔旅遊保障計劃",
+  "no_rate_count": 0
  },
  "bocgi-gostudy": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:35:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.0
+  },
+  "category": "保險",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.0
+   }
+  },
+  "current_since": "2026-12-21T04:35:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:35:58Z",
+  "last_status": "ok",
+  "name": "BOCGI 中銀集團學宜無憂留學保險",
+  "no_rate_count": 0
  },
  "bocgi-house": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:36:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.0
+  },
+  "category": "保險",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.0
+   }
+  },
+  "current_since": "2026-12-21T04:36:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:36:37Z",
+  "last_status": "ok",
+  "name": "BOCGI 中銀集團周全家居綜合險",
+  "no_rate_count": 0
  },
  "bocgi-smarthelper": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:37:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.0
+  },
+  "category": "保險",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.0
+   }
+  },
+  "current_since": "2026-12-21T04:37:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:37:16Z",
+  "last_status": "ok",
+  "name": "BOCGI 中銀集團智幫手家傭保障計劃",
+  "no_rate_count": 0
  },
  "bonjour-global": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:37:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.25
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.25
+   }
+  },
+  "current_since": "2026-12-21T04:37:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:37:55Z",
+  "last_status": "ok",
+  "name": "Bonjour Global Cosmetics and Beauty",
+  "no_rate_count": 0
  },
  "booking-com": {
   "best": {
@@ -584,55 +1067,429 @@
   "no_rate_count": 0
  },
  "bowtie": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:38:34Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 750.0
+  },
+  "category": "保險",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 750.0
+   }
+  },
+  "current_since": "2026-12-21T04:38:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:38:34Z",
+  "last_status": "ok",
+  "name": "Bowtie Life Insurance 保泰人壽",
+  "no_rate_count": 0
  },
  "calvin-klein": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:39:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:39:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:39:13Z",
+  "last_status": "ok",
+  "name": "Calvin Klein",
+  "no_rate_count": 0
  },
  "camper": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:39:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:39:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:39:51Z",
+  "last_status": "ok",
+  "name": "Camper",
+  "no_rate_count": 0
  },
  "carrie-elizabeth": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:40:29Z",
+  "last_status": "gone",
+  "parked_until": "2027-01-20T04:40:29Z"
  },
  "casablanca": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:41:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "家品傢俬",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:41:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:41:09Z",
+  "last_status": "ok",
+  "name": "Casablanca",
+  "no_rate_count": 0
  },
  "casetify": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:41:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "生活用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:41:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:41:47Z",
+  "last_status": "ok",
+  "name": "CASETiFY",
+  "no_rate_count": 0
  },
  "catalo": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:42:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:42:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:42:26Z",
+  "last_status": "ok",
+  "name": "CATALO 家得路",
+  "no_rate_count": 0
  },
  "catalog": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:43:06Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   },
+   "tiers": [
+    {
+     "label": "所有品牌 (除精選品牌)",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "精選品牌 (請看明細列表)",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    },
+    {
+     "label": "電子禮品卡",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:43:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:43:06Z",
+  "last_status": "ok",
+  "name": "Catalog",
+  "no_rate_count": 0
  },
  "cath-kidston": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:43:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-21T04:43:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:43:44Z",
+  "last_status": "ok",
+  "name": "Cath Kidston",
+  "no_rate_count": 0
  },
  "caudalie": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:44:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "美容服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:44:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:44:23Z",
+  "last_status": "ok",
+  "name": "Caudalie",
+  "no_rate_count": 0
  },
  "ccbadxq": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:45:02Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 250.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 250.0
+   }
+  },
+  "current_since": "2026-12-21T04:45:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:45:02Z",
+  "last_status": "ok",
+  "name": "CCBA「低息清」結餘轉戶計畫",
+  "no_rate_count": 0
  },
  "ccbahxj": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:45:40Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 250.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 250.0
+   }
+  },
+  "current_since": "2026-12-21T04:45:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:45:40Z",
+  "last_status": "ok",
+  "name": "CCBA 「好現金」私人分期貸款",
+  "no_rate_count": 0
  },
  "champion": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:46:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T04:46:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:46:20Z",
+  "last_status": "ok",
+  "name": "Champion",
+  "no_rate_count": 0
  },
  "charles-and-keith": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:46:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T04:46:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:46:58Z",
+  "last_status": "ok",
+  "name": "Charles & Keith",
+  "no_rate_count": 0
  },
  "cheapoair": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:47:37Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 130.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 130.0
+   }
+  },
+  "current_since": "2026-12-21T04:47:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:47:37Z",
+  "last_status": "ok",
+  "name": "CheapOair",
+  "no_rate_count": 0
  },
  "chemist-warehouse": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:48:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T04:48:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:48:15Z",
+  "last_status": "ok",
+  "name": "Chemist Warehouse",
+  "no_rate_count": 0
  },
  "chevignon": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:48:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T04:48:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:48:55Z",
+  "last_status": "ok",
+  "name": "Chevignon",
+  "no_rate_count": 0
  },
  "chickslifestyle": {
   "first_seen": "2026-12-21T03:39:45Z"
