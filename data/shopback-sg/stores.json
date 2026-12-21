@@ -347,7 +347,7 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 20.0
    },
    "upsized": {
@@ -358,7 +358,7 @@
   "current_since": "2026-12-19T03:45:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:15:32Z",
+  "last_checked": "2026-12-21T10:17:19Z",
   "last_status": "ok",
   "name": "Agoda",
   "no_rate_count": 0
@@ -390,7 +390,7 @@
   "current_since": "2026-12-19T03:46:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:16:49Z",
+  "last_checked": "2026-12-21T10:18:22Z",
   "last_status": "ok",
   "name": "Air India",
   "no_rate_count": 0
@@ -418,17 +418,10 @@
   "current_since": "2026-12-19T03:46:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:17:28Z",
+  "last_checked": "2026-12-21T10:19:26Z",
   "last_status": "ok",
   "name": "Airalo",
-  "no_rate_count": 0,
-  "terms": [
-   "Airalo's own first-order discount, headline Black Friday and Cyber Monday windows, and Airmoney credit rebates are the primary savings levers.",
-   "Airalo issues its own promo codes around newsletter signup, first-order welcome offers, Black Friday and Cyber Monday windows and seasonal travel promos.",
-   "Users earn Airmoney through Airalo Referrals (referring a new sign-up who buys their first eSIM), and Airmoney can then be redeemed against future eSIM plan purchases inside the Airalo app or web checkout.",
-   "Airalo also runs a first-order welcome offer and Black Friday and Cyber Monday deals.",
-   "Airalo Referrals credit both the referrer and the new sign-up with Airmoney in their Airalo accounts once the referred user buys their first eSIM."
-  ]
+  "no_rate_count": 0
  },
  "airasia-travel": {
   "best": {
@@ -449,7 +442,7 @@
   "current_since": "2026-12-19T03:47:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:18:06Z",
+  "last_checked": "2026-12-21T10:20:30Z",
   "last_status": "ok",
   "name": "AirAsia Travel",
   "no_rate_count": 0
@@ -473,7 +466,7 @@
   "current_since": "2026-12-19T03:47:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:18:45Z",
+  "last_checked": "2026-12-21T10:21:35Z",
   "last_status": "ok",
   "name": "Airbnb",
   "no_rate_count": 0
@@ -497,7 +490,7 @@
   "current_since": "2026-12-19T03:48:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:49:03Z",
+  "last_checked": "2026-12-21T10:22:38Z",
   "last_status": "ok",
   "name": "Airpaz",
   "no_rate_count": 0
@@ -521,12 +514,11 @@
   "current_since": "2026-12-19T03:48:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:49:42Z",
+  "last_checked": "2026-12-21T10:23:43Z",
   "last_status": "ok",
   "name": "Airwallex",
   "no_rate_count": 0,
   "terms": [
-   "USD 1,000 fund-in within 30 days of KYC-Approval and hold USD 200 for 30 days",
    {
     "lead": "Airwallex terms and conditions",
     "text": "New Customers Only: Valid solely for first-time Airwallex customers who have not previously registered, applied for, or held an account."
@@ -552,7 +544,7 @@
   "current_since": "2026-12-19T03:49:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:50:21Z",
+  "last_checked": "2026-12-21T10:24:46Z",
   "last_status": "ok",
   "name": "Alamy",
   "no_rate_count": 0
@@ -592,12 +584,11 @@
   "current_since": "2026-12-19T03:50:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:52:18Z",
+  "last_checked": "2026-12-21T10:25:50Z",
   "last_status": "ok",
   "name": "AliExpress",
   "no_rate_count": 0,
   "terms": [
-   "Capped at $50 per item",
    {
     "lead": "You won't get Cashback on:",
     "text": "Note: Cashback is capped at $50 per transaction"
@@ -658,10 +649,11 @@
  },
  "allsole": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:54:54Z",
+  "last_checked": "2026-12-21T10:26:55Z",
   "last_status": "no_rate",
   "name": "Allsole",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T10:26:55Z"
  },
  "alluora": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -698,7 +690,7 @@
   "current_since": "2026-12-19T04:52:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:56:50Z",
+  "last_checked": "2026-12-21T10:27:58Z",
   "last_status": "ok",
   "name": "Alternative Airlines (flights)",
   "no_rate_count": 0
@@ -715,14 +707,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.5
    }
   },
   "current_since": "2026-12-19T04:52:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:57:30Z",
+  "last_checked": "2026-12-21T10:29:02Z",
   "last_status": "ok",
   "name": "Althea",
   "no_rate_count": 0
@@ -739,14 +731,37 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 9.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "Books & Textbooks",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     }
+    },
+    {
+     "label": "Kitchen & Small Appliances",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     }
+    },
+    {
+     "label": "Beauty",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T04:53:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T09:58:08Z",
+  "last_checked": "2026-12-21T10:30:06Z",
   "last_status": "ok",
   "name": "Amazon SG",
   "no_rate_count": 0,
@@ -754,10 +769,7 @@
    {
     "lead": "Amazon SG terms and conditions",
     "text": "Pre-orders scheduled for shipment within 60 days of purchase are eligible for Cashback"
-   },
-   "You need Prime to buy Prime Day deals, and new members can join through the free trial.",
-   "Amazon-fulfilled items can be returned within 15 days of receipt for change of mind, and third-party sellers set their own terms.",
-   "Fashion is the one Amazon SG category where you can open the item and still return it within 15 days, which matters for shoes and sizing."
+   }
   ]
  },
  "amber-baltic-jewellery": {
@@ -788,14 +800,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 6.0
    }
   },
   "current_since": "2026-12-19T04:54:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T10:00:04Z",
+  "last_checked": "2026-12-21T10:31:10Z",
   "last_status": "ok",
   "name": "Ameliorate",
   "no_rate_count": 0
@@ -819,7 +831,7 @@
   "current_since": "2026-12-19T04:55:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T10:00:43Z",
+  "last_checked": "2026-12-21T10:32:14Z",
   "last_status": "ok",
   "name": "American Tourister",
   "no_rate_count": 0
@@ -843,7 +855,7 @@
   "current_since": "2026-12-19T04:55:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T10:01:21Z",
+  "last_checked": "2026-12-21T10:33:19Z",
   "last_status": "ok",
   "name": "Amore Mall",
   "no_rate_count": 0
@@ -903,7 +915,7 @@
   "current_since": "2026-12-19T04:58:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T10:04:35Z",
+  "last_checked": "2026-12-21T10:34:23Z",
   "last_status": "ok",
   "name": "ANTA",
   "no_rate_count": 0
@@ -943,7 +955,7 @@
   "current_since": "2026-12-19T05:00:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T10:06:31Z",
+  "last_checked": "2026-12-21T10:35:27Z",
   "last_status": "ok",
   "name": "Antonioli",
   "no_rate_count": 0
@@ -999,22 +1011,10 @@
   "current_since": "2026-12-19T05:02:43Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T10:09:44Z",
+  "last_checked": "2026-12-21T10:36:31Z",
   "last_status": "ok",
   "name": "Apple Music",
-  "no_rate_count": 0,
-  "terms": [
-   {
-    "lead": "Take note",
-    "text": "[CASHBACK] is only paid upon completion of any free trial period when the subscription begins."
-   },
-   {
-    "lead": "Take note",
-    "text": "Limited time offer for new subscribers redeeming on eligible devices. Plan auto-renews at S$11.98/mo until canceled. Terms apply."
-   },
-   "ShopBack cashback applies to eligible new sign-ups at the current published rate on the Apple Music merchant page.",
-   "Apple Music typically offers a 1-month free trial for new subscribers, with a longer 3-month or 6-month trial bundled with new Apple hardware purchases (iPhone, iPad, Mac, AirPods, HomePod) or via select carrier bundles."
-  ]
+  "no_rate_count": 0
  },
  "apple-online-store": {
   "best": {
@@ -1035,14 +1035,10 @@
   "current_since": "2026-12-19T05:03:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T10:10:24Z",
+  "last_checked": "2026-12-21T10:37:35Z",
   "last_status": "ok",
   "name": "Apple Store Online",
-  "no_rate_count": 0,
-  "terms": [
-   "AppleCare+ can be added within 60 days of the original purchase.",
-   "Apple Online Store Singapore accepts returns within 14 days of receiving the product on apple.com/sg."
-  ]
+  "no_rate_count": 0
  },
  "aptimos": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -1071,7 +1067,7 @@
   "current_since": "2026-12-19T05:04:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T10:11:41Z",
+  "last_checked": "2026-12-21T10:38:39Z",
   "last_status": "ok",
   "name": "Arabian Adventures",
   "no_rate_count": 0
@@ -1111,13 +1107,10 @@
   "current_since": "2026-12-19T05:05:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T10:13:38Z",
+  "last_checked": "2026-12-21T10:39:43Z",
   "last_status": "ok",
   "name": "Arsenal Direct",
-  "no_rate_count": 0,
-  "terms": [
-   "Because the store refunds rather than exchanges, a size swap means a refund on the first order and a new order through ShopBack for the replacement, which earns its own Cashback."
-  ]
+  "no_rate_count": 0
  },
  "art-salwa": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -4204,7 +4197,7 @@
   "current_since": "2026-12-20T13:06:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:33:16Z",
+  "last_checked": "2026-12-21T10:40:46Z",
   "last_status": "ok",
   "name": "element14",
   "no_rate_count": 0
@@ -10466,7 +10459,7 @@
   "current_since": "2026-12-20T15:01:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T04:01:06Z",
+  "last_checked": "2026-12-21T10:41:50Z",
   "last_status": "ok",
   "name": "Olive Young",
   "no_rate_count": 0
