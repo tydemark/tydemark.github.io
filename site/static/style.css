@@ -301,3 +301,9 @@ table.wide{display:block;overflow-x:auto}
 .foot-grid{grid-template-columns:1fr;gap:28px}
 .card{padding:20px}
 }
+/* rate caps beside a rate, and the cashback site's own small icon beside its name */
+td small.cap,.elsewhere small.cap{display:block;margin-top:2px;font-size:12px;font-weight:400;color:var(--muted);white-space:normal;line-height:1.3}
+td.r small.cap{text-align:right}
+.hero-card .hc-cap{display:block;margin-top:-4px;font-size:13px;color:var(--muted)}
+img.pm{width:14px;height:14px;margin-right:5px;vertical-align:-2px;border-radius:3px;object-fit:contain}
+.site-card .n img.pm{width:20px;height:20px;margin-right:8px;vertical-align:-2px;border-radius:4px}

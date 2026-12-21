@@ -76,6 +76,11 @@ def num(v):
     return f"{v:g}"
 
 
+def money(v):
+    """$40, $17.50, $1,000: cents shown only when there are some."""
+    return f"{v:,.0f}" if float(v).is_integer() else f"{v:,.2f}"
+
+
 def fmt(rate, cur="$", plain=False):
     if not rate:
         return "No cashback"
@@ -147,9 +152,10 @@ def free_label(r, sym):
     """Badge text for a store paying 100% or more, naming who qualifies and any cap."""
     t = r.get("free_tier")
     if not t:
-        return "Free after cashback"
+        c = r.get("cap")
+        return f"Free after cashback up to {sym}{money(c['amount'])}" if c else "Free after cashback"
     who = tier_who(t["label"])
-    cap = f" up to {sym}{num(t['cap_amount'])}" if t.get("cap_amount") else ""
+    cap = f" up to {sym}{money(t['cap_amount'])}" if t.get("cap_amount") else ""
     if who == "new":
         return f"Free for new customers{cap}"
     if who == "existing":
@@ -250,6 +256,53 @@ def term_shown(t):
     return bool(CAP_LINE.search(t)) or (len(t) <= 100 and t.endswith((".", "!")))
 
 
+CAP_ONLY = re.compile(r"^(?:note:\s*)?(?:cashback\s+(?:is\s+)?)?capp?ed\s+at\s+\$\s?(?P<num>\d[\d,]*(?:\.\d+)?)"
+                      r"(?:\s+(?:cashback\s+)?(?P<per>per\s+[a-z ]{2,20}?))?\s*\.?$", re.I)
+
+
+def rate_cap(current, terms):
+    """The most cashback paid at today's headline rate, as the cashback site lists it.
+
+    From the rate table when it gives caps (only the rows paying the headline rate count), otherwise
+    from a condition line that is only a cap, such as "Capped at $33.33 per order". Returns
+    {"amount", "high", "per"} (lowest and highest cap, and " per order" or ""), or None."""
+    head = current.get("headline") or {}
+    if head.get("unit") != "%":
+        return None
+    tiers = current.get("tiers") or []
+    amounts, pers = [], set()
+    if any(t.get("cap_amount") for t in tiers):
+        match = [t for t in tiers if t["rate"].get("value") == head.get("value") and t["rate"].get("unit") == "%"]
+        if not match or not all(t.get("cap_amount") for t in match):
+            return None  # some way of earning today's rate has no cap listed
+        for t in match:
+            amounts.append(float(t["cap_amount"]))
+            pers.add(cap_unit(t.get("cap")))
+    else:
+        for t in terms or []:
+            m = CAP_ONLY.match(term_text(t).strip())
+            if m:
+                amounts.append(float(m.group("num").replace(",", "")))
+                pers.add(f" {m.group('per').lower()}" if m.group("per") else "")
+    if not amounts:
+        return None
+    return {"amount": min(amounts), "high": max(amounts), "per": pers.pop() if len(pers) == 1 else ""}
+
+
+def cap_text(cap, sym):
+    """"capped at $33.33 per order", or "capped at $2.47 to $5" where the site lists more than one cap."""
+    if not cap:
+        return ""
+    amt = f"{sym}{money(cap['amount'])}"
+    if cap["high"] != cap["amount"]:
+        amt += f" to {sym}{money(cap['high'])}"
+    return f"capped at {amt}{cap['per']}"
+
+
+def cap_small(cap, sym):
+    return f'<small class="cap">{E(cap_text(cap, sym))}</small>' if cap else ""
+
+
 def other_terms(store, tiers):
     """Offer conditions not already shown in the rate breakdown, leaving out any cut short."""
     caps = {(t.get("cap") or "").lower() for t in tiers}
@@ -311,6 +364,15 @@ WIDE_LOGOS: set[str] = set()  # wordmarks at least twice as wide as tall
 
 def logo_key(name):
     return re.sub(r"[^a-z0-9]", "", (name or "").lower())
+
+
+PLATFORM_MARKS: dict[str, str] = {}  # cashback site key -> its site icon in /logos/platforms/, filled in main()
+
+
+def portal_mark(portal):
+    """The cashback site's own small icon, shown only as a label beside its name."""
+    f = PLATFORM_MARKS.get(logo_key(portal))
+    return f'<img class="pm" src="/logos/platforms/{E(f)}" alt="" width="16" height="16" loading="lazy">' if f else ""
 
 
 def avatar(name, size=""):
@@ -530,7 +592,7 @@ def page(brand, portals, title, body, desc, depth=0, canonical="", feed="", acti
 <div><h2>Browse</h2><ul>{browse}</ul></div>
 <div><h2>Cashback sites</h2><ul>{site_links}</ul></div>
 <div><h2>About</h2><ul><li><a href="{up}about.html">How it works</a></li><li><a href="{up}weekly.xml">Weekly RSS feed</a></li></ul></div>
-</div><div class="foot-base"><p>{E(brand['name'])} is independent and not affiliated with {E(owners)}. Confirm rates and terms on the cashback site before you buy. Store names and logos belong to their owners. To have a logo removed, <a href="https://github.com/tydemark/tydemark.github.io/issues">open an issue on GitHub</a>.</p>
+</div><div class="foot-base"><p>{E(brand['name'])} is independent and not affiliated with {E(owners)}. Confirm rates and terms on the cashback site before you buy. Store and cashback site names and logos belong to their owners. To have a logo removed, <a href="https://github.com/tydemark/tydemark.github.io/issues">open an issue on GitHub</a>.</p>
 <p>&copy; {year} {E(brand['name'])}</p></div></div></footer>
 {REGION_JS % (json.dumps([c for c, _ in REGIONS]), json.dumps(FALLBACK_REGION)) if len(REGIONS) > 1 else ""}{AGO_JS}</body></html>"""
 
@@ -629,6 +691,16 @@ def main():
                     if (rec.get("width") or 0) >= 2 * (rec.get("height") or 1):
                         WIDE_LOGOS.add(k)
 
+    platform_index = data_dir / "logos" / "platforms.json"
+    if platform_index.exists():
+        for k, rec in json.loads(platform_index.read_text(encoding="utf-8")).items():
+            f = rec.get("file", "")
+            src = data_dir / "logos" / "platforms" / f
+            if re.fullmatch(r"[a-z0-9]+\.(png|ico|jpg|webp|gif|svg)", f) and src.exists():
+                (out / "logos" / "platforms").mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, out / "logos" / "platforms" / f)
+                PLATFORM_MARKS[k] = f
+
     rows: dict[str, list] = {}
     metas = {}
     for sid in sites:
@@ -649,6 +721,7 @@ def main():
                               "changes": rate_changes(hist), "category": s.get("category"),
                               "tiers": s["current"].get("tiers") or []})
             r_ = rows[sid][-1]
+            r_["cap"] = rate_cap(s["current"], s.get("terms"))
             r_["free_tier"] = next((t for t in sorted(r_["tiers"], key=lambda t: -t["rate"]["value"])
                                     if is_free(t["rate"])), None) if r_["free"] else None
             r_["free_text"] = free_label(r_, sites[sid].get("currency", "$"))
@@ -696,13 +769,15 @@ def main():
             if (not r["tiers"] and cs and cu and cs.get("unit") == cu.get("unit") == cur_h.get("unit")
                     and cu.get("value") == cur_h.get("value") and cs.get("value", 0) < cu.get("value", 0)):
                 tiers = f'<p class="note">Upsized from a standard rate of {E(fmt(cs, sym))}.</p>'
+            if r["cap"] and not any(t.get("cap_amount") for t in r["tiers"]):
+                tiers += f'<p class="note">Cashback at today\'s rate is {E(cap_text(r["cap"], sym))}.</p>'
             if r["pattern"]:
                 tiers += f'<p class="note">{E(r["pattern"])}</p>'
             if r["tiers"]:
                 trows = "".join(
                     f'<tr><td>{E(t["label"])}</td><td class="r"><b>{E(fmt(t["rate"], sym, plain=True))}</b></td>'
                     f'<td class="r dim">{E(fmt(t["standard"], sym, plain=True)) if t.get("standard") else ""}</td>'
-                    f'<td class="dim">{E(sym + num(t["cap_amount"]) + cap_unit(t["cap"])) if t.get("cap_amount") else "No cap listed"}</td></tr>'
+                    f'<td class="dim">{E(sym + money(t["cap_amount"]) + cap_unit(t["cap"])) if t.get("cap_amount") else "No cap listed"}</td></tr>'
                     for t in r["tiers"])
                 tiers += ('<div class="box breakdown"><h2 class="box-title">Rate breakdown</h2><table><thead><tr><th>Applies to</th>'
                           '<th class="r">Cashback</th><th class="r">Standard</th><th>Cap</th></tr></thead>'
@@ -715,8 +790,8 @@ def main():
             elsewhere = ""
             if others:
                 items = "".join(
-                    f'<a href="../../{E(o["sid"])}/store/{E(o["slug"])}.html"><span><b>{E(sites[o["sid"]]["portal"])}</b>'
-                    f'<small>{E(o["vt"])}</small></span><strong>{E(fmt(o["cur"], sym))}</strong></a>' for o in others)
+                    f'<a href="../../{E(o["sid"])}/store/{E(o["slug"])}.html"><span><b>{portal_mark(sites[o["sid"]]["portal"])}{E(sites[o["sid"]]["portal"])}</b>'
+                    f'<small>{E(o["vt"])}</small></span><strong>{E(fmt(o["cur"], sym))}{cap_small(o["cap"], sym)}</strong></a>' for o in others)
                 elsewhere = (f'<section class="wrap"><div class="sec-head"><h2>{E(name)} on other cashback sites</h2></div>'
                              f'<div class="elsewhere">{items}</div></section>')
 
@@ -779,7 +854,7 @@ def main():
 
         table = "".join(
             f'<tr data-n="{E(r["name"].lower())}"><td>{store_cell(r, "store/" + r["slug"] + ".html")}</td>'
-            f'<td class="r"><b>{E(fmt(r["cur"], sym))}</b>{tier_small(r, sym)}</td><td class="r dim">{E(fmt(r["usual"], sym))}</td>'
+            f'<td class="r"><b>{E(fmt(r["cur"], sym))}</b>{tier_small(r, sym)}{cap_small(r["cap"], sym)}</td><td class="r dim">{E(fmt(r["usual"], sym))}</td>'
             f'<td class="r dim">{E(fmt(r["best"], sym, plain=True))}</td>'
             f'<td class="chips">{chips(r)}<span class="chip {r["v"]}">{E(r["vt"])}</span></td></tr>' for r in rows[sid])
         empty = '<tr><td colspan="5">No rates recorded yet.</td></tr>'
@@ -879,24 +954,27 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
         lead = region_rows([r for _, r in boosted], PANEL_ROWS)
         lead_panel = panel("Paying more than usual", "up",
                            '<th>Store</th><th class="r">Usually</th><th class="r">Today</th>',
-                           "".join(f'<tr><td>{store_cell(r, store_href(r))}<small class="site">{E(site_name(r))}</small></td>'
+                           "".join(f'<tr><td>{store_cell(r, store_href(r))}<small class="site">{portal_mark(sites[r["sid"]]["portal"])}{E(site_name(r))}</small></td>'
                                    f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td>'
-                                   f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span></td></tr>' for r in lead), "")
+                                   f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span>{cap_small(r["cap"], sym_of(r))}</td></tr>' for r in lead), "")
     else:
-        pct = sorted((r for r in all_rows if r["cur"]["unit"] == "%"), key=lambda r: (-r["cur"]["value"], r["name"].lower()))
+        # equal rates: uncapped first, then the higher cap, so a capped 100% does not push out an open one
+        pct = sorted((r for r in all_rows if r["cur"]["unit"] == "%"),
+                     key=lambda r: (-r["cur"]["value"], r["cap"] is not None, -(r["cap"] or {}).get("amount", 0), r["name"].lower()))
         lead = region_rows(pct, PANEL_ROWS)
         lead_panel = panel("Highest rates today", "trophy", '<th>Store</th><th class="r">Today</th>',
-                           "".join(f'<tr><td>{store_cell(r, store_href(r))}<small class="site">{E(site_name(r))}</small></td>'
-                                   f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span></td></tr>' for r in lead),
+                           "".join(f'<tr><td>{store_cell(r, store_href(r))}<small class="site">{portal_mark(sites[r["sid"]]["portal"])}{E(site_name(r))}</small></td>'
+                                   f'<td class="r"><span class="pill">{E(fmt(r["cur"], sym_of(r)))}</span>{cap_small(r["cap"], sym_of(r))}</td></tr>' for r in lead),
                            "No rates recorded yet.", f'<a class="more" href="weekly.html">Top this week{icon("arrow", 16)}</a>')
     recent = sorted(((parse_iso(h["from"]), prev, h, r) for r in all_rows for prev, h in r["changes"]),
                     key=lambda m: m[0], reverse=True)
 
     def change_rows(ms, up=""):
         return "".join(
-            f'<tr><td>{store_cell(r, store_href(r, up))}<small class="site">{E(site_name(r))}</small></td>'
+            f'<tr><td>{store_cell(r, store_href(r, up))}<small class="site">{portal_mark(sites[r["sid"]]["portal"])}{E(site_name(r))}</small></td>'
             f'<td class="r nowrap"><span class="was">{E(fmt(prev["headline"], sym_of(r)))}</span>{icon("arrow", 14, "ic to")}'
-            f'<b class="{"up" if h["headline"]["value"] > prev["headline"]["value"] else "down"}">{E(fmt(h["headline"], sym_of(r)))}</b></td>'
+            f'<b class="{"up" if h["headline"]["value"] > prev["headline"]["value"] else "down"}">{E(fmt(h["headline"], sym_of(r)))}</b>'
+            f'{cap_small(r["cap"], sym_of(r)) if h is r["hist"][-1] or (h is r["changes"][-1][1] and h["headline"] == r["cur"]) else ""}</td>'
             f'<td class="r dim nowrap when">{when_cell(h["from"], now)}</td></tr>' for _, prev, h, r in ms)
     seen_ids: dict[str, int] = {}
     recent_shown = []
@@ -913,7 +991,7 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
         last = (metas[sid].get("last_run") or {}).get("finished")
         n = len(rows[sid])
         return (f'<a class="site-card" href="{E(sid)}/index.html"><span class="flag">{E(s["country"])}</span>'
-                f'<span class="site-body"><span class="k">{E(s["country_name"])}</span><span class="n">{E(s["portal"])}</span>'
+                f'<span class="site-body"><span class="k">{E(s["country_name"])}</span><span class="n">{portal_mark(s["portal"])}{E(s["portal"])}</span>'
                 f'<span class="s">{n:,} {"store" if n == 1 else "stores"} tracked{" &middot; checked " + E(nz_when(last)) if last else ""}</span></span>'
                 f'<span class="go">{icon("arrow", 20)}</span></a>')
     site_cards = "".join(site_card(sid, s) for sid, s in sites.items())
@@ -955,8 +1033,9 @@ document.querySelectorAll('.stores tbody tr[data-n]').forEach(function(r){{r.sty
         flag = f'<span class="chip {feature["v"]}">{E(feature["vt"])}</span>' if feature["v"] in ("high", "low", "usual") else ""
         return (f'<a class="hero-card"{only} href="{E(store_href(feature))}">'
                 f'<span class="hc-head">{avatar(feature["name"])}<span><span class="k">{E(feature["name"])}</span>'
-                f'<span class="s">{E(fsite["portal"])} {E(fsite["country_name"])}</span></span>{flag}</span>'
+                f'<span class="s">{portal_mark(fsite["portal"])}{E(fsite["portal"])} {E(fsite["country_name"])}</span></span>{flag}</span>'
                 f'<span class="n">{E(fmt(feature["cur"], fsym))}</span>'
+                f'{"<span class=hc-cap>" + E(cap_text(feature["cap"], fsym)) + "</span>" if feature["cap"] else ""}'
                 f'{chart_svg(feature["hist"], now, fsym, feature["usual"], W=400, H=190)}'
                 f'<span class="hc-foot"><span>Tracked since {E(nz_date(feature["hist"][0]["from"]))}</span>'
                 f'<span class="go">Full history{icon("arrow", 16)}</span></span></a>')
@@ -1022,12 +1101,12 @@ if(!isNaN(d))t[i].textContent=d.toLocaleString('en-NZ',{day:'numeric',month:'sho
             elif len(r["tiers"]) > 1:
                 items.append(f"Applies to {ft['label']} only.")
             if ft.get("cap_amount"):
-                cap = f"{sym}{num(ft['cap_amount'])}"
+                cap = f"{sym}{money(ft['cap_amount'])}"
                 items.append(f"Cashback is capped at {cap}{cap_unit(ft['cap'])}, so spending above {cap} is not paid back.")
             for t in r["tiers"]:
                 if t is ft:
                     continue
-                capped = f", capped at {sym}{num(t['cap_amount'])}{cap_unit(t['cap'])}" if t.get("cap_amount") else ""
+                capped = f", capped at {sym}{money(t['cap_amount'])}{cap_unit(t['cap'])}" if t.get("cap_amount") else ""
                 items.append(f"{tier_name(t['label'])} get {fmt(t['rate'], sym, plain=True)}{capped}.")
         rest = other_terms(r["store"], r["tiers"])
         if items or rest:
@@ -1037,12 +1116,14 @@ if(!isNaN(d))t[i].textContent=d.toLocaleString('en-NZ',{day:'numeric',month:'sho
     def free_rate(r):
         ft = r.get("free_tier")
         if ft and ft.get("cap_amount"):
-            return f'{fmt(ft["rate"], sym_of(r), plain=True)} up to {sym_of(r)}{num(ft["cap_amount"])}'
+            return f'{fmt(ft["rate"], sym_of(r), plain=True)} up to {sym_of(r)}{money(ft["cap_amount"])}'
+        if not ft and r["cap"]:
+            return f'{fmt(r["cur"], sym_of(r), plain=True)} up to {sym_of(r)}{money(r["cap"]["amount"])}'
         return fmt(ft["rate"] if ft else r["cur"], sym_of(r), plain=bool(ft))
     free_table = "".join(
         f'<tr><td>{store_cell(r, store_href(r))}'
         f'{"<small class=tiers>" + E(r["free_text"]) + "</small>" if r.get("free_tier") and tier_who(r["free_tier"]["label"]) else ""}</td>'
-        f'<td class="dim">{E(site_name(r))}</td>'
+        f'<td class="dim">{portal_mark(sites[r["sid"]]["portal"])}{E(site_name(r))}</td>'
         f'<td class="r"><span class="pill">{E(free_rate(r))}</span></td>'
         f'<td class="dim">{E(nz_date(r["store"].get("current_since")))}</td>'
         f'<td class="cond">{conditions(r)}</td></tr>' for r in free_rows)
@@ -1091,8 +1172,8 @@ if(!isNaN(d))t[i].textContent=d.toLocaleString('en-NZ',{day:'numeric',month:'sho
             return f'<div class="empty">{icon("clock", 28)}<p>No rates recorded for this week yet.</p></div>'
         body_rows = "".join(
             f'<tr><td class="dim">{i}</td><td><span class="cell-row">{store_cell(r, store_href(r))}{chips(r)}</span></td>'
-            f'<td class="dim">{E(site_name(r))}</td><td class="r"><span class="pill">{E(fmt(pk, sym_of(r)))}</span></td>'
-            f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td><td class="r">{E(fmt(r["cur"], sym_of(r)))}</td></tr>'
+            f'<td class="dim">{portal_mark(sites[r["sid"]]["portal"])}{E(site_name(r))}</td><td class="r"><span class="pill">{E(fmt(pk, sym_of(r)))}</span></td>'
+            f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td><td class="r">{E(fmt(r["cur"], sym_of(r)))}{cap_small(r["cap"], sym_of(r))}</td></tr>'
             for i, (pk, r) in enumerate(wr, 1))
         return (f'<div class="box"><table class="wide"><thead><tr><th>#</th><th>Store</th><th>Cashback site</th>'
                 f'<th class="r">Peak</th><th class="r">Usually</th><th class="r">Now</th></tr></thead>'
@@ -1187,7 +1268,7 @@ if(!isNaN(d))t[i].textContent=d.toLocaleString('en-NZ',{day:'numeric',month:'sho
         rs = sorted(rs, key=lambda r: (r["name"].lower(), r["sid"]))
         rows_html = "".join(
             f'<tr><td>{store_cell(r, store_href(r, "../"))}</td>'
-            f'<td class="dim">{E(site_name(r))}</td><td class="r"><b>{E(fmt(r["cur"], sym_of(r)))}</b>{tier_small(r, sym_of(r))}</td>'
+            f'<td class="dim">{portal_mark(sites[r["sid"]]["portal"])}{E(site_name(r))}</td><td class="r"><b>{E(fmt(r["cur"], sym_of(r)))}</b>{tier_small(r, sym_of(r))}{cap_small(r["cap"], sym_of(r))}</td>'
             f'<td class="r dim">{E(fmt(r["usual"], sym_of(r)))}</td>'
             f'<td class="chips">{chips(r)}<span class="chip {r["v"]}">{E(r["vt"])}</span></td></tr>' for r in rs)
         c_attrs, c_inner = counted(by_region(rs, lambda r: REGION_OF[r["sid"]]))

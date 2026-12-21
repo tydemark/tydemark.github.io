@@ -1,4 +1,4 @@
-# Tydemark v10
+# Tydemark v11
 
 Tydemark records cashback rates and turns them into a rate history site. The code lives in the GitHub repository `tydemark/tydemark.github.io` (account: tydemark), which runs collection every hour on free GitHub Actions.
 
@@ -17,11 +17,19 @@ The site uses the Tideline look, version 5: navy and sea green, Space Grotesk he
 
 ## Store logos
 
-`collector/logos.py` runs as its own job each hour and looks up about 150 stores a run. For each store it guesses the store's own domain from its name and the cashback site's country (drmartens.co.nz, then drmartens.com), keeps the guess only when that home page's title names the store and is not a domain sale page, and saves the icon the home page declares: the Apple touch icon first, then the largest icon, then /favicon.ico. Every domain's robots.txt is honoured. If the store's country domain (such as bonds.com.au) exists but refuses the request or is closed to robots, the lookup stops there instead of trying a .com of the same name, which may belong to another business. Logos found before this rule on a domain outside the store's country are looked up again first, and a logo is dropped if the store's country site now refuses the lookup. Nothing is taken from ShopBack or Kiwiwallet. Logos are saved in `data/logos/` with `index.json`, looked up again after 30 days, and copied into the site at build time. Stores with no logo keep their lettermark.
+`collector/logos.py` runs as its own job each hour and looks up about 150 stores a run. For each store it guesses the store's own domain from its name and the cashback site's country (drmartens.co.nz, then drmartens.com), keeps the guess only when that home page's title names the store and is not a domain sale page, and saves the icon the home page declares: the Apple touch icon first, then the largest icon, then /favicon.ico. Every domain's robots.txt is honoured. If the store's country domain (such as bonds.com.au) exists but refuses the request or is closed to robots, the lookup stops there instead of trying a .com of the same name, which may belong to another business. Logos found before this rule on a domain outside the store's country are looked up again first, and a logo is dropped if the store's country site now refuses the lookup. No store logo is taken from ShopBack or Kiwiwallet. Logos are saved in `data/logos/` with `index.json`, looked up again after 30 days, and copied into the site at build time. Stores with no logo keep their lettermark.
 
 Since version 11 a lookup also tries a store's name without its last word (Surfshark VPN, surfshark.com), drops text after a dash, colon or "by" (Pelago by Singapore Airlines), tries the bare domain when the www address does not answer, reads icons of 96 pixels or more from the site's web app manifest, and tries the hand-checked addresses in `collector/logo_domains.json` first for stores whose name differs from their address (Platypus, platypusshoes.co.nz). Each lookup records why it found nothing (`why`) and what each address answered (`tried`), so a store whose site refuses automated requests shows as "store site refused". Logos under 32 pixels wide are not shown, because they blur at badge size; the store keeps its lettermark until a larger icon is found. Stores with no logo and small logos are looked up again first. To add an address, put the store's key (its name in lower-case letters and digits) and the address in `logo_domains.json`; it is still checked against robots.txt and for domain sale pages.
 
-Where a store's own site gave no usable logo, `collector/commons_logos.py` can fill the gap from Wikimedia Commons. It is run by hand, not each hour, and the files it finds are saved with the site in `data/logos/commons/` and listed in `data/logos/commons.json`, so the site never loads anything from Wikimedia. It looks the store up on Wikidata and keeps a logo only when the item's official website matches the store's name, or its label is the store's name and its description says it is a company or brand. Only public domain files are kept (simple wordmarks are usually public domain on Commons, though still trademarks). Each entry records the Commons file, its licence and its Commons page. These logos are shown in place of a site icon and the hourly lookup skips those stores. To remove one, delete its entry and file, or set the store's `status` to `removed` in `index.json`. The footer says that names and logos belong to their owners and how to ask for a logo to be removed; to remove one, delete its file and set its `status` to `removed` in `index.json`.
+Where a store's own site gave no usable logo, `collector/commons_logos.py` can fill the gap from Wikimedia Commons. It is run by hand, not each hour, and the files it finds are saved with the site in `data/logos/commons/` and listed in `data/logos/commons.json`, so the site never loads anything from Wikimedia. It looks the store up on Wikidata and keeps a logo only when the item's official website matches the store's name, or its label is the store's name and its description says it is a company or brand. Only public domain files are kept (simple wordmarks are usually public domain on Commons, though still trademarks). Each entry records the Commons file, its licence and its Commons page. These logos are shown in place of a site icon and the hourly lookup skips those stores. To remove one, delete its entry and file, or set the store's `status` to `removed` in `index.json`. The footer says that names and logos belong to their owners and how to ask for a logo to be removed. The first full run on 21 December 2026 saved 88 logos.
+
+## Cashback site icons
+
+`collector/platform_logos.py`, run by hand, saves the site icon from each cashback site's own home page (ShopBack, Kiwiwallet) into `data/logos/platforms/`, listed in `data/logos/platforms.json`. The icon is shown only at label size beside the site's name: in the small site line under a store, in the Cashback site column, on the cashback site cards and beside the site name on a store's other-sites cards. It is never used as a heading or in the site's own logo. The footer says Tydemark is not affiliated with these sites and that store and cashback site names and logos belong to their owners. To stop showing one, delete its entry and file.
+
+## Rate caps
+
+Where a cashback site lists a cap on the most cashback paid, the cap is shown under the rate everywhere the current rate appears: each site's store list, category pages, Highest rates today, Paying more than usual, Latest rate changes and Movers (for the latest change), Top this week, the home page feature card, the Free after cashback list and a line on the store page. The cap comes from the rate table when it gives one (only the rows paying today's rate count), otherwise from a condition that is only a cap, such as "Capped at $33.33 per order". Where several caps are listed it shows the range. In Highest rates today, stores on the same rate are listed uncapped first, then by the higher cap. Kiwiwallet's store list gives no caps, so Kiwiwallet rates show none.
 
 ## Deal features
 
@@ -82,12 +90,13 @@ Set `"enabled": false` for that site in `config.json` and remove it from the `si
 |---|---|
 | `collector/collect.py` | Picks the stores due for a check, fetches them at each site's pace, records changes |
 | `collector/health.py` | Checks each site's last good run and writes the alert text |
+| `collector/logos.py`, `collector/commons_logos.py`, `collector/platform_logos.py` | Store logos from each store's own site, public domain logos from Wikimedia Commons, and the cashback sites' own icons |
 | `collector/robots.py` | Reads robots.txt the standard way (longest matching rule wins) |
 | `collector/parse_shopback.py`, `collector/parse_kiwiwallet.py` | Read the rates from each site's pages |
 | `site/build.py`, `site/static/` | Build the static site from the data |
 | `data/{site}/` | `stores.json` (latest per store), `history/` (every change per store), `runs.jsonl` (one line per run) |
 | `.github/workflows/collect.yml` | Hourly schedule, one job per site, saves data, publishes when `PUBLISH_SITE` is on |
-| `tests/` | `python3 -m unittest discover -s tests` (46 tests) |
+| `tests/` | `python3 -m unittest discover -s tests` (47 tests) |
 | `docs/copy_v7.md` | Current site copy for review |
 | `docs/plan_v2.md` | Sites, rules, costs and the earnings estimate |
 

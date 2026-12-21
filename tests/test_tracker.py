@@ -219,6 +219,32 @@ class FeatureTests(unittest.TestCase):
             build.LOGOS.clear()
 
 
+    def test_rate_cap_shown_beside_the_rate(self):
+        pct = lambda v: {"value": v, "unit": "%"}
+        cinch = {"headline": pct(60.0), "tiers": [{"label": "All Customers", "rate": pct(60.0), "cap_amount": 33.33,
+                                                    "cap": "Capped at $33.33 per order"}]}
+        cap = build.rate_cap(cinch, ["Capped at $33.33 per order"])
+        self.assertEqual(build.cap_text(cap, "S$"), "capped at S$33.33 per order")
+        # a cap listed only in the conditions
+        self.assertEqual(build.cap_text(build.rate_cap({"headline": pct(2.5)}, ["Capped at $17.50 per order"]), "$"),
+                         "capped at $17.50 per order")
+        self.assertEqual(build.cap_text(build.rate_cap({"headline": pct(5.0)}, ["Capped at $5 per order", "Capped at $2.47 per order"]), "S$"),
+                         "capped at S$2.47 to S$5 per order")
+        self.assertEqual(build.cap_text(build.rate_cap({"headline": pct(7.0)}, ["Capped at $50 per item", "Cashback is capped at $50 per transaction."]), "$"),
+                         "capped at $50")
+        # a sentence that mentions a cap among other things is not read as the cap
+        self.assertIsNone(build.rate_cap({"headline": pct(1.0)}, ["For upsizes with a defined cashback cap, the cashback is capped at $10 per user per day."]))
+        # rate table: only the rows paying today's rate count
+        two = {"headline": pct(100.0), "tiers": [{"label": "New", "rate": pct(100.0), "cap_amount": 40.0, "cap": "Capped at $40 per item"},
+                                                 {"label": "Existing", "rate": pct(25.0), "cap_amount": 20.0, "cap": "Capped at $20 per item"}]}
+        self.assertEqual(build.cap_text(build.rate_cap(two, []), "$"), "capped at $40 per item")
+        open_row = {"headline": pct(10.0), "tiers": [{"label": "A", "rate": pct(10.0)}, {"label": "B", "rate": pct(4.0), "cap_amount": 5.0}]}
+        self.assertIsNone(build.rate_cap(open_row, ["Capped at $5 per order"]))
+        self.assertIsNone(build.rate_cap({"headline": {"value": 20.0, "unit": "$"}}, ["Capped at $5"]))
+        self.assertEqual(build.money(1000.0), "1,000")
+        self.assertEqual(build.money(17.5), "17.50")
+
+
 class LogoTests(unittest.TestCase):
     def test_candidates(self):
         self.assertEqual(logos.candidates("Dr Martens", "NZ"),
