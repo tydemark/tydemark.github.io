@@ -1,0 +1,1568 @@
+{
+ "11st-special": {
+  "best": {
+   "at": "2026-12-21T03:46:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T03:46:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:46:08Z",
+  "last_status": "ok",
+  "name": "11번가 (11st Special)",
+  "no_rate_count": 0
+ },
+ "7-for-all-mankind": {
+  "best": {
+   "at": "2026-12-21T03:53:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T03:53:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:53:20Z",
+  "last_status": "ok",
+  "name": "세븐포올맨카인드 (7 For All Mankind)",
+  "no_rate_count": 0
+ },
+ "accor-hotels": {
+  "best": {
+   "at": "2026-12-21T03:54:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T03:54:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:54:00Z",
+  "last_status": "ok",
+  "name": "아코르 (Accor)",
+  "no_rate_count": 0
+ },
+ "adidas": {
+  "best": {
+   "at": "2026-12-21T03:54:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T03:54:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:54:38Z",
+  "last_status": "ok",
+  "name": "아디다스 (Adidas)",
+  "no_rate_count": 0
+ },
+ "adobe": {
+  "best": {
+   "at": "2026-12-21T03:55:17Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 40.0
+  },
+  "category": "서비스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 40.0
+   }
+  },
+  "current_since": "2026-12-21T03:55:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:55:17Z",
+  "last_status": "ok",
+  "name": "어도비 (Adobe)",
+  "no_rate_count": 0
+ },
+ "agoda": {
+  "best": {
+   "at": "2026-12-21T03:42:11Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   },
+   "tiers": [
+    {
+     "label": "이심 (eSIM)",
+     "rate": {
+      "unit": "%",
+      "value": 20.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "숙소",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
+    },
+    {
+     "label": "즐길 거리 (공항 이동 교통편 포함)",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:42:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:42:11Z",
+  "last_status": "ok",
+  "name": "아고다 (Agoda)",
+  "no_rate_count": 0
+ },
+ "airalo": {
+  "best": {
+   "at": "2026-12-21T03:55:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T03:55:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:55:56Z",
+  "last_status": "ok",
+  "name": "에어알로(airalo)",
+  "no_rate_count": 0
+ },
+ "airpaz": {
+  "best": {
+   "at": "2026-12-21T03:56:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-21T03:56:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:56:36Z",
+  "last_status": "ok",
+  "name": "에어파즈 (Airpaz)",
+  "no_rate_count": 0
+ },
+ "alibaba": {
+  "best": {
+   "at": "2026-12-21T03:57:15Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.2
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.2
+   }
+  },
+  "current_since": "2026-12-21T03:57:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:57:15Z",
+  "last_status": "ok",
+  "name": "알리바바닷컴 (Alibaba.com)",
+  "no_rate_count": 0
+ },
+ "aliexpress": {
+  "best": {
+   "at": "2026-12-21T03:57:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.4
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.4
+   }
+  },
+  "current_since": "2026-12-21T03:57:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:57:55Z",
+  "last_status": "ok",
+  "name": "알리익스프레스 (AliExpress)",
+  "no_rate_count": 0
+ },
+ "antonioli-com": {
+  "best": {
+   "at": "2026-12-21T03:58:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T03:58:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:58:34Z",
+  "last_status": "ok",
+  "name": "안토니올리 (Antonioli)",
+  "no_rate_count": 0
+ },
+ "apple": {
+  "best": {
+   "at": "2026-12-21T03:59:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "가전",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T03:59:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:59:13Z",
+  "last_status": "ok",
+  "name": "애플 공식사이트 (Apple)",
+  "no_rate_count": 0
+ },
+ "applemusic": {
+  "best": {
+   "at": "2026-12-21T03:59:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "서비스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T03:59:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:59:52Z",
+  "last_status": "ok",
+  "name": "애플뮤직 (Apple music)",
+  "no_rate_count": 0
+ },
+ "appstorymall": {
+  "best": {
+   "at": "2026-12-21T04:00:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.7
+  },
+  "category": "가전",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.7
+   }
+  },
+  "current_since": "2026-12-21T04:00:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:00:31Z",
+  "last_status": "ok",
+  "name": "앱스토리몰 (Appstorymall)",
+  "no_rate_count": 0
+ },
+ "ashford": {
+  "best": {
+   "at": "2026-12-21T04:01:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T04:01:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:01:11Z",
+  "last_status": "ok",
+  "name": "애쉬포드 (Ashford)",
+  "no_rate_count": 0
+ },
+ "auction": {
+  "best": {
+   "at": "2026-12-21T03:44:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T03:44:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:44:49Z",
+  "last_status": "ok",
+  "name": "옥션 (Auction)",
+  "no_rate_count": 0
+ },
+ "autodesk": {
+  "best": {
+   "at": "2026-12-21T04:01:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "서비스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:01:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:01:50Z",
+  "last_status": "ok",
+  "name": "오토데스크 (Autodesk)",
+  "no_rate_count": 0
+ },
+ "babybjorn": {
+  "best": {
+   "at": "2026-12-21T04:02:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "유아동",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T04:02:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:02:29Z",
+  "last_status": "ok",
+  "name": "베이비뵨(Babybjorn)",
+  "no_rate_count": 0
+ },
+ "bergdorf-goodman": {
+  "best": {
+   "at": "2026-12-21T04:03:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:03:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:03:09Z",
+  "last_status": "ok",
+  "name": "버그도프 굿맨 (Bergdorf Goodman)",
+  "no_rate_count": 0
+ },
+ "bloomingdales": {
+  "best": {
+   "at": "2026-12-21T04:03:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T04:03:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:03:50Z",
+  "last_status": "ok",
+  "name": "블루밍데일즈 (Bloomingdale's)",
+  "no_rate_count": 0
+ },
+ "bobbi-brown-cosmetics": {
+  "best": {
+   "at": "2026-12-21T04:04:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "화장품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:04:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:04:29Z",
+  "last_status": "ok",
+  "name": "바비 브라운 코스메틱스 (Bobbi Brown Cosmetics)",
+  "no_rate_count": 0
+ },
+ "booking-com": {
+  "best": {
+   "at": "2026-12-21T03:51:22Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 11.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 11.0
+   },
+   "tiers": [
+    {
+     "label": "숙소",
+     "rate": {
+      "unit": "%",
+      "value": 11.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.5
+     }
+    },
+    {
+     "label": "렌터카",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "즐길 거리",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:51:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:51:22Z",
+  "last_status": "ok",
+  "name": "부킹닷컴 코리아 (Booking.com Korea)",
+  "no_rate_count": 0
+ },
+ "boribori": {
+  "best": {
+   "at": "2026-12-21T04:05:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "유아동",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T04:05:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:05:07Z",
+  "last_status": "ok",
+  "name": "보리보리 (Boribori)",
+  "no_rate_count": 0
+ },
+ "brownsfashion": {
+  "best": {
+   "at": "2026-12-21T04:05:48Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:05:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:05:48Z",
+  "last_status": "ok",
+  "name": "브라운스 (Brownsfashion)",
+  "no_rate_count": 0
+ },
+ "carmore": {
+  "best": {
+   "at": "2026-12-21T04:06:27Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:06:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:06:27Z",
+  "last_status": "ok",
+  "name": "카모아 (Carmore)",
+  "no_rate_count": 0
+ },
+ "casadei": {
+  "best": {
+   "at": "2026-12-21T04:07:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T04:07:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:07:06Z",
+  "last_status": "ok",
+  "name": "카사데이 (Casadei)",
+  "no_rate_count": 0
+ },
+ "casetify": {
+  "best": {
+   "at": "2026-12-21T04:07:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "라이프스타일",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:07:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T04:07:45Z",
+  "last_status": "ok",
+  "name": "케이스티파이 (CASETiFY)",
+  "no_rate_count": 0
+ },
+ "cettire": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "charles-and-keith": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "cheapoair": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "chic": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "chichilondon": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "chicor": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "cjthemarket": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "club21": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "clubclio": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "coda-shop": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "columbia": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "cos": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "coupang": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "crocs": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "cyberghost-vpn": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "diesel": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "diptyque": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "disney-plus": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "dji": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "dswellife": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "ecco-us": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "eleonorabonucci": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "elizabeth-arden": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "emartmall": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "emiratesair": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "end-clothing": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "esim-korea": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "esteelauder": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "etlandmall": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "expedia": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "expressvpn": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "eyoumall": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "farfetch": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "feelway": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "fever": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "finish-line": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "fitflop": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "foreo": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "frankbros": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "french-connection": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "getyourguide": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "giftletter": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "giglio": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "giuseppe-zanotti-uk": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "gmarket": {
+  "best": {
+   "at": "2026-12-21T03:42:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T03:42:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:42:50Z",
+  "last_status": "ok",
+  "name": "지마켓 (Gmarket)",
+  "no_rate_count": 0
+ },
+ "gocity": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "godaddy": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "gongyoungshop": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "goodchoice": {
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:50:04Z",
+  "last_status": "no_rate",
+  "name": "스토어 이용 안내",
+  "no_rate_count": 1
+ },
+ "googleworkspace": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "gsshop": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "halfclub": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "hbx-com": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "heatandcool-com": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "helmut-lang": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "hfashionmall": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "himart": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "hm": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "hmall": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "hopegoo": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "hotels-com": {
+  "best": {
+   "at": "2026-12-21T03:49:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 11.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 11.0
+   }
+  },
+  "current_since": "2026-12-21T03:49:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:49:25Z",
+  "last_status": "ok",
+  "name": "호텔스닷컴 (Hotels.com Korea)",
+  "no_rate_count": 0
+ },
+ "hotels-com-us": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "iherb": {
+  "best": {
+   "at": "2026-12-21T03:50:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "헬스·뷰티",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T03:50:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:50:44Z",
+  "last_status": "ok",
+  "name": "아이허브 (iHerb.com)",
+  "no_rate_count": 0
+ },
+ "ihg": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "insta360": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "jd-sports": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "jejupass": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "jomalone": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "jomashop": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "joseph": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "juice-stores": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "kiwi-com": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "kkday": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "klook": {
+  "best": {
+   "at": "2026-12-21T03:48:45Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-21T03:48:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:48:45Z",
+  "last_status": "ok",
+  "name": "클룩 (Klook)",
+  "no_rate_count": 0
+ },
+ "kmong": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "kobo": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "kurly": {
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:45:29Z",
+  "last_status": "no_rate",
+  "name": "스토어 이용 안내",
+  "no_rate_count": 1
+ },
+ "kyobo-book": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "lamerkorea": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "lane-bryant": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "lego": {
+  "best": {
+   "at": "2026-12-21T03:52:41Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "라이프스타일",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.0
+   },
+   "tiers": [
+    {
+     "label": "기본 캐시백",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    },
+    {
+     "label": "독점 제품 구매 시",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:52:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:52:41Z",
+  "last_status": "ok",
+  "name": "레고 (LEGO)",
+  "no_rate_count": 0
+ },
+ "lenovo": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "lensbank": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "lfmall": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "lge-com": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "ln-cc": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "lookfantastic-korea": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "lotteimall": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "lotteon-kr": {
+  "best": {
+   "at": "2026-12-21T03:47:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T03:47:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:47:26Z",
+  "last_status": "ok",
+  "name": "롯데온 (Lotteon)",
+  "no_rate_count": 0
+ },
+ "love-bonito": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "lululemon": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "maccosmetics": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "macys": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "mandai-wildlife-reserve": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "mcafee": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "melissa-and-doug": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "meta": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "momq": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "mr-porter-uk": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "myprotein": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "myrealtrip": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "mytheresa": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "n-plus-store": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "n-plus-store-superdeal": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "n-plus-store-superpoint": {
+  "best": {
+   "at": "2026-12-21T03:46:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T03:46:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:46:48Z",
+  "last_status": "ok",
+  "name": "네이버플러스 스토어 슈퍼적립 (Super point)",
+  "no_rate_count": 0
+ },
+ "nature-republic": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "nba-store": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "net-a-porter": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "newper": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "nine-west": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "nordpass": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "nordvpn": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "nsmall": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "nunn-bush": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "oakley": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "ole-henriksen": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "orbitz": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "origins": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "pan-pacific-hotels": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "posty": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "private-internet-access-vpn": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "pulmuone": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "qatar-airways-kr": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "radisson-hotels": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "rail-europe": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "rakuten-travel": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "ralph-lauren-uk": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "rayban": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "rboutique": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "refurlab": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "rock-bottom-golf": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "sabon": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "saily-esim": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "scarosso": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "shein": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "shoemarker": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "shokz": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "shopbop-com": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "shopdisney-com": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "shutter-stock": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "singapore-airlines": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "skyscanner": {
+  "best": {
+   "at": "2026-12-21T03:52:01Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.2
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-21T03:52:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:52:01Z",
+  "last_status": "ok",
+  "name": "스카이스캐너 (Skyscanner)",
+  "no_rate_count": 0
+ },
+ "socar": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "splendid": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "ssense": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "ssg": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "ssglive": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "stacy-adams": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "strawberrynet": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "surfshark-vpn": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "survey-wall": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "swarovski": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "taobao": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "temu": {
+  "best": {
+   "at": "2026-12-21T03:43:29Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 45.5
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 45.5
+   },
+   "tiers": [
+    {
+     "label": "테무 신규 고객",
+     "rate": {
+      "unit": "%",
+      "value": 45.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 28.0
+     }
+    },
+    {
+     "label": "테무 기존 고객",
+     "rate": {
+      "unit": "%",
+      "value": 4.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.2
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:43:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:43:29Z",
+  "last_status": "ok",
+  "name": "테무 (Temu)",
+  "no_rate_count": 0
+ },
+ "tessabit": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "thedoublef": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "thehyundai": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "theory": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "tmall": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "toss-shopping": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "toyota-rent": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "travelocity": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "traveloka": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "trip-com": {
+  "best": {
+   "at": "2026-12-21T03:44:09Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 18.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 18.0
+   },
+   "tiers": [
+    {
+     "label": "공항 픽업",
+     "rate": {
+      "unit": "%",
+      "value": 18.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 16.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "렌터카",
+     "rate": {
+      "unit": "%",
+      "value": 13.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T03:44:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:44:09Z",
+  "last_status": "ok",
+  "name": "트립닷컴 (Trip.com)",
+  "no_rate_count": 0
+ },
+ "tripbtoz": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "tripo": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "trivago": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "tstation": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "ttang": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "turkishairlines": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "ubigi": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "ugg": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "usimsa": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "virgin-atlantic-airways": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "w-concept": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "wine-com": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "xiaomi": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "yanolja": {
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T03:48:06Z",
+  "last_status": "no_rate",
+  "name": "스토어 이용 안내",
+  "no_rate_count": 1
+ },
+ "yes24": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "yoox-asia": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ },
+ "zadig-et-voltaire-com": {
+  "first_seen": "2026-12-21T03:39:41Z"
+ }
+}

@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T03:52:41Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "tiers": [
+   {
+    "label": "기본 캐시백",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   },
+   {
+    "label": "독점 제품 구매 시",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:52:41Z"
+ }
+]

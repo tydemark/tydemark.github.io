@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T03:43:29Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 45.5
+  },
+  "tiers": [
+   {
+    "label": "테무 신규 고객",
+    "rate": {
+     "unit": "%",
+     "value": 45.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 28.0
+    }
+   },
+   {
+    "label": "테무 기존 고객",
+    "rate": {
+     "unit": "%",
+     "value": 4.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.2
+    }
+   }
+  ],
+  "to": "2026-12-21T03:43:29Z"
+ }
+]
