@@ -1492,124 +1492,1023 @@
   "no_rate_count": 0
  },
  "chickslifestyle": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:07:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T05:07:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:07:47Z",
+  "last_status": "ok",
+  "name": "ChicksLifeStyle (雞仔嘜)",
+  "no_rate_count": 0
  },
  "chubb": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:08:25Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 0.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 0.0
+   }
+  },
+  "current_since": "2026-12-21T05:08:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:08:25Z",
+  "last_status": "ok",
+  "name": "Chubb 安達人壽",
+  "no_rate_count": 0
  },
  "chubbhealth": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:09:04Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 0.0
+  },
+  "category": "保險",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 0.0
+   }
+  },
+  "current_since": "2026-12-21T05:09:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:09:04Z",
+  "last_status": "ok",
+  "name": "Chubb安達人壽健康補保障計劃",
+  "no_rate_count": 0
  },
  "citi-cashback": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:09:43Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 700.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 700.0
+   }
+  },
+  "current_since": "2026-12-21T05:09:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:09:43Z",
+  "last_status": "ok",
+  "name": "Citi Cashback信用卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "citi-octopus": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:10:23Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 700.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 700.0
+   }
+  },
+  "current_since": "2026-12-21T05:10:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:10:23Z",
+  "last_status": "ok",
+  "name": "Citi 八達通白金卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "citi-premiermiles": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:11:03Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 700.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 700.0
+   }
+  },
+  "current_since": "2026-12-21T05:11:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:11:03Z",
+  "last_status": "ok",
+  "name": "Citi PremierMiles信用卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "citi-reward-unionpay": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:11:43Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 700.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 700.0
+   }
+  },
+  "current_since": "2026-12-21T05:11:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:11:43Z",
+  "last_status": "ok",
+  "name": "Citi Rewards銀聯信用卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "citi-rewards": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:12:22Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 700.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 700.0
+   }
+  },
+  "current_since": "2026-12-21T05:12:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:12:22Z",
+  "last_status": "ok",
+  "name": "Citi Rewards萬事達信用卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "citic-currency": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:13:02Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T05:13:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:13:02Z",
+  "last_status": "ok",
+  "name": "信銀國際大灣區雙幣信用卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "citic-hkairlines-mastercard": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:13:42Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T05:13:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:13:42Z",
+  "last_status": "ok",
+  "name": "中信銀行(國際)香港航空Mastercard®卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "citic-motion": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:14:21Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T05:14:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:14:21Z",
+  "last_status": "ok",
+  "name": "信銀國際Motion信用卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "citic-smart-plus": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:15:00Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 250.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 250.0
+   }
+  },
+  "current_since": "2026-12-21T05:15:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:15:00Z",
+  "last_status": "ok",
+  "name": "CITIC 信銀國際 $mart Plus分期貸款 - 結餘轉戶",
+  "no_rate_count": 0
  },
  "city-super": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:15:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "零食雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T05:15:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:15:39Z",
+  "last_status": "ok",
+  "name": "city'super",
+  "no_rate_count": 0
  },
  "cj-onstyle": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:16:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "生活用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T05:16:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:16:17Z",
+  "last_status": "ok",
+  "name": "CJ ONSTYLE",
+  "no_rate_count": 0
  },
  "clarins": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:16:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T05:16:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:16:56Z",
+  "last_status": "ok",
+  "name": "Clarins",
+  "no_rate_count": 0
  },
  "clothk": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:17:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T05:17:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:17:35Z",
+  "last_status": "ok",
+  "name": "CLOT",
+  "no_rate_count": 0
  },
  "club-21": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:18:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-21T05:18:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:18:14Z",
+  "last_status": "ok",
+  "name": "Club 21",
+  "no_rate_count": 0
  },
  "cmhk-fibre": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:18:53Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 350.0
+  },
+  "category": "電訊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 350.0
+   }
+  },
+  "current_since": "2026-12-21T05:18:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:18:53Z",
+  "last_status": "ok",
+  "name": "CMHK Fibre Broadband (中國移動CMHK 光纖寬頻)",
+  "no_rate_count": 0
  },
  "cmhk-mobileplan": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:19:32Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 360.0
+  },
+  "category": "電訊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 360.0
+   }
+  },
+  "current_since": "2026-12-21T05:19:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:19:32Z",
+  "last_status": "ok",
+  "name": "CMHK Mobile Plan (中國移動CMHK 手機計劃)",
+  "no_rate_count": 0
  },
  "coca-cola": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:20:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "零食雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T05:20:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:20:11Z",
+  "last_status": "ok",
+  "name": "Swire Coca-Cola eShop HK",
+  "no_rate_count": 0
  },
  "codashop": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:20:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.3
+  },
+  "category": "遊戲",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.3
+   }
+  },
+  "current_since": "2026-12-21T05:20:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:20:49Z",
+  "last_status": "ok",
+  "name": "Codashop",
+  "no_rate_count": 0
  },
  "coffee-solution": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:21:28Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.7
+  },
+  "category": "零食雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.7
+   }
+  },
+  "current_since": "2026-12-21T05:21:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:21:28Z",
+  "last_status": "ok",
+  "name": "Coffee Solutions by Pacific Coffee (綜合咖啡方案部)",
+  "no_rate_count": 0
  },
  "cole-haan": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:22:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T05:22:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:22:07Z",
+  "last_status": "ok",
+  "name": "Cole Haan",
+  "no_rate_count": 0
  },
  "columbia-sportswear": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:22:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T05:22:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:22:46Z",
+  "last_status": "ok",
+  "name": "Columbia Sportswear",
+  "no_rate_count": 0
  },
  "comvita": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:23:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T05:23:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:23:25Z",
+  "last_status": "ok",
+  "name": "Comvita",
+  "no_rate_count": 0
  },
  "coshk": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:24:03Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   },
+   "tiers": [
+    {
+     "label": "全部商品",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "減價貨品",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "寄送國家於清單中 (詳見下方清單)",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T05:24:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:24:03Z",
+  "last_status": "ok",
+  "name": "COS",
+  "no_rate_count": 0
  },
  "cosmart": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:24:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "化妝品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T05:24:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:24:42Z",
+  "last_status": "ok",
+  "name": "Cosmart HK",
+  "no_rate_count": 0
  },
  "cotton-on": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:25:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T05:25:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:25:22Z",
+  "last_status": "ok",
+  "name": "Cotton On",
+  "no_rate_count": 0
  },
  "coursera": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:26:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "網上學習",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T05:26:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:26:01Z",
+  "last_status": "ok",
+  "name": "Coursera",
+  "no_rate_count": 0
  },
  "crocs": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:26:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T05:26:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:26:39Z",
+  "last_status": "ok",
+  "name": "Crocs",
+  "no_rate_count": 0
  },
  "cyberghost-vpn": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:27:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "其他工具及服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "tiers": [
+    {
+     "label": "一年/兩年/三年付方案",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 30.0
+     }
+    },
+    {
+     "label": "月付方案",
+     "rate": {
+      "unit": "%",
+      "value": 100.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 70.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T05:27:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:27:18Z",
+  "last_status": "ok",
+  "name": "CyberGhost VPN",
+  "no_rate_count": 0
  },
  "dbs-black-world": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:27:57Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 200.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 200.0
+   }
+  },
+  "current_since": "2026-12-21T05:27:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:27:57Z",
+  "last_status": "ok",
+  "name": "DBS Black World Mastercard® 優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "dbs-eminent-platinum": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:28:36Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 200.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 200.0
+   }
+  },
+  "current_since": "2026-12-21T05:28:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:28:36Z",
+  "last_status": "ok",
+  "name": "DBS Eminent Visa Platinum Card優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "dbs-eminent-signature": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:29:15Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 200.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 200.0
+   }
+  },
+  "current_since": "2026-12-21T05:29:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:29:15Z",
+  "last_status": "ok",
+  "name": "DBS Eminent Visa Signature Card優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "dbs-livefresh": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:29:54Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 200.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 200.0
+   }
+  },
+  "current_since": "2026-12-21T05:29:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:29:54Z",
+  "last_status": "ok",
+  "name": "DBS Live Fresh Card優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "dbs-livefresh-student": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:30:33Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 200.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 200.0
+   }
+  },
+  "current_since": "2026-12-21T05:30:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:30:33Z",
+  "last_status": "ok",
+  "name": "DBS Live Fresh 大專生信用卡優惠 by MoneyHero",
+  "no_rate_count": 0
  },
  "dbs-loan": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:31:12Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 250.0
+  },
+  "category": "投資",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 250.0
+   }
+  },
+  "current_since": "2026-12-21T05:31:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:31:12Z",
+  "last_status": "ok",
+  "name": "DBS 星展銀行 「貸易清」私人貸款",
+  "no_rate_count": 0
  },
  "decathlonhk": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:31:51Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "時尚服飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T05:31:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:31:51Z",
+  "last_status": "ok",
+  "name": "Decathlon",
+  "no_rate_count": 0
  },
  "direct-ferries": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:32:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T05:32:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:32:30Z",
+  "last_status": "ok",
+  "name": "Direct Ferries",
+  "no_rate_count": 0
  },
  "discovercars": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T05:33:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T05:33:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T05:33:09Z",
+  "last_status": "ok",
+  "name": "Discover Cars",
+  "no_rate_count": 0
  },
  "dji": {
   "first_seen": "2026-12-21T03:39:45Z"

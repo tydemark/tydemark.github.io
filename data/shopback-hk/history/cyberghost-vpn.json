@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T05:27:18Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "tiers": [
+   {
+    "label": "一年/兩年/三年付方案",
+    "rate": {
+     "unit": "%",
+     "value": 100.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 30.0
+    }
+   },
+   {
+    "label": "月付方案",
+    "rate": {
+     "unit": "%",
+     "value": 100.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 70.0
+    }
+   }
+  ],
+  "to": "2026-12-21T05:27:18Z"
+ }
+]
