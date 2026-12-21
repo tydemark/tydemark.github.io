@@ -1,0 +1,27 @@
+[
+ {
+  "from": "2026-12-21T06:23:59Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "tiers": [
+   {
+    "label": "All Others",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "Laptops, Monitors & eGPUs",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-21T06:23:59Z"
+ }
+]
