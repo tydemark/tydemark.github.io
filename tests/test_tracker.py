@@ -333,6 +333,8 @@ class LogoTests(unittest.TestCase):
         idx = {"a": {"file": "a.png", "px": 180}, "b": {"status": "none"}, "c": {"file": "c.ico", "px": 16}, "d": {"status": "removed"}}
         stores = {k: (k.upper() + "store", "NZ", 1) for k in "abcde"}
         self.assertEqual(commons_logos.wanted(idx, {"e": {}}, stores), ["b", "c"])
+        stores["f"] = ("Fstore", "NZ", 3)
+        self.assertEqual(commons_logos.wanted(idx, {"e": {}}, stores), ["b", "c", "f"])
 
     def test_refused_com_reported(self):
         class W:

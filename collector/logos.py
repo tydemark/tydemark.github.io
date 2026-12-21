@@ -268,7 +268,7 @@ class Web:
         self.requests += 1
         req = urllib.request.Request(url, headers={"User-Agent": self.ua, "Accept": "*/*", "Accept-Language": "en"})
         try:
-            with urllib.request.urlopen(req, timeout=15, context=self.ctx) as r:
+            with urllib.request.urlopen(req, timeout=8, context=self.ctx) as r:
                 return r.status, r.geturl(), r.read(limit + 1), r.headers.get("Content-Type", "")
         except urllib.error.HTTPError as e:
             return e.code, url, b"", ""

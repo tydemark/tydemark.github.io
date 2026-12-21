@@ -11,7 +11,7 @@ its official website matches the store's name, or its label is the store's name
 and its description says it is a company, brand or similar. Only public domain
 files are kept (most simple wordmarks on Commons are public domain because they
 are too simple for copyright; they are still trademarks, which the site's footer
-covers). The file is saved as a 256 pixel wide PNG made by Commons.
+covers). The file is saved as a 250 pixel wide PNG made by Commons.
 """
 from __future__ import annotations
 
@@ -37,6 +37,7 @@ KINDS = re.compile(r"compan|brand|retail|store|shop|chain|airline|hotel|resort|m
                    r"supermarket|pharmac|e-commerce|subsidiary|enterprise|conglomerate|firm|app\b", re.I)
 SKIP = re.compile(r"shopback|cashback|promo code|^(groceries|beauty|marketplace|home & living|everything new zealand)$", re.I)
 PD = ("pd", "cc0", "public domain")
+THUMB = 250  # Wikimedia serves thumbnails only at its standard widths (120, 250, 330, 500 and up)
 
 _last = 0.0
 
@@ -136,7 +137,7 @@ def find(name: str, labels: set[str]) -> dict | None:
 
 def file_info(title: str) -> dict:
     pages = get_json(COMMONS, {"action": "query", "titles": f"File:{title}", "prop": "imageinfo",
-                               "iiprop": "url|size|extmetadata", "iiurlwidth": 256, "format": "json"})
+                               "iiprop": "url|size|extmetadata", "iiurlwidth": THUMB, "format": "json"})
     for p in (pages.get("query", {}).get("pages", {}) or {}).values():
         ii = (p.get("imageinfo") or [{}])[0]
         meta = ii.get("extmetadata", {})
@@ -164,7 +165,14 @@ def wanted(index: dict, commons: dict, stores: dict) -> list[str]:
         if rec.get("file") and (rec.get("px") is None or rec["px"] >= logos.MIN_PX):
             continue
         out.append(k)
-    return sorted(out, key=lambda k: (-stores[k][2], k))
+    def rank(k):
+        rec = index.get(k, {})
+        if rec.get("status") == "none":
+            return 0  # the store's own site gave nothing
+        if rec.get("file"):
+            return 1  # a logo too small to show
+        return 2  # not looked up on its own site yet
+    return sorted(out, key=lambda k: (rank(k), -stores[k][2], k))
 
 
 def main() -> int:
@@ -205,6 +213,8 @@ def main() -> int:
         data = get_bytes(info["thumb"]) if info.get("thumb", "").startswith("https://upload.wikimedia.org/") else b""
         if logos.image_ext(data) != "png" or len(data) > logos.MAX_ICON_BYTES:
             skipped["download failed"] = skipped.get("download failed", 0) + 1
+            if skipped["download failed"] <= 3:
+                print(f"download failed for {name}: {info.get('thumb', '')[:160]} ({len(data)} bytes)")
             continue
         (out_dir / f"{k}.png").write_bytes(data)
         commons[k] = {"name": name, "file": f"{k}.png", "commons_file": hit["file"], "wikidata": hit["qid"],
