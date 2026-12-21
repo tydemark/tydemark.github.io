@@ -78,7 +78,52 @@
   "no_rate_count": 0
  },
  "adobe": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:21:52Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 70.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 70.0
+   },
+   "tiers": [
+    {
+     "label": "Stock Mini Sub",
+     "rate": {
+      "unit": "%",
+      "value": 70.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 30.0
+     }
+    },
+    {
+     "label": "Creative Cloud Monthly",
+     "rate": {
+      "unit": "%",
+      "value": 70.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 30.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:21:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:21:52Z",
+  "last_status": "ok",
+  "name": "Adobe",
+  "no_rate_count": 0
  },
  "agoda": {
   "best": {
@@ -357,7 +402,32 @@
   "no_rate_count": 0
  },
  "anta": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:22:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T04:22:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:22:31Z",
+  "last_status": "ok",
+  "name": "ANTA",
+  "no_rate_count": 0
  },
  "apple-ph": {
   "best": {
@@ -384,46 +454,340 @@
   "no_rate_count": 0
  },
  "applemusic": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:18:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T04:18:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:18:37Z",
+  "last_status": "ok",
+  "name": "Apple Music",
+  "no_rate_count": 0
  },
  "arabianadventures": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:28:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:28:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:28:20Z",
+  "last_status": "ok",
+  "name": "Arabian Adventures",
+  "no_rate_count": 0
  },
  "autodesk": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:28:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:28:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:28:58Z",
+  "last_status": "ok",
+  "name": "Autodesk",
+  "no_rate_count": 0
  },
  "babbel": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:29:37Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 1500.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 1500.0
+   }
+  },
+  "current_since": "2026-12-21T04:29:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:29:37Z",
+  "last_status": "ok",
+  "name": "Babbel",
+  "no_rate_count": 0
  },
  "balthazar": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:30:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:30:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:30:15Z",
+  "last_status": "ok",
+  "name": "Balthazar",
+  "no_rate_count": 0
  },
  "banggood": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:30:54Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T04:30:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:30:54Z",
+  "last_status": "ok",
+  "name": "Banggood",
+  "no_rate_count": 0
  },
  "banyantreebintan": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:31:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:31:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:31:32Z",
+  "last_status": "ok",
+  "name": "Banyan Tree Bintan",
+  "no_rate_count": 0
  },
  "beamandgo": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:32:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T04:32:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:32:12Z",
+  "last_status": "ok",
+  "name": "BeamAndGo",
+  "no_rate_count": 0
  },
  "belmont-hotel": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:32:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:32:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:32:51Z",
+  "last_status": "ok",
+  "name": "Belmont Hotel Boracay",
+  "no_rate_count": 0
  },
  "berjaya-hotels-and-resorts": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:33:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:33:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:33:30Z",
+  "last_status": "ok",
+  "name": "Berjaya Hotels and Resorts",
+  "no_rate_count": 0
  },
  "berrylook": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:34:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T04:34:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:34:09Z",
+  "last_status": "ok",
+  "name": "Berrylook",
+  "no_rate_count": 0
  },
  "best-vet-care": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:34:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T04:34:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:34:48Z",
+  "last_status": "ok",
+  "name": "Best Vet Care",
+  "no_rate_count": 0
  },
  "bloomingdale": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:35:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.35
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.35
+   }
+  },
+  "current_since": "2026-12-21T04:35:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:35:27Z",
+  "last_status": "ok",
+  "name": "Bloomingdale's",
+  "no_rate_count": 0
  },
  "bluewater-resorts": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:36:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T04:36:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:36:07Z",
+  "last_status": "ok",
+  "name": "Bluewater Resorts",
+  "no_rate_count": 0
  },
  "booking-com": {
   "best": {
@@ -450,34 +814,276 @@
   "no_rate_count": 0
  },
  "boozeshop": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:36:47Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:36:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:36:47Z",
+  "last_status": "ok",
+  "name": "Boozeshop",
+  "no_rate_count": 0
  },
  "boscovs": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:37:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:37:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:37:25Z",
+  "last_status": "ok",
+  "name": "Boscov's Department Store",
+  "no_rate_count": 0
  },
  "bstn": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:38:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T04:38:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:38:05Z",
+  "last_status": "ok",
+  "name": "BSTN",
+  "no_rate_count": 0
  },
  "budget-pet-care": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:38:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T04:38:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:38:44Z",
+  "last_status": "ok",
+  "name": "Budget Pet Care",
+  "no_rate_count": 0
  },
  "calendars-com": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:39:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:39:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:39:23Z",
+  "last_status": "ok",
+  "name": "Calendars.com",
+  "no_rate_count": 0
  },
  "casemate": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:40:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T04:40:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:40:02Z",
+  "last_status": "ok",
+  "name": "Case-Mate",
+  "no_rate_count": 0
  },
  "casetify": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:40:41Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:40:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:40:41Z",
+  "last_status": "ok",
+  "name": "Casetify",
+  "no_rate_count": 0
  },
  "charlesandkeith": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:21:13Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "tiers": [
+    {
+     "label": "All Customers",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Existing Customers",
+     "rate": {
+      "unit": "%",
+      "value": 1.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T04:21:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:21:13Z",
+  "last_status": "ok",
+  "name": "Charles & Keith",
+  "no_rate_count": 0
  },
  "club21": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:41:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T04:41:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:41:19Z",
+  "last_status": "ok",
+  "name": "Club21",
+  "no_rate_count": 0
  },
  "cocomi": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:41:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:41:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:41:59Z",
+  "last_status": "ok",
+  "name": "cocomi",
+  "no_rate_count": 0
  },
  "codashop": {
   "best": {
@@ -510,16 +1116,143 @@
   ]
  },
  "colourpop": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:42:38Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T04:42:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:42:38Z",
+  "last_status": "ok",
+  "name": "ColourPop",
+  "no_rate_count": 0
  },
  "coohom": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:43:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-21T04:43:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:43:18Z",
+  "last_status": "ok",
+  "name": "Coohom",
+  "no_rate_count": 0
  },
  "crimsonboracay": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:43:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:43:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:43:57Z",
+  "last_status": "ok",
+  "name": "Crimson Resorts And Spa Boracay",
+  "no_rate_count": 0
  },
  "cyberghost-vpn": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:25:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 84.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 84.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 25.0
+   },
+   "tiers": [
+    {
+     "label": "Monthly",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 25.0
+     }
+    },
+    {
+     "label": "1 Year",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 25.0
+     }
+    },
+    {
+     "label": "2 Years",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 25.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 84.0
+   }
+  },
+  "current_since": "2026-12-21T04:25:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:25:46Z",
+  "last_status": "ok",
+  "name": "Cyberghost VPN",
+  "no_rate_count": 0
  },
  "cyberlink": {
   "first_seen": "2026-12-21T03:39:42Z"
@@ -616,7 +1349,28 @@
   "first_seen": "2026-12-21T03:39:42Z"
  },
  "enjoytravel": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:19:17Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 22.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 22.5
+   }
+  },
+  "current_since": "2026-12-21T04:19:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:19:17Z",
+  "last_status": "ok",
+  "name": "Enjoy Travel",
+  "no_rate_count": 0
  },
  "esteelauderofficialstore": {
   "first_seen": "2026-12-21T03:39:42Z"
@@ -628,7 +1382,36 @@
   "first_seen": "2026-12-21T03:39:42Z"
  },
  "expressvpn": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:23:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 84.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 84.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 25.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 84.0
+   }
+  },
+  "current_since": "2026-12-21T04:23:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:23:49Z",
+  "last_status": "ok",
+  "name": "ExpressVPN",
+  "no_rate_count": 0
  },
  "eye-republic": {
   "first_seen": "2026-12-21T03:39:42Z"
@@ -721,7 +1504,28 @@
   "first_seen": "2026-12-21T03:39:42Z"
  },
  "googleworkspace": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:23:10Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 1225.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 1225.0
+   }
+  },
+  "current_since": "2026-12-21T04:23:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:23:10Z",
+  "last_status": "ok",
+  "name": "Google Workspace",
+  "no_rate_count": 0
  },
  "havaianas": {
   "first_seen": "2026-12-21T03:39:42Z"
@@ -848,7 +1652,34 @@
   "first_seen": "2026-12-21T03:39:42Z"
  },
  "keepersecurity": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:26:24Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-21T04:26:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:26:24Z",
+  "last_status": "ok",
+  "name": "Keeper Security",
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Keeper Security terms and conditions",
+    "text": "New Keeper Plans– New customers purchasing a Keeper personal or family plan for the first time are eligible to receive cashback on their initial qualifying transaction"
+   }
+  ]
  },
  "kickscrew": {
   "first_seen": "2026-12-21T03:39:42Z"
@@ -955,7 +1786,36 @@
   "no_rate_count": 0
  },
  "lanecrawford": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:27:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:27:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:27:03Z",
+  "last_status": "ok",
+  "name": "Lane Crawford",
+  "no_rate_count": 0
  },
  "laters": {
   "first_seen": "2026-12-21T03:39:42Z"
@@ -964,7 +1824,38 @@
   "first_seen": "2026-12-21T03:39:42Z"
  },
  "lazada": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:27:41Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 30.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 30.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-21T04:27:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:27:41Z",
+  "last_status": "ok",
+  "name": "Lazada",
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Lazada terms and conditions",
+    "text": "Cashback caps will be as follows: to PHP 2 (Existing Customers), PHP 150 (New Customers)."
+   }
+  ]
  },
  "lego": {
   "first_seen": "2026-12-21T03:39:42Z"
@@ -988,7 +1879,28 @@
   "first_seen": "2026-12-21T03:39:42Z"
  },
  "lululemon": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:19:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T04:19:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:19:56Z",
+  "last_status": "ok",
+  "name": "lululemon",
+  "no_rate_count": 0
  },
  "lumin": {
   "first_seen": "2026-12-21T03:39:42Z"
@@ -1166,7 +2078,71 @@
   "first_seen": "2026-12-21T03:39:42Z"
  },
  "privateinternetaccess": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:24:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 84.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 84.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 40.0
+   },
+   "tiers": [
+    {
+     "label": "Monthly Subscription",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 40.0
+     }
+    },
+    {
+     "label": "1 Year",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 35.0
+     }
+    },
+    {
+     "label": "2 Years",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 35.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 84.0
+   }
+  },
+  "current_since": "2026-12-21T04:24:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:24:28Z",
+  "last_status": "ok",
+  "name": "Private Internet Access",
+  "no_rate_count": 0
  },
  "proton": {
   "first_seen": "2026-12-21T03:39:42Z"
@@ -1208,7 +2184,71 @@
   "first_seen": "2026-12-21T03:39:42Z"
  },
  "rakutentravel": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:25:07Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "tiers": [
+    {
+     "label": "Car Rental",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Japan Hotel Bookings",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Non-Japan Hotel Only",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-21T04:25:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:25:07Z",
+  "last_status": "ok",
+  "name": "Rakuten Travel",
+  "no_rate_count": 0
  },
  "readysetglowph": {
   "first_seen": "2026-12-21T03:39:42Z"
@@ -1324,7 +2364,28 @@
   "first_seen": "2026-12-21T03:39:42Z"
  },
  "shopee": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T04:20:34Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T04:20:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T04:20:34Z",
+  "last_status": "ok",
+  "name": "Shopee",
+  "no_rate_count": 0
  },
  "shopee-official-store": {
   "best": {
