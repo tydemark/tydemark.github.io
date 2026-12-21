@@ -2126,9 +2126,18 @@
   "status": "ok"
  },
  "iherb": {
-  "checked": "2026-12-20T14:54:40Z",
+  "checked": "2026-12-21T01:35:17Z",
   "name": "iHerb",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.iherb.co.nz 0",
+   "iherb.co.nz 0",
+   "www.iherb.com 403",
+   "www.iherb.nz 0",
+   "iherb.nz 0"
+  ],
+  "why": "store site refused"
  },
  "ihghotelsresorts": {
   "checked": "2026-12-20T14:54:52Z",
@@ -2240,9 +2249,25 @@
   "status": "ok"
  },
  "jomercer": {
-  "checked": "2026-12-20T14:56:45Z",
+  "checked": "2026-12-21T01:37:04Z",
   "name": "Jo Mercer",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jomercer.co.nz 0",
+   "jomercer.co.nz 0",
+   "www.jomercer.com 0",
+   "jomercer.com 0",
+   "www.jomercer.nz 0",
+   "jomercer.nz 0",
+   "www.jo-mercer.co.nz 0",
+   "jo-mercer.co.nz 0",
+   "www.jo-mercer.com 0",
+   "jo-mercer.com 0",
+   "www.jo-mercer.nz 0",
+   "jo-mercer.nz 0"
+  ],
+  "why": "no site found"
  },
  "jucy": {
   "checked": "2026-12-20T22:01:48Z",
@@ -2278,12 +2303,16 @@
   "status": "ok"
  },
  "kathmandu": {
-  "checked": "2026-12-20T14:56:55Z",
+  "checked": "2026-12-21T01:37:09Z",
   "domain": "www.kathmandu.co.nz",
   "file": "kathmandu.png",
   "name": "Kathmandu",
   "px": 16,
-  "status": "ok"
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kathmandu.co.nz 200"
+  ]
  },
  "keepersecurity": {
   "checked": "2026-12-20T22:01:54Z",
@@ -2516,10 +2545,14 @@
   "why": "store site closed to robots"
  },
  "lskd": {
-  "checked": "2026-12-20T22:02:33Z",
+  "checked": "2026-12-21T01:37:11Z",
   "name": "LSKD",
-  "rule": 2,
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lskd.co.nz 403"
+  ],
+  "why": "store site answered 403"
  },
  "lululemon": {
   "checked": "2026-12-20T14:58:30Z",
@@ -2543,9 +2576,18 @@
   "status": "ok"
  },
  "lylo": {
-  "checked": "2026-12-20T14:58:38Z",
+  "checked": "2026-12-21T01:38:40Z",
   "name": "Lylo",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lylo.co.nz 0",
+   "lylo.co.nz 0",
+   "www.lylo.com robots",
+   "www.lylo.nz 0",
+   "lylo.nz 0"
+  ],
+  "why": "store site refused"
  },
  "maccosmetics": {
   "checked": "2026-12-20T12:58:39Z",
@@ -2582,9 +2624,25 @@
   "status": "ok"
  },
  "mandaiwildlifereserve": {
-  "checked": "2026-12-20T14:58:58Z",
+  "checked": "2026-12-21T01:39:35Z",
   "name": "Mandai Wildlife Reserve",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.mandaiwildlifereserve.co.nz 0",
+   "mandaiwildlifereserve.co.nz 0",
+   "www.mandaiwildlifereserve.com 0",
+   "mandaiwildlifereserve.com 0",
+   "www.mandaiwildlifereserve.nz 0",
+   "mandaiwildlifereserve.nz 0",
+   "www.mandai-wildlife-reserve.co.nz 0",
+   "mandai-wildlife-reserve.co.nz 0",
+   "www.mandai-wildlife-reserve.com 0",
+   "mandai-wildlife-reserve.com 0",
+   "www.mandai-wildlife-reserve.nz 0",
+   "mandai-wildlife-reserve.nz 0"
+  ],
+  "why": "no site found"
  },
  "maqohotels": {
   "checked": "2026-12-20T22:02:51Z",
@@ -2612,9 +2670,26 @@
   "status": "ok"
  },
  "marhabaservices": {
-  "checked": "2026-12-20T14:59:29Z",
+  "checked": "2026-12-21T01:40:10Z",
+  "domain": "www.marhaba.com",
   "name": "marhaba Services",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.marhabaservices.co.nz 0",
+   "marhabaservices.co.nz 0",
+   "www.marhabaservices.com 200 other",
+   "www.marhabaservices.nz 0",
+   "marhabaservices.nz 0",
+   "www.marhaba-services.co.nz 0",
+   "marhaba-services.co.nz 0",
+   "www.marhaba-services.com 0",
+   "marhaba-services.com 0",
+   "www.marhaba-services.nz 0",
+   "marhaba-services.nz 0",
+   "www.marhaba.co.nz 0"
+  ],
+  "why": "no icon"
  },
  "marketplace": {
   "checked": "2026-12-20T19:05:55Z",
@@ -2759,9 +2834,25 @@
   "status": "ok"
  },
  "nbaleaguepass": {
-  "checked": "2026-12-20T15:00:14Z",
+  "checked": "2026-12-21T01:40:43Z",
   "name": "NBA League Pass",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nbaleaguepass.co.nz 0",
+   "nbaleaguepass.co.nz 0",
+   "www.nbaleaguepass.com 200 other",
+   "www.nbaleaguepass.nz 0",
+   "nbaleaguepass.nz 0",
+   "www.nba-league-pass.co.nz 0",
+   "nba-league-pass.co.nz 0",
+   "www.nba-league-pass.com 0",
+   "nba-league-pass.com 0",
+   "www.nba-league-pass.nz 0",
+   "nba-league-pass.nz 0",
+   "www.nbaleague.co.nz 0"
+  ],
+  "why": "store site refused"
  },
  "nenaandpasadena": {
   "checked": "2026-12-20T19:09:01Z",
@@ -2847,9 +2938,18 @@
   "status": "ok"
  },
  "nordpass": {
-  "checked": "2026-12-20T15:00:34Z",
+  "checked": "2026-12-21T01:40:52Z",
   "name": "Nordpass",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nordpass.co.nz 0",
+   "nordpass.co.nz 0",
+   "www.nordpass.com robots",
+   "www.nordpass.nz 0",
+   "nordpass.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "nordvpn": {
   "checked": "2026-12-20T22:59:00Z",
@@ -2882,17 +2982,30 @@
   "status": "ok"
  },
  "novoshoes": {
-  "checked": "2026-12-20T15:00:41Z",
+  "checked": "2026-12-21T01:41:03Z",
   "domain": "www.novoshoes.co.nz",
   "file": "novoshoes.ico",
   "name": "Novo Shoes",
   "px": 16,
-  "status": "ok"
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.novoshoes.co.nz 200"
+  ]
  },
  "oakley": {
-  "checked": "2026-12-20T15:00:47Z",
+  "checked": "2026-12-21T01:41:15Z",
   "name": "Oakley",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.oakley.co.nz 0",
+   "oakley.co.nz 0",
+   "www.oakley.com robots",
+   "www.oakley.nz 0",
+   "oakley.nz 0"
+  ],
+  "why": "store site refused"
  },
  "oakshotels": {
   "checked": "2026-12-20T19:46:09Z",
@@ -2950,14 +3063,30 @@
   "status": "ok"
  },
  "pandahall": {
-  "checked": "2026-12-20T15:01:05Z",
+  "checked": "2026-12-21T01:41:26Z",
   "name": "PandaHall",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pandahall.co.nz 0",
+   "pandahall.co.nz 0",
+   "www.pandahall.com 403",
+   "www.pandahall.nz 0",
+   "pandahall.nz 0"
+  ],
+  "why": "store site refused"
  },
  "panpacifichotelsgroup": {
-  "checked": "2026-12-20T15:01:47Z",
+  "checked": "2026-12-21T01:41:30Z",
+  "domain": "www.panpacific.com",
+  "file": "panpacifichotelsgroup.png",
   "name": "Pan Pacific Hotels Group",
-  "status": "none"
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.panpacific.com 200"
+  ]
  },
  "parallels": {
   "checked": "2026-12-20T19:48:08Z",
@@ -3012,9 +3141,18 @@
   "status": "none"
  },
  "pelagobysingaporeairlines": {
-  "checked": "2026-12-20T15:02:17Z",
+  "checked": "2026-12-21T01:41:39Z",
+  "domain": "www.pelago.com",
+  "file": "pelagobysingaporeairlines.ico",
   "name": "Pelago by Singapore Airlines",
-  "status": "none"
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pelago.co.nz 0",
+   "pelago.co.nz 0",
+   "www.pelago.com 200"
+  ]
  },
  "perriconemd": {
   "checked": "2026-12-20T19:48:40Z",
@@ -3038,9 +3176,14 @@
   "status": "none"
  },
  "petstock": {
-  "checked": "2026-12-20T15:02:23Z",
+  "checked": "2026-12-21T01:41:40Z",
   "name": "Petstock",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.petstock.co.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "philipshue": {
   "checked": "2026-12-20T19:49:05Z",
@@ -3061,9 +3204,27 @@
   "status": "none"
  },
  "preplylearners": {
-  "checked": "2026-12-20T15:02:35Z",
+  "checked": "2026-12-21T01:42:14Z",
+  "domain": "preply.com",
+  "file": "preplylearners.ico",
   "name": "Preply Learners",
-  "status": "none"
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.preplylearners.co.nz 0",
+   "preplylearners.co.nz 0",
+   "www.preplylearners.com 0",
+   "preplylearners.com 0",
+   "www.preplylearners.nz 0",
+   "preplylearners.nz 0",
+   "www.preply-learners.co.nz 0",
+   "preply-learners.co.nz 0",
+   "www.preply-learners.com 0",
+   "preply-learners.com 0",
+   "www.preply-learners.nz 0",
+   "preply-learners.nz 0"
+  ]
  },
  "prettylittlething": {
   "checked": "2026-12-20T19:50:12Z",
@@ -3119,9 +3280,16 @@
   "status": "ok"
  },
  "puremilford": {
-  "checked": "2026-12-20T15:03:47Z",
+  "checked": "2026-12-21T01:42:22Z",
+  "domain": "puremilford.co.nz",
+  "file": "puremilford.png",
   "name": "Pure Milford",
-  "status": "none"
+  "px": 67,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.puremilford.co.nz 200"
+  ]
  },
  "purevpn": {
   "checked": "2026-12-20T21:55:03Z",
@@ -3191,9 +3359,25 @@
   "status": "none"
  },
  "rcco": {
-  "checked": "2026-12-20T15:05:23Z",
+  "checked": "2026-12-21T01:42:58Z",
   "name": "RC & CO",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rcandco.co.nz 0",
+   "rcandco.co.nz 0",
+   "www.rcandco.com 200 other",
+   "www.rcandco.nz 0",
+   "rcandco.nz 0",
+   "www.rc-and-co.co.nz 0",
+   "rc-and-co.co.nz 0",
+   "www.rc-and-co.com 0",
+   "rc-and-co.com 0",
+   "www.rc-and-co.nz 0",
+   "rc-and-co.nz 0",
+   "www.rcand.co.nz 0"
+  ],
+  "why": "store site refused"
  },
  "readysettravelinsurance": {
   "checked": "2026-12-20T19:51:53Z",
@@ -3201,10 +3385,14 @@
   "status": "none"
  },
  "redballoon": {
-  "checked": "2026-12-20T22:05:23Z",
+  "checked": "2026-12-21T01:43:02Z",
   "name": "RedBalloon",
-  "rule": 2,
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.redballoon.co.nz 405"
+  ],
+  "why": "store site answered 405"
  },
  "redratclothing": {
   "checked": "2026-12-20T19:52:06Z",
@@ -3251,9 +3439,19 @@
   "status": "none"
  },
  "rockwear": {
-  "checked": "2026-12-20T15:06:46Z",
+  "checked": "2026-12-21T01:44:54Z",
   "name": "Rockwear",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rockwear.co.nz 0",
+   "rockwear.co.nz 0",
+   "www.rockwear.com 0",
+   "rockwear.com 0",
+   "www.rockwear.nz 0",
+   "rockwear.nz 0"
+  ],
+  "why": "no site found"
  },
  "rolife": {
   "checked": "2026-12-20T19:53:52Z",
@@ -3319,9 +3517,27 @@
   "status": "none"
  },
  "sakuramobile": {
-  "checked": "2026-12-20T15:07:15Z",
+  "checked": "2026-12-21T01:45:22Z",
+  "domain": "sakura.co.nz",
+  "file": "sakuramobile.png",
   "name": "Sakura Mobile",
-  "status": "none"
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sakuramobile.co.nz 0",
+   "sakuramobile.co.nz 0",
+   "www.sakuramobile.com 0",
+   "sakuramobile.com 0",
+   "www.sakuramobile.nz 0",
+   "sakuramobile.nz 0",
+   "www.sakura-mobile.co.nz 0",
+   "sakura-mobile.co.nz 0",
+   "www.sakura-mobile.com robots",
+   "www.sakura-mobile.nz 0",
+   "sakura-mobile.nz 0",
+   "www.sakura.co.nz 200"
+  ]
  },
  "samsonite": {
   "checked": "2026-12-20T13:01:19Z",
@@ -3388,12 +3604,16 @@
   "status": "ok"
  },
  "shavershop": {
-  "checked": "2026-12-20T15:07:19Z",
+  "checked": "2026-12-21T01:45:27Z",
   "domain": "www.shavershop.co.nz",
   "file": "shavershop.ico",
   "name": "Shaver Shop",
   "px": 16,
-  "status": "ok"
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shavershop.co.nz 200"
+  ]
  },
  "sheike": {
   "checked": "2026-12-20T19:59:01Z",
@@ -3486,9 +3706,14 @@
   "status": "ok"
  },
  "smartbuyglasses": {
-  "checked": "2026-12-20T15:08:08Z",
+  "checked": "2026-12-21T01:45:30Z",
   "name": "Smart Buy Glasses",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smartbuyglasses.co.nz 405"
+  ],
+  "why": "store site answered 405"
  },
  "snapfish": {
   "checked": "2026-12-20T20:59:59Z",
@@ -3530,13 +3755,18 @@
   "status": "ok"
  },
  "ssense": {
-  "checked": "2026-12-20T22:05:46Z",
+  "checked": "2026-12-21T01:45:39Z",
   "domain": "www.ssense.com",
   "file": "ssense.png",
   "name": "SSENSE",
-  "px": 16,
-  "rule": 2,
-  "status": "ok"
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ssense.co.nz 0",
+   "ssense.co.nz 0",
+   "www.ssense.com 200"
+  ]
  },
  "stadiumgoods": {
   "checked": "2026-12-20T21:01:53Z",
@@ -3577,14 +3807,39 @@
   "status": "ok"
  },
  "stressfreecarrental": {
-  "checked": "2026-12-20T15:08:35Z",
+  "checked": "2026-12-21T01:46:14Z",
   "name": "Stress Free Car Rental",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.stressfreecarrental.co.nz 0",
+   "stressfreecarrental.co.nz 0",
+   "www.stressfreecarrental.com robots",
+   "www.stressfreecarrental.nz 0",
+   "stressfreecarrental.nz 0",
+   "www.stress-free-car-rental.co.nz 0",
+   "stress-free-car-rental.co.nz 0",
+   "www.stress-free-car-rental.com 0",
+   "stress-free-car-rental.com 0",
+   "www.stress-free-car-rental.nz 0",
+   "stress-free-car-rental.nz 0",
+   "www.stressfreecar.co.nz 0"
+  ],
+  "why": "store site refused"
  },
  "stylerunner": {
-  "checked": "2026-12-20T15:09:40Z",
+  "checked": "2026-12-21T01:47:43Z",
   "name": "Stylerunner",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.stylerunner.co.nz 0",
+   "stylerunner.co.nz 0",
+   "www.stylerunner.com robots",
+   "www.stylerunner.nz 0",
+   "stylerunner.nz 0"
+  ],
+  "why": "store site refused"
  },
  "styletread": {
   "checked": "2026-12-20T21:02:29Z",
@@ -3600,9 +3855,26 @@
   "status": "none"
  },
  "sunglasshut": {
-  "checked": "2026-12-20T15:44:52Z",
+  "checked": "2026-12-21T01:48:27Z",
+  "domain": "www.sunglass.com",
   "name": "Sunglass Hut",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sunglasshut.co.nz 0",
+   "sunglasshut.co.nz 0",
+   "www.sunglasshut.com robots",
+   "www.sunglasshut.nz 0",
+   "sunglasshut.nz 0",
+   "www.sunglass-hut.co.nz 0",
+   "sunglass-hut.co.nz 0",
+   "www.sunglass-hut.com 0",
+   "sunglass-hut.com 0",
+   "www.sunglass-hut.nz 0",
+   "sunglass-hut.nz 0",
+   "www.sunglass.co.nz 0"
+  ],
+  "why": "no icon"
  },
  "sunnylife": {
   "checked": "2026-12-20T21:02:40Z",
@@ -3685,9 +3957,18 @@
   "status": "ok"
  },
  "tarocash": {
-  "checked": "2026-12-20T15:47:20Z",
+  "checked": "2026-12-21T01:49:14Z",
   "name": "Tarocash",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tarocash.co.nz 200 other",
+   "www.tarocash.com 0",
+   "tarocash.com 0",
+   "www.tarocash.nz 0",
+   "tarocash.nz 0"
+  ],
+  "why": "no site found"
  },
  "taylormorriseyewear": {
   "checked": "2026-12-20T21:03:59Z",
@@ -3726,9 +4007,14 @@
   "status": "ok"
  },
  "theiconic": {
-  "checked": "2026-12-20T15:47:40Z",
+  "checked": "2026-12-21T01:49:15Z",
   "name": "THE ICONIC",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.theiconic.co.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "theladyshake": {
   "checked": "2026-12-20T22:08:02Z",
@@ -3783,9 +4069,18 @@
   "status": "none"
  },
  "tigerbrokers": {
-  "checked": "2026-12-20T15:48:05Z",
+  "checked": "2026-12-21T01:49:33Z",
   "name": "Tiger Brokers",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tigerbrokers.co.nz 0",
+   "tigerbrokers.co.nz 0",
+   "www.tigerbrokers.com 0",
+   "tigerbrokers.com 0",
+   "www.tigerbrokers.nz robots"
+  ],
+  "why": "store site closed to robots"
  },
  "tineco": {
   "checked": "2026-12-20T21:05:14Z",
@@ -3852,9 +4147,18 @@
   "status": "ok"
  },
  "traveloka": {
-  "checked": "2026-12-20T15:48:19Z",
+  "checked": "2026-12-21T01:49:44Z",
   "name": "Traveloka",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.traveloka.co.nz 0",
+   "traveloka.co.nz 0",
+   "www.traveloka.com 405",
+   "www.traveloka.nz 0",
+   "traveloka.nz 0"
+  ],
+  "why": "no site found"
  },
  "trendmicro": {
   "checked": "2026-12-20T21:55:58Z",
@@ -3885,9 +4189,19 @@
   "status": "ok"
  },
  "tripo": {
-  "checked": "2026-12-20T15:48:26Z",
+  "checked": "2026-12-21T01:49:58Z",
   "name": "Tripo",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tripo.co.nz 0",
+   "tripo.co.nz 0",
+   "www.tripo.com 0",
+   "tripo.com 0",
+   "www.tripo.nz 0",
+   "tripo.nz 0"
+  ],
+  "why": "no site found"
  },
  "tumi": {
   "checked": "2026-12-20T21:05:36Z",
@@ -4009,9 +4323,14 @@
   "status": "ok"
  },
  "viatoratripadvisorcompany": {
-  "checked": "2026-12-20T15:50:05Z",
+  "checked": "2026-12-21T01:50:00Z",
   "name": "Viator \u2013 A Tripadvisor Company",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.viator.co.nz 403"
+  ],
+  "why": "store site answered 403"
  },
  "vidaglow": {
   "checked": "2026-12-20T21:07:58Z",
@@ -4087,12 +4406,16 @@
   "status": "none"
  },
  "wildsecrets": {
-  "checked": "2026-12-20T15:50:09Z",
+  "checked": "2026-12-21T01:50:04Z",
   "domain": "www.wildsecrets.co.nz",
   "file": "wildsecrets.ico",
   "name": "Wild Secrets",
   "px": 16,
-  "status": "ok"
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wildsecrets.co.nz 200"
+  ]
  },
  "wildsecretslingerie": {
   "checked": "2026-12-20T21:11:41Z",
@@ -4110,10 +4433,17 @@
   "status": "none"
  },
  "worldfirst": {
-  "checked": "2026-12-20T15:50:38Z",
+  "checked": "2026-12-21T01:50:52Z",
   "domain": "www.worldfirst.com",
   "name": "WorldFirst",
-  "status": "none"
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.worldfirst.co.nz 0",
+   "worldfirst.co.nz 0",
+   "www.worldfirst.com 200"
+  ],
+  "why": "no icon"
  },
  "wotif": {
   "checked": "2026-12-20T15:50:46Z",
