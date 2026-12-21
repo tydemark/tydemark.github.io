@@ -12223,139 +12223,1033 @@
   "no_rate_count": 0
  },
  "gvvdirekt": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:01:52Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Versicherung",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T16:01:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:01:52Z",
+  "last_status": "ok",
+  "name": "GVV Direkt",
+  "no_rate_count": 0
  },
  "gymondo": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:02:27Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T16:02:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:02:27Z",
+  "last_status": "ok",
+  "name": "Gymondo",
+  "no_rate_count": 0
  },
  "haier": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:03:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T16:03:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:03:03Z",
+  "last_status": "ok",
+  "name": "Haier",
+  "no_rate_count": 0
  },
  "hairlounge": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:03:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Kosmetika",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T16:03:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:03:37Z",
+  "last_status": "ok",
+  "name": "Hair-Lounge",
+  "no_rate_count": 0
  },
  "halalalkohlfreiekosmetik": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:04:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Kosmetika",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T16:04:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:04:12Z",
+  "last_status": "ok",
+  "name": "Halal & Alkohlfreie Kosmetik",
+  "no_rate_count": 0
  },
  "halara": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:04:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T16:04:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:04:47Z",
+  "last_status": "ok",
+  "name": "Halara",
+  "no_rate_count": 0
  },
  "hallofamilie": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:05:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T16:05:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:05:22Z",
+  "last_status": "ok",
+  "name": "HalloFamilie",
+  "no_rate_count": 0
  },
  "handtuch-welt": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:05:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T16:05:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:05:57Z",
+  "last_status": "ok",
+  "name": "Handtuch-Welt",
+  "no_rate_count": 0
  },
  "happy-lamps": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:06:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T16:06:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:06:32Z",
+  "last_status": "ok",
+  "name": "Happy Lamps",
+  "no_rate_count": 0
  },
  "harmankardon": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:07:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T16:07:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:07:07Z",
+  "last_status": "ok",
+  "name": "Harman Kardon",
+  "no_rate_count": 0
  },
  "hauptstadtkoffer": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:07:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T16:07:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:07:42Z",
+  "last_status": "ok",
+  "name": "Hauptstadtkoffer",
+  "no_rate_count": 0
  },
  "hausinvest": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:08:17Z",
+  "last_status": "no_rate",
+  "name": "hausInvest",
+  "no_rate_count": 1
  },
  "haustierkost": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:08:51Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Haustiere",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T16:08:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:08:51Z",
+  "last_status": "ok",
+  "name": "Haustierkost",
+  "no_rate_count": 0
  },
  "hawesko": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:09:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Alkohol",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T16:09:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:09:26Z",
+  "last_status": "ok",
+  "name": "Hawesko",
+  "no_rate_count": 0
  },
  "hbx": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:10:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T16:10:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:10:01Z",
+  "last_status": "ok",
+  "name": "HBX",
+  "no_rate_count": 0
  },
  "headout": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:10:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T16:10:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:10:36Z",
+  "last_status": "ok",
+  "name": "Headout",
+  "no_rate_count": 0
  },
  "heimwerkertools": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:11:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T16:11:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:11:11Z",
+  "last_status": "ok",
+  "name": "Heimwerkertools",
+  "no_rate_count": 0
  },
  "hellofresh": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:11:46Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "Essenslieferung",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T16:11:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:11:46Z",
+  "last_status": "ok",
+  "name": "HelloFresh",
+  "no_rate_count": 0
  },
  "hellotickets": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:12:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T16:12:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:12:22Z",
+  "last_status": "ok",
+  "name": "Hellotickets",
+  "no_rate_count": 0
  },
  "hepster": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:12:57Z",
+  "last_status": "no_rate",
+  "name": "hepster",
+  "no_rate_count": 1
  },
  "herman-miller": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:13:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T16:13:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:13:32Z",
+  "last_status": "ok",
+  "name": "Herman Miller",
+  "no_rate_count": 0
  },
  "hessnatur": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:14:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T16:14:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:14:07Z",
+  "last_status": "ok",
+  "name": "Hessnatur",
+  "no_rate_count": 0
  },
  "heydude": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:14:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T16:14:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:14:42Z",
+  "last_status": "ok",
+  "name": "HEYDUDE",
+  "no_rate_count": 0
  },
  "heysafe": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:15:17Z",
+  "last_status": "no_rate",
+  "name": "Heysafe",
+  "no_rate_count": 1
  },
  "hi-tech-for-gamers": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:15:53Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 80.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 80.0
+   }
+  },
+  "current_since": "2026-12-21T16:15:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:15:53Z",
+  "last_status": "ok",
+  "name": "HI-TECH for Gamers",
+  "no_rate_count": 0
  },
  "hifi-regler": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:16:27Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T16:16:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:16:27Z",
+  "last_status": "ok",
+  "name": "HIFI-REGLER",
+  "no_rate_count": 0
  },
  "high-mobile": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:17:03Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "Telekommunikation",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T16:17:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:17:03Z",
+  "last_status": "ok",
+  "name": "High Mobile",
+  "no_rate_count": 0
  },
  "hirmer": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:17:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T16:17:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:17:38Z",
+  "last_status": "ok",
+  "name": "Hirmer",
+  "no_rate_count": 0
  },
  "hirmer-grosse-grossen": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:18:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T16:18:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:18:13Z",
+  "last_status": "ok",
+  "name": "HIRMER GROSSE GRÖSSEN",
+  "no_rate_count": 0
  },
  "hm-sat": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:18:48Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T16:18:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:18:48Z",
+  "last_status": "ok",
+  "name": "hm-sat",
+  "no_rate_count": 0
  },
  "hoefershop": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:19:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T16:19:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:19:23Z",
+  "last_status": "ok",
+  "name": "Hoefer Shop",
+  "no_rate_count": 0
  },
  "hoffmann-germany": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:19:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Marktplatz",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T16:19:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:19:59Z",
+  "last_status": "ok",
+  "name": "Hoffmann Germany",
+  "no_rate_count": 0
  },
  "hoka": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:20:34Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T16:20:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:20:34Z",
+  "last_status": "ok",
+  "name": "Hoka",
+  "no_rate_count": 0
  },
  "holdit": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:21:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T16:21:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:21:09Z",
+  "last_status": "ok",
+  "name": "Holdit",
+  "no_rate_count": 0
  },
  "holiconcept": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:21:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T16:21:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:21:44Z",
+  "last_status": "ok",
+  "name": "Holi Concept",
+  "no_rate_count": 0
  },
  "holidaycheck": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:22:20Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T16:22:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:22:20Z",
+  "last_status": "ok",
+  "name": "HolidayCheck",
+  "no_rate_count": 0
  },
  "holidayextras": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:22:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T16:22:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:22:54Z",
+  "last_status": "ok",
+  "name": "Holiday Extras",
+  "no_rate_count": 0
  },
  "holidu": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:23:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T16:23:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:23:29Z",
+  "last_status": "ok",
+  "name": "Holidu",
+  "no_rate_count": 0
  },
  "holy": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:24:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Essenslieferung",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T16:24:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:24:03Z",
+  "last_status": "ok",
+  "name": "HOLY",
+  "no_rate_count": 0
  },
  "hom": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:24:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T16:24:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:24:38Z",
+  "last_status": "ok",
+  "name": "HOM",
+  "no_rate_count": 0
  },
  "homes-and-villas-by-marriott-bonvoy": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:25:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T16:25:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:25:13Z",
+  "last_status": "ok",
+  "name": "Homes and Villas by Marriott Bonvoy",
+  "no_rate_count": 0
  },
  "honor-smartphones": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:25:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T16:25:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:25:47Z",
+  "last_status": "ok",
+  "name": "Honor Smartphones",
+  "no_rate_count": 0
  },
  "hoover": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:26:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T16:26:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:26:23Z",
+  "last_status": "ok",
+  "name": "Hoover",
+  "no_rate_count": 0
  },
  "horizn-studios": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:26:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T16:26:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:26:58Z",
+  "last_status": "ok",
+  "name": "Horizn Studios",
+  "no_rate_count": 0
  },
  "hostelworld": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T16:27:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T16:27:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T16:27:33Z",
+  "last_status": "ok",
+  "name": "Hostelworld",
+  "no_rate_count": 0
  },
  "hostinger": {
   "first_seen": "2026-12-21T03:40:02Z"
