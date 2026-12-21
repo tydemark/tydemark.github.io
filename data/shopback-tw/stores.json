@@ -2040,109 +2040,841 @@
   "no_rate_count": 0
  },
  "buy123": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:33:17Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.5
+  },
+  "category": "綜合購物",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T07:33:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:33:17Z",
+  "last_status": "ok",
+  "name": "生活市集",
+  "no_rate_count": 0
  },
  "buyee": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:33:55Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 200.0
+  },
+  "category": "綜合購物",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 200.0
+   }
+  },
+  "current_since": "2026-12-21T07:33:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:33:55Z",
+  "last_status": "ok",
+  "name": "Buyee",
+  "no_rate_count": 0
  },
  "byzoomfitness": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:34:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T07:34:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:34:35Z",
+  "last_status": "ok",
+  "name": "Byzoom Fitness",
+  "no_rate_count": 0
  },
  "calvin-klien": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:35:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T07:35:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:35:14Z",
+  "last_status": "ok",
+  "name": "Calvin Klein",
+  "no_rate_count": 0
  },
  "camaron": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:35:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "食品雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:35:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:35:53Z",
+  "last_status": "ok",
+  "name": "Camaron 卡馬龍",
+  "no_rate_count": 0
  },
  "camper": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:36:32Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:36:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:36:32Z",
+  "last_status": "ok",
+  "name": "Camper",
+  "no_rate_count": 0
  },
  "caoyansuo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:37:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T07:37:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:37:11Z",
+  "last_status": "ok",
+  "name": "艸研所 Caoyansuo",
+  "no_rate_count": 0
  },
  "careplus": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:37:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T07:37:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:37:50Z",
+  "last_status": "ok",
+  "name": "蓓膚美 Care+",
+  "no_rate_count": 0
  },
  "carloine": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:38:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-21T07:38:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:38:29Z",
+  "last_status": "ok",
+  "name": "Carloine 卡蘿琳",
+  "no_rate_count": 0
  },
  "carpartgo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:39:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "傢俱裝飾",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T07:39:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:39:08Z",
+  "last_status": "ok",
+  "name": "車百購 (CARPARTGO)",
+  "no_rate_count": 0
  },
  "casadei": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:39:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:39:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:39:47Z",
+  "last_status": "ok",
+  "name": "Casadei",
+  "no_rate_count": 0
  },
  "casetify": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:40:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T07:40:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:40:26Z",
+  "last_status": "ok",
+  "name": "CASETiFY",
+  "no_rate_count": 0
  },
  "catfootwear": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:41:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:41:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:41:05Z",
+  "last_status": "ok",
+  "name": "CAT Footwear",
+  "no_rate_count": 0
  },
  "chacha": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:41:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-21T07:41:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:41:44Z",
+  "last_status": "ok",
+  "name": "CHA CHA",
+  "no_rate_count": 0
  },
  "champion-com-sportswear": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:42:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T07:42:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:42:26Z",
+  "last_status": "ok",
+  "name": "Champion",
+  "no_rate_count": 0
  },
  "chantelle": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:43:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:43:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:43:05Z",
+  "last_status": "ok",
+  "name": "Chantelle仙黛爾",
+  "no_rate_count": 0
  },
  "charles-and-keith": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:43:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T07:43:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:43:45Z",
+  "last_status": "ok",
+  "name": "CHARLES & KEITH",
+  "no_rate_count": 0
  },
  "chaseorganic": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:44:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T07:44:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:44:24Z",
+  "last_status": "ok",
+  "name": "ChaseOrganic 天然選品",
+  "no_rate_count": 0
  },
  "check2check": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:45:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:45:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:45:03Z",
+  "last_status": "ok",
+  "name": "Check2Check",
+  "no_rate_count": 0
  },
  "cheer-kid": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:45:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "親子婦幼",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:45:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:45:42Z",
+  "last_status": "ok",
+  "name": "樂樂童鞋",
+  "no_rate_count": 0
  },
  "chichiclothing": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:46:21Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:46:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:46:21Z",
+  "last_status": "ok",
+  "name": "Chi Chi London",
+  "no_rate_count": 0
  },
  "christopherobin": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:47:03Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "美容體驗",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T07:47:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:47:03Z",
+  "last_status": "ok",
+  "name": "Christophe Robin",
+  "no_rate_count": 0
  },
  "ciazhan": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:47:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T07:47:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:47:42Z",
+  "last_status": "ok",
+  "name": "Ciazhan 空間特工",
+  "no_rate_count": 0
  },
  "citiesocial": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:48:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T07:48:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:48:22Z",
+  "last_status": "ok",
+  "name": "citiesocial",
+  "no_rate_count": 0
  },
  "clarks": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:49:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:49:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:49:02Z",
+  "last_status": "ok",
+  "name": "Clarks",
+  "no_rate_count": 0
  },
  "classic-world": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:49:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "親子婦幼",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T07:49:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:49:41Z",
+  "last_status": "ok",
+  "name": "Classic World",
+  "no_rate_count": 0
  },
  "clearpure": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:50:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-21T07:50:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:50:20Z",
+  "last_status": "ok",
+  "name": "澄粹 Clear Pure",
+  "no_rate_count": 0
  },
  "club21": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:51:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T07:51:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:51:00Z",
+  "last_status": "ok",
+  "name": "Club21",
+  "no_rate_count": 0
  },
  "codashop": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:51:39Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "線上學習",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T07:51:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:51:39Z",
+  "last_status": "ok",
+  "name": "Codashop",
+  "no_rate_count": 0
  },
  "colaresearchclub": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:52:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:52:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:52:18Z",
+  "last_status": "ok",
+  "name": "Cola Research Club 可樂研究社",
+  "no_rate_count": 0
  },
  "columbia": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:52:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T07:52:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:52:56Z",
+  "last_status": "ok",
+  "name": "Columbia 哥倫比亞",
+  "no_rate_count": 0
  },
  "compressionsox": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:53:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.5
+   }
+  },
+  "current_since": "2026-12-21T07:53:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:53:36Z",
+  "last_status": "ok",
+  "name": "TXG 醫療漸進式減壓襪",
+  "no_rate_count": 0
  },
  "coohom": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:54:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "工具服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-21T07:54:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:54:15Z",
+  "last_status": "ok",
+  "name": "Coohom",
+  "no_rate_count": 0
  },
  "cookpot": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:54:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T07:54:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:54:55Z",
+  "last_status": "ok",
+  "name": "鍋寶好食光市集",
+  "no_rate_count": 0
  },
  "cos": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:55:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:55:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:55:34Z",
+  "last_status": "ok",
+  "name": "COS",
+  "no_rate_count": 0
  },
  "cosmed": {
   "best": {
@@ -2193,19 +2925,123 @@
   "no_rate_count": 0
  },
  "cpfood": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:56:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "食品雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:56:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:56:13Z",
+  "last_status": "ok",
+  "name": "卜蜂食品購物網 (CP)",
+  "no_rate_count": 0
  },
  "cultbeauty": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:56:53Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.5
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T07:56:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:56:53Z",
+  "last_status": "ok",
+  "name": "Cult Beauty",
+  "no_rate_count": 0
  },
  "cvimall": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:57:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T07:57:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:57:31Z",
+  "last_status": "ok",
+  "name": "Cvimall 喜買嚴選",
+  "no_rate_count": 0
  },
  "cyberghostvpn": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:58:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 85.0
+  },
+  "category": "工具服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 85.0
+   }
+  },
+  "current_since": "2026-12-21T07:58:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:58:11Z",
+  "last_status": "ok",
+  "name": "CyberGhost VPN",
+  "no_rate_count": 0
  },
  "danielwellington": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T07:58:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:58:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T07:58:51Z",
+  "last_status": "ok",
+  "name": "Daniel Wellington",
+  "no_rate_count": 0
  },
  "daogua": {
   "first_seen": "2026-12-21T03:39:44Z"
