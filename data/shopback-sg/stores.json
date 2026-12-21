@@ -1601,10 +1601,11 @@
  },
  "beauty-promos": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T11:08:52Z",
+  "last_checked": "2026-12-21T12:03:51Z",
   "last_status": "no_rate",
   "name": "Beauty",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T12:03:51Z"
  },
  "bedding-affairs": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -1641,7 +1642,7 @@
   "current_since": "2026-12-19T06:03:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T11:45:32Z",
+  "last_checked": "2026-12-21T12:05:48Z",
   "last_status": "ok",
   "name": "Beddinginn",
   "no_rate_count": 0
@@ -1681,7 +1682,7 @@
   "current_since": "2026-12-19T06:05:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T11:47:28Z",
+  "last_checked": "2026-12-21T12:07:45Z",
   "last_status": "ok",
   "name": "Berjaya Hotels and Resorts",
   "no_rate_count": 0
@@ -1700,16 +1701,12 @@
     "unit": "%",
     "up_to": false,
     "value": 7.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 7.0
    }
   },
   "current_since": "2026-12-19T06:57:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T11:48:07Z",
+  "last_checked": "2026-12-21T12:09:42Z",
   "last_status": "ok",
   "name": "Berrylook",
   "no_rate_count": 0
@@ -1733,7 +1730,7 @@
   "current_since": "2026-12-19T06:57:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T11:48:46Z",
+  "last_checked": "2026-12-21T12:11:39Z",
   "last_status": "ok",
   "name": "Best of Orlando",
   "no_rate_count": 0
@@ -1757,7 +1754,7 @@
   "current_since": "2026-12-19T06:58:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T11:49:25Z",
+  "last_checked": "2026-12-21T12:13:36Z",
   "last_status": "ok",
   "name": "Best Western Hotels",
   "no_rate_count": 0
@@ -1781,7 +1778,7 @@
   "current_since": "2026-12-19T06:58:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T11:50:03Z",
+  "last_checked": "2026-12-21T12:15:33Z",
   "last_status": "ok",
   "name": "Best Vet Care",
   "no_rate_count": 0
@@ -1860,17 +1857,19 @@
  },
  "blog": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T11:56:32Z",
+  "last_checked": "2026-12-21T12:17:30Z",
   "last_status": "no_rate",
   "name": "ShopBack Blog",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T12:17:30Z"
  },
  "blum-and-co": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T11:57:10Z",
+  "last_checked": "2026-12-21T12:19:27Z",
   "last_status": "no_rate",
   "name": "Blum & Co",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-20T12:19:27Z"
  },
  "boarding-gate": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -1892,14 +1891,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.5
    }
   },
   "current_since": "2026-12-19T07:05:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T11:58:27Z",
+  "last_checked": "2026-12-21T12:21:24Z",
   "last_status": "ok",
   "name": "Bonds",
   "no_rate_count": 0
@@ -1931,7 +1930,7 @@
   "current_since": "2026-12-19T07:06:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T11:59:47Z",
+  "last_checked": "2026-12-21T12:23:22Z",
   "last_status": "ok",
   "name": "Bookbinders Design",
   "no_rate_count": 0
@@ -9616,7 +9615,7 @@
   "current_since": "2026-12-21T05:20:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T05:20:07Z",
+  "last_checked": "2026-12-21T12:25:18Z",
   "last_status": "ok",
   "name": "MR PORTER",
   "no_rate_count": 0
@@ -9943,7 +9942,7 @@
   "current_since": "2026-12-21T05:22:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T05:22:08Z",
+  "last_checked": "2026-12-21T12:27:15Z",
   "last_status": "ok",
   "name": "NET-A-PORTER",
   "no_rate_count": 0
