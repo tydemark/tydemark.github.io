@@ -2206,10 +2206,35 @@
   "no_rate_count": 0
  },
  "chow-sang-sang": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:17:17Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T13:17:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:17:17Z",
+  "last_status": "ok",
+  "name": "Chow Sang Sang",
+  "no_rate_count": 0
  },
  "christy-ng": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:17:56Z",
+  "last_status": "no_rate",
+  "name": "Christy Ng",
+  "no_rate_count": 1
  },
  "cinch-my": {
   "best": {
@@ -2262,7 +2287,11 @@
   ]
  },
  "cipela-mansion": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:18:34Z",
+  "last_status": "no_rate",
+  "name": "Cipela Mansion",
+  "no_rate_count": 1
  },
  "circledna": {
   "best": {
@@ -2289,7 +2318,11 @@
   "no_rate_count": 0
  },
  "city-chain-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:19:13Z",
+  "last_status": "no_rate",
+  "name": "City Chain",
+  "no_rate_count": 1
  },
  "coco-and-eve": {
   "best": {
@@ -2316,16 +2349,65 @@
   "no_rate_count": 0
  },
  "cocomi-malaysia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:19:51Z",
+  "last_status": "no_rate",
+  "name": "Cocomi",
+  "no_rate_count": 1
  },
  "codashop": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:20:30Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "Games",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 0.2
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T13:20:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:20:30Z",
+  "last_status": "ok",
+  "name": "Codashop",
+  "no_rate_count": 0
  },
  "cole-haan": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:21:08Z",
+  "last_status": "no_rate",
+  "name": "Cole Haan",
+  "no_rate_count": 1
  },
  "color-blast": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:21:47Z",
+  "last_status": "no_rate",
+  "name": "Color Blast",
+  "no_rate_count": 1
  },
  "colourpop": {
   "best": {
@@ -2352,25 +2434,87 @@
   "no_rate_count": 0
  },
  "colours-of-thread": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:22:26Z",
+  "last_status": "no_rate",
+  "name": "Colours of Thread",
+  "no_rate_count": 1
  },
  "columbia-sportswear": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:23:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T13:23:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:23:05Z",
+  "last_status": "ok",
+  "name": "Columbia Sportswear",
+  "no_rate_count": 0
  },
  "comfort-republic": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:23:44Z",
+  "last_status": "no_rate",
+  "name": "Comfort Republic",
+  "no_rate_count": 1
  },
  "comfortime": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:24:23Z",
+  "last_status": "no_rate",
+  "name": "Comfortime",
+  "no_rate_count": 1
  },
  "connecte-studio": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:25:02Z",
+  "last_status": "no_rate",
+  "name": "Connecte Studio",
+  "no_rate_count": 1
  },
  "coohom": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:25:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-21T13:25:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:25:41Z",
+  "last_status": "ok",
+  "name": "Coohom",
+  "no_rate_count": 0
  },
  "corus-klcc": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:26:20Z",
+  "last_status": "no_rate",
+  "name": "Corus KLCC",
+  "no_rate_count": 1
  },
  "corvan": {
   "best": {
@@ -2397,10 +2541,18 @@
   "no_rate_count": 0
  },
  "cos-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:26:59Z",
+  "last_status": "no_rate",
+  "name": "COS",
+  "no_rate_count": 1
  },
  "cosmic-cookware": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:27:37Z",
+  "last_status": "no_rate",
+  "name": "Cosmic Cookware",
+  "no_rate_count": 1
  },
  "cotton-on": {
   "best": {
@@ -2471,52 +2623,137 @@
   "no_rate_count": 0
  },
  "csheon": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:28:16Z",
+  "last_status": "no_rate",
+  "name": "Csheon",
+  "no_rate_count": 1
  },
  "curvy-corset-official": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:28:55Z",
+  "last_status": "no_rate",
+  "name": "CURVYCORSETOFFICIAL",
+  "no_rate_count": 1
  },
  "cuura-space": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:29:34Z",
+  "last_status": "no_rate",
+  "name": "Cuura Space",
+  "no_rate_count": 1
  },
  "cyberghostvpn": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:30:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T13:30:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:30:13Z",
+  "last_status": "ok",
+  "name": "CyberGhost VPN",
+  "no_rate_count": 0
  },
  "dainty-co": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:30:52Z",
+  "last_status": "no_rate",
+  "name": "Dainty Co",
+  "no_rate_count": 1
  },
  "darasara-co": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:31:31Z",
+  "last_status": "no_rate",
+  "name": "DARASARA CO",
+  "no_rate_count": 1
  },
  "davines": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:32:10Z",
+  "last_status": "no_rate",
+  "name": "Davines",
+  "no_rate_count": 1
  },
  "ddmk": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:32:48Z",
+  "last_status": "no_rate",
+  "name": "DDMK",
+  "no_rate_count": 1
  },
  "deenara": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:33:27Z",
+  "last_status": "no_rate",
+  "name": "Deenara",
+  "no_rate_count": 1
  },
  "demanda": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:34:05Z",
+  "last_status": "no_rate",
+  "name": "DEMANDA",
+  "no_rate_count": 1
  },
  "demiglow": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:34:43Z",
+  "last_status": "no_rate",
+  "name": "Demiglow",
+  "no_rate_count": 1
  },
  "dermalene": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:35:22Z",
+  "last_status": "no_rate",
+  "name": "Dermalene",
+  "no_rate_count": 1
  },
  "dermalogica": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:36:00Z",
+  "last_status": "no_rate",
+  "name": "Dermalogica",
+  "no_rate_count": 1
  },
  "deserve": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:36:39Z",
+  "last_status": "no_rate",
+  "name": "Deserve",
+  "no_rate_count": 1
  },
  "desky": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:37:18Z",
+  "last_status": "no_rate",
+  "name": "Desky Malaysia",
+  "no_rate_count": 1
  },
  "df5": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:37:56Z",
+  "last_status": "no_rate",
+  "name": "DF5",
+  "no_rate_count": 1
  },
  "dhgate-my": {
   "best": {
@@ -2543,16 +2780,83 @@
   "no_rate_count": 0
  },
  "digit-empire": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:38:35Z",
+  "last_status": "no_rate",
+  "name": "Digit Empire",
+  "no_rate_count": 1
  },
  "direct-ferries": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:39:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Transport",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:39:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:39:14Z",
+  "last_status": "ok",
+  "name": "Direct Ferries",
+  "no_rate_count": 0
  },
  "discovercars-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:39:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T13:39:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:39:52Z",
+  "last_status": "ok",
+  "name": "Discover Cars",
+  "no_rate_count": 0
  },
  "disney-plus-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:40:31Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 10.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T13:40:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:40:31Z",
+  "last_status": "ok",
+  "name": "Disney+",
+  "no_rate_count": 0
  },
  "disney-store": {
   "best": {
@@ -2579,10 +2883,18 @@
   "no_rate_count": 0
  },
  "district-ivy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:41:09Z",
+  "last_status": "no_rate",
+  "name": "District Ivy",
+  "no_rate_count": 1
  },
  "diyana-halik": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:41:48Z",
+  "last_status": "no_rate",
+  "name": "Diyana Halik",
+  "no_rate_count": 1
  },
  "dleqa": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -5455,7 +5767,36 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "privateinternetaccess-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:16:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 30.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T13:16:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:16:39Z",
+  "last_status": "ok",
+  "name": "Private Internet Access",
+  "no_rate_count": 0
  },
  "privatevpn": {
   "first_seen": "2026-12-21T03:39:43Z"
