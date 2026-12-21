@@ -39,5 +39,30 @@
    "unit": "%",
    "value": 9.1
   }
+ },
+ {
+  "from": "2026-12-21T03:51:51Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 5.6
+  },
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 5.6
+    }
+   },
+   {
+    "label": "Meta Products",
+    "rate": {
+     "unit": "%",
+     "value": 4.2
+    }
+   }
+  ],
+  "to": "2026-12-21T03:51:51Z"
  }
 ]
