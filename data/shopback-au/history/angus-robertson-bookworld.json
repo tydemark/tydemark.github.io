@@ -3,9 +3,25 @@
   "from": "2026-12-19T06:57:40Z",
   "headline": {
    "unit": "%",
-   "up_to": false,
+   "up_to": true,
    "value": 2.7
   },
-  "to": "2026-12-20T10:12:11Z"
+  "tiers": [
+   {
+    "label": "New Angus & Robertson Customers",
+    "rate": {
+     "unit": "%",
+     "value": 2.7
+    }
+   },
+   {
+    "label": "Existing Angus & Robertson Customers",
+    "rate": {
+     "unit": "%",
+     "value": 1.35
+    }
+   }
+  ],
+  "to": "2026-12-21T12:09:13Z"
  }
 ]
