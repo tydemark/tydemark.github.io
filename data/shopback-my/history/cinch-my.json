@@ -1,0 +1,34 @@
+[
+ {
+  "from": "2026-12-21T03:56:44Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 30.0
+  },
+  "tiers": [
+   {
+    "cap": "Capped at RM100 per order",
+    "cap_amount": 100.0,
+    "label": "All Customers",
+    "rate": {
+     "unit": "%",
+     "value": 100.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 30.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:56:44Z",
+  "upsized": {
+   "unit": "%",
+   "value": 100.0
+  }
+ }
+]

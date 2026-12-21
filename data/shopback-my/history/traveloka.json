@@ -1,0 +1,34 @@
+[
+ {
+  "from": "2026-12-21T03:49:00Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 12.0
+  },
+  "tiers": [
+   {
+    "label": "Participating eSim (Go Hub and Billion Connect)",
+    "rate": {
+     "unit": "%",
+     "value": 12.0
+    }
+   },
+   {
+    "label": "Hotels",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Airport Transfer",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:49:00Z"
+ }
+]

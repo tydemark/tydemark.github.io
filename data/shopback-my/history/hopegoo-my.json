@@ -1,0 +1,54 @@
+[
+ {
+  "from": "2026-12-21T03:45:11Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 7.5
+  },
+  "tiers": [
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 7.5
+    }
+   },
+   {
+    "label": "Hotels",
+    "rate": {
+     "unit": "%",
+     "value": 11.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "Flights",
+    "rate": {
+     "unit": "%",
+     "value": 5.6
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-21T03:45:11Z",
+  "upsized": {
+   "unit": "%",
+   "value": 20.0
+  }
+ }
+]

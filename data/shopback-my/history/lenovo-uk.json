@@ -1,0 +1,34 @@
+[
+ {
+  "from": "2026-12-21T03:51:35Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "tiers": [
+   {
+    "label": "EDU Online Sale",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "SMB Pro",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "Online Sale",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-21T03:51:35Z"
+ }
+]

@@ -1,0 +1,36 @@
+[
+ {
+  "from": "2026-12-21T03:52:14Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 5.5
+  },
+  "tiers": [
+   {
+    "label": "Hotels",
+    "rate": {
+     "unit": "%",
+     "value": 5.5
+    }
+   },
+   {
+    "label": "Activities",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "cap": "Capped at RM2.50 per item",
+    "cap_amount": 2.5,
+    "label": "Flights",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-21T03:52:14Z"
+ }
+]
