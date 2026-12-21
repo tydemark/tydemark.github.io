@@ -194,24 +194,32 @@
  },
  "airalo": {
   "best": {
-   "at": "2026-12-21T03:56:10Z",
+   "at": "2026-12-21T17:22:41Z",
    "unit": "%",
    "up_to": false,
-   "value": 20.0
+   "value": 25.0
   },
   "category": "Telco",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 25.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 20.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 25.0
    }
   },
-  "current_since": "2026-12-21T03:56:10Z",
+  "current_since": "2026-12-21T17:22:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-21T03:56:10Z",
+  "last_checked": "2026-12-21T17:22:41Z",
   "last_status": "ok",
   "name": "Airalo",
   "no_rate_count": 0
@@ -2311,24 +2319,28 @@
  },
  "ihghotels": {
   "best": {
-   "at": "2026-12-21T03:59:23Z",
+   "at": "2026-12-21T17:17:39Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.5
+   "value": 6.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 1.5
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-21T03:59:23Z",
+  "current_since": "2026-12-21T17:17:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-21T03:59:23Z",
+  "last_checked": "2026-12-21T17:17:39Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -4005,24 +4017,32 @@
  },
  "qatarairways": {
   "best": {
-   "at": "2026-12-21T04:00:03Z",
+   "at": "2026-12-21T17:07:35Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.0
+   "value": 3.75
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 3.75
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.75
    }
   },
-  "current_since": "2026-12-21T04:00:03Z",
+  "current_since": "2026-12-21T17:07:35Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-21T04:00:03Z",
+  "last_checked": "2026-12-21T17:07:35Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
@@ -5014,61 +5034,18 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 18.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 6.0
-   },
-   "tiers": [
-    {
-     "label": "Airport Transfers",
-     "rate": {
-      "unit": "%",
-      "value": 18.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 6.0
-     }
-    },
-    {
-     "label": "eSIM",
-     "rate": {
-      "unit": "%",
-      "value": 16.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.5
-     }
-    },
-    {
-     "label": "Car Rentals",
-     "rate": {
-      "unit": "%",
-      "value": 13.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 6.0
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 18.0
    }
   },
-  "current_since": "2026-12-21T03:43:15Z",
+  "current_since": "2026-12-21T17:27:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-21T03:43:15Z",
+  "last_checked": "2026-12-21T17:27:43Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -5123,24 +5100,28 @@
  },
  "turkishairlines": {
   "best": {
-   "at": "2026-12-21T03:56:49Z",
+   "at": "2026-12-21T17:12:37Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.4
+   "value": 3.25
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 1.4
+    "value": 3.25
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.25
    }
   },
-  "current_since": "2026-12-21T03:56:49Z",
+  "current_since": "2026-12-21T17:12:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-21T03:56:49Z",
+  "last_checked": "2026-12-21T17:12:37Z",
   "last_status": "ok",
   "name": "Turkish Airlines",
   "no_rate_count": 0
