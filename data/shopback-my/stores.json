@@ -5890,22 +5890,46 @@
   "no_rate_count": 1
  },
  "kurung-factory": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T18:59:19Z",
+  "last_status": "no_rate",
+  "name": "Kurung Factory",
+  "no_rate_count": 1
  },
  "kurung-tokma": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T18:59:58Z",
+  "last_status": "no_rate",
+  "name": "Kurung Tokma",
+  "no_rate_count": 1
  },
  "kuvings": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:00:36Z",
+  "last_status": "no_rate",
+  "name": "Kuvings",
+  "no_rate_count": 1
  },
  "la-vella": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:01:14Z",
+  "last_status": "no_rate",
+  "name": "La' Vella",
+  "no_rate_count": 1
  },
  "lac-malaysia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:01:53Z",
+  "last_status": "no_rate",
+  "name": "LAC Malaysia",
+  "no_rate_count": 1
  },
  "lady-vogue-shopper": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:02:31Z",
+  "last_status": "no_rate",
+  "name": "Lady Vogue Shopper",
+  "no_rate_count": 1
  },
  "lamboplace": {
   "best": {
@@ -5948,7 +5972,11 @@
   "no_rate_count": 0
  },
  "lancel": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:03:10Z",
+  "last_status": "no_rate",
+  "name": "Lancel",
+  "no_rate_count": 1
  },
  "lancome": {
   "best": {
@@ -5975,25 +6003,112 @@
   "no_rate_count": 0
  },
  "lane-crawford-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T19:03:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T19:03:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:03:48Z",
+  "last_status": "ok",
+  "name": "Lane Crawford",
+  "no_rate_count": 0
  },
  "lania": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:04:26Z",
+  "last_status": "no_rate",
+  "name": "Lania",
+  "no_rate_count": 1
  },
  "lapakgaming-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T19:05:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.9
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.9
+   }
+  },
+  "current_since": "2026-12-21T19:05:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:05:05Z",
+  "last_status": "ok",
+  "name": "LapakGaming",
+  "no_rate_count": 0
  },
  "lapis": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:05:43Z",
+  "last_status": "no_rate",
+  "name": "Lapis",
+  "no_rate_count": 1
  },
  "larney": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:06:21Z",
+  "last_status": "no_rate",
+  "name": "Larney",
+  "no_rate_count": 1
  },
  "lasevgicom": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:07:00Z",
+  "last_status": "no_rate",
+  "name": "lasevgi.com",
+  "no_rate_count": 1
  },
  "laters": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T19:07:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T19:07:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:07:38Z",
+  "last_status": "ok",
+  "name": "Laters.com",
+  "no_rate_count": 0
  },
  "latestbuy": {
   "best": {
@@ -6068,13 +6183,42 @@
   "no_rate_count": 0
  },
  "lazadaofficialstore": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T19:08:17Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T19:08:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:08:17Z",
+  "last_status": "ok",
+  "name": "Lazada Official Store",
+  "no_rate_count": 0
  },
  "leather-avenue": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:08:55Z",
+  "last_status": "no_rate",
+  "name": "Leather Avenue",
+  "no_rate_count": 1
  },
  "legendary": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:09:33Z",
+  "last_status": "no_rate",
+  "name": "Legendary",
+  "no_rate_count": 1
  },
  "lego-com": {
   "best": {
@@ -6117,7 +6261,11 @@
   "no_rate_count": 0
  },
  "leica-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:10:12Z",
+  "last_status": "no_rate",
+  "name": "Earn Cashback every time you shop",
+  "no_rate_count": 1
  },
  "lenovo-uk": {
   "best": {
@@ -6167,37 +6315,115 @@
   "no_rate_count": 0
  },
  "letheaco": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:10:51Z",
+  "last_status": "no_rate",
+  "name": "Lethea.co",
+  "no_rate_count": 1
  },
  "lets-aqiqah": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:11:29Z",
+  "last_status": "no_rate",
+  "name": "LET'S AQIQAH",
+  "no_rate_count": 1
  },
  "liberty-active": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:12:08Z",
+  "last_status": "no_rate",
+  "name": "Liberty Active",
+  "no_rate_count": 1
  },
  "liforme": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T19:12:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T19:12:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:12:46Z",
+  "last_status": "ok",
+  "name": "Liforme",
+  "no_rate_count": 0
  },
  "lilit": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:13:25Z",
+  "last_status": "no_rate",
+  "name": "LILIT",
+  "no_rate_count": 1
  },
  "limanor-kabinet-tv": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:14:04Z",
+  "last_status": "no_rate",
+  "name": "Limanor Kabinet TV",
+  "no_rate_count": 1
  },
  "linea-designer-furniture": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:14:42Z",
+  "last_status": "no_rate",
+  "name": "LINEA Designer Furniture",
+  "no_rate_count": 1
  },
  "little-laboo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:15:21Z",
+  "last_status": "no_rate",
+  "name": "Little Laboo",
+  "no_rate_count": 1
  },
  "littlewhiz": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:15:59Z",
+  "last_status": "no_rate",
+  "name": "Littlewhiz",
+  "no_rate_count": 1
  },
  "liviano": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:16:37Z",
+  "last_status": "no_rate",
+  "name": "Liviano",
+  "no_rate_count": 1
  },
  "livlola": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T19:17:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T19:17:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:17:16Z",
+  "last_status": "ok",
+  "name": "LIVLOLA",
+  "no_rate_count": 0
  },
  "lookfantastic": {
   "best": {
@@ -6240,7 +6466,11 @@
   "no_rate_count": 0
  },
  "lorenzo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:17:54Z",
+  "last_status": "no_rate",
+  "name": "Lorenzo",
+  "no_rate_count": 1
  },
  "lotus": {
   "best": {
@@ -6321,13 +6551,25 @@
   "no_rate_count": 0
  },
  "loveta": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:18:32Z",
+  "last_status": "no_rate",
+  "name": "Loveta",
+  "no_rate_count": 1
  },
  "lucarug": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:19:11Z",
+  "last_status": "no_rate",
+  "name": "LUCARUG",
+  "no_rate_count": 1
  },
  "ludowear": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:19:49Z",
+  "last_status": "no_rate",
+  "name": "LudoWear Malaysia",
+  "no_rate_count": 1
  },
  "lululemon": {
   "best": {
@@ -6354,16 +6596,32 @@
   "no_rate_count": 0
  },
  "lunox": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:20:27Z",
+  "last_status": "no_rate",
+  "name": "Lunox",
+  "no_rate_count": 1
  },
  "lush": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:21:05Z",
+  "last_status": "no_rate",
+  "name": "LUSH",
+  "no_rate_count": 1
  },
  "luxendra-online-mart": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:21:44Z",
+  "last_status": "no_rate",
+  "name": "Luxendra Online Store",
+  "no_rate_count": 1
  },
  "luxsoie": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:22:22Z",
+  "last_status": "no_rate",
+  "name": "LuxSoie",
+  "no_rate_count": 1
  },
  "luxury-escapes": {
   "best": {
@@ -6390,13 +6648,42 @@
   "no_rate_count": 0
  },
  "luxury-perfume-malaysia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:23:00Z",
+  "last_status": "no_rate",
+  "name": "Luxury Perfume Malaysia",
+  "no_rate_count": 1
  },
  "luxurykitchen4u": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:23:39Z",
+  "last_status": "no_rate",
+  "name": "Luxurykitchen4u",
+  "no_rate_count": 1
  },
  "lylo-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T19:24:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T19:24:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T19:24:17Z",
+  "last_status": "ok",
+  "name": "LyLo",
+  "no_rate_count": 0
  },
  "machino": {
   "first_seen": "2026-12-21T03:39:43Z"
