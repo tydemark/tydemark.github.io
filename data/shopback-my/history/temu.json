@@ -1,0 +1,27 @@
+[
+ {
+  "from": "2026-12-21T04:28:14Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "tiers": [
+   {
+    "label": "New to Temu App (never downloaded, registered, or ordered)",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    }
+   },
+   {
+    "label": "Existing Customer",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-21T04:28:14Z"
+ }
+]

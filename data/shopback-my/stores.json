@@ -107,13 +107,21 @@
   "no_rate_count": 0
  },
  "ace-performance-wheel": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:41:12Z",
+  "last_status": "no_rate",
+  "name": "ACE PERFORMANCE WHEEL (M) SDN BHD",
+  "no_rate_count": 1
  },
  "acer": {
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "adawiyah-boutique": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:41:50Z",
+  "last_status": "no_rate",
+  "name": "ADAWIYAH BOUTIQUE",
+  "no_rate_count": 1
  },
  "adidas": {
   "best": {
@@ -146,19 +154,56 @@
   ]
  },
  "adobe": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:42:28Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 40.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 40.0
+   }
+  },
+  "current_since": "2026-12-21T04:42:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:42:28Z",
+  "last_status": "ok",
+  "name": "Adobe",
+  "no_rate_count": 0
  },
  "adoree-scarves": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:43:07Z",
+  "last_status": "no_rate",
+  "name": "Adoree Scarves",
+  "no_rate_count": 1
  },
  "aesha": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:43:45Z",
+  "last_status": "no_rate",
+  "name": "Aesha",
+  "no_rate_count": 1
  },
  "afiq-m": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:44:24Z",
+  "last_status": "no_rate",
+  "name": "AFIQ M.",
+  "no_rate_count": 1
  },
  "against-lab": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:45:02Z",
+  "last_status": "no_rate",
+  "name": "AGAINST LAB.",
+  "no_rate_count": 1
  },
  "agoda": {
   "best": {
@@ -228,16 +273,70 @@
   "no_rate_count": 0
  },
  "ai-authentic-dim-sum-restaurant": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:45:41Z",
+  "last_status": "no_rate",
+  "name": "Ai Authentic Dim Sum Restaurant",
+  "no_rate_count": 1
  },
  "ainahariz": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:46:20Z",
+  "last_status": "no_rate",
+  "name": "AINAHARIZ",
+  "no_rate_count": 1
  },
  "air-india-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:46:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.4
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.4
+   }
+  },
+  "current_since": "2026-12-21T04:46:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:46:59Z",
+  "last_status": "ok",
+  "name": "Air India",
+  "no_rate_count": 0
  },
  "airalo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:25:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 17.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 17.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 17.0
+   }
+  },
+  "current_since": "2026-12-21T04:25:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:25:00Z",
+  "last_status": "ok",
+  "name": "Airalo",
+  "no_rate_count": 0
  },
  "airasia-travel": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -297,7 +396,46 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "aliexpress-coupon": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:29:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   },
+   "tiers": [
+    {
+     "cap": "Capped at RM50 per item",
+     "cap_amount": 50.0,
+     "label": "All Customers (up to the rate stated)",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:29:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:29:31Z",
+  "last_status": "ok",
+  "name": "AliExpress",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at RM50 per item",
+   {
+    "lead": "AliExpress terms and conditions",
+    "text": "Cashback is capped at RM50 per transaction"
+   }
+  ]
  },
  "alpha-white": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -321,7 +459,51 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "amazon-sg": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:30:50Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   },
+   "tiers": [
+    {
+     "label": "Watches",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Jewelry",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Books",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:30:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:30:50Z",
+  "last_status": "ok",
+  "name": "Amazon sg",
+  "no_rate_count": 0
  },
  "american-tourister": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -486,7 +668,51 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "banggood": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:36:40Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   },
+   "tiers": [
+    {
+     "label": "Fashion",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Electronics",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Others",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:36:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:36:40Z",
+  "last_status": "ok",
+  "name": "Banggood",
+  "no_rate_count": 0
  },
  "banyantreebintan": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -853,7 +1079,32 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "coursera": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:24:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 18.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 18.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 18.0
+   }
+  },
+  "current_since": "2026-12-21T04:24:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:24:22Z",
+  "last_status": "ok",
+  "name": "Coursera",
+  "no_rate_count": 0
  },
  "csheon": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -904,7 +1155,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "dhgate-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:36:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:36:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:36:02Z",
+  "last_status": "ok",
+  "name": "DHGate",
+  "no_rate_count": 0
  },
  "digit-empire": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -934,7 +1206,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "dokodemo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:32:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T04:32:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:32:48Z",
+  "last_status": "ok",
+  "name": "DOKODEMO",
+  "no_rate_count": 0
  },
  "domestic-goddess-and-co": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -970,7 +1263,51 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "ebay": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:30:10Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   },
+   "tiers": [
+    {
+     "label": "Vehicle Parts & Accessories",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     }
+    },
+    {
+     "label": "Industrial",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     }
+    },
+    {
+     "label": "Music",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:30:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:30:10Z",
+  "last_status": "ok",
+  "name": "ebay",
+  "no_rate_count": 0
  },
  "ecco-my": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -1135,7 +1472,32 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "expressvpn": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:23:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T04:23:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:23:43Z",
+  "last_status": "ok",
+  "name": "ExpressVPN",
+  "no_rate_count": 0
  },
  "fab-outlet": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -1288,7 +1650,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "gdeal": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:37:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:37:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:37:58Z",
+  "last_status": "ok",
+  "name": "GDeal",
+  "no_rate_count": 0
  },
  "getyourguide": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -1408,7 +1791,9 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "health-lane-family-pharmacy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_status": "disallowed",
+  "parked_until": "2027-01-20T04:20:44Z"
  },
  "healtopedia": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -1876,7 +2261,44 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "lamboplace": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:35:23Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   },
+   "tiers": [
+    {
+     "label": "Other Categories",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Home Appliances, Lifestyle Gadget, Food & Groceries",
+     "rate": {
+      "unit": "%",
+      "value": 2.8
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:35:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:35:23Z",
+  "last_status": "ok",
+  "name": "LamboPlace",
+  "no_rate_count": 0
  },
  "lancel": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -1906,7 +2328,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "latestbuy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:37:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:37:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:37:19Z",
+  "last_status": "ok",
+  "name": "LatestBuy",
+  "no_rate_count": 0
  },
  "lazada": {
   "best": {
@@ -1933,7 +2376,28 @@
   "no_rate_count": 0
  },
  "lazada-tng": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:32:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.75
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.75
+   }
+  },
+  "current_since": "2026-12-21T04:32:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:32:08Z",
+  "last_status": "ok",
+  "name": "Lazada (TNG eWallet)",
+  "no_rate_count": 0
  },
  "lazadaofficialstore": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -2037,7 +2501,42 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "lotus": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:27:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   },
+   "tiers": [
+    {
+     "cap": "Capped at RM5 per order",
+     "cap_amount": 5.0,
+     "label": "All Customers",
+     "rate": {
+      "unit": "%",
+      "value": 1.8
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:27:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:27:36Z",
+  "last_status": "ok",
+  "name": "Lotus's",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at RM5 per order"
+  ]
  },
  "love-bonito": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -2067,7 +2566,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "luxury-escapes": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:25:39Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:25:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:25:39Z",
+  "last_status": "ok",
+  "name": "Luxury Escapes",
+  "no_rate_count": 0
  },
  "luxury-perfume-malaysia": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -2271,7 +2791,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "momcozy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:39:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T04:39:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:39:16Z",
+  "last_status": "ok",
+  "name": "Momcozy",
+  "no_rate_count": 0
  },
  "moments365": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -2286,7 +2827,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "motherhood-com-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:39:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:39:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:39:55Z",
+  "last_status": "ok",
+  "name": "Motherhood",
+  "no_rate_count": 0
  },
  "mr-porter": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -2756,7 +3318,32 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "rakuten-travel": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:23:04Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-21T04:23:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:23:04Z",
+  "last_status": "ok",
+  "name": "Rakuten Travel",
+  "no_rate_count": 0
  },
  "rasa-sayang": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -2798,7 +3385,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "robinsons": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:34:44Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T04:34:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:34:44Z",
+  "last_status": "ok",
+  "name": "Robinsons",
+  "no_rate_count": 0
  },
  "rodalink-malaysia": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3004,7 +3612,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "simplywholesale": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:33:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-21T04:33:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:33:26Z",
+  "last_status": "ok",
+  "name": "Simply Wholesale",
+  "no_rate_count": 0
  },
  "sincero": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3025,7 +3654,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "sky-scanner": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:26:18Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.2
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-21T04:26:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:26:18Z",
+  "last_status": "ok",
+  "name": "Skyscanner",
+  "no_rate_count": 0
  },
  "skynfyx": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3091,7 +3741,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "spritzer": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:31:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:31:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:31:29Z",
+  "last_status": "ok",
+  "name": "Spritzer",
+  "no_rate_count": 0
  },
  "sq-infinit": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3228,7 +3899,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "taobao": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:38:37Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 14.3
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 14.3
+   }
+  },
+  "current_since": "2026-12-21T04:38:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:38:37Z",
+  "last_status": "ok",
+  "name": "Taobao",
+  "no_rate_count": 0
  },
  "tbm-my": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3246,7 +3938,50 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "temu": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:28:14Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   },
+   "tiers": [
+    {
+     "label": "New to Temu App (never downloaded, registered, or ordered)",
+     "rate": {
+      "unit": "%",
+      "value": 20.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:28:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:28:14Z",
+  "last_status": "ok",
+  "name": "Temu",
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Temu terms and conditions",
+    "text": "Cashback capped at RM190 per order"
+   }
+  ]
  },
  "temujanji": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3285,7 +4020,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "the-nurts": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:40:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T04:40:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:40:34Z",
+  "last_status": "ok",
+  "name": "The Nurts",
+  "no_rate_count": 0
  },
  "the-olive-tree": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3360,7 +4116,28 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "tmall": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:28:53Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T04:28:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:28:53Z",
+  "last_status": "ok",
+  "name": "Tmall",
+  "no_rate_count": 0
  },
  "today-pastel": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3531,7 +4308,27 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "trivago": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:22:26Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 0.4
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 0.4
+   }
+  },
+  "current_since": "2026-12-21T04:22:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:22:26Z",
+  "last_status": "ok",
+  "name": "Trivago",
+  "no_rate_count": 0
  },
  "tudung-people": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3792,7 +4589,44 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "wish": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:34:06Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   },
+   "tiers": [
+    {
+     "label": "New customer",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Existing customer",
+     "rate": {
+      "unit": "%",
+      "value": 1.2
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:34:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:34:06Z",
+  "last_status": "ok",
+  "name": "Wish",
+  "no_rate_count": 0
  },
  "wonder-18": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -3837,7 +4671,44 @@
   "first_seen": "2026-12-21T03:39:43Z"
  },
  "yolofoods": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T04:26:56Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:26:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T04:26:56Z",
+  "last_status": "ok",
+  "name": "YoloFoods",
+  "no_rate_count": 0
  },
  "yoox": {
   "first_seen": "2026-12-21T03:39:43Z"

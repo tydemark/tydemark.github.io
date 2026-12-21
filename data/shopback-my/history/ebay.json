@@ -1,0 +1,34 @@
+[
+ {
+  "from": "2026-12-21T04:30:10Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "tiers": [
+   {
+    "label": "Vehicle Parts & Accessories",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    }
+   },
+   {
+    "label": "Industrial",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    }
+   },
+   {
+    "label": "Music",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-21T04:30:10Z"
+ }
+]
