@@ -1,0 +1,22 @@
+[
+ {
+  "from": "2026-12-21T20:21:12Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "tiers": [
+   {
+    "cap": "Capped at RM30 per order",
+    "cap_amount": 30.0,
+    "label": "Subscriptions",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    }
+   }
+  ],
+  "to": "2026-12-21T20:21:12Z"
+ }
+]
