@@ -342,7 +342,28 @@
   "no_rate_count": 1
  },
  "asus": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:19:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:19:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:19:02Z",
+  "last_status": "ok",
+  "name": "ASUS",
+  "no_rate_count": 0
  },
  "azko": {
   "best": {
@@ -369,10 +390,52 @@
   "no_rate_count": 0
  },
  "babbel": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:19:41Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 980000.0
+  },
+  "category": "Digital",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 980000.0
+   }
+  },
+  "current_since": "2026-12-21T04:19:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:19:41Z",
+  "last_status": "ok",
+  "name": "Babbel",
+  "no_rate_count": 0
  },
  "banyantreebintan": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:20:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:20:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:20:20Z",
+  "last_status": "ok",
+  "name": "Banyan Tree Bintan",
+  "no_rate_count": 0
  },
  "blibli": {
   "best": {
@@ -482,97 +545,783 @@
   "no_rate_count": 0
  },
  "bstn": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:20:59Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:20:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:20:59Z",
+  "last_status": "ok",
+  "name": "BSTN",
+  "no_rate_count": 0
  },
  "calendars-com": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:21:38Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "Gaya Hidup",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T04:21:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:21:38Z",
+  "last_status": "ok",
+  "name": "Calendars.com",
+  "no_rate_count": 0
  },
  "chow-sang-sang": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:22:17Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Gaya Hidup",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T04:22:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:22:17Z",
+  "last_status": "ok",
+  "name": "Chow Sang Sang",
+  "no_rate_count": 0
  },
  "club21": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:22:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T04:22:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:22:57Z",
+  "last_status": "ok",
+  "name": "Club21",
+  "no_rate_count": 0
  },
  "codashop": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:23:36Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.4
+  },
+  "category": "Voucher Game",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.4
+   }
+  },
+  "current_since": "2026-12-21T04:23:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:23:36Z",
+  "last_status": "ok",
+  "name": "Codashop",
+  "no_rate_count": 0
  },
  "como-hotels-and-resorts": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:24:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:24:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:24:15Z",
+  "last_status": "ok",
+  "name": "Como Hotels and Resorts (GLOBAL)",
+  "no_rate_count": 0
  },
  "coohom": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:24:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 35.0
+  },
+  "category": "Digital",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-21T04:24:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:24:54Z",
+  "last_status": "ok",
+  "name": "Coohom",
+  "no_rate_count": 0
  },
  "cyberghost-vpn": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:25:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 84.0
+  },
+  "category": "Digital",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 84.0
+   },
+   "tiers": [
+    {
+     "label": "Semua Produk",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 28.0
+     }
+    },
+    {
+     "label": "Monthly",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 28.0
+     }
+    },
+    {
+     "label": "1 Year",
+     "rate": {
+      "unit": "%",
+      "value": 84.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 28.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T04:25:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:25:33Z",
+  "last_status": "ok",
+  "name": "CyberGhost VPN",
+  "no_rate_count": 0
  },
  "direct-ferries": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:26:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T04:26:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:26:12Z",
+  "last_status": "ok",
+  "name": "Direct Ferries",
+  "no_rate_count": 0
  },
  "discover-cars": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:26:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:26:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:26:50Z",
+  "last_status": "ok",
+  "name": "Discover Cars",
+  "no_rate_count": 0
  },
  "dokodemo": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:27:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T04:27:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:27:29Z",
+  "last_status": "ok",
+  "name": "DOKODEMO",
+  "no_rate_count": 0
  },
  "dusit": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:28:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T04:28:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:28:08Z",
+  "last_status": "ok",
+  "name": "Dusit Hotels and Resorts",
+  "no_rate_count": 0
  },
  "ebay": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:28:50Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.2
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.2
+   }
+  },
+  "current_since": "2026-12-21T04:28:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:28:50Z",
+  "last_status": "ok",
+  "name": "ebay",
+  "no_rate_count": 0
  },
  "emergent": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:29:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Digital",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T04:29:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:29:31Z",
+  "last_status": "ok",
+  "name": "Emergent",
+  "no_rate_count": 0
  },
  "emirates": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:30:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T04:30:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:30:11Z",
+  "last_status": "ok",
+  "name": "Emirates",
+  "no_rate_count": 0
  },
  "end-clothing": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:30:51Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T04:30:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:30:51Z",
+  "last_status": "ok",
+  "name": "END. Clothing",
+  "no_rate_count": 0
  },
  "enjoy-travel": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:31:30Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 22.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 22.5
+   }
+  },
+  "current_since": "2026-12-21T04:31:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:31:30Z",
+  "last_status": "ok",
+  "name": "Enjoy Travel",
+  "no_rate_count": 0
  },
  "esther-formula": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:32:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Kesehatan",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T04:32:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:32:09Z",
+  "last_status": "ok",
+  "name": "Esther Formula",
+  "no_rate_count": 0
  },
  "etihad-airways": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:32:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.8
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.8
+   }
+  },
+  "current_since": "2026-12-21T04:32:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:32:49Z",
+  "last_status": "ok",
+  "name": "Etihad Airways",
+  "no_rate_count": 0
  },
  "etravelsim": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:33:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-21T04:33:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:33:27Z",
+  "last_status": "ok",
+  "name": "EtravelSIM",
+  "no_rate_count": 0
  },
  "expedia": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:34:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-21T04:34:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:34:07Z",
+  "last_status": "ok",
+  "name": "Expedia",
+  "no_rate_count": 0
  },
  "express-vpn": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:34:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 84.0
+  },
+  "category": "Digital",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 84.0
+   }
+  },
+  "current_since": "2026-12-21T04:34:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:34:46Z",
+  "last_status": "ok",
+  "name": "ExpressVPN",
+  "no_rate_count": 0
  },
  "fanatical-gaming": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:35:24Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.2
+  },
+  "category": "Voucher Game",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.2
+   }
+  },
+  "current_since": "2026-12-21T04:35:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:35:24Z",
+  "last_status": "ok",
+  "name": "Fanatical Gaming",
+  "no_rate_count": 0
  },
  "firefly-airlines": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:36:03Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:36:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:36:03Z",
+  "last_status": "ok",
+  "name": "Firefly Airlines",
+  "no_rate_count": 0
  },
  "flexiroam": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:36:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Digital",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:36:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:36:42Z",
+  "last_status": "ok",
+  "name": "Flexiroam",
+  "no_rate_count": 0
  },
  "foreo": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:37:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.45
+  },
+  "category": "Kosmetik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.45
+   }
+  },
+  "current_since": "2026-12-21T04:37:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:37:21Z",
+  "last_status": "ok",
+  "name": "Foreo",
+  "no_rate_count": 0
  },
  "future-learn": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:38:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Kursus Online",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T04:38:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:38:00Z",
+  "last_status": "ok",
+  "name": "Future Learn",
+  "no_rate_count": 0
  },
  "get-your-guide": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:38:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:38:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:38:39Z",
+  "last_status": "ok",
+  "name": "Get Your Guide",
+  "no_rate_count": 0
  },
  "glasses-shop": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:39:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T04:39:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:39:19Z",
+  "last_status": "ok",
+  "name": "GlassesShop",
+  "no_rate_count": 0
  },
  "goelia": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:39:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T04:39:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:39:57Z",
+  "last_status": "ok",
+  "name": "Goelia",
+  "no_rate_count": 0
  },
  "gohub": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:40:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Pulsa & Paket Data",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-21T04:40:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:40:37Z",
+  "last_status": "ok",
+  "name": "Gohub",
+  "no_rate_count": 0
  },
  "grabgifts": {
   "best": {
@@ -599,19 +1348,124 @@
   "no_rate_count": 0
  },
  "gramedia": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:41:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Buku & Alat Tulis",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:41:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:41:16Z",
+  "last_status": "ok",
+  "name": "Gramedia",
+  "no_rate_count": 0
  },
  "gramedia-digital": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:41:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.25
+  },
+  "category": "Buku & Alat Tulis",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.25
+   }
+  },
+  "current_since": "2026-12-21T04:41:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:41:55Z",
+  "last_status": "ok",
+  "name": "Gramedia Digital",
+  "no_rate_count": 0
  },
  "headout": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:42:35Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T04:42:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:42:35Z",
+  "last_status": "ok",
+  "name": "Headout",
+  "no_rate_count": 0
  },
  "herbspro": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:43:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Kesehatan",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T04:43:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:43:14Z",
+  "last_status": "ok",
+  "name": "Herbspro",
+  "no_rate_count": 0
  },
  "hostinger": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:43:53Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 30.0
+  },
+  "category": "Digital",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-21T04:43:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:43:53Z",
+  "last_status": "ok",
+  "name": "Hostinger",
+  "no_rate_count": 0
  },
  "hotels-com": {
   "best": {
@@ -638,7 +1492,28 @@
   "no_rate_count": 0
  },
  "hp": {
-  "first_seen": "2026-12-21T03:39:45Z"
+  "best": {
+   "at": "2026-12-21T04:44:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T04:44:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:45Z",
+  "last_checked": "2026-12-21T04:44:32Z",
+  "last_status": "ok",
+  "name": "HP",
+  "no_rate_count": 0
  },
  "hypershell": {
   "first_seen": "2026-12-21T03:39:45Z"
