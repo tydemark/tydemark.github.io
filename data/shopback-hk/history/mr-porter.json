@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T10:18:26Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "tiers": [
+   {
+    "label": "全部商品 (部分商品除外)",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "精品手錶",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "減價商品",
+    "rate": {
+     "unit": "%",
+     "value": 0.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-21T10:18:26Z"
+ }
+]
