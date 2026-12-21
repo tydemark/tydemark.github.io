@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T07:43:48Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "tiers": [
+   {
+    "label": "時裝、配飾、手袋及鞋履",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "全部商品 (部分商品除外)",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "美妝產品",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-21T07:43:48Z"
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "from": "2026-12-21T08:04:03Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 22.0
+  },
+  "tiers": [
+   {
+    "label": "特定產品 (請到下方連結查看)",
+    "rate": {
+     "unit": "%",
+     "value": 22.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "全部商品",
+    "rate": {
+     "unit": "%",
+     "value": 12.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   }
+  ],
+  "to": "2026-12-21T08:04:03Z"
+ }
+]
