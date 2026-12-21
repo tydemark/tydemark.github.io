@@ -1,0 +1,46 @@
+[
+ {
+  "from": "2026-12-21T10:25:55Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "tiers": [
+   {
+    "label": "全館商品",
+    "rate": {
+     "unit": "%",
+     "value": 6.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "定期購方案專區、2980送美容券區",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "想要先體驗",
+    "rate": {
+     "unit": "%",
+     "value": 0.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-21T10:25:55Z"
+ }
+]

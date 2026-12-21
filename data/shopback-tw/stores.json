@@ -4093,46 +4093,372 @@
   "no_rate_count": 0
  },
  "esther-formula": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:13:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T10:13:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:13:33Z",
+  "last_status": "ok",
+  "name": "Esther formula",
+  "no_rate_count": 0
  },
  "eswan": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:14:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T10:14:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:14:11Z",
+  "last_status": "ok",
+  "name": "Swan 天鵝內衣",
+  "no_rate_count": 0
  },
  "et-mall": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:14:51Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "綜合購物",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.0
+   },
+   "tiers": [
+    {
+     "label": "保健／窈窕美顏／醫療",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    },
+    {
+     "label": "男女鞋／襪／鞋材、餐廚／鍋具／杯瓶／修繕、內衣／塑衣／睡衣／泳裝、日用清潔、女裝／男裝／機能服、包包／配件／飾品、保養彩妝／美髮／香氛、傢俱／床墊／寢具／家飾、電視購物、寵物飼料／罐頭／貓砂／用品、鑽石／黃金／翡翠／水晶",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    },
+    {
+     "label": "相機／點數／電玩／耳機、美食／飲料／生鮮、筆電／桌機／螢幕、Apple／手機／平板／穿戴、大家電／視聽娛樂、生活家電／除濕清淨／吸塵、健身／汽百／機車／戶外、國際精品／手錶、婦幼／玩具／書籍、廚房家電／料理電器、零組件／週邊／辦公用品",
+     "rate": {
+      "unit": "%",
+      "value": 0.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T10:14:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:14:51Z",
+  "last_status": "ok",
+  "name": "東森購物 ETMall",
+  "no_rate_count": 0
  },
  "eternal-bc": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:15:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "食品雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T10:15:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:15:29Z",
+  "last_status": "ok",
+  "name": "永恆選物",
+  "no_rate_count": 0
  },
  "etihad-airways": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:16:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.6
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.6
+   }
+  },
+  "current_since": "2026-12-21T10:16:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:16:08Z",
+  "last_status": "ok",
+  "name": "阿提哈德航空 (Etihad Airways)",
+  "no_rate_count": 0
  },
  "etravelsim": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:16:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "網路電信",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T10:16:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:16:47Z",
+  "last_status": "ok",
+  "name": "ETravelSim",
+  "no_rate_count": 0
  },
  "etseq": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:17:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T10:17:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:17:26Z",
+  "last_status": "ok",
+  "name": "et.seq 羽毛指甲油",
+  "no_rate_count": 0
  },
  "etungo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:18:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T10:18:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:18:05Z",
+  "last_status": "ok",
+  "name": "大同e同購",
+  "no_rate_count": 0
  },
  "euleven": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:18:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T10:18:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:18:44Z",
+  "last_status": "ok",
+  "name": "Euleven 有樂紛",
+  "no_rate_count": 0
  },
  "eurohaus": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:19:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T10:19:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:19:24Z",
+  "last_status": "ok",
+  "name": "歐洲屋 Eurohaus",
+  "no_rate_count": 0
  },
  "ewear": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:20:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T10:20:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:20:03Z",
+  "last_status": "ok",
+  "name": "E-WEAR",
+  "no_rate_count": 0
  },
  "expansys": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:20:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T10:20:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:20:42Z",
+  "last_status": "ok",
+  "name": "Expansys",
+  "no_rate_count": 0
  },
  "expedia": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:21:21Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "戶外旅遊",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T10:21:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:21:21Z",
+  "last_status": "ok",
+  "name": "Expedia",
+  "no_rate_count": 0
  },
  "expressvpn": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:21:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "工具服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-21T10:21:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:21:59Z",
+  "last_status": "ok",
+  "name": "ExpressVPN",
+  "no_rate_count": 0
  },
  "eztravel": {
   "best": {
@@ -4159,40 +4485,326 @@
   "no_rate_count": 0
  },
  "fanatical": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:22:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "工具服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T10:22:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:22:38Z",
+  "last_status": "ok",
+  "name": "Fanatical",
+  "no_rate_count": 0
  },
  "fangzih": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:23:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.75
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.75
+   }
+  },
+  "current_since": "2026-12-21T10:23:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:23:18Z",
+  "last_status": "ok",
+  "name": "芳茲生技(Fang Zih)",
+  "no_rate_count": 0
  },
  "farcent": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:23:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T10:23:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:23:57Z",
+  "last_status": "ok",
+  "name": "Farcent 花仙子",
+  "no_rate_count": 0
  },
  "farfetch": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:24:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T10:24:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:24:36Z",
+  "last_status": "ok",
+  "name": "Farfetch",
+  "no_rate_count": 0
  },
  "fatbraintoys": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:25:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "親子婦幼",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T10:25:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:25:15Z",
+  "last_status": "ok",
+  "name": "Fat Brain Toys",
+  "no_rate_count": 0
  },
  "fengjie": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:25:55Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   },
+   "tiers": [
+    {
+     "label": "全館商品",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "定期購方案專區、2980送美容券區",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    },
+    {
+     "label": "想要先體驗",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T10:25:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:25:55Z",
+  "last_status": "ok",
+  "name": "豐傑生醫 (Fengjie Biomedical)",
+  "no_rate_count": 0
  },
  "fet": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:26:34Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "網路電信",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T10:26:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:26:34Z",
+  "last_status": "ok",
+  "name": "遠傳電信 (FET)",
+  "no_rate_count": 0
  },
  "fiio": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:27:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T10:27:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:27:13Z",
+  "last_status": "ok",
+  "name": "Fiio",
+  "no_rate_count": 0
  },
  "find-things": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:27:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T10:27:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:27:52Z",
+  "last_status": "ok",
+  "name": "Find things 找好物",
+  "no_rate_count": 0
  },
  "finish": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:28:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "賬單",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T10:28:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:28:31Z",
+  "last_status": "ok",
+  "name": "亮碟 (finish)",
+  "no_rate_count": 0
  },
  "flexiroam": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:29:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "工具服務",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T10:29:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:29:09Z",
+  "last_status": "ok",
+  "name": "Flexiroam",
+  "no_rate_count": 0
  },
  "flyup": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:29:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T10:29:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:29:48Z",
+  "last_status": "ok",
+  "name": "FLY UP 幻色蝶影",
+  "no_rate_count": 0
  },
  "foodpanda": {
   "best": {
@@ -4219,46 +4831,340 @@
   "no_rate_count": 0
  },
  "for-beloved-one": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:30:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T10:30:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:30:27Z",
+  "last_status": "ok",
+  "name": "寵愛之名",
+  "no_rate_count": 0
  },
  "forcast": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:31:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "流行時尚",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T10:31:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:31:06Z",
+  "last_status": "ok",
+  "name": "forcast",
+  "no_rate_count": 0
  },
  "foreo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:31:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T10:31:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:31:44Z",
+  "last_status": "ok",
+  "name": "FOREO",
+  "no_rate_count": 0
  },
  "fragrancex": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:32:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T10:32:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:32:24Z",
+  "last_status": "ok",
+  "name": "FragranceX",
+  "no_rate_count": 0
  },
  "freshbeautyco": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:33:02Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.58
+  },
+  "category": "彩妝用品",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.58
+   }
+  },
+  "current_since": "2026-12-21T10:33:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:33:02Z",
+  "last_status": "ok",
+  "name": "Fresh Beauty Co.",
+  "no_rate_count": 0
  },
  "freshgo": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:33:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "食品雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T10:33:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:33:41Z",
+  "last_status": "ok",
+  "name": "李大娘買菜網",
+  "no_rate_count": 0
  },
  "fresho2": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:34:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "美容體驗",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T10:34:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:34:20Z",
+  "last_status": "ok",
+  "name": "FreshO2",
+  "no_rate_count": 0
  },
  "friday": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:34:59Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.5
+  },
+  "category": "綜合購物",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T10:34:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:34:59Z",
+  "last_status": "ok",
+  "name": "friDay購物",
+  "no_rate_count": 0
  },
  "frii": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:35:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T10:35:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:35:38Z",
+  "last_status": "ok",
+  "name": "Frii of Norway",
+  "no_rate_count": 0
  },
  "fubon-jcard": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:36:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.0
+  },
+  "category": "儲值",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.0
+   }
+  },
+  "current_since": "2026-12-21T10:36:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:36:17Z",
+  "last_status": "ok",
+  "name": "富邦J卡",
+  "no_rate_count": 0
  },
  "fun-com": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:36:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "品味風格",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T10:36:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:36:56Z",
+  "last_status": "ok",
+  "name": "Fun.com",
+  "no_rate_count": 0
  },
  "funaicare": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:37:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "保健",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T10:37:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:37:35Z",
+  "last_status": "ok",
+  "name": "船井生醫購物網",
+  "no_rate_count": 0
  },
  "funsun": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:38:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "食品雜貨",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T10:38:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:38:14Z",
+  "last_status": "ok",
+  "name": "台灣土雞王 (Fun Sun)",
+  "no_rate_count": 0
  },
  "futureparenting": {
-  "first_seen": "2026-12-21T03:39:44Z"
+  "best": {
+   "at": "2026-12-21T10:38:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "線上學習",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T10:38:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:44Z",
+  "last_checked": "2026-12-21T10:38:53Z",
+  "last_status": "ok",
+  "name": "未來親子",
+  "no_rate_count": 0
  },
  "fuway": {
   "first_seen": "2026-12-21T03:39:44Z"
