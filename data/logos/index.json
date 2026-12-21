@@ -382,6 +382,14 @@
   "tried": [],
   "why": "short name"
  },
+ "3csanjing3c": {
+  "checked": "2026-12-21T18:59:18Z",
+  "name": "\u4e09\u4e95 3C (Sanjing3c)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
  "3dmsr": {
   "checked": "2026-12-21T17:59:17Z",
   "name": "3DMSR",
@@ -988,6 +996,29 @@
   ],
   "why": "no site found"
  },
+ "aceronlinestore": {
+  "checked": "2026-12-21T18:59:55Z",
+  "name": "Acer Online Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.acer.com 0",
+   "acer.com 0"
+  ],
+  "why": "no site found"
+ },
+ "achotels": {
+  "checked": "2026-12-21T19:00:03Z",
+  "name": "AC Hotels",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.achotels.com 0",
+   "achotels.com 0",
+   "www.ac-hotels.com robots"
+  ],
+  "why": "store site refused"
+ },
  "acler": {
   "checked": "2026-12-21T02:58:39Z",
   "name": "Acler",
@@ -1003,6 +1034,308 @@
   ],
   "why": "no site found"
  },
+ "acmejoy": {
+  "checked": "2026-12-21T19:00:08Z",
+  "domain": "acmejoy.com",
+  "file": "acmejoy.png",
+  "name": "Acmejoy",
+  "px": 40,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.acmejoy.com 200"
+  ]
+ },
+ "acmetools": {
+  "checked": "2026-12-21T19:00:13Z",
+  "name": "Acme Tools",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.acmetools.com 403",
+   "www.acme-tools.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "acmilan": {
+  "checked": "2026-12-21T19:00:17Z",
+  "domain": "www.acmilan.com",
+  "file": "acmilan.png",
+  "name": "AC Milan",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.acmilan.com 200"
+  ]
+ },
+ "acryan": {
+  "checked": "2026-12-21T19:00:32Z",
+  "domain": "acryan.com",
+  "file": "acryan.jpg",
+  "name": "Ac Ryan",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.acryan.com.sg 0",
+   "acryan.com.sg 0",
+   "www.acryan.sg 0",
+   "acryan.sg 0",
+   "www.acryan.com 200"
+  ]
+ },
+ "actbest": {
+  "checked": "2026-12-21T19:00:37Z",
+  "name": "ACTBEST",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.actbest.com 0",
+   "actbest.com 0"
+  ],
+  "why": "no site found"
+ },
+ "actiiv": {
+  "checked": "2026-12-21T19:00:41Z",
+  "name": "Actiiv",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.actiiv.com 0",
+   "actiiv.com 0"
+  ],
+  "why": "no site found"
+ },
+ "actioncity": {
+  "checked": "2026-12-21T19:00:47Z",
+  "domain": "actioncity.sg",
+  "file": "actioncity.png",
+  "name": "ActionCity",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.actioncity.com.sg 200"
+  ]
+ },
+ "activities": {
+  "checked": "2026-12-21T19:00:59Z",
+  "domain": "www.activities.com",
+  "name": "Activities",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.activities.com.sg 0",
+   "activities.com.sg 0",
+   "www.activities.sg 0",
+   "activities.sg 0",
+   "www.activities.com 200"
+  ],
+  "why": "no icon"
+ },
+ "actually": {
+  "checked": "2026-12-21T19:01:11Z",
+  "domain": "actually.com.sg",
+  "file": "actually.png",
+  "name": "Actually",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.actually.com.sg 200"
+  ]
+ },
+ "acupofdee": {
+  "checked": "2026-12-21T19:02:19Z",
+  "name": "A CUP OF DEE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.acupofdee.com.sg 0",
+   "acupofdee.com.sg 0",
+   "www.acupofdee.sg 0",
+   "acupofdee.sg 0",
+   "www.acupofdee.com 0",
+   "acupofdee.com 0",
+   "www.a-cup-of-dee.com.sg 0",
+   "a-cup-of-dee.com.sg 0",
+   "www.a-cup-of-dee.sg 0",
+   "a-cup-of-dee.sg 0",
+   "www.a-cup-of-dee.com 0",
+   "a-cup-of-dee.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "acurite": {
+  "checked": "2026-12-21T19:02:23Z",
+  "domain": "www.acurite.com",
+  "file": "acurite.png",
+  "name": "AcuRite",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.acurite.com 200"
+  ]
+ },
+ "acutabove": {
+  "checked": "2026-12-21T19:02:27Z",
+  "domain": "www.acutabove.com",
+  "name": "A Cut Above",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.acutabove.com 200"
+  ],
+  "why": "no icon"
+ },
+ "acv": {
+  "checked": "2026-12-21T19:02:33Z",
+  "domain": "www.acv.com",
+  "file": "acv.png",
+  "name": "ACV",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.acv.com 200"
+  ]
+ },
+ "adagioteas": {
+  "checked": "2026-12-21T19:02:47Z",
+  "domain": "www.adagio.com",
+  "file": "adagioteas.png",
+  "name": "Adagio Teas",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.adagioteas.com 0",
+   "adagioteas.com 0",
+   "www.adagio-teas.com 0",
+   "adagio-teas.com 0",
+   "www.adagio.com 200"
+  ]
+ },
+ "adairs": {
+  "checked": "2026-12-21T19:02:50Z",
+  "domain": "www.adairs.com.au",
+  "file": "adairs.png",
+  "name": "Adairs",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.adairs.com.au 200"
+  ]
+ },
+ "adamandeve": {
+  "checked": "2026-12-21T19:02:56Z",
+  "domain": "www.adameve.com",
+  "file": "adamandeve.png",
+  "name": "Adam and Eve",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.adamandeve.com 200"
+  ]
+ },
+ "adamandevetoys": {
+  "checked": "2026-12-21T19:03:40Z",
+  "domain": "www.adameve.com",
+  "file": "adamandevetoys.png",
+  "name": "Adam and Eve Toys",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.adamandevetoys.com 0",
+   "adamandevetoys.com 0",
+   "www.adam-and-eve-toys.com 0",
+   "adam-and-eve-toys.com 0",
+   "www.adamandeve.com 200"
+  ]
+ },
+ "adameve": {
+  "checked": "2026-12-21T19:04:20Z",
+  "domain": "www.adameve.com",
+  "file": "adameve.png",
+  "name": "Adam & Eve",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.adamandeve.com.au 0",
+   "adamandeve.com.au 0",
+   "www.adamandeve.com 200"
+  ]
+ },
+ "adaptabledesk": {
+  "checked": "2026-12-21T19:04:32Z",
+  "name": "Adaptabledesk",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.adaptabledesk.com.sg 0",
+   "adaptabledesk.com.sg 0",
+   "www.adaptabledesk.sg 0",
+   "adaptabledesk.sg 0",
+   "www.adaptabledesk.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "adawiyahboutique": {
+  "checked": "2026-12-21T19:04:44Z",
+  "name": "ADAWIYAH BOUTIQUE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.adawiyahboutique.com 0",
+   "adawiyahboutique.com 0",
+   "www.adawiyah-boutique.com 0",
+   "adawiyah-boutique.com 0",
+   "www.adawiyah.com 0",
+   "adawiyah.com 0"
+  ],
+  "why": "no site found"
+ },
+ "addisonross": {
+  "checked": "2026-12-21T19:04:50Z",
+  "domain": "www.addisonross.com",
+  "file": "addisonross.png",
+  "name": "Addison Ross",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.addisonross.com 200"
+  ]
+ },
+ "addresshotels": {
+  "checked": "2026-12-21T19:04:56Z",
+  "name": "Address Hotels",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.addresshotels.com robots",
+   "www.address-hotels.com 403",
+   "www.address.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "adela": {
+  "checked": "2026-12-21T19:05:32Z",
+  "name": "Adela \u611b\u5fb7\u62c9",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.adela.com 0",
+   "adela.com 0"
+  ],
+  "why": "no site found"
+ },
  "adidas": {
   "checked": "2026-12-20T22:53:04Z",
   "name": "Adidas",
@@ -1013,6 +1346,48 @@
   ],
   "why": "store site closed to robots"
  },
+ "adinahotels": {
+  "checked": "2026-12-21T19:05:52Z",
+  "domain": "www.adina.com.au",
+  "name": "Adina Hotels",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.adinahotels.com.au 200 other",
+   "www.adinahotels.com 200 other",
+   "www.adina-hotels.com.au 0",
+   "adina-hotels.com.au 0",
+   "www.adina-hotels.com 0",
+   "adina-hotels.com 0",
+   "www.adina.com.au 200"
+  ],
+  "why": "no icon"
+ },
+ "adlibris": {
+  "checked": "2026-12-21T19:05:53Z",
+  "name": "Adlibris",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.adlibris.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "adlinaanis": {
+  "checked": "2026-12-21T19:06:05Z",
+  "domain": "www.adlinaanis.com",
+  "name": "Adlina Anis",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.adlinaanis.com.sg 0",
+   "adlinaanis.com.sg 0",
+   "www.adlinaanis.sg 0",
+   "adlinaanis.sg 0",
+   "www.adlinaanis.com 200"
+  ],
+  "why": "no icon"
+ },
  "adobe": {
   "checked": "2026-12-20T21:56:16Z",
   "domain": "www.adobe.com",
@@ -1021,6 +1396,41 @@
   "px": 48,
   "rule": 2,
   "status": "ok"
+ },
+ "adonisbeauty": {
+  "checked": "2026-12-21T19:06:50Z",
+  "domain": "www.adonis.com",
+  "file": "adonisbeauty.ico",
+  "name": "Adonis Beauty",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.adonisbeauty.com.sg 0",
+   "adonisbeauty.com.sg 0",
+   "www.adonisbeauty.sg 0",
+   "adonisbeauty.sg 0",
+   "www.adonisbeauty.com 403",
+   "www.adonis-beauty.com.sg 0",
+   "adonis-beauty.com.sg 0",
+   "www.adonis-beauty.sg 0",
+   "adonis-beauty.sg 0",
+   "www.adonis-beauty.com 200 other",
+   "www.adonis.com.sg 0",
+   "adonis.com.sg 0"
+  ]
+ },
+ "ador": {
+  "checked": "2026-12-21T19:06:55Z",
+  "domain": "ador.com",
+  "file": "ador.jpg",
+  "name": "Ador",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ador.com 200"
+  ]
  },
  "adorama": {
   "checked": "2026-12-21T10:18:21Z",
@@ -1042,6 +1452,32 @@
   ],
   "why": "store site answered 403"
  },
+ "adoreescarves": {
+  "checked": "2026-12-21T19:07:05Z",
+  "name": "Adoree Scarves",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.adoreescarves.com 0",
+   "adoreescarves.com 0",
+   "www.adoree-scarves.com 0",
+   "adoree-scarves.com 0",
+   "www.adoree.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "adoreme": {
+  "checked": "2026-12-21T19:07:09Z",
+  "domain": "www.adoreme.com",
+  "file": "adoreme.png",
+  "name": "Adore Me",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.adoreme.com 200"
+  ]
+ },
  "adrenaline": {
   "checked": "2026-12-20T22:08:46Z",
   "domain": "www.adrenaline365.com:443",
@@ -1050,6 +1486,83 @@
   "px": 57,
   "rule": 2,
   "status": "ok"
+ },
+ "adriannapapell": {
+  "checked": "2026-12-21T19:07:13Z",
+  "domain": "www.adriannapapell.com",
+  "file": "adriannapapell.png",
+  "name": "Adrianna Papell",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.adriannapapell.com 200"
+  ]
+ },
+ "adriannayariqa": {
+  "checked": "2026-12-21T19:07:25Z",
+  "domain": "www.adriannayariqa.com",
+  "name": "Adrianna Yariqa",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.adriannayariqa.com.sg 0",
+   "adriannayariqa.com.sg 0",
+   "www.adriannayariqa.sg 0",
+   "adriannayariqa.sg 0",
+   "www.adriannayariqa.com 200"
+  ],
+  "why": "no icon"
+ },
+ "advanceautoparts": {
+  "checked": "2026-12-21T19:08:14Z",
+  "name": "Advance Auto Parts",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.advanceautoparts.com 200",
+   "www.advance-auto-parts.com 0",
+   "advance-auto-parts.com 0",
+   "www.advanceauto.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "advancelapwatches": {
+  "checked": "2026-12-21T19:08:54Z",
+  "domain": "advancelap.com",
+  "name": "Advance Lap Watches",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.advancelapwatches.com.sg 0",
+   "advancelapwatches.com.sg 0",
+   "www.advancelapwatches.sg 0",
+   "advancelapwatches.sg 0",
+   "www.advancelapwatches.com 0",
+   "advancelapwatches.com 0",
+   "www.advance-lap-watches.com.sg 0",
+   "advance-lap-watches.com.sg 0",
+   "www.advance-lap-watches.sg 0",
+   "advance-lap-watches.sg 0",
+   "www.advance-lap-watches.com 0",
+   "advance-lap-watches.com 0"
+  ],
+  "why": "no icon"
+ },
+ "advanziabank": {
+  "checked": "2026-12-21T19:09:09Z",
+  "domain": "www.advanzia.com",
+  "file": "advanziabank.ico",
+  "name": "Advanzia Bank",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.advanziabank.com robots",
+   "www.advanzia-bank.com 0",
+   "advanzia-bank.com 0",
+   "www.advanzia.com 200"
+  ]
  },
  "adventureacademy": {
   "checked": "2026-12-21T10:18:28Z",
@@ -1086,6 +1599,18 @@
    "www.adventure.co.nz 0"
   ]
  },
+ "advwin": {
+  "checked": "2026-12-21T19:09:13Z",
+  "domain": "www.advwin.com.au",
+  "file": "advwin.png",
+  "name": "Advwin",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.advwin.com.au 200"
+  ]
+ },
  "aeg": {
   "checked": "2026-12-21T10:18:35Z",
   "domain": "country.aeg.com",
@@ -1096,6 +1621,19 @@
    "www.aeg.com 200"
   ],
   "why": "no icon"
+ },
+ "aegaftermarket": {
+  "checked": "2026-12-21T19:09:21Z",
+  "name": "AEG Aftermarket",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.aegaftermarket.com 0",
+   "aegaftermarket.com 0",
+   "www.aeg-aftermarket.com 0",
+   "aeg-aftermarket.com 0"
+  ],
+  "why": "no site found"
  },
  "aegeanairlines": {
   "checked": "2026-12-21T10:19:03Z",
@@ -1113,6 +1651,56 @@
    "www.aegean.com 200"
   ]
  },
+ "aera": {
+  "checked": "2026-12-21T19:09:25Z",
+  "name": "Aera",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.aera.com 0",
+   "aera.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "aerialartscollective": {
+  "checked": "2026-12-21T19:09:39Z",
+  "domain": "www.aerialartscollective.com",
+  "file": "aerialartscollective.webp",
+  "name": "Aerial Arts Collective",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.aerialartscollective.com.sg 0",
+   "aerialartscollective.com.sg 0",
+   "www.aerialartscollective.sg 0",
+   "aerialartscollective.sg 0",
+   "www.aerialartscollective.com 200"
+  ]
+ },
+ "aerie": {
+  "checked": "2026-12-21T19:09:44Z",
+  "domain": "www.ae.com",
+  "file": "aerie.png",
+  "name": "aerie",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.aerie.com 200"
+  ]
+ },
+ "aerobile": {
+  "checked": "2026-12-21T19:09:49Z",
+  "domain": "www.aerobile.com",
+  "file": "aerobile.png",
+  "name": "\u7fd4\u7ffc\u901a\u8a0a Aerobile",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.aerobile.com 200"
+  ]
+ },
  "aeropostale": {
   "checked": "2026-12-21T10:19:07Z",
   "domain": "www.aeropostale.com",
@@ -1123,6 +1711,123 @@
   "status": "ok",
   "tried": [
    "www.aeropostale.com 200"
+  ]
+ },
+ "aerosoles": {
+  "checked": "2026-12-21T19:09:53Z",
+  "domain": "www.aerosoles.com",
+  "file": "aerosoles.png",
+  "name": "Aerosoles",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.aerosoles.com 200"
+  ]
+ },
+ "aerre": {
+  "checked": "2026-12-21T19:10:09Z",
+  "domain": "www.aerre.com",
+  "name": "Aerre",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.aerre.com.au 0",
+   "aerre.com.au 0",
+   "www.aerre.com 200"
+  ],
+  "why": "no icon"
+ },
+ "aesha": {
+  "checked": "2026-12-21T19:10:46Z",
+  "name": "Aesha",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.aesha.com 0",
+   "aesha.com 0"
+  ],
+  "why": "no site found"
+ },
+ "aestheticsrx": {
+  "checked": "2026-12-21T19:10:51Z",
+  "domain": "aestheticsrx.com.au",
+  "file": "aestheticsrx.png",
+  "name": "Aesthetics Rx",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.aestheticsrx.com.au 200"
+  ]
+ },
+ "aetherathletics": {
+  "checked": "2026-12-21T19:11:00Z",
+  "domain": "www.aetherathletics.sg",
+  "name": "Aether Athletics",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.aetherathletics.com.sg 0",
+   "aetherathletics.com.sg 0",
+   "www.aetherathletics.sg 200"
+  ],
+  "why": "no icon"
+ },
+ "aetrex": {
+  "checked": "2026-12-21T19:11:02Z",
+  "name": "Aetrex",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.aetrex.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "afb": {
+  "checked": "2026-12-21T19:11:04Z",
+  "name": "AfB",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.afb.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "aferry": {
+  "checked": "2026-12-21T19:11:14Z",
+  "name": "aferry",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.aferry.co.nz 0",
+   "aferry.co.nz 0",
+   "www.aferry.com 404",
+   "www.aferry.nz 404"
+  ],
+  "why": "store site answered 404"
+ },
+ "affairsliving": {
+  "checked": "2026-12-21T19:11:48Z",
+  "domain": "www.affairs.sg",
+  "file": "affairsliving.png",
+  "name": "Affairs Living",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.affairsliving.com.sg 0",
+   "affairsliving.com.sg 0",
+   "www.affairsliving.sg 0",
+   "affairsliving.sg 0",
+   "www.affairsliving.com 0",
+   "affairsliving.com 0",
+   "www.affairs-living.com.sg 0",
+   "affairs-living.com.sg 0",
+   "www.affairs-living.sg 0",
+   "affairs-living.sg 0",
+   "www.affairs-living.com 0",
+   "affairs-living.com 0"
   ]
  },
  "ag1": {
@@ -10012,6 +10717,35 @@
   ],
   "why": "store site refused"
  },
+ "jackery": {
+  "checked": "2026-12-21T18:56:28Z",
+  "domain": "www.jackery.com",
+  "file": "jackery.png",
+  "name": "Jackery",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jackery.com.au 0",
+   "jackery.com.au 0",
+   "www.jackery.com 200"
+  ]
+ },
+ "jackjones": {
+  "checked": "2026-12-21T18:56:42Z",
+  "name": "Jack & Jones",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jackandjones.com 0",
+   "jackandjones.com 0",
+   "www.jack-and-jones.com 0",
+   "jack-and-jones.com 0",
+   "www.jackand.com 0",
+   "jackand.com 0"
+  ],
+  "why": "no site found"
+ },
  "jalbum": {
   "checked": "2026-12-21T14:24:03Z",
   "name": "jAlbum",
@@ -10317,6 +11051,37 @@
    "kakaduplumco.co.nz 0",
    "www.kakaduplumco.com 200"
   ]
+ },
+ "kapsel": {
+  "checked": "2026-12-21T18:56:44Z",
+  "name": "Kapsel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kapsel.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kaptenson": {
+  "checked": "2026-12-21T18:58:26Z",
+  "name": "Kapten & Son",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kaptenandson.co.nz 0",
+   "kaptenandson.co.nz 0",
+   "www.kaptenandson.com 0",
+   "kaptenandson.com 0",
+   "www.kaptenandson.nz 0",
+   "kaptenandson.nz 0",
+   "www.kapten-and-son.co.nz 0",
+   "kapten-and-son.co.nz 0",
+   "www.kapten-and-son.com 0",
+   "kapten-and-son.com 0",
+   "www.kapten-and-son.nz 0",
+   "kapten-and-son.nz 0"
+  ],
+  "why": "no site found"
  },
  "kaspersky": {
   "checked": "2026-12-20T18:56:04Z",
@@ -14286,6 +15051,18 @@
   ],
   "why": "no site found"
  },
+ "roxio": {
+  "checked": "2026-12-21T18:58:32Z",
+  "domain": "www.roxio.com",
+  "file": "roxio.ico",
+  "name": "Roxio",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.roxio.com 200"
+  ]
+ },
  "roxy": {
   "checked": "2026-12-21T09:21:45Z",
   "domain": "roxy.com.sg",
@@ -14305,6 +15082,18 @@
   "name": "Rusty",
   "px": 180,
   "status": "ok"
+ },
+ "rvshare": {
+  "checked": "2026-12-21T18:58:37Z",
+  "domain": "rvshare.com",
+  "file": "rvshare.png",
+  "name": "RVshare",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rvshare.com 200"
+  ]
  },
  "rydges": {
   "checked": "2026-12-21T05:19:45Z",
@@ -14550,6 +15339,30 @@
   ],
   "why": "store site answered 403"
  },
+ "scentbox": {
+  "checked": "2026-12-21T18:58:41Z",
+  "domain": "www.scentbox.com",
+  "file": "scentbox.png",
+  "name": "Scent Box",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scentbox.com 200"
+  ]
+ },
+ "scholasticstore": {
+  "checked": "2026-12-21T18:58:44Z",
+  "domain": "www.scholastic.com",
+  "file": "scholasticstore.ico",
+  "name": "Scholastic Store",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scholastic.com 200"
+  ]
+ },
  "scotchsoda": {
   "checked": "2026-12-21T16:09:49Z",
   "domain": "www.scotchandsoda.com",
@@ -14588,6 +15401,18 @@
    "www.selfridges.com.au 0",
    "selfridges.com.au 0",
    "www.selfridges.com 200"
+  ]
+ },
+ "sendflowers": {
+  "checked": "2026-12-21T18:58:47Z",
+  "domain": "www.sendflowers.com",
+  "file": "sendflowers.ico",
+  "name": "SendFlowers",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sendflowers.com 200"
   ]
  },
  "sennheiser": {
@@ -14647,6 +15472,16 @@
   "px": 144,
   "rule": 2,
   "status": "ok"
+ },
+ "shoemall": {
+  "checked": "2026-12-21T18:58:50Z",
+  "name": "ShoeMall",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shoemall.com 403"
+  ],
+  "why": "store site refused"
  },
  "shokz": {
   "checked": "2026-12-21T09:22:36Z",
@@ -14791,6 +15626,16 @@
   ],
   "why": "no site found"
  },
+ "silpada": {
+  "checked": "2026-12-21T18:58:51Z",
+  "name": "Silpada",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.silpada.com robots"
+  ],
+  "why": "store site refused"
+ },
  "simify": {
   "checked": "2026-12-21T06:06:11Z",
   "domain": "simify.com",
@@ -14804,6 +15649,20 @@
    "simify.co.nz 0",
    "www.simify.com 200"
   ]
+ },
+ "simplicityvacuums": {
+  "checked": "2026-12-21T18:59:02Z",
+  "name": "Simplicity Vacuums",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.simplicityvacuums.com 0",
+   "simplicityvacuums.com 0",
+   "www.simplicity-vacuums.com 0",
+   "simplicity-vacuums.com 0",
+   "www.simplicity.com 200 other"
+  ],
+  "why": "no site found"
  },
  "simplywholesale": {
   "checked": "2026-12-20T20:00:03Z",
@@ -14902,6 +15761,18 @@
    "www.slamjam.com 200"
   ]
  },
+ "sleefs": {
+  "checked": "2026-12-21T18:59:07Z",
+  "domain": "sleefs.com",
+  "file": "sleefs.png",
+  "name": "SLEEFS",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sleefs.com 200"
+  ]
+ },
  "smartbuyglasses": {
   "checked": "2026-12-21T01:45:30Z",
   "name": "Smart Buy Glasses",
@@ -14911,6 +15782,18 @@
    "www.smartbuyglasses.co.nz 405"
   ],
   "why": "store site answered 405"
+ },
+ "snakeriverfarms": {
+  "checked": "2026-12-21T18:59:12Z",
+  "domain": "snakeriverfarms.com",
+  "file": "snakeriverfarms.png",
+  "name": "Snake River Farms",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.snakeriverfarms.com 200"
+  ]
  },
  "snapfish": {
   "checked": "2026-12-20T20:59:59Z",
@@ -14955,6 +15838,18 @@
   "status": "ok",
   "tried": [
    "www.scti.co.nz 200"
+  ]
+ },
+ "spacenk": {
+  "checked": "2026-12-21T18:59:18Z",
+  "domain": "www.spacenk.com",
+  "file": "spacenk.png",
+  "name": "Space NK",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.spacenk.com 200"
   ]
  },
  "specsavers": {
