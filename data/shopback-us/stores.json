@@ -9015,22 +9015,148 @@
   "no_rate_count": 1
  },
  "digitalocean": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:12:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T13:12:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:12:17Z",
+  "last_status": "ok",
+  "name": "DigitalOcean",
+  "no_rate_count": 0
  },
  "dime-beauty": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:12:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:12:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:12:51Z",
+  "last_status": "ok",
+  "name": "DIME Beauty",
+  "no_rate_count": 0
  },
  "direct-ferries": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:13:26Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T13:13:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:13:26Z",
+  "last_status": "ok",
+  "name": "Direct Ferries",
+  "no_rate_count": 0
  },
  "directdeals": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:14:01Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "Market Places",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T13:14:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:14:01Z",
+  "last_status": "ok",
+  "name": "DirectDeals",
+  "no_rate_count": 0
  },
  "discount-tire": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:14:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:14:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:14:35Z",
+  "last_status": "ok",
+  "name": "Discount Tire",
+  "no_rate_count": 0
  },
  "disney-store": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:15:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T13:15:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:15:10Z",
+  "last_status": "ok",
+  "name": "Disney Store",
+  "no_rate_count": 0
  },
  "disneyplus": {
   "best": {
@@ -9063,13 +9189,76 @@
   ]
  },
  "displate": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:15:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:15:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:15:43Z",
+  "last_status": "ok",
+  "name": "Displate",
+  "no_rate_count": 0
  },
  "dolceandgabbana": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:16:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T13:16:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:16:18Z",
+  "last_status": "ok",
+  "name": "Dolce & Gabbana",
+  "no_rate_count": 0
  },
  "dollar-tree": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:16:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Market Places",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T13:16:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:16:53Z",
+  "last_status": "ok",
+  "name": "Dollar Tree",
+  "no_rate_count": 0
  },
  "doordash": {
   "best": {
@@ -9096,64 +9285,484 @@
   "no_rate_count": 0
  },
  "dphue": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:17:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T13:17:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:17:26Z",
+  "last_status": "ok",
+  "name": "dpHUE",
+  "no_rate_count": 0
  },
  "dr-fuhrman": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:18:01Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T13:18:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:18:01Z",
+  "last_status": "ok",
+  "name": "Dr. Fuhrman",
+  "no_rate_count": 0
  },
  "drapers-and-damons": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:18:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:18:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:18:36Z",
+  "last_status": "ok",
+  "name": "Draper's & Damon's",
+  "no_rate_count": 0
  },
  "dreame": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:19:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T13:19:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:19:11Z",
+  "last_status": "ok",
+  "name": "Dreame",
+  "no_rate_count": 0
  },
  "dreo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:19:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T13:19:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:19:45Z",
+  "last_status": "ok",
+  "name": "Dreo",
+  "no_rate_count": 0
  },
  "driffle": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:20:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T13:20:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:20:19Z",
+  "last_status": "ok",
+  "name": "Driffle",
+  "no_rate_count": 0
  },
  "drivesafe-online": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:20:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T13:20:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:20:54Z",
+  "last_status": "ok",
+  "name": "DriveSafe Online",
+  "no_rate_count": 0
  },
  "drmartypets": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:21:29Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T13:21:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:21:29Z",
+  "last_status": "ok",
+  "name": "Dr. Marty Pets",
+  "no_rate_count": 0
  },
  "drsturm": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:22:04Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-21T13:22:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:22:04Z",
+  "last_status": "ok",
+  "name": "Dr. Barbara Sturm",
+  "no_rate_count": 0
  },
  "dun-and-bradstreet": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:22:38Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T13:22:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:22:38Z",
+  "last_status": "ok",
+  "name": "Dun & Bradstreet",
+  "no_rate_count": 0
  },
  "duracell-portable-power-stations": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:23:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:23:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:23:13Z",
+  "last_status": "ok",
+  "name": "Duracell Portable Power Stations",
+  "no_rate_count": 0
  },
  "duralex": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:23:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T13:23:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:23:48Z",
+  "last_status": "ok",
+  "name": "Duralex",
+  "no_rate_count": 0
  },
  "durango-boots": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:24:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T13:24:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:24:23Z",
+  "last_status": "ok",
+  "name": "Durango Boots",
+  "no_rate_count": 0
  },
  "dylanscandybar": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:24:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T13:24:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:24:56Z",
+  "last_status": "ok",
+  "name": "Dylan's Candy Bar",
+  "no_rate_count": 0
  },
  "dyson": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:25:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T13:25:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:25:31Z",
+  "last_status": "ok",
+  "name": "Dyson",
+  "no_rate_count": 0
  },
  "e-file": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:26:06Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-21T13:26:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:26:06Z",
+  "last_status": "ok",
+  "name": "E-file.com",
+  "no_rate_count": 0
  },
  "earth-shoes": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:26:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T13:26:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:26:41Z",
+  "last_status": "ok",
+  "name": "Earth Shoes",
+  "no_rate_count": 0
  },
  "easeus": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:27:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 40.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 40.0
+   }
+  },
+  "current_since": "2026-12-21T13:27:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:27:16Z",
+  "last_status": "ok",
+  "name": "EaseUS",
+  "no_rate_count": 0
  },
  "easyship": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:27:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:27:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:27:50Z",
+  "last_status": "ok",
+  "name": "Easyship",
+  "no_rate_count": 0
  },
  "eat-g-a-n-g-s-t-e-r": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:28:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.5
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.5
+   }
+  },
+  "current_since": "2026-12-21T13:28:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:28:25Z",
+  "last_status": "ok",
+  "name": "eat G.A.N.G.S.T.E.R.",
+  "no_rate_count": 0
  },
  "ebay": {
   "best": {
@@ -9184,52 +9793,371 @@
   ]
  },
  "ebay-live": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:28:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Market Places",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T13:28:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:28:59Z",
+  "last_status": "ok",
+  "name": "eBay Live",
+  "no_rate_count": 0
  },
  "ebay-seller": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:29:34Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Market Places",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T13:29:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:29:34Z",
+  "last_status": "ok",
+  "name": "eBay - Sell and Earn",
+  "no_rate_count": 0
  },
  "eby": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:30:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:30:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:30:09Z",
+  "last_status": "ok",
+  "name": "EBY",
+  "no_rate_count": 0
  },
  "ecco": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:30:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T13:30:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:30:43Z",
+  "last_status": "ok",
+  "name": "ECCO",
+  "no_rate_count": 0
  },
  "ecko": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:31:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T13:31:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:31:18Z",
+  "last_status": "ok",
+  "name": "ECKO",
+  "no_rate_count": 0
  },
  "eco-worthy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:31:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T13:31:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:31:53Z",
+  "last_status": "ok",
+  "name": "Eco worthy",
+  "no_rate_count": 0
  },
  "ecosmetics": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:32:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T13:32:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:32:27Z",
+  "last_status": "ok",
+  "name": "eCosmetics",
+  "no_rate_count": 0
  },
  "ecowise": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:33:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T13:33:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:33:02Z",
+  "last_status": "ok",
+  "name": "EcoWISE",
+  "no_rate_count": 0
  },
  "edible-arrangements": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:33:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T13:33:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:33:37Z",
+  "last_status": "ok",
+  "name": "Edible Arrangements",
+  "no_rate_count": 0
  },
  "education-com": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:34:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T13:34:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:34:12Z",
+  "last_status": "ok",
+  "name": "Education.com",
+  "no_rate_count": 0
  },
  "edx": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:34:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-21T13:34:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:34:45Z",
+  "last_status": "ok",
+  "name": "edX",
+  "no_rate_count": 0
  },
  "egohome": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:35:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T13:35:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:35:20Z",
+  "last_status": "ok",
+  "name": "EGOHOME",
+  "no_rate_count": 0
  },
  "eileen-fisher": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:35:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T13:35:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:35:55Z",
+  "last_status": "ok",
+  "name": "EILEEN FISHER",
+  "no_rate_count": 0
  },
  "electronic-express": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:36:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T13:36:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:36:29Z",
+  "last_status": "ok",
+  "name": "Electronic Express",
+  "no_rate_count": 0
  },
  "electronics": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:37:03Z",
+  "last_status": "no_rate",
+  "name": "Electronics",
+  "no_rate_count": 1
  },
  "elegoo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T13:37:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T13:37:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T13:37:38Z",
+  "last_status": "ok",
+  "name": "ELEGOO",
+  "no_rate_count": 0
  },
  "elementor": {
   "first_seen": "2026-12-21T03:39:43Z"
