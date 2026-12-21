@@ -7,5 +7,57 @@
    "value": 8.0
   },
   "to": "2026-12-20T13:12:07Z"
+ },
+ {
+  "from": "2026-12-21T11:06:09Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 13.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 7.0
+  },
+  "tiers": [
+   {
+    "label": "Hotels",
+    "rate": {
+     "unit": "%",
+     "value": 13.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 7.0
+    }
+   },
+   {
+    "label": "Car",
+    "rate": {
+     "unit": "%",
+     "value": 13.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 8.0
+    }
+   },
+   {
+    "label": "Activity",
+    "rate": {
+     "unit": "%",
+     "value": 9.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   }
+  ],
+  "to": "2026-12-21T11:06:09Z",
+  "upsized": {
+   "unit": "%",
+   "value": 13.0
+  }
  }
 ]
