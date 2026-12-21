@@ -7752,23 +7752,40 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.5
-   }
+   },
+   "tiers": [
+    {
+     "label": "Wi-Fi & SIM Cards",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "KKday Signature Tours",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Cruises & Flights",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T15:56:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:19:41Z",
+  "last_checked": "2026-12-21T05:14:42Z",
   "last_status": "ok",
   "name": "KKday",
-  "no_rate_count": 0,
-  "terms": [
-   "KKday Singapore typically issues its own promo codes around first-time-user offers, app-only rates and headline sale windows (GSS in June to July, 9.9, 10.10, 11.11, 12.12, Chinese New Year and school holiday breaks).",
-   "KKday first-time-user offer Singapore",
-   "New KKday Singapore users can typically unlock a first-time-user welcome offer (a promo code or KKday Points reward) tied to email or app signup, plus app-only rates on selected listings.",
-   "New user exclusive: 50% OFF, no min spend capped at SGD 5 with code 'SBSGNEW50'"
-  ]
+  "no_rate_count": 0
  },
  "klik-hotel": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -7831,13 +7848,10 @@
   "current_since": "2026-12-19T15:58:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:20:20Z",
+  "last_checked": "2026-12-21T05:15:23Z",
   "last_status": "ok",
   "name": "Kodak",
-  "no_rate_count": 0,
-  "terms": [
-   "Sign up for the Kodak Moments newsletter to access first-order codes."
-  ]
+  "no_rate_count": 0
  },
  "kohepets": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -7931,15 +7945,10 @@
   "current_since": "2026-12-19T16:47:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:20:59Z",
+  "last_checked": "2026-12-21T05:16:04Z",
   "last_status": "ok",
   "name": "Lancôme",
-  "no_rate_count": 0,
-  "terms": [
-   "Between major events, Lancome runs friends and family discount weeks, Beauty Rewards member preview access, and gift-with-purchase tiers scaled to minimum spend.",
-   "Join Lancôme Elite Rewards today to receive 15% off your first purchase.",
-   "Receive 15% off your FIRST purchase."
-  ]
+  "no_rate_count": 0
  },
  "landingpad": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -8406,20 +8415,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 8.0
    }
   },
   "current_since": "2026-12-19T17:01:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:21:38Z",
+  "last_checked": "2026-12-21T05:16:44Z",
   "last_status": "ok",
   "name": "LightInTheBox",
-  "no_rate_count": 0,
-  "terms": [
-   "Non-first time installation/Non-first time purchase"
-  ]
+  "no_rate_count": 0
  },
  "lil-fairies": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -8635,23 +8641,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 4.5
    }
   },
   "current_since": "2026-12-19T17:46:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:22:17Z",
+  "last_checked": "2026-12-21T05:17:25Z",
   "last_status": "ok",
   "name": "Love, Bonito",
-  "no_rate_count": 0,
-  "terms": [
-   "Love, Bonito delivers across Singapore by standard courier or to a SingPost POPStation, and standard delivery is free once your order reaches the minimum spend shown at checkout, with a delivery fee below it.",
-   "Love, Bonito's own offers include a welcome offer for first-time app users, which is for in-app and in-store purchases.",
-   "Love, Bonito first order deal Singapore",
-   "Unworn online purchases with tags intact can be returned within 30 days of delivery for Store Credit, while marked-down items, inner wear, jewellery, swimwear and accessories are not returnable."
-  ]
+  "no_rate_count": 0
  },
  "love-for-crystals": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -9220,15 +9220,10 @@
   "current_since": "2026-12-19T18:54:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:22:56Z",
+  "last_checked": "2026-12-21T05:18:05Z",
   "last_status": "ok",
   "name": "Marks & Spencer",
-  "no_rate_count": 0,
-  "terms": [
-   "The fashion shop advertises 10% off your first order and delivery in 2 to 3 working days.",
-   "Delivery fees, minimum order values and any free-delivery threshold are shown in the cart on marksandspencer.sg, so check them before you commit.",
-   "Pick the fashion or food shop on marksandspencer.sg, add your items and pay; the first-order discount is a Marks & Spencer offer shown at checkout."
-  ]
+  "no_rate_count": 0
  },
  "martial-house": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -9294,24 +9289,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 4.0
    }
   },
   "current_since": "2026-12-19T18:57:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:23:35Z",
+  "last_checked": "2026-12-21T05:18:46Z",
   "last_status": "ok",
   "name": "Luxeworld by Megafurniture",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customer : Furniture",
-   "New Customer : Electronics and Appliances",
-   "The ShopBack page lists separate rates for a New Customer buying furniture, an Existing Customer buying furniture, and a New Customer buying electronics and appliances, with one more line behind View more.",
-   "A first order at Megafurniture earns the new-customer rate, and later furniture orders earn the existing-customer rate.",
-   "Returns and exchanges are accepted within 7 days if the item is unused, undamaged, resellable and in intact original packaging."
-  ]
+  "no_rate_count": 0
  },
  "megzoe": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -9467,13 +9455,10 @@
   "current_since": "2026-12-19T19:04:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:24:14Z",
+  "last_checked": "2026-12-21T05:19:26Z",
   "last_status": "ok",
   "name": "Mindvalley",
-  "no_rate_count": 0,
-  "terms": [
-   "Capped at $30 per order"
-  ]
+  "no_rate_count": 0
  },
  "miseico": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -9646,28 +9631,21 @@
    "value": 8.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 8.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.0
+    "up_to": true,
+    "value": 2.4
    }
   },
-  "current_since": "2026-12-19T19:46:27Z",
+  "current_since": "2026-12-21T05:20:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:24:53Z",
+  "last_checked": "2026-12-21T05:20:07Z",
   "last_status": "ok",
   "name": "MR PORTER",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customers"
-  ]
+  "no_rate_count": 0
  },
  "msgiggles-kids": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -9688,21 +9666,17 @@
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
     "value": 15.0
    }
   },
   "current_since": "2026-12-19T19:47:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:25:31Z",
+  "last_checked": "2026-12-21T05:20:47Z",
   "last_status": "ok",
   "name": "MSIG Travel Insurance",
-  "no_rate_count": 0,
-  "terms": [
-   "Does MSIG have a new customer discount for travel insurance in Singapore?",
-   "MSIG publishes its travel discounts as time-limited promotions on msig.com.sg/promotions, and each promotion's terms state who qualifies, so check there whether a first-time buyer offer is running when you buy."
-  ]
+  "no_rate_count": 0
  },
  "multiplexchoice": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -9846,24 +9820,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.0
    }
   },
   "current_since": "2026-12-19T19:52:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:26:10Z",
+  "last_checked": "2026-12-21T05:21:28Z",
   "last_status": "ok",
   "name": "Mytheresa",
-  "no_rate_count": 0,
-  "terms": [
-   "Full-Price Items (New Customers)",
-   "Sale Items (New Customers)",
-   "Route through ShopBack Singapore on the Mytheresa page above before clicking through and the sale price you pay earns Cashback (the new-customer sale-item tier applies to first orders).",
-   "Activate ShopBack Singapore before clicking through to mytheresa.com; the sale-item new-customer tier on the ShopBack rate table applies through the Final Reductions window on first orders.",
-   "Activate ShopBack Singapore before clicking through to Mytheresa; new-customer sale-item and full-price tiers on the ShopBack rate table apply to first orders."
-  ]
+  "no_rate_count": 0
  },
  "mythical-garden-crystals": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -9991,24 +9958,21 @@
    "value": 10.8
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 10.8
+    "up_to": true,
+    "value": 2.5
    }
   },
-  "current_since": "2026-12-19T19:59:25Z",
+  "current_since": "2026-12-21T05:22:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:26:49Z",
+  "last_checked": "2026-12-21T05:22:08Z",
   "last_status": "ok",
   "name": "NET-A-PORTER",
-  "no_rate_count": 0,
-  "terms": [
-   "Other regular-priced Items - New Customers"
-  ]
+  "no_rate_count": 0
  },
  "new-balance-sg": {
   "best": {
@@ -10237,17 +10201,10 @@
   "current_since": "2026-12-19T20:46:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:27:28Z",
+  "last_checked": "2026-12-21T05:22:49Z",
   "last_status": "ok",
   "name": "NordPass",
-  "no_rate_count": 0,
-  "terms": [
-   "Open the ShopBack NordPass page on ShopBack Singapore before you pay for your first subscription and part of what you spend comes back as Cashback.",
-   "Because ShopBack cashback on NordPass is a first-purchase benefit, timing that single purchase to a sale window and clicking through the ShopBack NordPass page is the whole strategy.",
-   "Only NordPass earns ShopBack cashback, on an eligible first purchase via the ShopBack NordPass page.",
-   "Go through ShopBack Singapore before you pay and the Cashback tracks to your ShopBack account: click through from the ShopBack NordPass page to nordpass.com and complete your first subscription purchase on the website.",
-   "Cashback covers the first purchase, and the ShopBack NordPass page shows the live rate."
-  ]
+  "no_rate_count": 0
  },
  "nordvpn": {
   "best": {
@@ -10268,17 +10225,10 @@
   "current_since": "2026-12-19T20:46:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:28:08Z",
+  "last_checked": "2026-12-21T05:23:29Z",
   "last_status": "ok",
   "name": "NordVPN",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customer",
-   "A first subscription bought on the NordVPN website comes with a 30-day money-back guarantee, so you can test it on your own home and mobile connections in Singapore.",
-   "NordVPN offers a 30-day money-back guarantee for new subscribers on plans purchased directly from the NordVPN website.",
-   "If streaming is the only use case, the 30-day money-back guarantee lets a new subscriber trial NordVPN direct against actual travel destinations before committing.",
-   "NordVPN has no free plan, and the 7-day free trial on its website is only offered to new users in a list of countries that does not include Singapore, according to NordVPN's support centre."
-  ]
+  "no_rate_count": 0
  },
  "norton-symantec": {
   "best": {
@@ -10299,7 +10249,7 @@
   "current_since": "2026-12-19T20:47:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:28:46Z",
+  "last_checked": "2026-12-21T05:24:10Z",
   "last_status": "ok",
   "name": "Norton",
   "no_rate_count": 0,
@@ -10793,21 +10743,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 10.0
    }
   },
   "current_since": "2026-12-19T21:42:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:30:04Z",
+  "last_checked": "2026-12-21T05:24:51Z",
   "last_status": "ok",
   "name": "Parallels",
-  "no_rate_count": 0,
-  "terms": [
-   "Standard Edition is for home and everyday use, with virtual machines capped at 8 GB of vRAM and 4 vCPUs, and is sold as a yearly subscription or a one-time purchase.",
-   "You request the refund through Parallels support within 30 days of purchase and the licence is cancelled."
-  ]
+  "no_rate_count": 0
  },
  "pass-it-on": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -11001,21 +10947,40 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 7.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "Travel Essentials (SIMs, Wifi & Airport Service)",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     }
+    },
+    {
+     "label": "Disney Cruise Singapore",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     }
+    },
+    {
+     "label": "Tours & Cruises",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T21:48:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:30:43Z",
+  "last_checked": "2026-12-21T05:25:31Z",
   "last_status": "ok",
   "name": "Pelago by Singapore Airlines",
-  "no_rate_count": 0,
-  "terms": [
-   "Pelago first time user promo",
-   "If you are new to Pelago, your first bookings after creating an account also carry a sign-up discount, and Pelago runs seasonal campaigns through the year."
-  ]
+  "no_rate_count": 0
  },
  "penpal-whizz": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -11112,13 +11077,10 @@
   "current_since": "2026-12-19T21:51:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:31:22Z",
+  "last_checked": "2026-12-21T05:26:12Z",
   "last_status": "ok",
   "name": "Pierre Cardin",
-  "no_rate_count": 0,
-  "terms": [
-   "Pierre Cardin's regional stores run frequent markdowns, with discounted items visible year-round on the official Malaysia store alongside a first-purchase newsletter discount."
-  ]
+  "no_rate_count": 0
  },
  "pink-maison": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -11448,13 +11410,10 @@
   "current_since": "2026-12-19T22:17:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:32:00Z",
+  "last_checked": "2026-12-21T05:26:52Z",
   "last_status": "ok",
   "name": "Private Internet Access",
-  "no_rate_count": 0,
-  "terms": [
-   "The 30-day money-back guarantee applies to new subscribers who request a refund within 30 days of the initial purchase; refunds for app-store purchases follow Apple or Google terms instead."
-  ]
+  "no_rate_count": 0
  },
  "propstation": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -12120,22 +12079,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.5
    }
   },
   "current_since": "2026-12-19T23:03:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:50:07Z",
+  "last_checked": "2026-12-21T05:27:33Z",
   "last_status": "ok",
   "name": "Roses Only: Flowers and Gifts SG",
-  "no_rate_count": 0,
-  "terms": [
-   "Roses Only New Customer",
-   "Its standing schemes are a newsletter sign-up and the Corporate Gifting Club, which gives approved companies 15 percent off a first order of 12 stems or more plus a personalised code for ongoing orders.",
-   "If the roses perish within 3 days despite following the instructions, call within three days of delivery and keep the flowers; Roses Only will collect them or ask for photos and replace them."
-  ]
+  "no_rate_count": 0
  },
  "rovehotels": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -12580,13 +12534,10 @@
   "current_since": "2026-12-19T23:47:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:50:46Z",
+  "last_checked": "2026-12-21T05:28:13Z",
   "last_status": "ok",
   "name": "Sennheiser",
-  "no_rate_count": 0,
-  "terms": [
-   "The store also shows a welcome discount code for first purchases."
-  ]
+  "no_rate_count": 0
  },
  "sephora": {
   "best": {
@@ -12600,20 +12551,33 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.5
-   }
+   },
+   "tiers": [
+    {
+     "label": "New Sephora customers (Never made any purchase online AND offline)",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Existing Sephora customers",
+     "rate": {
+      "unit": "%",
+      "value": 1.25
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T23:48:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:51:25Z",
+  "last_checked": "2026-12-21T05:28:54Z",
   "last_status": "ok",
   "name": "Sephora",
-  "no_rate_count": 0,
-  "terms": [
-   "Sephora Singapore typically issues its own promo codes around newsletter and app signup, first-order welcome offers, gift-with-purchase minimums, headline 9.9, 11.11, 12.12 events, and Beauty Pass Weekend previews."
-  ]
+  "no_rate_count": 0
  },
  "sg-homemade": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -12686,24 +12650,33 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 6.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "New SHEIN customers",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Existing SHEIN customers",
+     "rate": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ]
   },
   "current_since": "2026-12-19T23:52:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:52:04Z",
+  "last_checked": "2026-12-21T05:29:34Z",
   "last_status": "ok",
   "name": "SHEIN",
-  "no_rate_count": 0,
-  "terms": [
-   "SHEIN first order deal SG",
-   "First-time SHEIN SG shoppers can typically unlock a welcome discount at signup on the SHEIN app or sg.shein.com, applied at checkout via a promo code or auto-applied on the first order.",
-   "SHEIN accepts returns of most items within 15 days of receipt in new condition, with exceptions such as swimwear, lingerie, underwear, jewellery and beauty.",
-   "If the parcel has not arrived within the estimated time, contact SHEIN customer service within 45 days of the payment date.",
-   "Keep your order above SHEIN's free shipping minimum: standard and express shipping each become free once the order passes the minimum spend listed in SHEIN's Singapore shipping table."
-  ]
+  "no_rate_count": 0
  },
  "shimmer-and-light": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -12793,12 +12766,8 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.8
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.5
    },
    "upsized": {
     "unit": "%",
@@ -12808,17 +12777,10 @@
   "current_since": "2026-12-19T23:56:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:52:42Z",
+  "last_checked": "2026-12-21T05:30:15Z",
   "last_status": "ok",
   "name": "Shopee Official Store",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customers",
-   "Capped at $1.27 per item",
-   "Capped at $3 per item",
-   "Shopee first order welcome offer SG",
-   "Platform-wide free shipping vouchers on shopee.sg carry a minimum spend threshold shown on the voucher itself, and new vouchers appear through the day in the Vouchers tab."
-  ]
+  "no_rate_count": 0
  },
  "shopee-supermarket": {
   "best": {
@@ -12832,24 +12794,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.0
    }
   },
   "current_since": "2026-12-19T23:57:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:53:21Z",
+  "last_checked": "2026-12-21T05:30:56Z",
   "last_status": "ok",
   "name": "Shopee Supermarket",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customers (Capped at $5)",
-   "Capped at $5 per item",
-   "Existing Customers (Capped at $3)",
-   "Capped at $3 per item",
-   "A DBS or UOB card promo on Shopee runs on its own terms from Shopee and the bank, such as a participating card and a minimum spend, so read them in the Shopee app before you pay."
-  ]
+  "no_rate_count": 0
  },
  "shopee-web": {
   "best": {
@@ -12908,14 +12863,10 @@
   "current_since": "2026-12-19T23:58:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:53:59Z",
+  "last_checked": "2026-12-21T05:31:36Z",
   "last_status": "ok",
   "name": "Shopify",
-  "no_rate_count": 0,
-  "terms": [
-   "ShopBack cashback applies to eligible new sign-ups at the current published rate on the Shopify SG merchant page.",
-   "Shopify typically offers a 3-day free trial with a follow-on introductory month at a nominal fee (historically $1 for the first month) for new customers on paid plans."
-  ]
+  "no_rate_count": 0
  },
  "shopsassydream": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -13092,21 +13043,17 @@
   "current": {
    "headline": {
     "unit": "$",
-    "up_to": false,
+    "up_to": true,
     "value": 50.0
    }
   },
   "current_since": "2026-12-20T00:09:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:54:38Z",
+  "last_checked": "2026-12-21T05:32:17Z",
   "last_status": "ok",
   "name": "Singlife",
-  "no_rate_count": 0,
-  "terms": [
-   "Does Singlife have a new customer discount in Singapore?",
-   "Some Singlife offers are for new customers only: Singlife sets eligibility for each promotion, and its car insurance promo code terms, for example, have stated that the code applies to new customers only."
-  ]
+  "no_rate_count": 0
  },
  "siong-door": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -13404,21 +13351,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.5
    }
   },
   "current_since": "2026-12-20T01:22:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:55:17Z",
+  "last_checked": "2026-12-21T05:32:57Z",
   "last_status": "ok",
   "name": "SSENSE",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customer",
-   "SSENSE typically accepts returns within 30 days of delivery on eligible items in original condition (tags attached, unworn, unwashed)."
-  ]
+  "no_rate_count": 0
  },
  "stadiumgoods": {
   "best": {
@@ -13987,21 +13930,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 2.5
    }
   },
   "current_since": "2026-12-20T02:16:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:56:35Z",
+  "last_checked": "2026-12-21T05:33:38Z",
   "last_status": "ok",
   "name": "Swee Lee",
-  "no_rate_count": 0,
-  "terms": [
-   "New Customers",
-   "Swee Lee's change-of-mind returns go to store credit and must be brought to the Star Vista or Clarke Quay showroom within 14 days of delivery."
-  ]
+  "no_rate_count": 0
  },
  "swisotelhotel": {
   "best": {
@@ -14095,22 +14034,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.0
    }
   },
   "current_since": "2026-12-20T02:56:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T04:57:13Z",
+  "last_checked": "2026-12-21T05:34:18Z",
   "last_status": "ok",
   "name": "Taobao Official Store",
-  "no_rate_count": 0,
-  "terms": [
-   "The Taobao app itself, with your country or region set to Singapore, has the widest catalogue, and Taobao's overseas site lists a first-order shipping reduction for new customers.",
-   "Is there a Taobao new user voucher for Singapore?",
-   "New-user offers change often, so check the coupon and voucher section in the app on your first order instead of relying on codes posted elsewhere."
-  ]
+  "no_rate_count": 0
  },
  "taylormorriseyewear": {
   "best": {
@@ -14490,10 +14424,10 @@
  },
  "the-works-uk": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T05:02:24Z",
+  "last_checked": "2026-12-21T05:34:58Z",
   "last_status": "no_rate",
   "name": "The Works UK",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "thedoublef": {
   "best": {
@@ -14514,16 +14448,10 @@
   "current_since": "2026-12-20T05:03:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T05:03:04Z",
+  "last_checked": "2026-12-21T05:35:39Z",
   "last_status": "ok",
   "name": "The Double F",
-  "no_rate_count": 0,
-  "terms": [
-   "You can return unused items within 14 days of delivery by opening a request in the Return Request section with your order number and email.",
-   "Refunds go to the original payment method within 14 days of the warehouse check.",
-   "Report damage or a missing item to [email protected] within 7 days of delivery.",
-   "TheDoubleF deducts a return fee from refunds, does not refund duties, and accepts return requests within 14 days of delivery."
-  ]
+  "no_rate_count": 0
  },
  "this-is-for-him": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -14586,7 +14514,7 @@
   "current_since": "2026-12-20T05:07:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T05:07:36Z",
+  "last_checked": "2026-12-21T05:36:19Z",
   "last_status": "ok",
   "name": "Tiger Brokers",
   "no_rate_count": 0
@@ -14603,14 +14531,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 5.5
    }
   },
   "current_since": "2026-12-20T05:08:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T05:08:14Z",
+  "last_checked": "2026-12-21T05:37:00Z",
   "last_status": "ok",
   "name": "Tiket.com",
   "no_rate_count": 0
@@ -14634,17 +14562,10 @@
   "current_since": "2026-12-20T05:08:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T05:08:52Z",
+  "last_checked": "2026-12-21T05:37:40Z",
   "last_status": "ok",
   "name": "TikTok Shop",
-  "no_rate_count": 0,
-  "terms": [
-   "Capped at $2 per order",
-   "Vouchers appear on shop pages, product pages, campaign pages, livestreams and the voucher list at checkout, each with its own minimum spend, eligible items and expiry.",
-   "Does TikTok Shop have a first-order or new customer discount in Singapore?",
-   "On a first order, open the voucher list at checkout, read each voucher's minimum spend and expiry, and compare the final total with and without it.",
-   "Shop vouchers, such as a discount for following a shop or reaching a minimum spend, can apply to a first order too."
-  ]
+  "no_rate_count": 0
  },
  "timbuk2": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -14672,7 +14593,7 @@
   "current_since": "2026-12-20T05:10:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T05:10:10Z",
+  "last_checked": "2026-12-21T05:38:21Z",
   "last_status": "ok",
   "name": "Tiqets",
   "no_rate_count": 0
@@ -14703,20 +14624,17 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.5
    }
   },
   "current_since": "2026-12-20T05:12:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T05:12:06Z",
+  "last_checked": "2026-12-21T05:39:01Z",
   "last_status": "ok",
   "name": "Tmall",
-  "no_rate_count": 0,
-  "terms": [
-   "The shipping saving Alibaba's overseas Taobao and Tmall site lists for buyers outside China is a first-order shipping reduction for new customers, alongside official logistics to Singapore."
-  ]
+  "no_rate_count": 0
  },
  "tommy-hilfiger": {
   "best": {
@@ -14737,14 +14655,10 @@
   "current_since": "2026-12-20T05:12:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-20T05:12:45Z",
+  "last_checked": "2026-12-21T05:39:42Z",
   "last_status": "ok",
   "name": "Tommy Hilfiger",
-  "no_rate_count": 0,
-  "terms": [
-   "Check the online size guide per category before ordering, especially for first-time buyers of a line.",
-   "Tommy Hilfiger ships within Singapore via sg.tommy.com with free standard shipping typically over a minimum order threshold, and paid express options for faster delivery."
-  ]
+  "no_rate_count": 0
  },
  "tony-bianco": {
   "best": {
