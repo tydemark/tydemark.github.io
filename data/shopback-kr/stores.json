@@ -3807,58 +3807,506 @@
   "no_rate_count": 0
  },
  "radisson-hotels": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:34:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:34:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:34:05Z",
+  "last_status": "ok",
+  "name": "래디슨 호텔 (Radisson Hotels)",
+  "no_rate_count": 0
  },
  "rail-europe": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:34:44Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 0.7
+  },
+  "category": "항공권 · 렌터카",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 0.7
+   }
+  },
+  "current_since": "2026-12-21T07:34:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:34:44Z",
+  "last_status": "ok",
+  "name": "레일유럽 (Rail Europe)",
+  "no_rate_count": 0
  },
  "rakuten-travel": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:35:23Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.0
+   },
+   "tiers": [
+    {
+     "label": "일본 호텔",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "렌터카",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "일본 외 호텔",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T07:35:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:35:23Z",
+  "last_status": "ok",
+  "name": "라쿠텐 트래블 (Rakuten Travel)",
+  "no_rate_count": 0
  },
  "ralph-lauren-uk": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:36:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T07:36:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:36:02Z",
+  "last_status": "ok",
+  "name": "랄프 로렌 (Ralph Lauren UK)",
+  "no_rate_count": 0
  },
  "rayban": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:36:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-21T07:36:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:36:41Z",
+  "last_status": "ok",
+  "name": "레이벤 (Ray Ban US)",
+  "no_rate_count": 0
  },
  "rboutique": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:37:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T07:37:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:37:20Z",
+  "last_status": "ok",
+  "name": "알부티크 (Rboutique)",
+  "no_rate_count": 0
  },
  "refurlab": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:38:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "가전",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T07:38:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:38:00Z",
+  "last_status": "ok",
+  "name": "리퍼연구소 (Refurlab)",
+  "no_rate_count": 0
  },
  "rock-bottom-golf": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:38:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "피트니스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T07:38:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:38:39Z",
+  "last_status": "ok",
+  "name": "록 보텀 골프 (Rock Bottom Golf)",
+  "no_rate_count": 0
  },
  "sabon": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:39:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "화장품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-21T07:39:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:39:18Z",
+  "last_status": "ok",
+  "name": "사봉 (Sabon)",
+  "no_rate_count": 0
  },
  "saily-esim": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:39:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T07:39:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:39:58Z",
+  "last_status": "ok",
+  "name": "세일리 이심 (Saily eSim)",
+  "no_rate_count": 0
  },
  "scarosso": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:40:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:40:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:40:37Z",
+  "last_status": "ok",
+  "name": "스카로쏘 (Scarosso)",
+  "no_rate_count": 0
  },
  "shein": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:41:16Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.5
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-21T07:41:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:41:16Z",
+  "last_status": "ok",
+  "name": "쉬인 (Shein)",
+  "no_rate_count": 0
  },
  "shoemarker": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:41:55Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   },
+   "tiers": [
+    {
+     "label": "PB 브랜드 (기타 이용 약관에서 대상 브랜드 확인 필수)",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "일반 브랜드 (기타 이용 약관에서 대상 브랜드 확인 필수)",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "입점사 브랜드 (기타 이용 약관에서 대상 브랜드 확인 필수)",
+     "rate": {
+      "unit": "%",
+      "value": 2.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T07:41:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:41:55Z",
+  "last_status": "ok",
+  "name": "슈마커 (Shoe Marker)",
+  "no_rate_count": 0
  },
  "shokz": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:42:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "가전",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T07:42:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:42:35Z",
+  "last_status": "ok",
+  "name": "샥즈 (Shokz)",
+  "no_rate_count": 0
  },
  "shopbop-com": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:43:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.5
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-21T07:43:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:43:14Z",
+  "last_status": "ok",
+  "name": "샵밥 (Shopbop)",
+  "no_rate_count": 0
  },
  "shopdisney-com": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:43:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "유아동",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T07:43:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:43:54Z",
+  "last_status": "ok",
+  "name": "샵디즈니 (shopDisney)",
+  "no_rate_count": 0
  },
  "shutter-stock": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:44:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.8
+  },
+  "category": "서비스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.8
+   }
+  },
+  "current_since": "2026-12-21T07:44:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:44:33Z",
+  "last_status": "ok",
+  "name": "셔터스톡 (Shutter Stock)",
+  "no_rate_count": 0
  },
  "singapore-airlines": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:45:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.7
+  },
+  "category": "항공권 · 렌터카",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.7
+   }
+  },
+  "current_since": "2026-12-21T07:45:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:45:11Z",
+  "last_status": "ok",
+  "name": "싱가포르항공 (Singapore Airlines)",
+  "no_rate_count": 0
  },
  "skyscanner": {
   "best": {
@@ -3885,37 +4333,251 @@
   "no_rate_count": 0
  },
  "socar": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:45:52Z",
+  "last_status": "no_rate",
+  "name": "스토어 이용 안내",
+  "no_rate_count": 1
  },
  "splendid": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:46:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:46:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:46:31Z",
+  "last_status": "ok",
+  "name": "스플렌디드 (Splendid)",
+  "no_rate_count": 0
  },
  "ssense": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:47:10Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:47:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:47:10Z",
+  "last_status": "ok",
+  "name": "에센스 (SSENSE)",
+  "no_rate_count": 0
  },
  "ssg": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:47:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.6
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.6
+   }
+  },
+  "current_since": "2026-12-21T07:47:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:47:49Z",
+  "last_status": "ok",
+  "name": "쓱닷컴 (SSG.COM)",
+  "no_rate_count": 0
  },
  "ssglive": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:48:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T07:48:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:48:28Z",
+  "last_status": "ok",
+  "name": "신세계라이브쇼핑 (SSGLIVE)",
+  "no_rate_count": 0
  },
  "stacy-adams": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:49:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:49:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:49:07Z",
+  "last_status": "ok",
+  "name": "스테이시 아담스 (Stacy Adams)",
+  "no_rate_count": 0
  },
  "strawberrynet": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:49:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "화장품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T07:49:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:49:46Z",
+  "last_status": "ok",
+  "name": "스트로베리넷 (StrawberryNET)",
+  "no_rate_count": 0
  },
  "surfshark-vpn": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:50:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 95.0
+  },
+  "category": "서비스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 95.0
+   }
+  },
+  "current_since": "2026-12-21T07:50:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:50:26Z",
+  "last_status": "ok",
+  "name": "서프샤크 (Surfshark VPN)",
+  "no_rate_count": 0
  },
  "survey-wall": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:51:06Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "서비스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T07:51:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:51:06Z",
+  "last_status": "ok",
+  "name": "서베이 월 (Survey Wall)",
+  "no_rate_count": 0
  },
  "swarovski": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:51:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.8
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.8
+   }
+  },
+  "current_since": "2026-12-21T07:51:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:51:46Z",
+  "last_status": "ok",
+  "name": "스와로브스키 (Swarovski)",
+  "no_rate_count": 0
  },
  "taobao": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:52:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T07:52:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:52:25Z",
+  "last_status": "ok",
+  "name": "타오바오 (Taobao)",
+  "no_rate_count": 0
  },
  "temu": {
   "best": {
@@ -3966,31 +4628,203 @@
   "no_rate_count": 0
  },
  "tessabit": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:53:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T07:53:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:53:05Z",
+  "last_status": "ok",
+  "name": "테사빗 (Tessabit)",
+  "no_rate_count": 0
  },
  "thedoublef": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:53:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T07:53:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:53:44Z",
+  "last_status": "ok",
+  "name": "더 더블에프 (The Double F)",
+  "no_rate_count": 0
  },
  "thehyundai": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:54:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.7
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.7
+   }
+  },
+  "current_since": "2026-12-21T07:54:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:54:23Z",
+  "last_status": "ok",
+  "name": "더현대Hi (TheHyundai)",
+  "no_rate_count": 0
  },
  "theory": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:55:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "패션",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T07:55:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:55:02Z",
+  "last_status": "ok",
+  "name": "띠어리 (Theory)",
+  "no_rate_count": 0
  },
  "tmall": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:55:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "오픈마켓·식품",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T07:55:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:55:41Z",
+  "last_status": "ok",
+  "name": "티몰 (Tmall)",
+  "no_rate_count": 0
  },
  "toss-shopping": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:56:20Z",
+  "last_status": "no_rate",
+  "name": "스토어 이용 안내",
+  "no_rate_count": 1
  },
  "toyota-rent": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:57:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "항공권 · 렌터카",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T07:57:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:57:00Z",
+  "last_status": "ok",
+  "name": "도요타렌트카 (Toyota Rent)",
+  "no_rate_count": 0
  },
  "travelocity": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:57:39Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T07:57:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:57:39Z",
+  "last_status": "ok",
+  "name": "트레블로시티 (Travelocity)",
+  "no_rate_count": 0
  },
  "traveloka": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:58:18Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 12.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-21T07:58:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:58:18Z",
+  "last_status": "ok",
+  "name": "트래블로카 (Traveloka)",
+  "no_rate_count": 0
  },
  "trip-com": {
   "best": {
@@ -4052,10 +4886,52 @@
   "no_rate_count": 0
  },
  "tripbtoz": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:58:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "여행",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T07:58:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:58:58Z",
+  "last_status": "ok",
+  "name": "트립비토즈 (Tripbtoz)",
+  "no_rate_count": 0
  },
  "tripo": {
-  "first_seen": "2026-12-21T03:39:41Z"
+  "best": {
+   "at": "2026-12-21T07:59:37Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 40.0
+  },
+  "category": "서비스",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 40.0
+   }
+  },
+  "current_since": "2026-12-21T07:59:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:41Z",
+  "last_checked": "2026-12-21T07:59:37Z",
+  "last_status": "ok",
+  "name": "트라이포 (Tripo)",
+  "no_rate_count": 0
  },
  "trivago": {
   "first_seen": "2026-12-21T03:39:41Z"
