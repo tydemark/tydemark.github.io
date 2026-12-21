@@ -15,5 +15,30 @@
    "unit": "%",
    "value": 10.5
   }
+ },
+ {
+  "from": "2026-12-21T19:21:51Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "Coupon Code usage",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-21T19:21:51Z"
  }
 ]
