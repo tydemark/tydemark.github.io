@@ -4638,123 +4638,737 @@
  },
  "fedexoffice": {
   "first_seen": "2026-12-21T03:39:53Z",
+  "last_checked": "2026-12-21T10:14:13Z",
+  "last_status": "no_rate",
+  "name": "FedEx Office",
+  "no_rate_count": 1,
   "path": "/shopping/FedExOffice/"
  },
  "fetchdog": {
+  "best": {
+   "at": "2026-12-21T10:15:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T10:15:03Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FetchDog/"
+  "last_checked": "2026-12-21T10:15:03Z",
+  "last_status": "ok",
+  "name": "FetchDog.com",
+  "no_rate_count": 0,
+  "path": "/shopping/FetchDog/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "fifthsun": {
+  "best": {
+   "at": "2026-12-21T10:15:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T10:15:53Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FifthSun/"
+  "last_checked": "2026-12-21T10:15:53Z",
+  "last_status": "ok",
+  "name": "Fifth Sun",
+  "no_rate_count": 0,
+  "path": "/shopping/FifthSun/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "findcostume": {
+  "best": {
+   "at": "2026-12-21T10:16:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T10:16:43Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FindCostume/"
+  "last_checked": "2026-12-21T10:16:43Z",
+  "last_status": "ok",
+  "name": "Find Costume",
+  "no_rate_count": 0,
+  "path": "/shopping/FindCostume/",
+  "terms": [
+   "Earn 4% cash back on purchases."
+  ]
  },
  "flattummy": {
+  "best": {
+   "at": "2026-12-21T10:17:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T10:17:34Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FlatTummy/"
+  "last_checked": "2026-12-21T10:17:34Z",
+  "last_status": "ok",
+  "name": "Flat Tummy",
+  "no_rate_count": 0,
+  "path": "/shopping/FlatTummy/",
+  "terms": [
+   "Earn 2.5% cash back on purchases."
+  ]
  },
  "florsheim": {
+  "best": {
+   "at": "2026-12-21T10:18:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T10:18:24Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Florsheim/"
+  "last_checked": "2026-12-21T10:18:24Z",
+  "last_status": "ok",
+  "name": "Florsheim",
+  "no_rate_count": 0,
+  "path": "/shopping/Florsheim/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "fodors": {
+  "best": {
+   "at": "2026-12-21T10:19:14Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T10:19:14Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Fodors/"
+  "last_checked": "2026-12-21T10:19:14Z",
+  "last_status": "ok",
+  "name": "Fodors",
+  "no_rate_count": 0,
+  "path": "/shopping/Fodors/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "footballfanatics": {
+  "best": {
+   "at": "2026-12-21T10:20:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T10:20:04Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FootballFanatics/"
+  "last_checked": "2026-12-21T10:20:04Z",
+  "last_status": "ok",
+  "name": "Fanatics",
+  "no_rate_count": 0,
+  "path": "/shopping/FootballFanatics/",
+  "terms": [
+   "Earn 6% back on purchases (Topps and Clearance excluded)."
+  ]
  },
  "fostergrant": {
+  "best": {
+   "at": "2026-12-21T10:20:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T10:20:55Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FosterGrant/"
+  "last_checked": "2026-12-21T10:20:55Z",
+  "last_status": "ok",
+  "name": "Foster Grant",
+  "no_rate_count": 0,
+  "path": "/shopping/FosterGrant/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "framesdirect": {
+  "best": {
+   "at": "2026-12-21T10:21:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T10:21:45Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FramesDirect/"
+  "last_checked": "2026-12-21T10:21:45Z",
+  "last_status": "ok",
+  "name": "FramesDirect.com",
+  "no_rate_count": 0,
+  "path": "/shopping/FramesDirect/",
+  "terms": [
+   "Earn 2% back on purchases of glasses and sunglasses."
+  ]
  },
  "freerangeequipment": {
+  "best": {
+   "at": "2026-12-21T10:22:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T10:22:36Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FreeRangeEquipment/"
+  "last_checked": "2026-12-21T10:22:36Z",
+  "last_status": "ok",
+  "name": "Free Range Equipment",
+  "no_rate_count": 0,
+  "path": "/shopping/FreeRangeEquipment/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "frenchtoast": {
+  "best": {
+   "at": "2026-12-21T10:23:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T10:23:26Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FrenchToast/"
+  "last_checked": "2026-12-21T10:23:26Z",
+  "last_status": "ok",
+  "name": "FrenchToast.com",
+  "no_rate_count": 0,
+  "path": "/shopping/FrenchToast/",
+  "terms": [
+   "Earn 2% cash back on purchases."
+  ]
  },
  "fromyouflowers": {
+  "best": {
+   "at": "2026-12-21T10:24:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T10:24:16Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FromYouFlowers/"
+  "last_checked": "2026-12-21T10:24:16Z",
+  "last_status": "ok",
+  "name": "FromYouFlowers.com",
+  "no_rate_count": 0,
+  "path": "/shopping/FromYouFlowers/",
+  "terms": [
+   "Earn 4% cash back on purchases."
+  ]
  },
  "fsjshoes": {
+  "best": {
+   "at": "2026-12-21T10:25:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T10:25:06Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FSJshoes/"
+  "last_checked": "2026-12-21T10:25:06Z",
+  "last_status": "ok",
+  "name": "FSJ shoes",
+  "no_rate_count": 0,
+  "path": "/shopping/FSJshoes/",
+  "terms": [
+   "Earn 6% cash back on purchases."
+  ]
  },
  "ftd": {
+  "best": {
+   "at": "2026-12-21T10:25:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T10:25:57Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FTD/"
+  "last_checked": "2026-12-21T10:25:57Z",
+  "last_status": "ok",
+  "name": "FTD.com",
+  "no_rate_count": 0,
+  "path": "/shopping/FTD/",
+  "terms": [
+   "Earn 3% back on purchases."
+  ]
  },
  "fultonfishmarket": {
+  "best": {
+   "at": "2026-12-21T10:26:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T10:26:47Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FultonFishMarket/"
+  "last_checked": "2026-12-21T10:26:47Z",
+  "last_status": "ok",
+  "name": "Fulton Fish Market",
+  "no_rate_count": 0,
+  "path": "/shopping/FultonFishMarket/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "fun": {
+  "best": {
+   "at": "2026-12-21T10:27:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T10:27:37Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Fun/"
+  "last_checked": "2026-12-21T10:27:37Z",
+  "last_status": "ok",
+  "name": "Fun.com",
+  "no_rate_count": 0,
+  "path": "/shopping/Fun/",
+  "terms": [
+   "Earn 5% back on purchases."
+  ]
  },
  "futurememories": {
+  "best": {
+   "at": "2026-12-21T10:28:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T10:28:28Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/FutureMemories/"
+  "last_checked": "2026-12-21T10:28:28Z",
+  "last_status": "ok",
+  "name": "Future Memories",
+  "no_rate_count": 0,
+  "path": "/shopping/FutureMemories/",
+  "terms": [
+   "Earn 4% cash back on purchases."
+  ]
  },
  "ga-decosmetics": {
+  "best": {
+   "at": "2026-12-21T10:29:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T10:29:18Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GA-DECosmetics/"
+  "last_checked": "2026-12-21T10:29:18Z",
+  "last_status": "ok",
+  "name": "GA-DE Cosmetics",
+  "no_rate_count": 0,
+  "path": "/shopping/GA-DECosmetics/",
+  "terms": [
+   "Earn 6% cash back on purchases."
+  ]
  },
  "gallerycollection": {
+  "best": {
+   "at": "2026-12-21T10:30:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T10:30:08Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GalleryCollection/"
+  "last_checked": "2026-12-21T10:30:08Z",
+  "last_status": "ok",
+  "name": "Gallery Collection",
+  "no_rate_count": 0,
+  "path": "/shopping/GalleryCollection/",
+  "terms": [
+   "Earn 2% back on purchases."
+  ]
  },
  "gameduell": {
   "first_seen": "2026-12-21T03:39:53Z",
+  "last_checked": "2026-12-21T10:30:58Z",
+  "last_status": "no_rate",
+  "name": "GameDuell",
+  "no_rate_count": 1,
   "path": "/shopping/GameDuell/"
  },
  "gameflyonlinevideogamerentals": {
   "first_seen": "2026-12-21T03:39:53Z",
+  "last_checked": "2026-12-21T10:31:49Z",
+  "last_status": "no_rate",
+  "name": "GameFly Online Video Game Rentals",
+  "no_rate_count": 1,
   "path": "/shopping/GameFlyOnlineVideoGameRentals/"
  },
  "gap": {
   "first_seen": "2026-12-21T03:39:53Z",
+  "last_checked": "2026-12-21T10:32:39Z",
+  "last_status": "no_rate",
+  "name": "Gap.com",
+  "no_rate_count": 1,
   "path": "/shopping/Gap/"
  },
  "garage": {
+  "best": {
+   "at": "2026-12-21T10:33:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T10:33:29Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GARAGE/"
+  "last_checked": "2026-12-21T10:33:29Z",
+  "last_status": "ok",
+  "name": "GARAGE",
+  "no_rate_count": 0,
+  "path": "/shopping/GARAGE/",
+  "terms": [
+   "Earn 1% back on purchases."
+  ]
  },
  "gardenlites": {
+  "best": {
+   "at": "2026-12-21T10:34:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T10:34:20Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GardenLites/"
+  "last_checked": "2026-12-21T10:34:20Z",
+  "last_status": "ok",
+  "name": "Garden Lites",
+  "no_rate_count": 0,
+  "path": "/shopping/GardenLites/",
+  "terms": [
+   "Earn 2% cash back on purchases."
+  ]
  },
  "getnamenecklace": {
+  "best": {
+   "at": "2026-12-21T10:35:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T10:35:10Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GetNameNecklace/"
+  "last_checked": "2026-12-21T10:35:10Z",
+  "last_status": "ok",
+  "name": "GetNameNecklace",
+  "no_rate_count": 0,
+  "path": "/shopping/GetNameNecklace/",
+  "terms": [
+   "Earn 1% cash back on purchases."
+  ]
  },
  "ghirardellichocolate": {
+  "best": {
+   "at": "2026-12-21T10:36:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T10:36:00Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GhirardelliChocolate/"
+  "last_checked": "2026-12-21T10:36:00Z",
+  "last_status": "ok",
+  "name": "Ghirardelli Chocolate",
+  "no_rate_count": 0,
+  "path": "/shopping/GhirardelliChocolate/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "giftcards": {
+  "best": {
+   "at": "2026-12-21T10:36:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T10:36:51Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/GiftCards/"
+  "last_checked": "2026-12-21T10:36:51Z",
+  "last_status": "ok",
+  "name": "Giftcards.com",
+  "no_rate_count": 0,
+  "path": "/shopping/GiftCards/",
+  "terms": [
+   "Earn 1% back on purchases. (No credit for customers who buy over $30K a month or single transactions over $2K. Must use our coupons only. Foot Locker excluded.)"
+  ]
  },
  "gifts": {
+  "best": {
+   "at": "2026-12-21T10:37:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T10:37:42Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Gifts/"
+  "last_checked": "2026-12-21T10:37:42Z",
+  "last_status": "ok",
+  "name": "Gifts.com",
+  "no_rate_count": 0,
+  "path": "/shopping/Gifts/",
+  "terms": [
+   "Earn 4% cash back on purchases."
+  ]
  },
  "glasses": {
+  "best": {
+   "at": "2026-12-21T10:38:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T10:38:32Z",
+  "details_read": true,
   "first_seen": "2026-12-21T03:39:53Z",
-  "path": "/shopping/Glasses/"
+  "last_checked": "2026-12-21T10:38:32Z",
+  "last_status": "ok",
+  "name": "Glasses.com",
+  "no_rate_count": 0,
+  "path": "/shopping/Glasses/",
+  "terms": [
+   "Earn 4% back on purchases."
+  ]
  },
  "glassesshop": {
   "first_seen": "2026-12-21T03:39:53Z",
