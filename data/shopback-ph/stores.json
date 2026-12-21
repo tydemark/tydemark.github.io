@@ -3601,34 +3601,244 @@
   "no_rate_count": 0
  },
  "parkhotelgroup": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:41:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T07:41:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:41:23Z",
+  "last_status": "ok",
+  "name": "Park Hotel Group",
+  "no_rate_count": 0
  },
  "parlon": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:42:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T07:42:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:42:02Z",
+  "last_status": "ok",
+  "name": "Parlon",
+  "no_rate_count": 0
  },
  "patpat": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:42:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Baby & Kids",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T07:42:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:42:41Z",
+  "last_status": "ok",
+  "name": "PatPat",
+  "no_rate_count": 0
  },
  "pdffiller": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:43:20Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 1100.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 1100.0
+   }
+  },
+  "current_since": "2026-12-21T07:43:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:43:20Z",
+  "last_status": "ok",
+  "name": "pdfFiller",
+  "no_rate_count": 0
  },
  "pelago": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:43:59Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T07:43:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:43:59Z",
+  "last_status": "ok",
+  "name": "Pelago",
+  "no_rate_count": 0
  },
  "photobook-worldwide": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:40:44Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.5
+   }
+  },
+  "current_since": "2026-12-21T07:40:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:40:44Z",
+  "last_status": "ok",
+  "name": "Photobook Worldwide",
+  "no_rate_count": 0
  },
  "pickaroo": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:44:38Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T07:44:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:44:38Z",
+  "last_status": "ok",
+  "name": "PickARoo",
+  "no_rate_count": 0
  },
  "pippit": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:45:17Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T07:45:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:45:17Z",
+  "last_status": "ok",
+  "name": "Pippit",
+  "no_rate_count": 0
  },
  "pizzahut": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:45:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T07:45:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:45:55Z",
+  "last_status": "ok",
+  "name": "Pizza Hut",
+  "no_rate_count": 0
  },
  "plaud": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:46:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:46:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:46:34Z",
+  "last_status": "ok",
+  "name": "Plaud.Ai",
+  "no_rate_count": 0
  },
  "pldthome": {
   "best": {
@@ -3655,7 +3865,28 @@
   "no_rate_count": 0
  },
  "preply-learners": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:47:13Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 35.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-21T07:47:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:47:13Z",
+  "last_status": "ok",
+  "name": "Preply Learners",
+  "no_rate_count": 0
  },
  "privateinternetaccess": {
   "best": {
@@ -3725,10 +3956,52 @@
   "no_rate_count": 0
  },
  "proton": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:47:52Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T07:47:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:47:52Z",
+  "last_status": "ok",
+  "name": "Proton",
+  "no_rate_count": 0
  },
  "pumaph": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:48:31Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T07:48:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:48:31Z",
+  "last_status": "ok",
+  "name": "Puma",
+  "no_rate_count": 0
  },
  "qatarairways": {
   "best": {
@@ -3755,13 +4028,76 @@
   "no_rate_count": 0
  },
  "quay-australia": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:49:10Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T07:49:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:49:10Z",
+  "last_status": "ok",
+  "name": "Quay Australia",
+  "no_rate_count": 0
  },
  "questhoteltagaytay": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:49:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T07:49:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:49:49Z",
+  "last_status": "ok",
+  "name": "Quest Hotel Tagaytay",
+  "no_rate_count": 0
  },
  "radissonhotels": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:50:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:50:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:50:27Z",
+  "last_status": "ok",
+  "name": "Radisson Hotels",
+  "no_rate_count": 0
  },
  "rakutentravel": {
   "best": {
@@ -3831,25 +4167,155 @@
   "no_rate_count": 0
  },
  "readysetglowph": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:51:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T07:51:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:51:06Z",
+  "last_status": "ok",
+  "name": "Ready Set Glow PH",
+  "no_rate_count": 0
  },
  "recovy": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:51:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 16.0
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 16.0
+   }
+  },
+  "current_since": "2026-12-21T07:51:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:51:44Z",
+  "last_status": "ok",
+  "name": "Recovy",
+  "no_rate_count": 0
  },
  "s5casino": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:52:23Z",
+  "last_status": "no_rate",
+  "name": "S5",
+  "no_rate_count": 1
  },
  "saatchi-art": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:53:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-21T07:53:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:53:01Z",
+  "last_status": "ok",
+  "name": "Saatchi Art",
+  "no_rate_count": 0
  },
  "saiiresorts": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:53:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:53:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:53:40Z",
+  "last_status": "ok",
+  "name": "SAii Resorts (GLOBAL)",
+  "no_rate_count": 0
  },
  "sakuramobile": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:54:19Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-21T07:54:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:54:19Z",
+  "last_status": "ok",
+  "name": "Sakura Mobile",
+  "no_rate_count": 0
  },
  "samsungedu": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:54:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T07:54:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:54:58Z",
+  "last_status": "ok",
+  "name": "Samsung Corporate & Education Store",
+  "no_rate_count": 0
  },
  "samsungph": {
   "best": {
@@ -3911,10 +4377,52 @@
   "no_rate_count": 0
  },
  "sasaglobal": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:55:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-21T07:55:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:55:37Z",
+  "last_status": "ok",
+  "name": "Sasa Global",
+  "no_rate_count": 0
  },
  "sephora-promo-code": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:56:16Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T07:56:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:56:16Z",
+  "last_status": "ok",
+  "name": "Sephora",
+  "no_rate_count": 0
  },
  "shein": {
   "best": {
@@ -3941,7 +4449,28 @@
   "no_rate_count": 0
  },
  "shopbop": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:38:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T07:38:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:38:08Z",
+  "last_status": "ok",
+  "name": "Shopbop",
+  "no_rate_count": 0
  },
  "shopee": {
   "best": {
@@ -3992,7 +4521,28 @@
   "no_rate_count": 0
  },
  "shopify": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:56:55Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 1030.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 1030.0
+   }
+  },
+  "current_since": "2026-12-21T07:56:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:56:55Z",
+  "last_status": "ok",
+  "name": "Shopify",
+  "no_rate_count": 0
  },
  "skyscannerph": {
   "best": {
@@ -4019,28 +4569,196 @@
   "no_rate_count": 0
  },
  "ssense": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:57:33Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T07:57:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:57:33Z",
+  "last_status": "ok",
+  "name": "SSENSE",
+  "no_rate_count": 0
  },
  "stockx": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:58:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T07:58:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:58:12Z",
+  "last_status": "ok",
+  "name": "StockX",
+  "no_rate_count": 0
  },
  "strawberrynet-com": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:37:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T07:37:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:37:29Z",
+  "last_status": "ok",
+  "name": "StrawberryNET",
+  "no_rate_count": 0
  },
  "stressfreecarrental": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:58:51Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-21T07:58:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:58:51Z",
+  "last_status": "ok",
+  "name": "Stress Free Car Rental",
+  "no_rate_count": 0
  },
  "sukigrocermnl": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:59:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.4
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.4
+   }
+  },
+  "current_since": "2026-12-21T07:59:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:59:31Z",
+  "last_status": "ok",
+  "name": "SukiGrocerMNL Official Store",
+  "no_rate_count": 0
  },
  "sunbeamslifestyle": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T08:00:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T08:00:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T08:00:10Z",
+  "last_status": "ok",
+  "name": "Sunbeams Lifestyle",
+  "no_rate_count": 0
  },
  "sunsiyamresorts": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T08:00:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T08:00:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T08:00:49Z",
+  "last_status": "ok",
+  "name": "Sun Siyam Resorts (GLOBAL)",
+  "no_rate_count": 0
  },
  "surfshark": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T08:01:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 50.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-21T08:01:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T08:01:27Z",
+  "last_status": "ok",
+  "name": "Surfshark",
+  "no_rate_count": 0
  },
  "survey-wall": {
   "best": {
@@ -4067,10 +4785,52 @@
   "no_rate_count": 0
  },
  "suunto": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T08:02:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T08:02:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T08:02:07Z",
+  "last_status": "ok",
+  "name": "SUUNTO",
+  "no_rate_count": 0
  },
  "tekplay": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T08:02:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.75
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.75
+   }
+  },
+  "current_since": "2026-12-21T08:02:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T08:02:45Z",
+  "last_status": "ok",
+  "name": "Tekplay",
+  "no_rate_count": 0
  },
  "temu": {
   "best": {
@@ -4254,10 +5014,52 @@
   "first_seen": "2026-12-21T03:39:42Z"
  },
  "walgreens": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:39:26Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T07:39:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:39:26Z",
+  "last_status": "ok",
+  "name": "Walgreens",
+  "no_rate_count": 0
  },
  "walmart": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:40:05Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "Marketplace",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T07:40:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:40:05Z",
+  "last_status": "ok",
+  "name": "Walmart",
+  "no_rate_count": 0
  },
  "watsons": {
   "best": {
@@ -4312,7 +5114,28 @@
   "first_seen": "2026-12-21T03:39:42Z"
  },
  "yoox-com": {
-  "first_seen": "2026-12-21T03:39:42Z"
+  "best": {
+   "at": "2026-12-21T07:38:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-21T07:38:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:42Z",
+  "last_checked": "2026-12-21T07:38:47Z",
+  "last_status": "ok",
+  "name": "Yoox",
+  "no_rate_count": 0
  },
  "zalora-promo-code": {
   "best": {
