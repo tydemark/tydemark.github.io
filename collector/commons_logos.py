@@ -72,6 +72,17 @@ def get_bytes(url: str) -> bytes:
         _last = time.monotonic()
 
 
+WIKIMEDIA_IMAGE_HOSTS = ("upload.wikimedia.org", "thumb.wikimedia.org")
+
+
+def thumb_url(url: str) -> str:
+    """The thumbnail address Commons gave, kept only if it is on a Wikimedia image host, without its query."""
+    u = urllib.parse.urlsplit(url or "")
+    if u.scheme != "https" or u.hostname not in WIKIMEDIA_IMAGE_HOSTS or u.port is not None or "@" in u.netloc:
+        return ""
+    return urllib.parse.urlunsplit(("https", u.hostname, u.path, "", ""))
+
+
 def search_terms(name: str) -> list[str]:
     s = re.split(r"\s[\u2013\u2014|-]\s|:|\sby\s", name or "")[0]
     s = re.sub(r"\(.*?\)", " ", s)
@@ -210,7 +221,8 @@ def main() -> int:
         if not public_domain(info):
             skipped["logo not public domain"] = skipped.get("logo not public domain", 0) + 1
             continue
-        data = get_bytes(info["thumb"]) if info.get("thumb", "").startswith("https://upload.wikimedia.org/") else b""
+        url = thumb_url(info.get("thumb", ""))
+        data = get_bytes(url) if url else b""
         if logos.image_ext(data) != "png" or len(data) > logos.MAX_ICON_BYTES:
             skipped["download failed"] = skipped.get("download failed", 0) + 1
             if skipped["download failed"] <= 3:

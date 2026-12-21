@@ -327,6 +327,11 @@ class LogoTests(unittest.TestCase):
         self.assertEqual(commons_logos.accepts(ent("Adidas", "German multinational corporation"), "Adidas", labels), "name")
         self.assertIsNone(commons_logos.accepts(ent("Adidas", "family name"), "Adidas", labels))
         self.assertIsNone(commons_logos.accepts(ent("Adidas", "company", logo=None), "Adidas", labels))
+        self.assertEqual(commons_logos.thumb_url("https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/A.svg/250px-A.svg.png?utm_source=x"),
+                         "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/A.svg/250px-A.svg.png")
+        self.assertEqual(commons_logos.thumb_url("https://upload.wikimedia.org/a.png"), "https://upload.wikimedia.org/a.png")
+        self.assertEqual(commons_logos.thumb_url("https://thumb.wikimedia.org.evil.example/a.png"), "")
+        self.assertEqual(commons_logos.thumb_url("http://upload.wikimedia.org/a.png"), "")
         self.assertTrue(commons_logos.public_domain({"license": "pd", "license_name": "Public domain"}))
         self.assertFalse(commons_logos.public_domain({"license": "cc-by-sa-4.0", "license_name": "CC BY-SA 4.0"}))
         self.assertEqual(commons_logos.search_terms("Viator \u2013 A Tripadvisor Company"), ["Viator"])
