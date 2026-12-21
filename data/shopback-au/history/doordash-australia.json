@@ -3,9 +3,25 @@
   "from": "2026-12-19T12:55:47Z",
   "headline": {
    "unit": "$",
-   "up_to": false,
+   "up_to": true,
    "value": 1.8
   },
-  "to": "2026-12-20T04:11:57Z"
+  "tiers": [
+   {
+    "label": "New DoorDash Customer Cashback",
+    "rate": {
+     "unit": "$",
+     "value": 1.8
+    }
+   },
+   {
+    "label": "Existing DoorDash Customer Cashback",
+    "rate": {
+     "unit": "$",
+     "value": 0.14
+    }
+   }
+  ],
+  "to": "2026-12-21T04:24:42Z"
  }
 ]

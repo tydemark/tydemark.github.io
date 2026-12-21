@@ -3,9 +3,32 @@
   "from": "2026-12-19T13:05:40Z",
   "headline": {
    "unit": "%",
-   "up_to": false,
+   "up_to": true,
    "value": 2.0
   },
-  "to": "2026-12-20T04:13:30Z"
+  "tiers": [
+   {
+    "label": "Vehicle Parts & Accessories",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "Home & Garden",
+    "rate": {
+     "unit": "%",
+     "value": 0.8
+    }
+   },
+   {
+    "label": "Clothing, Shoes & Accessories",
+    "rate": {
+     "unit": "%",
+     "value": 0.8
+    }
+   }
+  ],
+  "to": "2026-12-21T04:25:44Z"
  }
 ]

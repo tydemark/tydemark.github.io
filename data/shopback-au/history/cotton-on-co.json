@@ -3,9 +3,25 @@
   "from": "2026-12-19T11:27:56Z",
   "headline": {
    "unit": "%",
-   "up_to": false,
+   "up_to": true,
    "value": 4.0
   },
-  "to": "2026-12-20T04:06:17Z"
+  "tiers": [
+   {
+    "label": "New Cotton On Customer",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "Existing Cotton On Customer",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-21T04:19:29Z"
  }
 ]

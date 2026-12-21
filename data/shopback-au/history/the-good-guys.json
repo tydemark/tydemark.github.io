@@ -42,5 +42,37 @@
    }
   ],
   "to": "2026-12-20T03:26:30Z"
+ },
+ {
+  "from": "2026-12-21T04:16:22Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 1.5
+  },
+  "tiers": [
+   {
+    "label": "Heating & Cooling",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   },
+   {
+    "label": "Smart Home",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   },
+   {
+    "label": "BBQs & Outdoor Cooking",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-21T04:16:22Z"
  }
 ]
