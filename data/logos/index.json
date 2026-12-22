@@ -20533,6 +20533,134 @@
   ],
   "why": "store site refused"
  },
+ "chocolissimo": {
+  "checked": "2026-12-22T15:56:33Z",
+  "domain": "www.chocolissimo.com",
+  "file": "chocolissimo.ico",
+  "name": "Chocolissimo",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chocolissimo.com 200"
+  ]
+ },
+ "choice": {
+  "checked": "2026-12-22T15:56:34Z",
+  "name": "Choice",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.choice.co.nz robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "choicefurniture": {
+  "checked": "2026-12-22T15:56:48Z",
+  "domain": "choicefurniture.com.sg",
+  "name": "Choice Furniture",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.choicefurniture.com.sg 200"
+  ],
+  "why": "no icon"
+ },
+ "choicehotels": {
+  "checked": "2026-12-22T15:56:56Z",
+  "name": "Choice Hotels",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.choicehotels.com robots",
+   "www.choice-hotels.com robots",
+   "www.choice.com 0",
+   "choice.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "choicehotelsinternational": {
+  "checked": "2026-12-22T15:57:20Z",
+  "name": "Choice Hotels International",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.choicehotelsinternational.co.nz 0",
+   "choicehotelsinternational.co.nz 0",
+   "www.choicehotelsinternational.com robots",
+   "www.choicehotelsinternational.nz 0",
+   "choicehotelsinternational.nz 0",
+   "www.choice-hotels-international.co.nz 0",
+   "choice-hotels-international.co.nz 0",
+   "www.choice-hotels-international.com 0",
+   "choice-hotels-international.com 0",
+   "www.choice-hotels-international.nz 0",
+   "choice-hotels-international.nz 0",
+   "www.choicehotels.co.nz robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "choiescom": {
+  "checked": "2026-12-22T15:57:57Z",
+  "name": "Choies.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.choies.com 200 other",
+   "www.choiescom.co.nz 0",
+   "choiescom.co.nz 0",
+   "www.choiescom.com 0",
+   "choiescom.com 0",
+   "www.choiescom.nz 0",
+   "choiescom.nz 0",
+   "www.choies-com.co.nz 0",
+   "choies-com.co.nz 0",
+   "www.choies-com.com 0",
+   "choies-com.com 0",
+   "www.choies-com.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "chokladbudetse": {
+  "checked": "2026-12-22T15:58:10Z",
+  "name": "Chokladbudet.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chokladbudetse.com 0",
+   "chokladbudetse.com 0",
+   "www.chokladbudet-se.com 0",
+   "chokladbudet-se.com 0",
+   "www.chokladbudet.com 0",
+   "chokladbudet.com 0"
+  ],
+  "why": "no site found"
+ },
+ "chokladklubben": {
+  "checked": "2026-12-22T15:58:14Z",
+  "name": "Chokladklubben",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chokladklubben.com 0",
+   "chokladklubben.com 0"
+  ],
+  "why": "no site found"
+ },
+ "chokmah": {
+  "checked": "2026-12-22T15:58:24Z",
+  "domain": "chokmah.sg",
+  "file": "chokmah.png",
+  "name": "Chokmah",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chokmah.com.sg 0",
+   "chokmah.com.sg 0",
+   "www.chokmah.sg 200"
+  ]
+ },
  "chowsangsang": {
   "checked": "2026-12-21T03:11:47Z",
   "name": "Chow Sang Sang",
@@ -20554,6 +20682,29 @@
   ],
   "why": "store site refused"
  },
+ "christ": {
+  "checked": "2026-12-22T15:58:30Z",
+  "domain": "www.lordofhosts.net",
+  "name": "Christ",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.christ.com 200"
+  ],
+  "why": "no icon"
+ },
+ "christianstrong": {
+  "checked": "2026-12-22T15:58:35Z",
+  "domain": "christianstrong.com",
+  "file": "christianstrong.png",
+  "name": "Christian Strong",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.christianstrong.com 200"
+  ]
+ },
  "christopherobin": {
   "checked": "2026-12-21T03:11:54Z",
   "domain": "www.christopherobin.com",
@@ -20568,6 +20719,57 @@
    "www.christopherobin.com 200"
   ]
  },
+ "christyactivewear": {
+  "checked": "2026-12-22T15:58:49Z",
+  "domain": "christyactivewear.com",
+  "name": "Christy Activewear",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.christyactivewear.com.sg 0",
+   "christyactivewear.com.sg 0",
+   "www.christyactivewear.sg 0",
+   "christyactivewear.sg 0",
+   "www.christyactivewear.com 200"
+  ],
+  "why": "no icon"
+ },
+ "christyng": {
+  "checked": "2026-12-22T15:58:52Z",
+  "domain": "www.christyng.com",
+  "file": "christyng.png",
+  "name": "Christy Ng",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.christyng.com 200"
+  ]
+ },
+ "christyngsg": {
+  "checked": "2026-12-22T15:58:57Z",
+  "domain": "int.christyng.com",
+  "file": "christyngsg.png",
+  "name": "Christy Ng SG",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.christyng.com.sg 200"
+  ]
+ },
+ "christysports": {
+  "checked": "2026-12-22T15:59:01Z",
+  "domain": "www.christysports.com",
+  "file": "christysports.png",
+  "name": "Christy Sports",
+  "px": 196,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.christysports.com 200"
+  ]
+ },
  "chubb": {
   "checked": "2026-12-21T12:02:19Z",
   "domain": "www.chubb.com",
@@ -20578,6 +20780,68 @@
   "status": "ok",
   "tried": [
    "www.chubb.com 200"
+  ]
+ },
+ "chubbies": {
+  "checked": "2026-12-22T15:59:06Z",
+  "domain": "www.chubbiesshorts.com",
+  "file": "chubbies.png",
+  "name": "Chubbies",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chubbies.com 200"
+  ]
+ },
+ "chubbyco": {
+  "checked": "2026-12-22T15:59:19Z",
+  "name": "ChubbyCo.",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chubbyco.com.sg 0",
+   "chubbyco.com.sg 0",
+   "www.chubbyco.sg 0",
+   "chubbyco.sg 0",
+   "www.chubbyco.com 0",
+   "chubbyco.com 0"
+  ],
+  "why": "no site found"
+ },
+ "chwine": {
+  "checked": "2026-12-22T15:59:26Z",
+  "name": "CH Wine",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chwine.com 406",
+   "www.ch-wine.com 0",
+   "ch-wine.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ciate": {
+  "checked": "2026-12-22T15:59:30Z",
+  "domain": "www.ciate.com",
+  "name": "Ciate",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ciate.com 200"
+  ],
+  "why": "no icon"
+ },
+ "ciazhan": {
+  "checked": "2026-12-22T15:59:40Z",
+  "domain": "www.ciazhan.com",
+  "file": "ciazhan.png",
+  "name": "Ciazhan \u7a7a\u9593\u7279\u5de5",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ciazhan.com 200"
   ]
  },
  "ciciful": {
@@ -20591,6 +20855,28 @@
    "www.ciciful.com 200"
   ]
  },
+ "cigadesign": {
+  "checked": "2026-12-22T15:59:51Z",
+  "name": "Ciga Design",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cigadesign.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "cigarscom": {
+  "checked": "2026-12-22T15:59:54Z",
+  "domain": "www.cigars.com",
+  "file": "cigarscom.ico",
+  "name": "Cigars.com",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cigars.com 200"
+  ]
+ },
  "cinch": {
   "checked": "2026-12-21T12:02:29Z",
   "name": "Cinch",
@@ -20600,6 +20886,63 @@
    "www.cinch.com.sg 0",
    "cinch.com.sg 0",
    "www.cinch.sg robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "cinco": {
+  "checked": "2026-12-22T15:59:59Z",
+  "name": "CINCO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cinco.com 0",
+   "cinco.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cincom": {
+  "checked": "2026-12-22T16:00:04Z",
+  "domain": "www.cincom.com",
+  "file": "cincom.png",
+  "name": "CINCOM",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cincom.com 200"
+  ]
+ },
+ "cipelamansion": {
+  "checked": "2026-12-22T16:00:08Z",
+  "domain": "www.cipelamansion.com",
+  "file": "cipelamansion.png",
+  "name": "Cipela Mansion",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cipelamansion.com 200"
+  ]
+ },
+ "circa": {
+  "checked": "2026-12-22T16:00:14Z",
+  "domain": "circa.com.au",
+  "file": "circa.png",
+  "name": "Circa",
+  "px": 73,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.circa.com.au 200"
+  ]
+ },
+ "circanz": {
+  "checked": "2026-12-22T16:00:15Z",
+  "name": "CIRCA NZ",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.circa.co.nz robots"
   ],
   "why": "store site closed to robots"
  },
@@ -20617,10 +20960,165 @@
    "www.circledna.com 200"
   ]
  },
+ "circleline": {
+  "checked": "2026-12-22T16:00:26Z",
+  "domain": "www.circle.com",
+  "name": "Circle Line",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.circleline.com 200 other",
+   "www.circle-line.com 0",
+   "circle-line.com 0",
+   "www.circle.com 200"
+  ],
+  "why": "no icon"
+ },
+ "circleslife": {
+  "checked": "2026-12-22T16:02:13Z",
+  "domain": "www.circles.com",
+  "name": "Circles.Life",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.circleslife.com.sg 0",
+   "circleslife.com.sg 0",
+   "www.circleslife.sg 0",
+   "circleslife.sg 0",
+   "www.circleslife.com 0",
+   "circleslife.com 0",
+   "www.circles-life.com.sg 0",
+   "circles-life.com.sg 0",
+   "www.circles-life.sg 0",
+   "circles-life.sg 0",
+   "www.circles-life.com 200 other",
+   "www.circles.com.sg 0"
+  ],
+  "why": "no icon"
+ },
+ "ciszere": {
+  "checked": "2026-12-22T16:02:18Z",
+  "domain": "ciszere.com",
+  "file": "ciszere.jpg",
+  "name": "Ciszere",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ciszere.com 200"
+  ]
+ },
+ "citibymoneyhero": {
+  "checked": "2026-12-22T16:02:22Z",
+  "domain": "www.citi.com",
+  "file": "citibymoneyhero.png",
+  "name": "Citi \u516b\u9054\u901a\u767d\u91d1\u5361\u512a\u60e0 by MoneyHero",
+  "px": 367,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.citi.com 200"
+  ]
+ },
+ "citicashbackbymoneyhero": {
+  "checked": "2026-12-22T16:03:34Z",
+  "name": "Citi Cashback\u4fe1\u7528\u5361\u512a\u60e0 by MoneyHero",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.citicashback.com 0",
+   "citicashback.com 0",
+   "www.citi-cashback.com 0",
+   "citi-cashback.com 0"
+  ],
+  "why": "no site found"
+ },
+ "citicashbackcard": {
+  "checked": "2026-12-22T16:04:42Z",
+  "name": "Citi Cash Back+ Card",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.citicashbackcard.com.sg 0",
+   "citicashbackcard.com.sg 0",
+   "www.citicashbackcard.sg 0",
+   "citicashbackcard.sg 0",
+   "www.citicashbackcard.com 0",
+   "citicashbackcard.com 0",
+   "www.citi-cash-back-card.com.sg 0",
+   "citi-cash-back-card.com.sg 0",
+   "www.citi-cash-back-card.sg 0",
+   "citi-cash-back-card.sg 0",
+   "www.citi-cash-back-card.com 0",
+   "citi-cash-back-card.com 0"
+  ],
+  "why": "no site found"
+ },
+ "citicmartplus": {
+  "checked": "2026-12-22T16:04:55Z",
+  "name": "CITIC \u4fe1\u9280\u570b\u969b $mart Plus\u5206\u671f\u8cb8\u6b3e - \u7d50\u9918\u8f49\u6236",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.citicmartplus.com 0",
+   "citicmartplus.com 0",
+   "www.citic-mart-plus.com 0",
+   "citic-mart-plus.com 0",
+   "www.citicmart.com 0",
+   "citicmart.com 0"
+  ],
+  "why": "no site found"
+ },
+ "citiesocial": {
+  "checked": "2026-12-22T16:04:58Z",
+  "domain": "www.citiesocial.com",
+  "file": "citiesocial.png",
+  "name": "citiesocial",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.citiesocial.com 200"
+  ]
+ },
  "citilink": {
   "checked": "2026-12-20T17:09:47Z",
   "name": "Citilink",
   "status": "none"
+ },
+ "citipremiermilesbymoneyhero": {
+  "checked": "2026-12-22T16:06:11Z",
+  "name": "Citi PremierMiles\u4fe1\u7528\u5361\u512a\u60e0 by MoneyHero",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.citipremiermiles.com 0",
+   "citipremiermiles.com 0",
+   "www.citi-premiermiles.com 0",
+   "citi-premiermiles.com 0"
+  ],
+  "why": "no site found"
+ },
+ "citipremiermilescard": {
+  "checked": "2026-12-22T16:07:19Z",
+  "name": "Citi PremierMiles Card",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.citipremiermilescard.com.sg 0",
+   "citipremiermilescard.com.sg 0",
+   "www.citipremiermilescard.sg 0",
+   "citipremiermilescard.sg 0",
+   "www.citipremiermilescard.com 0",
+   "citipremiermilescard.com 0",
+   "www.citi-premiermiles-card.com.sg 0",
+   "citi-premiermiles-card.com.sg 0",
+   "www.citi-premiermiles-card.sg 0",
+   "citi-premiermiles-card.sg 0",
+   "www.citi-premiermiles-card.com 0",
+   "citi-premiermiles-card.com 0"
+  ],
+  "why": "no site found"
  },
  "citirewardsbymoneyhero": {
   "checked": "2026-12-21T12:02:42Z",
@@ -20635,6 +21133,48 @@
   ],
   "why": "no site found"
  },
+ "citirewardscard": {
+  "checked": "2026-12-22T16:08:37Z",
+  "name": "Citi Rewards Card",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.citirewardscard.com.sg 0",
+   "citirewardscard.com.sg 0",
+   "www.citirewardscard.sg 0",
+   "citirewardscard.sg 0",
+   "www.citirewardscard.com 0",
+   "citirewardscard.com 0",
+   "www.citi-rewards-card.com.sg 0",
+   "citi-rewards-card.com.sg 0",
+   "www.citi-rewards-card.sg 0",
+   "citi-rewards-card.sg 0",
+   "www.citi-rewards-card.com 0",
+   "citi-rewards-card.com 0"
+  ],
+  "why": "no site found"
+ },
+ "citismrtcard": {
+  "checked": "2026-12-22T16:09:15Z",
+  "name": "Citi SMRT Card",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.citismrtcard.com.sg 0",
+   "citismrtcard.com.sg 0",
+   "www.citismrtcard.sg 0",
+   "citismrtcard.sg 0",
+   "www.citismrtcard.com 0",
+   "citismrtcard.com 0",
+   "www.citi-smrt-card.com.sg 0",
+   "citi-smrt-card.com.sg 0",
+   "www.citi-smrt-card.sg 0",
+   "citi-smrt-card.sg 0",
+   "www.citi-smrt-card.com 0",
+   "citi-smrt-card.com 0"
+  ],
+  "why": "no site found"
+ },
  "citizenm": {
   "checked": "2026-12-21T12:02:43Z",
   "name": "CitizenM",
@@ -20644,6 +21184,18 @@
    "www.citizenm.com robots"
   ],
   "why": "store site refused"
+ },
+ "citizenwatch": {
+  "checked": "2026-12-22T16:09:20Z",
+  "domain": "www.citizenwatch.com",
+  "file": "citizenwatch.png",
+  "name": "Citizen Watch",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.citizenwatch.com 200"
+  ]
  },
  "citybeach": {
   "checked": "2026-12-20T23:53:08Z",
@@ -20662,6 +21214,30 @@
    "city-beach.nz 0"
   ],
   "why": "no site found"
+ },
+ "citybeauty": {
+  "checked": "2026-12-22T16:09:25Z",
+  "domain": "citybeauty.com",
+  "file": "citybeauty.png",
+  "name": "City Beauty",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.citybeauty.com 200"
+  ]
+ },
+ "cityboxhotels": {
+  "checked": "2026-12-22T16:09:30Z",
+  "domain": "cityboxhotels.com",
+  "file": "cityboxhotels.ico",
+  "name": "Citybox Hotels",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cityboxhotels.com 200"
+  ]
  },
  "citychain": {
   "checked": "2026-12-21T14:12:14Z",
@@ -20684,6 +21260,71 @@
    "www.citychic.co.nz robots"
   ],
   "why": "store site closed to robots"
+ },
+ "cityluxe": {
+  "checked": "2026-12-22T16:09:41Z",
+  "domain": "cityluxe.sg",
+  "file": "cityluxe.png",
+  "name": "Cityluxe",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cityluxe.com.sg 0",
+   "cityluxe.com.sg 0",
+   "www.cityluxe.sg 200"
+  ]
+ },
+ "citymusic": {
+  "checked": "2026-12-22T16:09:49Z",
+  "domain": "www.citymusic.com.sg",
+  "file": "citymusic.png",
+  "name": "CITY MUSIC",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.citymusic.com.sg 200"
+  ]
+ },
+ "cityperfume": {
+  "checked": "2026-12-22T16:09:53Z",
+  "domain": "www.cityperfume.com.au",
+  "file": "cityperfume.png",
+  "name": "City Perfume",
+  "px": 200,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cityperfume.com.au 200"
+  ]
+ },
+ "citysightseeing": {
+  "checked": "2026-12-22T16:10:03Z",
+  "domain": "city-sightseeing.com",
+  "file": "citysightseeing.png",
+  "name": "City Sightseeing",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.citysightseeing.co.nz 0",
+   "citysightseeing.co.nz 0",
+   "www.citysightseeing.com 200"
+  ]
+ },
+ "citysuper": {
+  "checked": "2026-12-22T16:10:45Z",
+  "name": "city'super",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.citysuper.com 0",
+   "citysuper.com 0",
+   "www.city-super.com 0",
+   "city-super.com 0"
+  ],
+  "why": "no site found"
  },
  "cjonstyle": {
   "checked": "2026-12-21T11:53:14Z",
@@ -36735,6 +37376,14 @@
    "www.vineyardvines.com 200"
   ]
  },
+ "virginatlanticairways": {
+  "checked": "2026-12-22T15:55:24Z",
+  "name": "\ubc84\uc9c4\uc560\ud2c0\ub79c\ud2f1\ud56d\uacf5 (Virgin Atlantic Airways)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
  "virginaustralia": {
   "checked": "2026-12-21T06:15:41Z",
   "name": "Virgin Australia",
@@ -36772,6 +37421,18 @@
   ],
   "why": "no site found"
  },
+ "vitamix": {
+  "checked": "2026-12-22T15:55:26Z",
+  "domain": "www.vitamix.com",
+  "file": "vitamix.png",
+  "name": "Vitamix",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.vitamix.com 200"
+  ]
+ },
  "vivaia": {
   "checked": "2026-12-21T17:05:10Z",
   "name": "VIVAIA",
@@ -36793,6 +37454,29 @@
    "www.vivara.com 403"
   ],
   "why": "store site refused"
+ },
+ "vividseats": {
+  "checked": "2026-12-22T15:55:32Z",
+  "domain": "www.vividseats.com",
+  "name": "Vivid Seats",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.vividseats.com 200"
+  ],
+  "why": "no icon"
+ },
+ "vivint": {
+  "checked": "2026-12-22T15:55:35Z",
+  "domain": "www.vivint.com",
+  "file": "vivint.png",
+  "name": "Vivint",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.vivint.com 200"
+  ]
  },
  "voghion": {
   "checked": "2026-12-21T17:05:20Z",
@@ -36907,6 +37591,28 @@
    "www.walmart.com 200"
   ]
  },
+ "warmies": {
+  "checked": "2026-12-22T15:55:37Z",
+  "name": "Warmies",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.warmies.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "watchmaxx": {
+  "checked": "2026-12-22T15:55:42Z",
+  "domain": "www.watchmaxx.com",
+  "file": "watchmaxx.png",
+  "name": "Watchmaxx",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.watchmaxx.com 200"
+  ]
+ },
  "watchwarehouse": {
   "checked": "2026-12-21T17:05:31Z",
   "domain": "watchwarehouse.com",
@@ -36932,6 +37638,18 @@
    "www.waterdrop.co.nz 0",
    "waterdrop.co.nz 0",
    "www.waterdrop.com 200"
+  ]
+ },
+ "waterguru": {
+  "checked": "2026-12-22T15:55:46Z",
+  "domain": "waterguru.com",
+  "file": "waterguru.jpg",
+  "name": "WaterGuru",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.waterguru.com 200"
   ]
  },
  "watsons": {
@@ -37040,6 +37758,18 @@
    "www.westwing.com 200"
   ]
  },
+ "wevibe": {
+  "checked": "2026-12-22T15:56:02Z",
+  "domain": "www.we-vibe.com",
+  "file": "wevibe.ico",
+  "name": "We-Vibe",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wevibe.com 200"
+  ]
+ },
  "whateverworks": {
   "checked": "2026-12-21T21:51:07Z",
   "domain": "www.whateverworks.com",
@@ -37051,6 +37781,17 @@
   "tried": [
    "www.whateverworks.com 200"
   ]
+ },
+ "whirlpool": {
+  "checked": "2026-12-22T15:56:22Z",
+  "name": "Whirlpool",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.whirlpool.com 0",
+   "whirlpool.com 0"
+  ],
+  "why": "no site found"
  },
  "whiteco": {
   "checked": "2026-12-21T06:16:45Z",
@@ -37185,6 +37926,17 @@
   "status": "none",
   "tried": [],
   "why": "short name"
+ },
+ "wineinsiders": {
+  "checked": "2026-12-22T15:56:27Z",
+  "domain": "wineinsiders.com",
+  "file": "wineinsiders.svg",
+  "name": "Wine Insiders",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wineinsiders.com 200"
+  ]
  },
  "wish": {
   "checked": "2026-12-21T17:05:53Z",
