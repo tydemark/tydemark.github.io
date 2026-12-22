@@ -22447,6 +22447,18 @@
    "www.color.com 200"
   ]
  },
+ "colorescience": {
+  "checked": "2026-12-22T17:50:35Z",
+  "domain": "www.colorescience.com",
+  "file": "colorescience.png",
+  "name": "Colorescience",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.colorescience.com 200"
+  ]
+ },
  "colorfulimages": {
   "checked": "2026-12-21T12:04:11Z",
   "domain": "www.colorfulimages.com",
@@ -22475,6 +22487,20 @@
    "www.colourpop.com 200"
   ]
  },
+ "coloursofthread": {
+  "checked": "2026-12-22T17:50:46Z",
+  "name": "Colours of Thread",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.coloursofthread.com 0",
+   "coloursofthread.com 0",
+   "www.colours-of-thread.com 0",
+   "colours-of-thread.com 0",
+   "www.coloursof.com 403"
+  ],
+  "why": "store site refused"
+ },
  "columbia": {
   "checked": "2026-12-21T09:15:32Z",
   "name": "Columbia",
@@ -22498,6 +22524,137 @@
   ],
   "why": "store site refused"
  },
+ "comforthscandinavia": {
+  "checked": "2026-12-22T17:51:02Z",
+  "domain": "comforth.com",
+  "file": "comforthscandinavia.png",
+  "name": "Comforth Scandinavia",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.comforthscandinavia.com 0",
+   "comforthscandinavia.com 0",
+   "www.comforth-scandinavia.com 0",
+   "comforth-scandinavia.com 0",
+   "www.comforth.com 200"
+  ]
+ },
+ "comfortime": {
+  "checked": "2026-12-22T17:51:04Z",
+  "name": "Comfortime",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.comfortime.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "comfortmarket": {
+  "checked": "2026-12-22T17:51:14Z",
+  "name": "Comfort Market",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.comfortmarket.com robots",
+   "www.comfort-market.com 0",
+   "comfort-market.com 0",
+   "www.comfort.com 0",
+   "comfort.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "comfortrepublic": {
+  "checked": "2026-12-22T17:51:23Z",
+  "name": "Comfort Republic",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.comfortrepublic.com 403",
+   "www.comfort-republic.com 0",
+   "comfort-republic.com 0",
+   "www.comfort.com 0",
+   "comfort.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "comfydence": {
+  "checked": "2026-12-22T17:54:23Z",
+  "name": "Comfydence",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.comfydence.com 0",
+   "comfydence.com 0"
+  ],
+  "why": "no site found"
+ },
+ "comma": {
+  "checked": "2026-12-22T17:54:38Z",
+  "domain": "comma-soft.com",
+  "file": "comma.png",
+  "name": "Comma",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.comma.com 200"
+  ]
+ },
+ "commerzbank": {
+  "checked": "2026-12-22T17:54:50Z",
+  "domain": "www.commerzbank.de",
+  "file": "commerzbank.png",
+  "name": "Commerzbank",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.commerzbank.com 200"
+  ]
+ },
+ "commodity": {
+  "checked": "2026-12-22T17:54:58Z",
+  "domain": "commodity.com",
+  "file": "commodity.ico",
+  "name": "Commodity",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.commodity.com 200"
+  ]
+ },
+ "commonmancoffeeroasters": {
+  "checked": "2026-12-22T17:55:14Z",
+  "domain": "commonmancoffeeroasters.com",
+  "file": "commonmancoffeeroasters.ico",
+  "name": "Common Man Coffee Roasters",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.commonmancoffeeroasters.com.sg 0",
+   "commonmancoffeeroasters.com.sg 0",
+   "www.commonmancoffeeroasters.sg 0",
+   "commonmancoffeeroasters.sg 0",
+   "www.commonmancoffeeroasters.com 200"
+  ]
+ },
+ "comodosslstore": {
+  "checked": "2026-12-22T17:56:59Z",
+  "name": "Comodo SSL Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.comodossl.com 0",
+   "comodossl.com 0",
+   "www.comodo-ssl.com 200 other",
+   "www.comodo.com 0",
+   "comodo.com 533"
+  ],
+  "why": "no site found"
+ },
  "comohotelsandresortsglobal": {
   "checked": "2026-12-21T12:05:03Z",
   "name": "Como Hotels and Resorts (GLOBAL)",
@@ -22513,6 +22670,137 @@
   ],
   "why": "no site found"
  },
+ "compandsave": {
+  "checked": "2026-12-22T17:57:03Z",
+  "domain": "www.compandsave.com",
+  "file": "compandsave.png",
+  "name": "Comp and Save",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.compandsave.com 200"
+  ]
+ },
+ "compare": {
+  "checked": "2026-12-22T17:57:07Z",
+  "domain": "www.compare.com.au",
+  "file": "compare.ico",
+  "name": "Compare",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.compare.com.au 200"
+  ]
+ },
+ "compareclub": {
+  "checked": "2026-12-22T17:57:13Z",
+  "domain": "compareclub.com.au",
+  "file": "compareclub.png",
+  "name": "Compare Club",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.compareclub.com.au 200"
+  ]
+ },
+ "compareelectricityandgas": {
+  "checked": "2026-12-22T17:57:36Z",
+  "name": "Compare Electricity and Gas",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.compareelectricityandgas.com.au 200 other",
+   "www.compareelectricityandgas.com 0",
+   "compareelectricityandgas.com 0",
+   "www.compare-electricity-and-gas.com.au 0",
+   "compare-electricity-and-gas.com.au 0",
+   "www.compare-electricity-and-gas.com 0",
+   "compare-electricity-and-gas.com 0",
+   "www.compareelectricityand.com.au 0",
+   "compareelectricityand.com.au 0",
+   "www.compareelectricityand.com 0",
+   "compareelectricityand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "comparepricesearncashbackbookthebestdeal": {
+  "checked": "2026-12-22T17:58:02Z",
+  "name": "Compare prices, earn Cashback, book the best deal",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.comparepricesearncashbackbookthebestdeal.com.au 0",
+   "comparepricesearncashbackbookthebestdeal.com.au 0",
+   "www.comparepricesearncashbackbookthebestdeal.com 0",
+   "comparepricesearncashbackbookthebestdeal.com 0",
+   "www.compare-prices-earn-cashback-book-the-best-deal.com.au 0",
+   "compare-prices-earn-cashback-book-the-best-deal.com.au 0",
+   "www.compare-prices-earn-cashback-book-the-best-deal.com 0",
+   "compare-prices-earn-cashback-book-the-best-deal.com 0",
+   "www.comparepricesearncashbackbookthebest.com.au 0",
+   "comparepricesearncashbackbookthebest.com.au 0",
+   "www.comparepricesearncashbackbookthebest.com 0",
+   "comparepricesearncashbackbookthebest.com 0"
+  ],
+  "why": "no site found"
+ },
+ "comparesolar": {
+  "checked": "2026-12-22T17:58:30Z",
+  "domain": "compare-solar.com",
+  "file": "comparesolar.jpg",
+  "name": "Compare Solar",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.comparesolar.com.au 0",
+   "comparesolar.com.au 0",
+   "www.comparesolar.com 200 other",
+   "www.compare-solar.com.au 0",
+   "compare-solar.com.au 0",
+   "www.compare-solar.com 200"
+  ]
+ },
+ "comparethemarket": {
+  "checked": "2026-12-22T17:58:31Z",
+  "name": "Compare The Market",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.comparethemarket.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "compasshospitality": {
+  "checked": "2026-12-22T17:58:40Z",
+  "domain": "compasshospitality.com",
+  "file": "compasshospitality.png",
+  "name": "Compass Hospitality",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.compasshospitality.com.au 0",
+   "compasshospitality.com.au 0",
+   "www.compasshospitality.com 200"
+  ]
+ },
+ "competitivecyclist": {
+  "checked": "2026-12-22T17:58:48Z",
+  "name": "Competitive Cyclist",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.competitivecyclist.com robots",
+   "www.competitive-cyclist.com 0",
+   "competitive-cyclist.com 0",
+   "www.competitive.com 200 other"
+  ],
+  "why": "store site refused"
+ },
  "compressionsale": {
   "checked": "2026-12-21T12:05:07Z",
   "domain": "www.compressionsale.com",
@@ -22524,6 +22812,40 @@
   "tried": [
    "www.compressionsale.com 200"
   ]
+ },
+ "computersalg": {
+  "checked": "2026-12-22T17:58:56Z",
+  "domain": "eu.csmegastore.com",
+  "file": "computersalg.png",
+  "name": "Computersalg",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.computersalg.com 200"
+  ]
+ },
+ "computeruniverse": {
+  "checked": "2026-12-22T17:59:01Z",
+  "name": "computeruniverse",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.computeruniverse.com 0",
+   "computeruniverse.com 0"
+  ],
+  "why": "no site found"
+ },
+ "comviq": {
+  "checked": "2026-12-22T17:59:06Z",
+  "name": "Comviq",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.comviq.com 0",
+   "comviq.com 0"
+  ],
+  "why": "no site found"
  },
  "comvita": {
   "checked": "2026-12-21T12:05:11Z",
@@ -22549,6 +22871,89 @@
    "www.condor.com 200"
   ]
  },
+ "condorairlines": {
+  "checked": "2026-12-22T17:59:16Z",
+  "domain": "www.condor.com",
+  "file": "condorairlines.png",
+  "name": "Condor Airlines",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.condorairlines.com robots",
+   "www.condor-airlines.com 0",
+   "condor-airlines.com 0",
+   "www.condor.com 200"
+  ]
+ },
+ "confidentsmile": {
+  "checked": "2026-12-22T17:59:30Z",
+  "domain": "www.confident.com",
+  "name": "Confident Smile",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.confidentsmile.com 0",
+   "confidentsmile.com 0",
+   "www.confident-smile.com 0",
+   "confident-smile.com 0",
+   "www.confident.com 200"
+  ],
+  "why": "no icon"
+ },
+ "congstar": {
+  "checked": "2026-12-22T17:59:38Z",
+  "domain": "www.congstar.de",
+  "file": "congstar.png",
+  "name": "congstar",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.congstar.com 200"
+  ]
+ },
+ "connectestudio": {
+  "checked": "2026-12-22T17:59:48Z",
+  "name": "Connecte Studio",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.connectestudio.com 0",
+   "connectestudio.com 0",
+   "www.connecte-studio.com 0",
+   "connecte-studio.com 0",
+   "www.connecte.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "connectit": {
+  "checked": "2026-12-22T17:59:59Z",
+  "name": "ConnectIT",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.connectit.com.sg 0",
+   "connectit.com.sg 0",
+   "www.connectit.sg 0",
+   "connectit.sg 0",
+   "www.connectit.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "connetix": {
+  "checked": "2026-12-22T18:00:13Z",
+  "name": "Connetix",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.connetix.com.au 0",
+   "connetix.com.au 0",
+   "www.connetix.com 0",
+   "connetix.com 0"
+  ],
+  "why": "no site found"
+ },
  "connor": {
   "checked": "2026-12-20T23:53:15Z",
   "name": "Connor",
@@ -22558,6 +22963,48 @@
    "www.connor.co.nz robots"
   ],
   "why": "store site closed to robots"
+ },
+ "connshomeplus": {
+  "checked": "2026-12-22T18:00:53Z",
+  "name": "Conns HomePlus",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.connshomeplus.com.au 0",
+   "connshomeplus.com.au 0",
+   "www.connshomeplus.com 0",
+   "connshomeplus.com 0",
+   "www.conns-homeplus.com.au 0",
+   "conns-homeplus.com.au 0",
+   "www.conns-homeplus.com 0",
+   "conns-homeplus.com 0",
+   "www.conns.com.au 0",
+   "conns.com.au 0",
+   "www.conns.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "conrad": {
+  "checked": "2026-12-22T18:00:54Z",
+  "name": "Conrad",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.conrad.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "consciousbreathing": {
+  "checked": "2026-12-22T18:00:57Z",
+  "domain": "www.consciousbreathing.com",
+  "file": "consciousbreathing.png",
+  "name": "Conscious Breathing",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.consciousbreathing.com 200"
+  ]
  },
  "conservingbeauty": {
   "checked": "2026-12-21T03:13:11Z",
@@ -22571,6 +23018,44 @@
    "www.conservingbeauty.co.nz 0",
    "conservingbeauty.co.nz 0",
    "www.conservingbeauty.com 200"
+  ]
+ },
+ "consorsfinanz": {
+  "checked": "2026-12-22T18:02:12Z",
+  "name": "Consors Finanz",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.consorsfinanz.com 0",
+   "consorsfinanz.com 0",
+   "www.consors-finanz.com 0",
+   "consors-finanz.com 0",
+   "www.consors.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "consumerreports": {
+  "checked": "2026-12-22T18:02:17Z",
+  "domain": "www.consumerreports.org",
+  "file": "consumerreports.ico",
+  "name": "Consumer Reports",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.consumerreports.com 200"
+  ]
+ },
+ "contactlensking": {
+  "checked": "2026-12-22T18:02:21Z",
+  "domain": "www.contactlensking.com",
+  "file": "contactlensking.jpg",
+  "name": "Contact Lens King",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.contactlensking.com 200"
   ]
  },
  "contactsdirect": {
@@ -22597,6 +23082,38 @@
    "www.contiki.com 200"
   ]
  },
+ "contikicom": {
+  "checked": "2026-12-22T18:02:57Z",
+  "name": "Contiki.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.contiki.com 200 other",
+   "www.contikicom.co.nz 0",
+   "contikicom.co.nz 0",
+   "www.contikicom.com 0",
+   "contikicom.com 0",
+   "www.contikicom.nz 0",
+   "contikicom.nz 0",
+   "www.contiki-com.co.nz 0",
+   "contiki-com.co.nz 0",
+   "www.contiki-com.com 0",
+   "contiki-com.com 0",
+   "www.contiki-com.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "contourdesign": {
+  "checked": "2026-12-22T18:03:02Z",
+  "domain": "www.contourdesign.com",
+  "name": "Contour Design",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.contourdesign.com 200"
+  ],
+  "why": "no icon"
+ },
  "converse": {
   "checked": "2026-12-20T23:53:30Z",
   "name": "Converse",
@@ -22611,6 +23128,41 @@
   ],
   "why": "store site refused"
  },
+ "convivialteas": {
+  "checked": "2026-12-22T18:03:36Z",
+  "domain": "www.convivial.com.sg",
+  "file": "convivialteas.png",
+  "name": "Convivial Teas",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.convivialteas.com.sg 0",
+   "convivialteas.com.sg 0",
+   "www.convivialteas.sg 0",
+   "convivialteas.sg 0",
+   "www.convivialteas.com 0",
+   "convivialteas.com 0",
+   "www.convivial-teas.com.sg 0",
+   "convivial-teas.com.sg 0",
+   "www.convivial-teas.sg 0",
+   "convivial-teas.sg 0",
+   "www.convivial-teas.com 0",
+   "convivial-teas.com 0"
+  ]
+ },
+ "coofandy": {
+  "checked": "2026-12-22T18:03:41Z",
+  "domain": "coofandy.com",
+  "file": "coofandy.png",
+  "name": "COOFANDY",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.coofandy.com 200"
+  ]
+ },
  "coohom": {
   "checked": "2026-12-21T03:39:53Z",
   "name": "Coohom",
@@ -22622,6 +23174,113 @@
    "www.coohom.com 200 other",
    "www.coohom.nz 0",
    "coohom.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "cookandbecker": {
+  "checked": "2026-12-22T18:03:48Z",
+  "domain": "www.cookandbecker.com",
+  "file": "cookandbecker.png",
+  "name": "Cook and Becker",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cookandbecker.com 200"
+  ]
+ },
+ "cookiesbydesign": {
+  "checked": "2026-12-22T18:03:53Z",
+  "domain": "cookies.com",
+  "file": "cookiesbydesign.png",
+  "name": "Cookies by Design",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cookies.com 200"
+  ]
+ },
+ "cookwarebrands": {
+  "checked": "2026-12-22T18:03:56Z",
+  "domain": "www.cookwarebrands.com.au",
+  "file": "cookwarebrands.png",
+  "name": "Cookware Brands",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cookwarebrands.com.au 200"
+  ]
+ },
+ "coolblue": {
+  "checked": "2026-12-22T18:04:00Z",
+  "name": "Coolblue",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.coolblue.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "coolthingsaustralia": {
+  "checked": "2026-12-22T18:04:05Z",
+  "domain": "www.coolthings.com.au",
+  "file": "coolthingsaustralia.png",
+  "name": "CoolThings Australia",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.coolthings.com.au 200"
+  ]
+ },
+ "cooperscaskcoffee": {
+  "checked": "2026-12-22T18:04:13Z",
+  "domain": "www.cooperscoffeeco.com",
+  "file": "cooperscaskcoffee.png",
+  "name": "Cooper's Cask Coffee",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cooperscaskcoffee.com 200"
+  ]
+ },
+ "coopsleepgoods": {
+  "checked": "2026-12-22T18:04:18Z",
+  "domain": "coopsleepgoods.com",
+  "file": "coopsleepgoods.png",
+  "name": "Coop Sleep Goods",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.coopsleepgoods.com 200"
+  ]
+ },
+ "copenhagenhealth": {
+  "checked": "2026-12-22T18:04:27Z",
+  "name": "Copenhagen Health",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.copenhagenhealth.com 403",
+   "www.copenhagen-health.com 0",
+   "copenhagen-health.com 0",
+   "www.copenhagen.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "corbona": {
+  "checked": "2026-12-22T18:04:34Z",
+  "name": "Corbona",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.corbona.com.au 0",
+   "corbona.com.au 0",
+   "www.corbona.com 200 other"
   ],
   "why": "no site found"
  },
@@ -22638,6 +23297,50 @@
    "cordis.co.nz 0",
    "www.cordis.com 200"
   ]
+ },
+ "cordishotelauckland": {
+  "checked": "2026-12-22T18:05:22Z",
+  "domain": "www.cordishotels.com",
+  "file": "cordishotelauckland.png",
+  "name": "Cordis Hotel Auckland",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cordishotelauckland.co.nz 0",
+   "cordishotelauckland.co.nz 0",
+   "www.cordishotelauckland.com 0",
+   "cordishotelauckland.com 0",
+   "www.cordishotelauckland.nz 0",
+   "cordishotelauckland.nz 0",
+   "www.cordis-hotel-auckland.co.nz 0",
+   "cordis-hotel-auckland.co.nz 0",
+   "www.cordis-hotel-auckland.com 0",
+   "cordis-hotel-auckland.com 0",
+   "www.cordis-hotel-auckland.nz 0",
+   "cordis-hotel-auckland.nz 0"
+  ]
+ },
+ "cordishotelsresortspacific": {
+  "checked": "2026-12-22T18:05:48Z",
+  "name": "Cordis Hotels & Resorts (Pacific)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cordishotelsandresorts.com.au 0",
+   "cordishotelsandresorts.com.au 0",
+   "www.cordishotelsandresorts.com 0",
+   "cordishotelsandresorts.com 0",
+   "www.cordis-hotels-and-resorts.com.au 0",
+   "cordis-hotels-and-resorts.com.au 0",
+   "www.cordis-hotels-and-resorts.com 0",
+   "cordis-hotels-and-resorts.com 0",
+   "www.cordishotelsand.com.au 0",
+   "cordishotelsand.com.au 0",
+   "www.cordishotelsand.com 0",
+   "cordishotelsand.com 0"
+  ],
+  "why": "no site found"
  },
  "corehomefitness": {
   "checked": "2026-12-21T12:05:23Z",
