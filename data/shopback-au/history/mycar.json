@@ -31,5 +31,30 @@
    }
   ],
   "to": "2026-12-20T22:31:19Z"
+ },
+ {
+  "from": "2026-12-21T23:58:11Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 3.9
+  },
+  "tiers": [
+   {
+    "label": "Continental, Kumho, Zetum, & Pirelli Tyres",
+    "rate": {
+     "unit": "%",
+     "value": 3.9
+    }
+   },
+   {
+    "label": "All Other Products",
+    "rate": {
+     "unit": "%",
+     "value": 2.4
+    }
+   }
+  ],
+  "to": "2026-12-21T23:58:11Z"
  }
 ]
