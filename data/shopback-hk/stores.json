@@ -1044,24 +1044,59 @@
  },
  "booking-com": {
   "best": {
-   "at": "2026-12-21T03:48:33Z",
+   "at": "2026-12-22T16:20:30Z",
    "unit": "%",
    "up_to": true,
-   "value": 5.5
+   "value": 10.0
   },
   "category": "旅遊",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 5.5
-   }
+    "value": 10.0
+   },
+   "tiers": [
+    {
+     "label": "住宿",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.5
+     }
+    },
+    {
+     "label": "租車",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "景點/活動",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-21T03:48:33Z",
+  "current_since": "2026-12-22T16:20:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T04:10:57Z",
+  "last_checked": "2026-12-22T16:20:30Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -4441,24 +4476,24 @@
  },
  "iherb": {
   "best": {
-   "at": "2026-12-21T03:44:40Z",
+   "at": "2026-12-22T16:15:28Z",
    "unit": "%",
-   "up_to": false,
-   "value": 1.0
+   "up_to": true,
+   "value": 6.0
   },
   "category": "保健",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 1.0
+    "up_to": true,
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-21T03:44:40Z",
+  "current_since": "2026-12-22T16:15:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T04:06:22Z",
+  "last_checked": "2026-12-22T16:15:28Z",
   "last_status": "ok",
   "name": "iHerb",
   "no_rate_count": 0
@@ -4855,24 +4890,24 @@
  },
  "kfc": {
   "best": {
-   "at": "2026-12-21T03:49:12Z",
+   "at": "2026-12-22T16:25:32Z",
    "unit": "%",
    "up_to": false,
-   "value": 2.0
+   "value": 10.0
   },
   "category": "餐廳",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 2.0
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T03:49:12Z",
+  "current_since": "2026-12-22T16:25:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T04:11:52Z",
+  "last_checked": "2026-12-22T16:25:32Z",
   "last_status": "ok",
   "name": "肯德基 KFC",
   "no_rate_count": 0
@@ -7026,24 +7061,24 @@
  },
  "pizzahut": {
   "best": {
-   "at": "2026-12-21T03:51:08Z",
+   "at": "2026-12-22T16:30:34Z",
    "unit": "%",
    "up_to": false,
-   "value": 2.0
+   "value": 10.0
   },
   "category": "外賣",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 2.0
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T03:51:08Z",
+  "current_since": "2026-12-22T16:30:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T04:13:41Z",
+  "last_checked": "2026-12-22T16:30:34Z",
   "last_status": "ok",
   "name": "必勝客 Pizza Hut",
   "no_rate_count": 0
@@ -9103,14 +9138,36 @@
    "value": 18.0
   },
   "category": "旅遊",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 13.0
+    "value": 16.0
    },
    "tiers": [
+    {
+     "label": "機場接送",
+     "rate": {
+      "unit": "%",
+      "value": 16.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 16.0
+     }
+    },
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 15.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 15.0
+     }
+    },
     {
      "label": "租車",
      "rate": {
@@ -9119,37 +9176,15 @@
      },
      "standard": {
       "unit": "%",
-      "value": 5.5
-     }
-    },
-    {
-     "label": "機場接送",
-     "rate": {
-      "unit": "%",
-      "value": 11.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 6.0
-     }
-    },
-    {
-     "label": "郵輪",
-     "rate": {
-      "unit": "%",
-      "value": 3.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 3.0
+      "value": 13.0
      }
     }
    ]
   },
-  "current_since": "2026-12-21T16:09:06Z",
+  "current_since": "2026-12-22T16:10:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T14:34:09Z",
+  "last_checked": "2026-12-22T16:10:26Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
