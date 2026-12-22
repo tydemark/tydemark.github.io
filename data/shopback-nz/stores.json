@@ -2791,7 +2791,7 @@
   "current_since": "2026-12-21T12:05:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:27:15Z",
+  "last_checked": "2026-12-22T23:16:56Z",
   "last_status": "ok",
   "name": "Disney+",
   "no_rate_count": 0
@@ -4580,6 +4580,13 @@
   "last_status": "ok",
   "name": "Hotels.com",
   "no_rate_count": 0
+ },
+ "how-shopback-works": {
+  "first_seen": "2026-12-22T22:53:34Z",
+  "last_checked": "2026-12-22T22:56:14Z",
+  "last_status": "no_rate",
+  "name": "How ShopBack Works",
+  "no_rate_count": 1
  },
  "hp": {
   "best": {
@@ -8646,7 +8653,7 @@
   "current_since": "2026-12-19T20:44:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T21:56:47Z",
+  "last_checked": "2026-12-22T22:57:49Z",
   "last_status": "ok",
   "name": "ship7",
   "no_rate_count": 0
@@ -8670,7 +8677,7 @@
   "current_since": "2026-12-19T20:45:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T21:58:53Z",
+  "last_checked": "2026-12-22T22:59:25Z",
   "last_status": "ok",
   "name": "Shopify",
   "no_rate_count": 0
@@ -8694,7 +8701,7 @@
   "current_since": "2026-12-19T20:45:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T22:00:59Z",
+  "last_checked": "2026-12-22T23:01:01Z",
   "last_status": "ok",
   "name": "Showpo",
   "no_rate_count": 0
@@ -8718,7 +8725,7 @@
   "current_since": "2026-12-19T20:46:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T22:03:05Z",
+  "last_checked": "2026-12-22T23:02:37Z",
   "last_status": "ok",
   "name": "Significant Other",
   "no_rate_count": 0
@@ -8766,7 +8773,7 @@
   "current_since": "2026-12-19T20:47:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T22:05:13Z",
+  "last_checked": "2026-12-22T23:04:12Z",
   "last_status": "ok",
   "name": "Simone Perele",
   "no_rate_count": 0
@@ -8814,7 +8821,7 @@
   "current_since": "2026-12-19T20:48:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T22:07:19Z",
+  "last_checked": "2026-12-22T23:05:47Z",
   "last_status": "ok",
   "name": "Six Senses Hotels Resorts Spas",
   "no_rate_count": 0
@@ -8921,7 +8928,7 @@
   "current_since": "2026-12-19T20:50:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T22:09:25Z",
+  "last_checked": "2026-12-22T23:07:23Z",
   "last_status": "ok",
   "name": "Slam Jam",
   "no_rate_count": 0
@@ -8945,7 +8952,7 @@
   "current_since": "2026-12-19T20:50:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T22:11:31Z",
+  "last_checked": "2026-12-22T23:08:59Z",
   "last_status": "ok",
   "name": "Smart Buy Glasses",
   "no_rate_count": 0
@@ -8958,26 +8965,18 @@
    "value": 6.3
   },
   "category": "Transport",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 6.3
-   },
-   "standard": {
-    "unit": "%",
     "value": 3.75
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 6.3
    }
   },
-  "current_since": "2026-12-19T20:51:04Z",
+  "current_since": "2026-12-22T23:10:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T22:13:37Z",
+  "last_checked": "2026-12-22T23:10:34Z",
   "last_status": "ok",
   "name": "Snap Rentals",
   "no_rate_count": 0
@@ -9001,7 +9000,7 @@
   "current_since": "2026-12-19T20:51:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T22:15:43Z",
+  "last_checked": "2026-12-22T23:12:10Z",
   "last_status": "ok",
   "name": "Snapfish",
   "no_rate_count": 0
@@ -9025,7 +9024,7 @@
   "current_since": "2026-12-21T05:34:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:28:11Z",
+  "last_checked": "2026-12-22T23:18:31Z",
   "last_status": "ok",
   "name": "Sony",
   "no_rate_count": 0
@@ -9049,7 +9048,7 @@
   "current_since": "2026-12-19T20:52:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T22:17:49Z",
+  "last_checked": "2026-12-22T23:13:45Z",
   "last_status": "ok",
   "name": "Southern Cross Travel Insurance",
   "no_rate_count": 0
@@ -9073,7 +9072,7 @@
   "current_since": "2026-12-19T20:53:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T22:19:55Z",
+  "last_checked": "2026-12-22T23:15:20Z",
   "last_status": "ok",
   "name": "SPanel",
   "no_rate_count": 0
@@ -10807,7 +10806,7 @@
   "current_since": "2026-12-22T02:19:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:29:07Z",
+  "last_checked": "2026-12-22T23:20:06Z",
   "last_status": "ok",
   "name": "Waterdrop",
   "no_rate_count": 0
