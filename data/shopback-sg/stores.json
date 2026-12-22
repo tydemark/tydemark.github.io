@@ -418,7 +418,7 @@
   "current_since": "2026-12-21T16:07:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:12:29Z",
+  "last_checked": "2026-12-22T07:38:19Z",
   "last_status": "ok",
   "name": "Airalo",
   "no_rate_count": 0
@@ -1977,7 +1977,7 @@
   "current_since": "2026-12-21T16:08:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:14:15Z",
+  "last_checked": "2026-12-22T07:40:12Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -4093,7 +4093,7 @@
   "current_since": "2026-12-21T16:14:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:16:00Z",
+  "last_checked": "2026-12-22T07:42:05Z",
   "last_status": "ok",
   "name": "ECCO",
   "no_rate_count": 0
@@ -4968,7 +4968,7 @@
   "current_since": "2026-12-21T16:09:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:15:08Z",
+  "last_checked": "2026-12-22T07:41:09Z",
   "last_status": "ok",
   "name": "FARFETCH",
   "no_rate_count": 0
@@ -5091,7 +5091,7 @@
   "current_since": "2026-12-21T17:02:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T00:11:02Z",
+  "last_checked": "2026-12-22T07:43:01Z",
   "last_status": "ok",
   "name": "Fever",
   "no_rate_count": 0
@@ -6938,7 +6938,7 @@
   "current_since": "2026-12-21T16:06:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:10:44Z",
+  "last_checked": "2026-12-22T07:36:25Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -11632,7 +11632,7 @@
   "current_since": "2026-12-21T16:06:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:11:37Z",
+  "last_checked": "2026-12-22T07:37:21Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
@@ -14787,7 +14787,7 @@
   "current_since": "2026-12-20T05:13:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:12:58Z",
+  "last_checked": "2026-12-22T07:18:23Z",
   "last_status": "ok",
   "name": "Tony Bianco",
   "no_rate_count": 0
@@ -14825,7 +14825,7 @@
   "current_since": "2026-12-20T05:15:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:14:15Z",
+  "last_checked": "2026-12-22T07:19:20Z",
   "last_status": "ok",
   "name": "Tocco Toscano",
   "no_rate_count": 0
@@ -14849,7 +14849,7 @@
   "current_since": "2026-12-20T05:45:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:15:32Z",
+  "last_checked": "2026-12-22T07:20:17Z",
   "last_status": "ok",
   "name": "Tottenham Hotspur",
   "no_rate_count": 0
@@ -14873,7 +14873,7 @@
   "current_since": "2026-12-20T05:46:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:16:48Z",
+  "last_checked": "2026-12-22T07:21:16Z",
   "last_status": "ok",
   "name": "Toys \"R\" Us",
   "no_rate_count": 0
@@ -14925,7 +14925,7 @@
   "current_since": "2026-12-20T05:49:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:18:05Z",
+  "last_checked": "2026-12-22T07:22:12Z",
   "last_status": "ok",
   "name": "Trapo",
   "no_rate_count": 0
@@ -14963,10 +14963,11 @@
  },
  "travels": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:20:38Z",
+  "last_checked": "2026-12-22T07:23:09Z",
   "last_status": "no_rate",
   "name": "Travel deals, cashback and where to book",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T07:23:09Z"
  },
  "trekvue": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -14994,7 +14995,7 @@
   "current_since": "2026-12-20T05:52:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:21:55Z",
+  "last_checked": "2026-12-22T07:24:06Z",
   "last_status": "ok",
   "name": "Trend Micro",
   "no_rate_count": 0
@@ -15039,7 +15040,7 @@
   "current_since": "2026-12-21T16:08:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:13:22Z",
+  "last_checked": "2026-12-22T07:39:16Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -15063,7 +15064,7 @@
   "current_since": "2026-12-20T05:55:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:23:12Z",
+  "last_checked": "2026-12-22T07:25:03Z",
   "last_status": "ok",
   "name": "Tripadvisor",
   "no_rate_count": 0
@@ -15087,7 +15088,7 @@
   "current_since": "2026-12-20T05:56:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:24:28Z",
+  "last_checked": "2026-12-22T07:25:59Z",
   "last_status": "ok",
   "name": "Tripo",
   "no_rate_count": 0
@@ -15115,7 +15116,7 @@
   "current_since": "2026-12-20T05:57:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:25:44Z",
+  "last_checked": "2026-12-22T07:26:56Z",
   "last_status": "ok",
   "name": "Trivago",
   "no_rate_count": 0
@@ -15139,17 +15140,18 @@
   "current_since": "2026-12-20T05:57:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:27:01Z",
+  "last_checked": "2026-12-22T07:27:53Z",
   "last_status": "ok",
   "name": "Trollbeads Singapore",
   "no_rate_count": 0
  },
  "trtconcept": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:28:20Z",
+  "last_checked": "2026-12-22T07:28:51Z",
   "last_status": "no_rate",
   "name": "Brands",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T07:28:51Z"
  },
  "trufflesandcookie": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -15205,7 +15207,7 @@
   "current_since": "2026-12-20T06:02:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:29:36Z",
+  "last_checked": "2026-12-22T07:29:49Z",
   "last_status": "ok",
   "name": "Tumi",
   "no_rate_count": 0
@@ -15225,26 +15227,18 @@
    "value": 3.25
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 3.25
-   },
-   "standard": {
-    "unit": "%",
     "value": 1.4
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 3.25
    }
   },
-  "current_since": "2026-12-20T06:03:27Z",
+  "current_since": "2026-12-22T07:30:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:30:53Z",
+  "last_checked": "2026-12-22T07:30:45Z",
   "last_status": "ok",
   "name": "Turkish Airlines",
   "no_rate_count": 0
@@ -15282,7 +15276,7 @@
   "current_since": "2026-12-20T06:05:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:32:09Z",
+  "last_checked": "2026-12-22T07:31:41Z",
   "last_status": "ok",
   "name": "Ubigi",
   "no_rate_count": 0
@@ -15306,7 +15300,7 @@
   "current_since": "2026-12-20T06:06:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:33:25Z",
+  "last_checked": "2026-12-22T07:32:38Z",
   "last_status": "ok",
   "name": "Ubisoft Store",
   "no_rate_count": 0
@@ -15330,17 +15324,18 @@
   "current_since": "2026-12-20T06:06:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:34:42Z",
+  "last_checked": "2026-12-22T07:33:35Z",
   "last_status": "ok",
   "name": "Udemy",
   "no_rate_count": 0
  },
  "ukulele-movement": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:35:58Z",
+  "last_checked": "2026-12-22T07:34:32Z",
   "last_status": "no_rate",
   "name": "Ukulele Movement",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T07:34:32Z"
  },
  "ulti": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -15372,7 +15367,7 @@
   "current_since": "2026-12-20T06:08:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T06:37:15Z",
+  "last_checked": "2026-12-22T07:35:28Z",
   "last_status": "ok",
   "name": "Under Armour",
   "no_rate_count": 0,
