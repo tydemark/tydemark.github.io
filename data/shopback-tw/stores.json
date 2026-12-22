@@ -5115,7 +5115,7 @@
   "current_since": "2026-12-21T11:06:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:06:05Z",
+  "last_checked": "2026-12-22T11:59:31Z",
   "last_status": "ok",
   "name": "福委肉乾",
   "no_rate_count": 0
@@ -5139,7 +5139,7 @@
   "current_since": "2026-12-21T11:06:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:06:43Z",
+  "last_checked": "2026-12-22T12:00:10Z",
   "last_status": "ok",
   "name": "FORWARD (FWRD)",
   "no_rate_count": 0
@@ -5163,7 +5163,7 @@
   "current_since": "2026-12-21T11:07:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:07:23Z",
+  "last_checked": "2026-12-22T12:00:48Z",
   "last_status": "ok",
   "name": "GamersGate",
   "no_rate_count": 0
@@ -5186,7 +5186,7 @@
   "current_since": "2026-12-21T11:08:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:08:04Z",
+  "last_checked": "2026-12-22T12:01:27Z",
   "last_status": "ok",
   "name": "永橙 (Garmma)",
   "no_rate_count": 0
@@ -5210,7 +5210,7 @@
   "current_since": "2026-12-21T11:08:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:08:43Z",
+  "last_checked": "2026-12-22T12:02:06Z",
   "last_status": "ok",
   "name": "Gubeiding 古北町",
   "no_rate_count": 0
@@ -5234,7 +5234,7 @@
   "current_since": "2026-12-21T11:09:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:09:22Z",
+  "last_checked": "2026-12-22T12:02:45Z",
   "last_status": "ok",
   "name": "元氣堂",
   "no_rate_count": 0
@@ -5258,7 +5258,7 @@
   "current_since": "2026-12-21T11:10:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:10:02Z",
+  "last_checked": "2026-12-22T12:03:23Z",
   "last_status": "ok",
   "name": "奇妮孕哺",
   "no_rate_count": 0
@@ -5282,7 +5282,7 @@
   "current_since": "2026-12-21T11:10:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:10:41Z",
+  "last_checked": "2026-12-22T12:04:02Z",
   "last_status": "ok",
   "name": "GetYourGuide",
   "no_rate_count": 0
@@ -5306,7 +5306,7 @@
   "current_since": "2026-12-21T11:11:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:11:20Z",
+  "last_checked": "2026-12-22T12:04:41Z",
   "last_status": "ok",
   "name": "GIFT Acc.",
   "no_rate_count": 0
@@ -5330,7 +5330,7 @@
   "current_since": "2026-12-21T11:11:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:11:59Z",
+  "last_checked": "2026-12-22T12:05:20Z",
   "last_status": "ok",
   "name": "Giftpack 禮物快遞",
   "no_rate_count": 0
@@ -5354,7 +5354,7 @@
   "current_since": "2026-12-21T11:12:38Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:12:38Z",
+  "last_checked": "2026-12-22T12:06:00Z",
   "last_status": "ok",
   "name": "GIGLIO.COM",
   "no_rate_count": 0
@@ -5367,53 +5367,18 @@
    "value": 4.0
   },
   "category": "綜合購物",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 4.0
-   },
-   "tiers": [
-    {
-     "label": "居家生活、親子玩具、服飾配件、生活休閒、讀本好書",
-     "rate": {
-      "unit": "%",
-      "value": 4.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 1.0
-     }
-    },
-    {
-     "label": "美食保健",
-     "rate": {
-      "unit": "%",
-      "value": 2.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.0
-     }
-    },
-    {
-     "label": "美妝保養",
-     "rate": {
-      "unit": "%",
-      "value": 1.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 1.5
-     }
-    }
-   ]
+    "value": 2.0
+   }
   },
-  "current_since": "2026-12-21T11:13:17Z",
+  "current_since": "2026-12-22T12:06:40Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:13:17Z",
+  "last_checked": "2026-12-22T12:06:40Z",
   "last_status": "ok",
   "name": "環球 Online (Global Mall)",
   "no_rate_count": 0
@@ -5461,7 +5426,7 @@
   "current_since": "2026-12-21T11:13:57Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:13:57Z",
+  "last_checked": "2026-12-22T12:07:19Z",
   "last_status": "ok",
   "name": "Go City(Go 旅城通票)",
   "no_rate_count": 0
@@ -5485,7 +5450,7 @@
   "current_since": "2026-12-21T11:14:36Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:14:36Z",
+  "last_checked": "2026-12-22T12:07:58Z",
   "last_status": "ok",
   "name": "Gohub",
   "no_rate_count": 0
@@ -5509,7 +5474,7 @@
   "current_since": "2026-12-21T11:15:15Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:15:15Z",
+  "last_checked": "2026-12-22T12:08:37Z",
   "last_status": "ok",
   "name": "GOMAJI 夠麻吉",
   "no_rate_count": 0
@@ -5533,7 +5498,7 @@
   "current_since": "2026-12-21T11:15:55Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:15:55Z",
+  "last_checked": "2026-12-22T12:09:17Z",
   "last_status": "ok",
   "name": "好歐食庫 (Good Food You)",
   "no_rate_count": 0
@@ -5557,7 +5522,7 @@
   "current_since": "2026-12-21T11:16:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:16:34Z",
+  "last_checked": "2026-12-22T12:09:56Z",
   "last_status": "ok",
   "name": "GOOGOOGAGA 咕咕嘎嘎",
   "no_rate_count": 0
@@ -5581,7 +5546,7 @@
   "current_since": "2026-12-21T11:17:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:17:13Z",
+  "last_checked": "2026-12-22T12:10:35Z",
   "last_status": "ok",
   "name": "Gorgeous 捷獅腕錶",
   "no_rate_count": 0
@@ -5605,7 +5570,7 @@
   "current_since": "2026-12-21T11:17:53Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:17:53Z",
+  "last_checked": "2026-12-22T12:11:14Z",
   "last_status": "ok",
   "name": "GoWiFi",
   "no_rate_count": 0
@@ -5629,7 +5594,7 @@
   "current_since": "2026-12-21T11:18:33Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:18:33Z",
+  "last_checked": "2026-12-22T12:11:53Z",
   "last_status": "ok",
   "name": "Green Man Gaming",
   "no_rate_count": 0
@@ -5653,7 +5618,7 @@
   "current_since": "2026-12-21T11:19:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:19:12Z",
+  "last_checked": "2026-12-22T12:12:31Z",
   "last_status": "ok",
   "name": "無毒農 (Greenbox)",
   "no_rate_count": 0
@@ -5677,7 +5642,7 @@
   "current_since": "2026-12-21T11:19:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:19:51Z",
+  "last_checked": "2026-12-22T12:13:10Z",
   "last_status": "ok",
   "name": "綠藤生機 (Greenvines)",
   "no_rate_count": 0
@@ -5701,7 +5666,7 @@
   "current_since": "2026-12-21T11:20:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:20:30Z",
+  "last_checked": "2026-12-22T12:13:51Z",
   "last_status": "ok",
   "name": "GT Mask 冠廷口罩",
   "no_rate_count": 0
@@ -5749,7 +5714,7 @@
   "current_since": "2026-12-21T11:21:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:21:10Z",
+  "last_checked": "2026-12-22T12:14:30Z",
   "last_status": "ok",
   "name": "Guliu Guliu 谷溜谷溜",
   "no_rate_count": 0
@@ -5773,7 +5738,7 @@
   "current_since": "2026-12-21T11:21:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:21:49Z",
+  "last_checked": "2026-12-22T12:15:09Z",
   "last_status": "ok",
   "name": "HA保養 (HAcare)",
   "no_rate_count": 0
@@ -5797,7 +5762,7 @@
   "current_since": "2026-12-21T11:22:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:22:28Z",
+  "last_checked": "2026-12-22T12:15:49Z",
   "last_status": "ok",
   "name": "ha熊購",
   "no_rate_count": 0
@@ -5821,7 +5786,7 @@
   "current_since": "2026-12-21T11:23:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:23:08Z",
+  "last_checked": "2026-12-22T12:16:28Z",
   "last_status": "ok",
   "name": "HALARA",
   "no_rate_count": 0
@@ -5845,7 +5810,7 @@
   "current_since": "2026-12-21T11:23:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:23:47Z",
+  "last_checked": "2026-12-22T12:17:06Z",
   "last_status": "ok",
   "name": "台隆手創館 (HANDS)",
   "no_rate_count": 0
@@ -5869,7 +5834,7 @@
   "current_since": "2026-12-21T11:24:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:24:26Z",
+  "last_checked": "2026-12-22T12:17:45Z",
   "last_status": "ok",
   "name": "HAOFA口罩",
   "no_rate_count": 0
@@ -5928,7 +5893,7 @@
   "current_since": "2026-12-21T11:25:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:25:05Z",
+  "last_checked": "2026-12-22T12:18:24Z",
   "last_status": "ok",
   "name": "Harrods",
   "no_rate_count": 0
@@ -5952,7 +5917,7 @@
   "current_since": "2026-12-21T11:25:45Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:25:45Z",
+  "last_checked": "2026-12-22T12:19:03Z",
   "last_status": "ok",
   "name": "Headout",
   "no_rate_count": 0
@@ -5976,7 +5941,7 @@
   "current_since": "2026-12-21T11:26:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:26:24Z",
+  "last_checked": "2026-12-22T12:19:41Z",
   "last_status": "ok",
   "name": "溫度日記",
   "no_rate_count": 0
@@ -6000,7 +5965,7 @@
   "current_since": "2026-12-21T11:27:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:27:04Z",
+  "last_checked": "2026-12-22T12:20:21Z",
   "last_status": "ok",
   "name": "Heebe",
   "no_rate_count": 0
@@ -6023,7 +5988,7 @@
   "current_since": "2026-12-21T11:27:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:27:43Z",
+  "last_checked": "2026-12-22T12:21:00Z",
   "last_status": "ok",
   "name": "恆隆行 (Hengstyle)",
   "no_rate_count": 0
@@ -6047,7 +6012,7 @@
   "current_since": "2026-12-21T11:28:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:28:22Z",
+  "last_checked": "2026-12-22T12:21:39Z",
   "last_status": "ok",
   "name": "Henis恆適",
   "no_rate_count": 0
@@ -6071,7 +6036,7 @@
   "current_since": "2026-12-21T11:29:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:29:02Z",
+  "last_checked": "2026-12-22T12:22:18Z",
   "last_status": "ok",
   "name": "荷柏園 (Herbox)",
   "no_rate_count": 0
@@ -6095,7 +6060,7 @@
   "current_since": "2026-12-21T11:29:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:29:41Z",
+  "last_checked": "2026-12-22T12:22:57Z",
   "last_status": "ok",
   "name": "HerbsPro",
   "no_rate_count": 0
@@ -6119,7 +6084,7 @@
   "current_since": "2026-12-21T11:30:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:30:20Z",
+  "last_checked": "2026-12-22T12:23:36Z",
   "last_status": "ok",
   "name": "H&D東稻家居",
   "no_rate_count": 0
@@ -6143,7 +6108,7 @@
   "current_since": "2026-12-21T11:31:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:31:00Z",
+  "last_checked": "2026-12-22T12:24:14Z",
   "last_status": "ok",
   "name": "和樂家居 (Hola)",
   "no_rate_count": 0
@@ -6167,7 +6132,7 @@
   "current_since": "2026-12-21T11:31:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-21T11:31:39Z",
+  "last_checked": "2026-12-22T12:24:53Z",
   "last_status": "ok",
   "name": "家適得 HOMEGET",
   "no_rate_count": 0
