@@ -1,20 +1,20 @@
 {
  "collecting_since": "2026-12-21T03:39:44Z",
  "history_version": 2,
+ "hold_until": "2026-12-22T21:04:26Z",
  "last_ok": "2026-12-22T19:01:52Z",
  "last_run": {
   "changed": 0,
   "checked": 0,
+  "detail": "403 on https://www.shopback.co.th/robots.txt",
   "errors": 0,
-  "finished": "2026-12-22T19:02:56Z",
-  "listed": 56,
-  "listed_moved": 0,
+  "finished": "2026-12-22T20:04:26Z",
   "new_stores": 0,
   "no_rate": 0,
-  "requests": 3,
-  "result": "ok",
-  "started": "2026-12-22T19:01:52Z"
+  "requests": 1,
+  "result": "blocked",
+  "started": "2026-12-22T20:04:25Z"
  },
- "refusals_in_a_row": 0,
+ "refusals_in_a_row": 1,
  "sitemap_fetched": "2026-12-21T03:39:44Z"
 }
