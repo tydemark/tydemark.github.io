@@ -2911,7 +2911,7 @@
   "current_since": "2026-12-22T12:02:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T12:02:51Z",
+  "last_checked": "2026-12-22T19:32:47Z",
   "last_status": "ok",
   "name": "Dyson",
   "no_rate_count": 0
@@ -3645,7 +3645,7 @@
   "current_since": "2026-12-22T12:00:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T12:00:55Z",
+  "last_checked": "2026-12-22T19:31:51Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -6889,7 +6889,7 @@
   "current_since": "2026-12-19T15:48:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T17:58:56Z",
+  "last_checked": "2026-12-22T19:09:11Z",
   "last_status": "ok",
   "name": "Nordpass",
   "no_rate_count": 0
@@ -6937,7 +6937,7 @@
   "current_since": "2026-12-19T15:49:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:00:29Z",
+  "last_checked": "2026-12-22T19:10:08Z",
   "last_status": "ok",
   "name": "Norton",
   "no_rate_count": 0
@@ -6961,7 +6961,7 @@
   "current_since": "2026-12-19T15:49:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:01:16Z",
+  "last_checked": "2026-12-22T19:11:05Z",
   "last_status": "ok",
   "name": "Nourished Life",
   "no_rate_count": 0
@@ -7009,7 +7009,7 @@
   "current_since": "2026-12-19T15:50:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:02:49Z",
+  "last_checked": "2026-12-22T19:12:02Z",
   "last_status": "ok",
   "name": "Oakley",
   "no_rate_count": 0
@@ -7033,7 +7033,7 @@
   "current_since": "2026-12-19T15:51:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:03:36Z",
+  "last_checked": "2026-12-22T19:12:58Z",
   "last_status": "ok",
   "name": "Oaks hotels",
   "no_rate_count": 0
@@ -7046,26 +7046,18 @@
    "value": 3.5
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 3.5
-   },
-   "standard": {
-    "unit": "%",
     "value": 1.25
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 3.5
    }
   },
-  "current_since": "2026-12-19T15:51:40Z",
+  "current_since": "2026-12-22T19:13:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:04:22Z",
+  "last_checked": "2026-12-22T19:13:55Z",
   "last_status": "ok",
   "name": "EVT Stays",
   "no_rate_count": 0
@@ -7089,7 +7081,7 @@
   "current_since": "2026-12-19T16:46:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:05:09Z",
+  "last_checked": "2026-12-22T19:14:52Z",
   "last_status": "ok",
   "name": "Olive Young",
   "no_rate_count": 0
@@ -7113,7 +7105,7 @@
   "current_since": "2026-12-19T16:46:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:05:56Z",
+  "last_checked": "2026-12-22T19:15:49Z",
   "last_status": "ok",
   "name": "Omnisend",
   "no_rate_count": 0
@@ -7137,7 +7129,7 @@
   "current_since": "2026-12-19T16:47:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:06:42Z",
+  "last_checked": "2026-12-22T19:16:45Z",
   "last_status": "ok",
   "name": "Onemile",
   "no_rate_count": 0
@@ -7161,7 +7153,7 @@
   "current_since": "2026-12-19T16:47:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:07:29Z",
+  "last_checked": "2026-12-22T19:17:42Z",
   "last_status": "ok",
   "name": "Oxford Shop",
   "no_rate_count": 0
@@ -7185,7 +7177,7 @@
   "current_since": "2026-12-19T16:48:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:08:15Z",
+  "last_checked": "2026-12-22T19:18:38Z",
   "last_status": "ok",
   "name": "Oxyenergy",
   "no_rate_count": 0
@@ -7233,7 +7225,7 @@
   "current_since": "2026-12-19T16:49:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:09:02Z",
+  "last_checked": "2026-12-22T19:19:35Z",
   "last_status": "ok",
   "name": "Paddock to Pantry",
   "no_rate_count": 0
@@ -7257,7 +7249,7 @@
   "current_since": "2026-12-19T16:49:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:09:49Z",
+  "last_checked": "2026-12-22T19:20:31Z",
   "last_status": "ok",
   "name": "Pan Pacific Hotels Group",
   "no_rate_count": 0
@@ -7281,7 +7273,7 @@
   "current_since": "2026-12-19T16:50:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:10:35Z",
+  "last_checked": "2026-12-22T19:21:28Z",
   "last_status": "ok",
   "name": "Papinelle Sleepwear",
   "no_rate_count": 0
@@ -7300,16 +7292,12 @@
     "unit": "%",
     "up_to": false,
     "value": 3.5
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 3.5
    }
   },
   "current_since": "2026-12-19T16:50:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:11:21Z",
+  "last_checked": "2026-12-22T19:22:24Z",
   "last_status": "ok",
   "name": "Park Hotel Group",
   "no_rate_count": 0
@@ -7333,7 +7321,7 @@
   "current_since": "2026-12-19T16:51:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:12:08Z",
+  "last_checked": "2026-12-22T19:23:21Z",
   "last_status": "ok",
   "name": "pdfFiller",
   "no_rate_count": 0
@@ -7357,7 +7345,7 @@
   "current_since": "2026-12-19T16:51:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:12:54Z",
+  "last_checked": "2026-12-22T19:24:18Z",
   "last_status": "ok",
   "name": "Pelago by Singapore Airlines",
   "no_rate_count": 0
@@ -7381,7 +7369,7 @@
   "current_since": "2026-12-19T16:52:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:13:41Z",
+  "last_checked": "2026-12-22T19:25:14Z",
   "last_status": "ok",
   "name": "Petal & Pup",
   "no_rate_count": 0
@@ -7405,7 +7393,7 @@
   "current_since": "2026-12-19T16:52:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:14:28Z",
+  "last_checked": "2026-12-22T19:26:11Z",
   "last_status": "ok",
   "name": "Petals Network",
   "no_rate_count": 0
@@ -7429,7 +7417,7 @@
   "current_since": "2026-12-19T16:53:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:15:15Z",
+  "last_checked": "2026-12-22T19:27:07Z",
   "last_status": "ok",
   "name": "Petstock",
   "no_rate_count": 0
@@ -7501,7 +7489,7 @@
   "current_since": "2026-12-19T16:54:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:16:48Z",
+  "last_checked": "2026-12-22T19:28:04Z",
   "last_status": "ok",
   "name": "Plaud",
   "no_rate_count": 0
@@ -7525,7 +7513,7 @@
   "current_since": "2026-12-19T16:55:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:17:34Z",
+  "last_checked": "2026-12-22T19:29:00Z",
   "last_status": "ok",
   "name": "Preply Learners",
   "no_rate_count": 0
@@ -7549,7 +7537,7 @@
   "current_since": "2026-12-19T16:55:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-21T18:18:21Z",
+  "last_checked": "2026-12-22T19:29:58Z",
   "last_status": "ok",
   "name": "Pretty Green",
   "no_rate_count": 0
@@ -8578,7 +8566,7 @@
   "current_since": "2026-12-22T11:58:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T11:58:58Z",
+  "last_checked": "2026-12-22T19:30:55Z",
   "last_status": "ok",
   "name": "Shark Ninja",
   "no_rate_count": 0
@@ -9389,7 +9377,7 @@
   "current_since": "2026-12-21T23:02:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T12:18:23Z",
+  "last_checked": "2026-12-22T19:33:45Z",
   "last_status": "ok",
   "name": "Stylevana",
   "no_rate_count": 0
