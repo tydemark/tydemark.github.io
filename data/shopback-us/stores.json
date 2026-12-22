@@ -11037,24 +11037,24 @@
  },
  "expedia": {
   "best": {
-   "at": "2026-12-21T09:15:22Z",
+   "at": "2026-12-22T08:29:16Z",
    "unit": "%",
    "up_to": true,
-   "value": 9.0
+   "value": 10.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 9.0
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T09:15:22Z",
+  "current_since": "2026-12-22T08:29:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T09:15:22Z",
+  "last_checked": "2026-12-22T08:29:16Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -26435,94 +26435,724 @@
   "no_rate_count": 0
  },
  "rocket-lawyer": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:30:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-22T08:30:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:30:25Z",
+  "last_status": "ok",
+  "name": "Rocket Lawyer",
+  "no_rate_count": 0
  },
  "rockstar-original": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:31:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T08:31:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:31:00Z",
+  "last_status": "ok",
+  "name": "Rockstar Original",
+  "no_rate_count": 0
  },
  "rokid": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:31:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T08:31:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:31:35Z",
+  "last_status": "ok",
+  "name": "Rokid",
+  "no_rate_count": 0
  },
  "rollie-nation": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:32:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T08:32:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:32:10Z",
+  "last_status": "ok",
+  "name": "Rollie Nation",
+  "no_rate_count": 0
  },
  "romp": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:32:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-22T08:32:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:32:44Z",
+  "last_status": "ok",
+  "name": "ROMP",
+  "no_rate_count": 0
  },
  "rose-hip-vital": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:33:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T08:33:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:33:19Z",
+  "last_status": "ok",
+  "name": "Rose-Hip Vital",
+  "no_rate_count": 0
  },
  "roselinlin": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:33:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T08:33:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:33:54Z",
+  "last_status": "ok",
+  "name": "Roselinlin",
+  "no_rate_count": 0
  },
  "rosenthal": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:34:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T08:34:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:34:28Z",
+  "last_status": "ok",
+  "name": "Rosenthal",
+  "no_rate_count": 0
  },
  "rosetta-stone": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:35:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T08:35:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:35:03Z",
+  "last_status": "ok",
+  "name": "Rosetta Stone",
+  "no_rate_count": 0
  },
  "rosewe": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:35:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.5
+   }
+  },
+  "current_since": "2026-12-22T08:35:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:35:38Z",
+  "last_status": "ok",
+  "name": "Rosewe",
+  "no_rate_count": 0
  },
  "rothys": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:36:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T08:36:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:36:13Z",
+  "last_status": "ok",
+  "name": "Rothy's",
+  "no_rate_count": 0
  },
  "rotita": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:36:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T08:36:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:36:48Z",
+  "last_status": "ok",
+  "name": "Rotita",
+  "no_rate_count": 0
  },
  "routledge": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:37:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Books & Stationery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T08:37:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:37:22Z",
+  "last_status": "ok",
+  "name": "Routledge",
+  "no_rate_count": 0
  },
  "royal-canin": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:37:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T08:37:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:37:56Z",
+  "last_status": "ok",
+  "name": "Royal Canin",
+  "no_rate_count": 0
  },
  "rtic-outdoors": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:38:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T08:38:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:38:31Z",
+  "last_status": "ok",
+  "name": "RTIC Outdoors",
+  "no_rate_count": 0
  },
  "rug-source": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:39:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T08:39:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:39:06Z",
+  "last_status": "ok",
+  "name": "Rug Source",
+  "no_rate_count": 0
  },
  "rugs-direct": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:39:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T08:39:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:39:41Z",
+  "last_status": "ok",
+  "name": "Rugs Direct",
+  "no_rate_count": 0
  },
  "rvshare": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:40:16Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T08:40:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:40:16Z",
+  "last_status": "ok",
+  "name": "RVShare",
+  "no_rate_count": 0
  },
  "ryka": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:40:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T08:40:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:40:51Z",
+  "last_status": "ok",
+  "name": "Ryka",
+  "no_rate_count": 0
  },
  "sabon": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:41:26Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T08:41:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:41:26Z",
+  "last_status": "ok",
+  "name": "Sabon",
+  "no_rate_count": 0
  },
  "sabre": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:42:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Market Places",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T08:42:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:42:01Z",
+  "last_status": "ok",
+  "name": "SABRE",
+  "no_rate_count": 0
  },
  "sagefinds": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:42:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T08:42:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:42:36Z",
+  "last_status": "ok",
+  "name": "SageFinds",
+  "no_rate_count": 0
  },
  "saily": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:43:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T08:43:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:43:09Z",
+  "last_status": "ok",
+  "name": "Saily",
+  "no_rate_count": 0
  },
  "saksfifthavenue": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:43:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-22T08:43:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:43:44Z",
+  "last_status": "ok",
+  "name": "Saks Fifth Avenue",
+  "no_rate_count": 0
  },
  "sally-beauty": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:44:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T08:44:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:44:19Z",
+  "last_status": "ok",
+  "name": "Sally Beauty",
+  "no_rate_count": 0
  },
  "saltwaterfishcom": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:44:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T08:44:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:44:54Z",
+  "last_status": "ok",
+  "name": "Saltwaterfish.com",
+  "no_rate_count": 0
  },
  "samboat": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:45:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T08:45:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:45:29Z",
+  "last_status": "ok",
+  "name": "SamBoat",
+  "no_rate_count": 0
  },
  "sambonet": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:46:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T08:46:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:46:04Z",
+  "last_status": "ok",
+  "name": "Sambonet",
+  "no_rate_count": 0
  },
  "samedelman": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:46:38Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T08:46:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:46:38Z",
+  "last_status": "ok",
+  "name": "Sam Edelman",
+  "no_rate_count": 0
  },
  "samplize": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:47:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Utilities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T08:47:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:47:12Z",
+  "last_status": "ok",
+  "name": "Samplize",
+  "no_rate_count": 0
  },
  "sams-club": {
   "best": {
@@ -26549,7 +27179,28 @@
   "no_rate_count": 0
  },
  "samsonite": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:47:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T08:47:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:47:46Z",
+  "last_status": "ok",
+  "name": "Samsonite",
+  "no_rate_count": 0
  },
  "samsung": {
   "best": {
@@ -26576,40 +27227,292 @@
   "no_rate_count": 0
  },
  "sandisk": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:48:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T08:48:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:48:21Z",
+  "last_status": "ok",
+  "name": "SanDisk",
+  "no_rate_count": 0
  },
  "sandro-paris": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:48:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T08:48:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:48:56Z",
+  "last_status": "ok",
+  "name": "Sandro-Paris",
+  "no_rate_count": 0
  },
  "sands-worldwide": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:49:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T08:49:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:49:31Z",
+  "last_status": "ok",
+  "name": "S&S Worldwide",
+  "no_rate_count": 0
  },
  "santo-remedio": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:50:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-22T08:50:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:50:06Z",
+  "last_status": "ok",
+  "name": "Santo Remedio",
+  "no_rate_count": 0
  },
  "saramonic": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:50:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T08:50:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:50:41Z",
+  "last_status": "ok",
+  "name": "Saramonic",
+  "no_rate_count": 0
  },
  "satchel-and-page": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:51:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-22T08:51:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:51:16Z",
+  "last_status": "ok",
+  "name": "Satchel & Page",
+  "no_rate_count": 0
  },
  "saucony": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:51:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T08:51:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:51:51Z",
+  "last_status": "ok",
+  "name": "Saucony",
+  "no_rate_count": 0
  },
  "savage-x-fenty": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:52:26Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-22T08:52:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:52:26Z",
+  "last_status": "ok",
+  "name": "Savage x Fenty",
+  "no_rate_count": 0
  },
  "savethegirls": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:53:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T08:53:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:53:00Z",
+  "last_status": "ok",
+  "name": "Save The Girls",
+  "no_rate_count": 0
  },
  "scheels": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:53:35Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T08:53:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:53:35Z",
+  "last_status": "ok",
+  "name": "SCHEELS",
+  "no_rate_count": 0
  },
  "scout-bags": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:54:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T08:54:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:54:10Z",
+  "last_status": "ok",
+  "name": "SCOUT Bags",
+  "no_rate_count": 0
  },
  "seatgeek": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T08:54:45Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 0.5
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 0.5
+   }
+  },
+  "current_since": "2026-12-22T08:54:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T08:54:45Z",
+  "last_status": "ok",
+  "name": "SeatGeek",
+  "no_rate_count": 0
  },
  "securemyemail": {
   "first_seen": "2026-12-21T03:39:43Z"
@@ -27048,21 +27951,24 @@
    "value": 55.0
   },
   "category": "Market Places",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 36.0
+    "value": 55.0
    }
   },
-  "current_since": "2026-12-21T09:16:30Z",
+  "current_since": "2026-12-22T08:29:50Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T09:16:30Z",
+  "last_checked": "2026-12-22T08:29:50Z",
   "last_status": "ok",
   "name": "Temu",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "New to Temu App (never downloaded, registered or ordered) - Capped at $90"
+  ]
  },
  "tenergy": {
   "first_seen": "2026-12-21T03:39:43Z"
