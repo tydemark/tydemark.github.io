@@ -7,5 +7,40 @@
    "value": 0.1
   },
   "to": "2026-12-22T05:06:29Z"
+ },
+ {
+  "from": "2026-12-22T17:03:46Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 0.15
+  },
+  "tiers": [
+   {
+    "label": "New Foodpanda Customers",
+    "rate": {
+     "unit": "$",
+     "value": 8.5
+    },
+    "standard": {
+     "unit": "$",
+     "value": 7.0
+    }
+   },
+   {
+    "cap": "Capped at $0.03 per item",
+    "cap_amount": 0.03,
+    "label": "Existing Foodpanda Customers",
+    "rate": {
+     "unit": "%",
+     "value": 0.15
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.1
+    }
+   }
+  ],
+  "to": "2026-12-22T17:03:46Z"
  }
 ]
