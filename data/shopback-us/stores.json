@@ -22122,37 +22122,271 @@
   "no_rate_count": 0
  },
  "netart": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T03:59:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 30.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-22T03:59:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T03:59:21Z",
+  "last_status": "ok",
+  "name": "netart",
+  "no_rate_count": 0
  },
  "netgear": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T03:59:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T03:59:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T03:59:55Z",
+  "last_status": "ok",
+  "name": "NETGEAR",
+  "no_rate_count": 0
  },
  "new-balance": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:00:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-22T04:00:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:00:29Z",
+  "last_status": "ok",
+  "name": "New Balance",
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $40 per order"
+  ]
  },
  "newegg": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:01:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.8
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.8
+   }
+  },
+  "current_since": "2026-12-22T04:01:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:01:04Z",
+  "last_status": "ok",
+  "name": "Newegg",
+  "no_rate_count": 0
  },
  "newyorkyankees": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:01:39Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T04:01:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:01:39Z",
+  "last_status": "ok",
+  "name": "New York Yankees",
+  "no_rate_count": 0
  },
  "next": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:02:13Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T04:02:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:02:13Z",
+  "last_status": "ok",
+  "name": "Next",
+  "no_rate_count": 0
  },
  "next-day-contacts": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:02:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T04:02:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:02:48Z",
+  "last_status": "ok",
+  "name": "Next Day Contacts",
+  "no_rate_count": 0
  },
  "nextrition-pet": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:03:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T04:03:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:03:23Z",
+  "last_status": "ok",
+  "name": "Nextrition Pet",
+  "no_rate_count": 0
  },
  "nfl-plus": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:03:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Games",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-22T04:03:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:03:58Z",
+  "last_status": "ok",
+  "name": "NFL+",
+  "no_rate_count": 0
  },
  "niche-beauty": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:04:32Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-22T04:04:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:04:32Z",
+  "last_status": "ok",
+  "name": "NICHE BEAUTY",
+  "no_rate_count": 0
  },
  "nicokick": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:05:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T04:05:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:05:07Z",
+  "last_status": "ok",
+  "name": "Nicokick",
+  "no_rate_count": 0
  },
  "nike": {
   "best": {
@@ -22179,106 +22413,820 @@
   "no_rate_count": 0
  },
  "nine-west": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:05:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-22T04:05:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:05:42Z",
+  "last_status": "ok",
+  "name": "Nine West",
+  "no_rate_count": 0
  },
  "nitrado-ww": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:06:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 30.0
+  },
+  "category": "Games",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-22T04:06:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:06:17Z",
+  "last_status": "ok",
+  "name": "Nitrado WW",
+  "no_rate_count": 0
  },
  "no-nonsense": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:06:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T04:06:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:06:50Z",
+  "last_status": "ok",
+  "name": "No nonsense",
+  "no_rate_count": 0
  },
  "no7-beauty": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:07:25Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T04:07:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:07:25Z",
+  "last_status": "ok",
+  "name": "No7 Beauty",
+  "no_rate_count": 0
  },
  "nomad-outdoor": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:07:59Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 0.8
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 0.8
+   }
+  },
+  "current_since": "2026-12-22T04:07:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:07:59Z",
+  "last_status": "ok",
+  "name": "Nomad Outdoor",
+  "no_rate_count": 0
  },
  "noracora": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:08:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-22T04:08:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:08:34Z",
+  "last_status": "ok",
+  "name": "Noracora",
+  "no_rate_count": 0
  },
  "nordpass": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:09:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 99.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 99.0
+   }
+  },
+  "current_since": "2026-12-22T04:09:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:09:08Z",
+  "last_status": "ok",
+  "name": "NordPass",
+  "no_rate_count": 0
  },
  "nordprotect": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:09:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 99.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 99.0
+   }
+  },
+  "current_since": "2026-12-22T04:09:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:09:43Z",
+  "last_status": "ok",
+  "name": "Coveron",
+  "no_rate_count": 0
  },
  "nordvpn": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:10:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 99.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 99.0
+   }
+  },
+  "current_since": "2026-12-22T04:10:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:10:18Z",
+  "last_status": "ok",
+  "name": "NordVPN",
+  "no_rate_count": 0
  },
  "norton": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:10:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 90.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 90.0
+   }
+  },
+  "current_since": "2026-12-22T04:10:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:10:53Z",
+  "last_status": "ok",
+  "name": "Norton",
+  "no_rate_count": 0
  },
  "novaofcalifornia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:11:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T04:11:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:11:28Z",
+  "last_status": "ok",
+  "name": "NOVA OF CALIFORNIA",
+  "no_rate_count": 0
  },
  "nubest": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:12:02Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T04:12:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:12:02Z",
+  "last_status": "ok",
+  "name": "NuBest",
+  "no_rate_count": 0
  },
  "nugnes": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:12:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T04:12:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:12:37Z",
+  "last_status": "ok",
+  "name": "NUGNES",
+  "no_rate_count": 0
  },
  "nunn-bush": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:13:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T04:13:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:13:12Z",
+  "last_status": "ok",
+  "name": "Nunn Bush",
+  "no_rate_count": 0
  },
  "nursece4less": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:13:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Online Learning",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T04:13:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:13:47Z",
+  "last_status": "ok",
+  "name": "NurseCE4Less",
+  "no_rate_count": 0
  },
  "nutrishop": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:14:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T04:14:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:14:22Z",
+  "last_status": "ok",
+  "name": "Nutrishop",
+  "no_rate_count": 0
  },
  "nuts": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:14:56Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "Groceries",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T04:14:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:14:56Z",
+  "last_status": "ok",
+  "name": "Nuts.com",
+  "no_rate_count": 0
  },
  "nyx-professional-makeup": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:15:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T04:15:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:15:31Z",
+  "last_status": "ok",
+  "name": "NYX Professional Makeup",
+  "no_rate_count": 0
  },
  "oak-and-luna": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:16:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T04:16:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:16:06Z",
+  "last_status": "ok",
+  "name": "Oak & Luna",
+  "no_rate_count": 0
  },
  "oando-software": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:16:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 25.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-22T04:16:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:16:41Z",
+  "last_status": "ok",
+  "name": "O&O Software",
+  "no_rate_count": 0
  },
  "odd-sox": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:17:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T04:17:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:17:15Z",
+  "last_status": "ok",
+  "name": "Odd Sox",
+  "no_rate_count": 0
  },
  "odenson": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:17:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 18.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 18.0
+   }
+  },
+  "current_since": "2026-12-22T04:17:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:17:50Z",
+  "last_status": "ok",
+  "name": "Odenson",
+  "no_rate_count": 0
  },
  "oedro": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:18:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T04:18:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:18:25Z",
+  "last_status": "ok",
+  "name": "Oedro",
+  "no_rate_count": 0
  },
  "off-white": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:19:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T04:19:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:19:00Z",
+  "last_status": "ok",
+  "name": "Off-White",
+  "no_rate_count": 0
  },
  "office-depot-and-officemax": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:19:35Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T04:19:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:19:35Z",
+  "last_status": "ok",
+  "name": "Office Depot and OfficeMax",
+  "no_rate_count": 0
  },
  "ogee": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:20:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T04:20:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:20:10Z",
+  "last_status": "ok",
+  "name": "OGEE",
+  "no_rate_count": 0
  },
  "ohmyprettywig": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:20:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T04:20:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:20:45Z",
+  "last_status": "ok",
+  "name": "ohmyprettywig",
+  "no_rate_count": 0
  },
  "oklahoma-joes": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:21:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T04:21:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:21:20Z",
+  "last_status": "ok",
+  "name": "Oklahoma Joe's",
+  "no_rate_count": 0
  },
  "okx": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:21:54Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 40.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 40.0
+   }
+  },
+  "current_since": "2026-12-22T04:21:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:21:54Z",
+  "last_status": "ok",
+  "name": "OKX",
+  "no_rate_count": 0
  },
  "olaplex": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:22:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T04:22:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:22:28Z",
+  "last_status": "ok",
+  "name": "OLAPLEX",
+  "no_rate_count": 0
  },
  "old-navy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:23:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T04:23:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:23:03Z",
+  "last_status": "ok",
+  "name": "Old Navy",
+  "no_rate_count": 0
  },
  "olehenriksen": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:23:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T04:23:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:23:38Z",
+  "last_status": "ok",
+  "name": "OLEHENRIKSEN",
+  "no_rate_count": 0
  },
  "olive-and-june": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:24:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T04:24:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:24:13Z",
+  "last_status": "ok",
+  "name": "Olive & June",
+  "no_rate_count": 0
  },
  "olive-young": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T04:24:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 9.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-22T04:24:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T04:24:48Z",
+  "last_status": "ok",
+  "name": "Olive Young",
+  "no_rate_count": 0
  },
  "olofly": {
   "first_seen": "2026-12-21T03:39:43Z"
