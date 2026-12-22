@@ -15185,6 +15185,41 @@
   ],
   "why": "no site found"
  },
+ "boya": {
+  "checked": "2026-12-22T10:54:59Z",
+  "name": "Boya",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.boya.com 0",
+   "boya.com 0"
+  ],
+  "why": "no site found"
+ },
+ "boysmells": {
+  "checked": "2026-12-22T10:55:04Z",
+  "domain": "boysmells.com",
+  "file": "boysmells.jpg",
+  "name": "Boy Smells",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.boysmells.com 200"
+  ]
+ },
+ "brabar": {
+  "checked": "2026-12-22T10:55:09Z",
+  "domain": "shopbrabar.com",
+  "file": "brabar.png",
+  "name": "BraBar",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brabar.com 200"
+  ]
+ },
  "braceability": {
   "checked": "2026-12-21T10:11:20Z",
   "domain": "www.braceability.com",
@@ -15197,6 +15232,53 @@
    "www.braceability.com 200"
   ]
  },
+ "bradfordexchangechecks": {
+  "checked": "2026-12-22T10:55:15Z",
+  "name": "Bradford Exchange Checks",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.bradfordexchangechecks.com robots",
+   "www.bradford-exchange-checks.com 0",
+   "bradford-exchange-checks.com 0",
+   "www.bradfordexchange.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "brado": {
+  "checked": "2026-12-22T10:55:38Z",
+  "name": "BRADO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brado.com 0",
+   "brado.com 0"
+  ],
+  "why": "no site found"
+ },
+ "brahmin": {
+  "checked": "2026-12-22T10:55:43Z",
+  "domain": "brahmin.com",
+  "file": "brahmin.png",
+  "name": "Brahmin",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brahmin.com 200"
+  ]
+ },
+ "brainiac": {
+  "checked": "2026-12-22T10:55:47Z",
+  "domain": "www.brainiac.com",
+  "name": "Brainiac",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brainiac.com 200"
+  ],
+  "why": "no icon"
+ },
  "brainmd": {
   "checked": "2026-12-21T11:13:42Z",
   "domain": "brainmd.com",
@@ -15208,6 +15290,55 @@
    "www.brainmd.com 200"
   ]
  },
+ "brandedbills": {
+  "checked": "2026-12-22T10:55:52Z",
+  "domain": "www.brandedbills.com",
+  "name": "Branded Bills",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brandedbills.com 200"
+  ],
+  "why": "no icon"
+ },
+ "brandless": {
+  "checked": "2026-12-22T10:56:35Z",
+  "name": "Brandless",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brandless.com 0",
+   "brandless.com 0"
+  ],
+  "why": "no site found"
+ },
+ "brands": {
+  "checked": "2026-12-22T10:56:53Z",
+  "name": "Brands",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brands.com.sg 0",
+   "brands.com.sg 0",
+   "www.brands.sg 0",
+   "brands.sg 0",
+   "www.brands.com 0",
+   "brands.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "brandsmartusa": {
+  "checked": "2026-12-22T10:56:57Z",
+  "domain": "www.brandsmartusa.com",
+  "file": "brandsmartusa.png",
+  "name": "BrandsMart USA",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brandsmartusa.com 200"
+  ]
+ },
  "brasnthings": {
   "checked": "2026-12-20T14:03:57Z",
   "domain": "www.brasnthings.co.nz",
@@ -15215,6 +15346,17 @@
   "name": "Bras n Things",
   "px": 180,
   "status": "ok"
+ },
+ "brasty": {
+  "checked": "2026-12-22T10:57:02Z",
+  "domain": "www.brasty.com",
+  "name": "BRASTY",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brasty.com 200"
+  ],
+  "why": "no icon"
  },
  "bratpack": {
   "checked": "2026-12-21T11:15:15Z",
@@ -15245,10 +15387,483 @@
    "www.braun.com 200"
   ]
  },
+ "braunbuffel": {
+  "checked": "2026-12-22T10:57:16Z",
+  "domain": "us.braun.com",
+  "file": "braunbuffel.ico",
+  "name": "Braun Buffel",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.braunbuffel.com 200 other",
+   "www.braun-buffel.com 0",
+   "braun-buffel.com 0",
+   "www.braun.com 200"
+  ]
+ },
  "braunhousehold": {
   "checked": "2026-12-20T17:07:33Z",
   "name": "Braun Household",
   "status": "none"
+ },
+ "bravekid": {
+  "checked": "2026-12-22T10:57:21Z",
+  "domain": "us.bravekid.com",
+  "file": "bravekid.png",
+  "name": "Brave Kid",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.bravekid.com 200"
+  ]
+ },
+ "bravenewlook": {
+  "checked": "2026-12-22T10:57:25Z",
+  "domain": "www.bravenewlook.com",
+  "file": "bravenewlook.png",
+  "name": "Brave New Look",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.bravenewlook.com 200"
+  ]
+ },
+ "bravofly": {
+  "checked": "2026-12-22T10:57:26Z",
+  "name": "Bravofly",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.bravofly.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "brax": {
+  "checked": "2026-12-22T10:57:34Z",
+  "domain": "www.brax.com",
+  "file": "brax.png",
+  "name": "Brax",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brax.com 200"
+  ]
+ },
+ "brbeldrexel": {
+  "checked": "2026-12-22T10:57:47Z",
+  "name": "B\u00e4rbel Drexel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brbeldrexel.com 0",
+   "brbeldrexel.com 0",
+   "www.b-rbel-drexel.com 0",
+   "b-rbel-drexel.com 0",
+   "www.brbel.com 0",
+   "brbel.com 0"
+  ],
+  "why": "no site found"
+ },
+ "breathelab": {
+  "checked": "2026-12-22T10:57:55Z",
+  "domain": "www.breathelab.sg",
+  "file": "breathelab.jpg",
+  "name": "BreatheLab",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.breathelab.com.sg 0",
+   "breathelab.com.sg 0",
+   "www.breathelab.sg 200"
+  ]
+ },
+ "bredbandsvalse": {
+  "checked": "2026-12-22T10:58:10Z",
+  "domain": "www.bredbandsval.se",
+  "file": "bredbandsvalse.png",
+  "name": "Bredbandsval.se",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.bredbandsvalse.com 0",
+   "bredbandsvalse.com 0",
+   "www.bredbandsval-se.com 0",
+   "bredbandsval-se.com 0",
+   "www.bredbandsval.com 200"
+  ]
+ },
+ "breezeforyou": {
+  "checked": "2026-12-22T10:58:16Z",
+  "domain": "breezeforyou.com",
+  "file": "breezeforyou.png",
+  "name": "Breeze For You",
+  "px": 25,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.breezeforyou.com 200"
+  ]
+ },
+ "breezeonline": {
+  "checked": "2026-12-22T10:58:16Z",
+  "name": "\u5fae\u98a8\u7cbe\u54c1\u7dda\u4e0a (Breeze Online)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "brentwoodhome": {
+  "checked": "2026-12-22T10:58:19Z",
+  "domain": "www.brentwoodhome.com",
+  "file": "brentwoodhome.png",
+  "name": "Brentwood Home",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brentwoodhome.com 200"
+  ]
+ },
+ "breobox": {
+  "checked": "2026-12-22T10:58:25Z",
+  "domain": "www.breobox.com",
+  "file": "breobox.png",
+  "name": "BREO Box",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.breobox.com 200"
+  ]
+ },
+ "breville": {
+  "checked": "2026-12-22T10:58:30Z",
+  "domain": "www.breville.com",
+  "file": "breville.ico",
+  "name": "Breville",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.breville.com.au 200"
+  ]
+ },
+ "brewquets": {
+  "checked": "2026-12-22T10:58:35Z",
+  "domain": "brewquets.com.au",
+  "file": "brewquets.png",
+  "name": "Brewquets",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brewquets.com.au 200"
+  ]
+ },
+ "brielleflowerstudio": {
+  "checked": "2026-12-22T10:58:40Z",
+  "domain": "brielleflowerstudio.com.sg",
+  "name": "Brielle Flower Studio",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brielleflowerstudio.com.sg 200"
+  ],
+  "why": "no icon"
+ },
+ "briggsriley": {
+  "checked": "2026-12-22T10:59:03Z",
+  "name": "Briggs & Riley",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.briggsandriley.com 0",
+   "briggsandriley.com 0",
+   "www.briggs-and-riley.com 0",
+   "briggs-and-riley.com 0",
+   "www.briggsand.com 0",
+   "briggsand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "bright123": {
+  "checked": "2026-12-22T10:59:14Z",
+  "name": "Bright 1-2-3",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.bright123.com 200 other",
+   "www.bright-1-2-3.com 0",
+   "bright-1-2-3.com 0",
+   "www.bright12.com 0",
+   "bright12.com 0"
+  ],
+  "why": "no site found"
+ },
+ "brighton": {
+  "checked": "2026-12-22T10:59:17Z",
+  "domain": "www.brighton.com",
+  "file": "brighton.png",
+  "name": "Brighton",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brighton.com 200"
+  ]
+ },
+ "brightstarkids": {
+  "checked": "2026-12-22T10:59:27Z",
+  "domain": "brightstarkids.com",
+  "file": "brightstarkids.png",
+  "name": "Bright Star Kids",
+  "px": 200,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brightstarkids.co.nz 0",
+   "brightstarkids.co.nz 0",
+   "www.brightstarkids.com 200"
+  ]
+ },
+ "brill": {
+  "checked": "2026-12-22T10:59:30Z",
+  "name": "Brill",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brill.com 405"
+  ],
+  "why": "no site found"
+ },
+ "brille24": {
+  "checked": "2026-12-22T10:59:32Z",
+  "name": "Brille24",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brille24.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "brilliantsmile": {
+  "checked": "2026-12-22T10:59:42Z",
+  "domain": "www.brilliantsmile.com",
+  "file": "brilliantsmile.ico",
+  "name": "Brilliant Smile",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brilliantsmile.com 200"
+  ]
+ },
+ "brilliantwatch": {
+  "checked": "2026-12-22T10:59:54Z",
+  "domain": "brilliant.org",
+  "file": "brilliantwatch.png",
+  "name": "Brilliant Watch",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brilliantwatch.com 403",
+   "www.brilliant-watch.com 0",
+   "brilliant-watch.com 0",
+   "www.brilliant.com 200"
+  ]
+ },
+ "briogeo": {
+  "checked": "2026-12-22T11:00:00Z",
+  "domain": "www.briogeohair.com",
+  "file": "briogeo.png",
+  "name": "Briogeo",
+  "px": 384,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.briogeo.com 200"
+  ]
+ },
+ "brise": {
+  "checked": "2026-12-22T11:00:06Z",
+  "name": "Brise \u7a7a\u6c23\u6e05\u6de8\u6a5f",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brise.com 0",
+   "brise.com 0"
+  ],
+  "why": "no site found"
+ },
+ "brita": {
+  "checked": "2026-12-22T11:00:20Z",
+  "domain": "www.brita.com.au",
+  "file": "brita.png",
+  "name": "BRITA",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brita.com.au 200"
+  ]
+ },
+ "britanniahotels": {
+  "checked": "2026-12-22T11:00:30Z",
+  "domain": "www.britanniahotels.com",
+  "file": "britanniahotels.png",
+  "name": "Britannia Hotels",
+  "px": 129,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.britanniahotels.co.nz 0",
+   "britanniahotels.co.nz 0",
+   "www.britanniahotels.com 200"
+  ]
+ },
+ "britaxsg": {
+  "checked": "2026-12-22T11:00:37Z",
+  "domain": "www.britax.com.sg",
+  "name": "BRITAX SG",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.britax.com.sg 200"
+  ],
+  "why": "no icon"
+ },
+ "britishirishlions": {
+  "checked": "2026-12-22T11:01:18Z",
+  "name": "British & Irish Lions",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.britishandirishlions.com.au 0",
+   "britishandirishlions.com.au 0",
+   "www.britishandirishlions.com 0",
+   "britishandirishlions.com 0",
+   "www.british-and-irish-lions.com.au 0",
+   "british-and-irish-lions.com.au 0",
+   "www.british-and-irish-lions.com 0",
+   "british-and-irish-lions.com 0",
+   "www.britishandirish.com.au 0",
+   "britishandirish.com.au 0",
+   "www.britishandirish.com 0",
+   "britishandirish.com 0"
+  ],
+  "why": "no site found"
+ },
+ "britishknights": {
+  "checked": "2026-12-22T11:01:30Z",
+  "domain": "www.british.com",
+  "name": "British Knights",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.britishknights.com robots",
+   "www.british-knights.com 0",
+   "british-knights.com 0",
+   "www.british.com 200"
+  ],
+  "why": "no icon"
+ },
+ "brk": {
+  "checked": "2026-12-22T11:01:36Z",
+  "name": "Br\u00efk",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brk.com 200 other",
+   "www.br-k.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "broadbandcomparison": {
+  "checked": "2026-12-22T11:02:10Z",
+  "name": "Broadband Comparison",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.broadbandcomparison.com.au 0",
+   "broadbandcomparison.com.au 0",
+   "www.broadbandcomparison.com 0",
+   "broadbandcomparison.com 0",
+   "www.broadband-comparison.com.au 0",
+   "broadband-comparison.com.au 0",
+   "www.broadband-comparison.com 200 other",
+   "www.broadband.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "brochuwalker": {
+  "checked": "2026-12-22T11:02:13Z",
+  "domain": "www.brochuwalker.com",
+  "file": "brochuwalker.png",
+  "name": "Brochu Walker",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brochuwalker.com 200"
+  ]
+ },
+ "brondell": {
+  "checked": "2026-12-22T11:02:19Z",
+  "domain": "www.brondell.com",
+  "file": "brondell.png",
+  "name": "Brondell",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brondell.com 200"
+  ]
+ },
+ "brookeandyork": {
+  "checked": "2026-12-22T11:02:29Z",
+  "name": "Brooke and York",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brookeandyork.com 0",
+   "brookeandyork.com 0",
+   "www.brooke-and-york.com 0",
+   "brooke-and-york.com 0",
+   "www.brookeand.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "brooklyncandlestudio": {
+  "checked": "2026-12-22T11:02:34Z",
+  "domain": "brooklyncandlestudio.com",
+  "file": "brooklyncandlestudio.png",
+  "name": "Brooklyn Candle Studio",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brooklyncandlestudio.com 200"
+  ]
+ },
+ "brooklynnets": {
+  "checked": "2026-12-22T11:02:43Z",
+  "domain": "www.brooklyn.com",
+  "file": "brooklynnets.svg",
+  "name": "Brooklyn Nets",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brooklynnets.com robots",
+   "www.brooklyn-nets.com 403",
+   "www.brooklyn.com 200"
+  ]
  },
  "brooksbrothers": {
   "checked": "2026-12-21T10:11:26Z",
@@ -15270,6 +15885,58 @@
   "px": 256,
   "status": "ok"
  },
+ "broshop24": {
+  "checked": "2026-12-22T11:02:52Z",
+  "name": "b\u00fcroshop24",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.broshop24.com 0",
+   "broshop24.com 0",
+   "www.b-roshop24.com 0",
+   "b-roshop24.com 0"
+  ],
+  "why": "no site found"
+ },
+ "brother": {
+  "checked": "2026-12-22T11:02:53Z",
+  "name": "Brother",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brother.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "brothersboxingacademy": {
+  "checked": "2026-12-22T11:03:07Z",
+  "domain": "www.brothersboxingacademy.com",
+  "file": "brothersboxingacademy.ico",
+  "name": "Brothers Boxing Academy",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brothersboxingacademy.com.sg 0",
+   "brothersboxingacademy.com.sg 0",
+   "www.brothersboxingacademy.sg 0",
+   "brothersboxingacademy.sg 0",
+   "www.brothersboxingacademy.com 200"
+  ]
+ },
+ "brownavenue": {
+  "checked": "2026-12-22T11:03:13Z",
+  "domain": "www.brown-avenue.com",
+  "file": "brownavenue.jpg",
+  "name": "Brown Avenue",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brownavenue.com 200 other",
+   "www.brown-avenue.com 200"
+  ]
+ },
  "browns": {
   "checked": "2026-12-21T11:55:42Z",
   "domain": "www.clevelandbrowns.com",
@@ -15289,6 +15956,81 @@
   "status": "none",
   "tried": [],
   "why": "short name"
+ },
+ "brschuhe": {
+  "checked": "2026-12-22T11:03:21Z",
+  "name": "B\u00e4r Schuhe",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brschuhe.com 0",
+   "brschuhe.com 0",
+   "www.b-r-schuhe.com 0",
+   "b-r-schuhe.com 0"
+  ],
+  "why": "no site found"
+ },
+ "brucestudios": {
+  "checked": "2026-12-22T11:03:27Z",
+  "domain": "www.brucestudios.com",
+  "name": "Bruce Studios",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brucestudios.com 200"
+  ],
+  "why": "no icon"
+ },
+ "brunnen": {
+  "checked": "2026-12-22T11:03:33Z",
+  "domain": "www.brunnen.com",
+  "file": "brunnen.ico",
+  "name": "Brunnen",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brunnen.com 200"
+  ]
+ },
+ "brunoco": {
+  "checked": "2026-12-22T11:03:47Z",
+  "domain": "brunoandco.com",
+  "file": "brunoco.png",
+  "name": "Bruno & Co.",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brunoandco.com.sg 0",
+   "brunoandco.com.sg 0",
+   "www.brunoandco.sg 0",
+   "brunoandco.sg 0",
+   "www.brunoandco.com 200"
+  ]
+ },
+ "brunomagli": {
+  "checked": "2026-12-22T11:03:51Z",
+  "domain": "www.brunomagli.com",
+  "file": "brunomagli.png",
+  "name": "Bruno Magli",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.brunomagli.com 200"
+  ]
+ },
+ "brunt": {
+  "checked": "2026-12-22T11:04:27Z",
+  "name": "Brunt",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.brunt.com 0",
+   "brunt.com 0"
+  ],
+  "why": "no site found"
  },
  "brusselsairlines": {
   "checked": "2026-12-21T11:55:55Z",
@@ -15319,6 +16061,58 @@
    "www.bstn.com 200"
   ]
  },
+ "bubbleroom": {
+  "checked": "2026-12-22T11:04:31Z",
+  "domain": "www.bubbleroom.com",
+  "file": "bubbleroom.png",
+  "name": "Bubbleroom",
+  "px": 128,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.bubbleroom.com 200"
+  ]
+ },
+ "buckle": {
+  "checked": "2026-12-22T11:04:35Z",
+  "domain": "www.buckle.com",
+  "file": "buckle.png",
+  "name": "Buckle",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.buckle.com 200"
+  ]
+ },
+ "bucklecom": {
+  "checked": "2026-12-22T11:04:45Z",
+  "name": "Buckle.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.buckle.com 200 other",
+   "www.bucklecom.com 0",
+   "bucklecom.com 0",
+   "www.buckle-com.com 0",
+   "buckle-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "budakbaek": {
+  "checked": "2026-12-22T11:05:27Z",
+  "name": "Budak Baek",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.budakbaek.com robots",
+   "www.budak-baek.com 0",
+   "budak-baek.com 0",
+   "www.budak.com 0",
+   "budak.com 0"
+  ],
+  "why": "store site refused"
+ },
  "budget": {
   "checked": "2026-12-20T17:07:50Z",
   "domain": "www.budget.co.nz",
@@ -15326,6 +16120,21 @@
   "name": "Budget",
   "px": 57,
   "status": "ok"
+ },
+ "budgetcarrental": {
+  "checked": "2026-12-22T11:05:42Z",
+  "name": "Budget Car Rental",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.budgetcarrental.com 0",
+   "budgetcarrental.com 0",
+   "www.budget-car-rental.com 0",
+   "budget-car-rental.com 200 other",
+   "www.budgetcar.com 0",
+   "budgetcar.com 0"
+  ],
+  "why": "no site found"
  },
  "budgetpetcare": {
   "checked": "2026-12-21T07:36:31Z",
@@ -15343,6 +16152,142 @@
    "www.budgetpetcare.com 200"
   ]
  },
+ "budgetpetcarecom": {
+  "checked": "2026-12-22T11:05:47Z",
+  "domain": "www.budgetpetcare.com",
+  "file": "budgetpetcarecom.ico",
+  "name": "BudgetPetCare.com",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.budgetpetcare.com 200"
+  ]
+ },
+ "budgetpetworldcom": {
+  "checked": "2026-12-22T11:06:03Z",
+  "name": "BudgetPetWorld.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.budgetpetworld.com 200 other",
+   "www.budgetpetworldcom.com 0",
+   "budgetpetworldcom.com 0",
+   "www.budgetpetworld-com.com 0",
+   "budgetpetworld-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "budgetrentacar": {
+  "checked": "2026-12-22T11:07:21Z",
+  "name": "Budget Rent a Car",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.budgetrentacar.com 0",
+   "budgetrentacar.com 0",
+   "www.budget-rent-a-car.com 0",
+   "budget-rent-a-car.com 0",
+   "www.budgetrenta.com 0",
+   "budgetrenta.com 0"
+  ],
+  "why": "no site found"
+ },
+ "budgettruckrental": {
+  "checked": "2026-12-22T11:07:35Z",
+  "domain": "www.budgettruck.com",
+  "file": "budgettruckrental.ico",
+  "name": "Budget Truck Rental",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.budgettruckrental.com 0",
+   "budgettruckrental.com 0",
+   "www.budget-truck-rental.com 0",
+   "budget-truck-rental.com 0",
+   "www.budgettruck.com 200"
+  ]
+ },
+ "budofitness": {
+  "checked": "2026-12-22T11:07:48Z",
+  "name": "Budo & Fitness",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.budoandfitness.com 0",
+   "budoandfitness.com 0",
+   "www.budo-and-fitness.com 0",
+   "budo-and-fitness.com 0",
+   "www.budoand.com 0",
+   "budoand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "bueroplus": {
+  "checked": "2026-12-22T11:07:53Z",
+  "name": "Bueroplus",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.bueroplus.com 0",
+   "bueroplus.com 0"
+  ],
+  "why": "no site found"
+ },
+ "buerostuhl24": {
+  "checked": "2026-12-22T11:07:58Z",
+  "domain": "buerostuhl24.com",
+  "file": "buerostuhl24.png",
+  "name": "buerostuhl24",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.buerostuhl24.com 200"
+  ]
+ },
+ "buffaloboots": {
+  "checked": "2026-12-22T11:08:10Z",
+  "domain": "buffalo.com",
+  "file": "buffaloboots.ico",
+  "name": "Buffalo Boots",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.buffaloboots.com 0",
+   "buffaloboots.com 0",
+   "www.buffalo-boots.com robots",
+   "www.buffalo.com 200"
+  ]
+ },
+ "buffalodavidbitton": {
+  "checked": "2026-12-22T11:08:21Z",
+  "name": "Buffalo David Bitton",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.buffalodavidbitton.com 200 other",
+   "www.buffalo-david-bitton.com 0",
+   "buffalo-david-bitton.com 0",
+   "www.buffalodavid.com 0",
+   "buffalodavid.com 0"
+  ],
+  "why": "no site found"
+ },
+ "buffalojackson": {
+  "checked": "2026-12-22T11:08:26Z",
+  "domain": "buffalojackson.com",
+  "file": "buffalojackson.png",
+  "name": "Buffalo Jackson",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.buffalojackson.com 200"
+  ]
+ },
  "bugaboo": {
   "checked": "2026-12-21T07:44:12Z",
   "domain": "www.amazon.com.au",
@@ -15355,6 +16300,28 @@
    "www.bugaboo.com.au 200"
   ]
  },
+ "bugatchi": {
+  "checked": "2026-12-22T11:08:30Z",
+  "domain": "www.bugatchi.com",
+  "file": "bugatchi.jpg",
+  "name": "Bugatchi",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.bugatchi.com 200"
+  ]
+ },
+ "bugatti": {
+  "checked": "2026-12-22T11:08:31Z",
+  "name": "bugatti",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.bugatti.com robots"
+  ],
+  "why": "store site refused"
+ },
  "buildasign": {
   "checked": "2026-12-21T11:56:04Z",
   "domain": "www.builda.com",
@@ -15365,6 +16332,20 @@
    "www.buildasign.com 200 other",
    "www.build-a-sign.com 200 other",
    "www.builda.com 200"
+  ],
+  "why": "no icon"
+ },
+ "buildwithferguson": {
+  "checked": "2026-12-22T11:08:41Z",
+  "domain": "www.buildwith.com",
+  "name": "Build With Ferguson",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.buildwithferguson.com 403",
+   "www.build-with-ferguson.com 0",
+   "build-with-ferguson.com 0",
+   "www.buildwith.com 200"
   ],
   "why": "no icon"
  },
@@ -28903,6 +29884,18 @@
   ],
   "why": "store site refused"
  },
+ "selectblinds": {
+  "checked": "2026-12-22T10:53:38Z",
+  "domain": "www.selectblinds.com",
+  "file": "selectblinds.png",
+  "name": "SelectBlinds",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.selectblinds.com 200"
+  ]
+ },
  "selfridges": {
   "checked": "2026-12-21T04:14:31Z",
   "domain": "www.selfridges.com",
@@ -28968,6 +29961,20 @@
   "px": 180,
   "status": "ok"
  },
+ "sharperimagecom": {
+  "checked": "2026-12-22T10:53:49Z",
+  "name": "sharperimage.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sharperimage.com 200 other",
+   "www.sharperimagecom.com 0",
+   "sharperimagecom.com 0",
+   "www.sharperimage-com.com 0",
+   "sharperimage-com.com 0"
+  ],
+  "why": "no site found"
+ },
  "shavershop": {
   "checked": "2026-12-21T01:45:27Z",
   "domain": "www.shavershop.co.nz",
@@ -28978,6 +29985,30 @@
   "status": "ok",
   "tried": [
    "www.shavershop.co.nz 200"
+  ]
+ },
+ "sheglam": {
+  "checked": "2026-12-22T10:53:53Z",
+  "domain": "www.sheglam.com",
+  "file": "sheglam.png",
+  "name": "SHEGLAM",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sheglam.com 200"
+  ]
+ },
+ "shehds": {
+  "checked": "2026-12-22T10:53:58Z",
+  "domain": "shehds.com",
+  "file": "shehds.png",
+  "name": "SHEHDS",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shehds.com 200"
   ]
  },
  "sheike": {
@@ -28996,6 +30027,30 @@
   "px": 144,
   "rule": 2,
   "status": "ok"
+ },
+ "shiseido": {
+  "checked": "2026-12-22T10:54:03Z",
+  "domain": "www.shiseido.com",
+  "file": "shiseido.ico",
+  "name": "Shiseido",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shiseido.com 200"
+  ]
+ },
+ "shoebacca": {
+  "checked": "2026-12-22T10:54:07Z",
+  "domain": "www.shoebacca.com",
+  "file": "shoebacca.jpg",
+  "name": "Shoebacca",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shoebacca.com 200"
+  ]
  },
  "shoemall": {
   "checked": "2026-12-21T18:58:50Z",
@@ -29114,6 +30169,30 @@
    "www.shoplc.com 200"
   ]
  },
+ "shopsimon": {
+  "checked": "2026-12-22T10:54:12Z",
+  "domain": "shop.simon.com",
+  "file": "shopsimon.png",
+  "name": "Shop Simon",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shopsimon.com 200"
+  ]
+ },
+ "shopwss": {
+  "checked": "2026-12-22T10:54:15Z",
+  "domain": "www.shopwss.com",
+  "file": "shopwss.png",
+  "name": "ShopWSS",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shopwss.com 200"
+  ]
+ },
  "showpo": {
   "checked": "2026-12-20T22:05:40Z",
   "domain": "www.showpo.com",
@@ -29141,6 +30220,18 @@
   ],
   "why": "store site closed to robots"
  },
+ "sidedeal": {
+  "checked": "2026-12-22T10:54:20Z",
+  "domain": "sidedeal.com",
+  "file": "sidedeal.png",
+  "name": "SideDeal",
+  "px": 196,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sidedeal.com 200"
+  ]
+ },
  "significantother": {
   "checked": "2026-12-21T06:06:00Z",
   "name": "Significant Other",
@@ -29161,6 +30252,18 @@
    "significant.co.nz 0"
   ],
   "why": "no site found"
+ },
+ "silksilky": {
+  "checked": "2026-12-22T10:54:25Z",
+  "domain": "silksilky.com",
+  "file": "silksilky.jpg",
+  "name": "SilkSilky",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.silksilky.com 200"
+  ]
  },
  "silpada": {
   "checked": "2026-12-21T18:58:51Z",
@@ -29241,6 +30344,18 @@
   ],
   "why": "no site found"
  },
+ "sittercity": {
+  "checked": "2026-12-22T10:54:30Z",
+  "domain": "www.sittercity.com",
+  "file": "sittercity.png",
+  "name": "Sittercity",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sittercity.com 200"
+  ]
+ },
  "sixt": {
   "checked": "2026-12-22T04:00:49Z",
   "domain": "www.sixt.com",
@@ -29259,6 +30374,17 @@
   "name": "Skechers",
   "px": 256,
   "status": "ok"
+ },
+ "skidoo": {
+  "checked": "2026-12-22T10:54:35Z",
+  "domain": "ski-doo.brp.com",
+  "file": "skidoo.svg",
+  "name": "Ski-Doo",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.skidoo.com 200"
+  ]
  },
  "skii": {
   "checked": "2026-12-21T16:10:07Z",
@@ -29330,6 +30456,25 @@
   "status": "ok",
   "tried": [
    "www.sleefs.com 200"
+  ]
+ },
+ "sleepyheadusa": {
+  "checked": "2026-12-22T10:54:54Z",
+  "domain": "www.sleepyhead.com.au",
+  "file": "sleepyheadusa.png",
+  "name": "Sleepyhead USA",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sleepyheadusa.com.au 0",
+   "sleepyheadusa.com.au 0",
+   "www.sleepyheadusa.com 200 other",
+   "www.sleepyhead-usa.com.au 0",
+   "sleepyhead-usa.com.au 0",
+   "www.sleepyhead-usa.com 0",
+   "sleepyhead-usa.com 0",
+   "www.sleepyhead.com.au 200"
   ]
  },
  "smartbuyglasses": {
