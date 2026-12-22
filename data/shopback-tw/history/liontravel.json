@@ -42,5 +42,49 @@
    }
   ],
   "to": "2026-12-21T13:43:09Z"
+ },
+ {
+  "from": "2026-12-22T14:36:56Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 2.25
+  },
+  "tiers": [
+   {
+    "label": "國內訂房、國際訂房(長線)",
+    "rate": {
+     "unit": "%",
+     "value": 2.75
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.25
+    }
+   },
+   {
+    "label": "國際訂房(短線)",
+    "rate": {
+     "unit": "%",
+     "value": 2.25
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.75
+    }
+   },
+   {
+    "label": "國內、外團體旅遊",
+    "rate": {
+     "unit": "%",
+     "value": 1.25
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.75
+    }
+   }
+  ],
+  "to": "2026-12-22T14:36:56Z"
  }
 ]
