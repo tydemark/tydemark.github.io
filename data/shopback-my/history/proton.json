@@ -1,0 +1,34 @@
+[
+ {
+  "from": "2026-12-21T23:48:37Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "tiers": [
+   {
+    "label": "VPN Plus Plan (Monthly)",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    }
+   },
+   {
+    "label": "VPN Plus Plan (Annually)",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    }
+   },
+   {
+    "label": "Mail Plus Plan",
+    "rate": {
+     "unit": "%",
+     "value": 15.0
+    }
+   }
+  ],
+  "to": "2026-12-21T23:48:37Z"
+ }
+]

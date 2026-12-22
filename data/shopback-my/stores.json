@@ -8893,10 +8893,18 @@
   ]
  },
  "primaniaga": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:46:02Z",
+  "last_status": "no_rate",
+  "name": "Primaniaga",
+  "no_rate_count": 1
  },
  "pristine-aroma": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:46:41Z",
+  "last_status": "no_rate",
+  "name": "Pristine Aroma",
+  "no_rate_count": 1
  },
  "privateinternetaccess-my": {
   "best": {
@@ -8931,19 +8939,96 @@
   "no_rate_count": 0
  },
  "privatevpn": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:47:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 37.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 37.5
+   }
+  },
+  "current_since": "2026-12-21T23:47:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:47:19Z",
+  "last_status": "ok",
+  "name": "PrivateVPN",
+  "no_rate_count": 0
  },
  "promise-batek": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:47:58Z",
+  "last_status": "no_rate",
+  "name": "Promise Batek",
+  "no_rate_count": 1
  },
  "proton": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:48:37Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   },
+   "tiers": [
+    {
+     "label": "VPN Plus Plan (Monthly)",
+     "rate": {
+      "unit": "%",
+      "value": 20.0
+     }
+    },
+    {
+     "label": "VPN Plus Plan (Annually)",
+     "rate": {
+      "unit": "%",
+      "value": 20.0
+     }
+    },
+    {
+     "label": "Mail Plus Plan",
+     "rate": {
+      "unit": "%",
+      "value": 15.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T23:48:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:48:37Z",
+  "last_status": "ok",
+  "name": "Proton",
+  "no_rate_count": 0
  },
  "psychedelicstore": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:49:15Z",
+  "last_status": "no_rate",
+  "name": "Psychedelicstore",
+  "no_rate_count": 1
  },
  "public-watch": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:49:54Z",
+  "last_status": "no_rate",
+  "name": "Public Watch",
+  "no_rate_count": 1
  },
  "puma": {
   "best": {
@@ -8974,10 +9059,18 @@
   "no_rate_count": 0
  },
  "purely-b": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:50:32Z",
+  "last_status": "no_rate",
+  "name": "Purely B",
+  "no_rate_count": 1
  },
  "qaira-hijab": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:51:10Z",
+  "last_status": "no_rate",
+  "name": "Qaira Hijab",
+  "no_rate_count": 1
  },
  "qatar-airways": {
   "best": {
@@ -9008,37 +9101,115 @@
   "no_rate_count": 0
  },
  "qaysaa": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:51:49Z",
+  "last_status": "no_rate",
+  "name": "Qaysaa",
+  "no_rate_count": 1
  },
  "qistinaadlin-network": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:52:27Z",
+  "last_status": "no_rate",
+  "name": "QISTINAADLIN NETWORK",
+  "no_rate_count": 1
  },
  "qiszar": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:53:06Z",
+  "last_status": "no_rate",
+  "name": "Qiszar",
+  "no_rate_count": 1
  },
  "qowiy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:53:45Z",
+  "last_status": "no_rate",
+  "name": "QOWIY",
+  "no_rate_count": 1
  },
  "qt-hotels-resorts-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:54:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T23:54:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:54:24Z",
+  "last_status": "ok",
+  "name": "QT Hotels & Resorts",
+  "no_rate_count": 0
  },
  "queenspree": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:55:03Z",
+  "last_status": "no_rate",
+  "name": "Queenspree",
+  "no_rate_count": 1
  },
  "quran2u": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:55:41Z",
+  "last_status": "no_rate",
+  "name": "Quran2u",
+  "no_rate_count": 1
  },
  "qurraisha": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:56:20Z",
+  "last_status": "no_rate",
+  "name": "Qurraisha",
+  "no_rate_count": 1
  },
  "radisson-hotels": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:56:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T23:56:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:56:59Z",
+  "last_status": "ok",
+  "name": "Radisson Hotels",
+  "no_rate_count": 0
  },
  "radiusite": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:57:37Z",
+  "last_status": "no_rate",
+  "name": "Radiusite",
+  "no_rate_count": 1
  },
  "raenamy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:58:16Z",
+  "last_status": "no_rate",
+  "name": "Raenamy",
+  "no_rate_count": 1
  },
  "rakuten-travel": {
   "best": {
@@ -9069,16 +9240,32 @@
   "no_rate_count": 0
  },
  "rasa-sayang": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:58:55Z",
+  "last_status": "no_rate",
+  "name": "Rasa Sayang",
+  "no_rate_count": 1
  },
  "ratasya-cosmetics": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:59:34Z",
+  "last_status": "no_rate",
+  "name": "Ratasya Cosmetics",
+  "no_rate_count": 1
  },
  "rayas-plaid": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:00:13Z",
+  "last_status": "no_rate",
+  "name": "Rayas Plaid",
+  "no_rate_count": 1
  },
  "rayha": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:00:52Z",
+  "last_status": "no_rate",
+  "name": "Rayha",
+  "no_rate_count": 1
  },
  "razer": {
   "best": {
@@ -9121,28 +9308,77 @@
   "no_rate_count": 0
  },
  "re-me-dy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:01:31Z",
+  "last_status": "no_rate",
+  "name": "Re{me}dy",
+  "no_rate_count": 1
  },
  "re-tab": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:02:10Z",
+  "last_status": "no_rate",
+  "name": "RE:TAB",
+  "no_rate_count": 1
  },
  "reka-kayan": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:02:49Z",
+  "last_status": "no_rate",
+  "name": "Reka Kayan",
+  "no_rate_count": 1
  },
  "rembulan": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:03:27Z",
+  "last_status": "no_rate",
+  "name": "Rembulan",
+  "no_rate_count": 1
  },
  "rico-rinaldi": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:04:05Z",
+  "last_status": "no_rate",
+  "name": "Rico Rinaldi",
+  "no_rate_count": 1
  },
  "riffar": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:04:44Z",
+  "last_status": "no_rate",
+  "name": "Riffar",
+  "no_rate_count": 1
  },
  "ringgit-plus-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:05:22Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T00:05:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:05:22Z",
+  "last_status": "ok",
+  "name": "Ringgit Plus",
+  "no_rate_count": 0
  },
  "rizman-ruzaini": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:06:01Z",
+  "last_status": "no_rate",
+  "name": "Rizman Ruzaini",
+  "no_rate_count": 1
  },
  "robinsons": {
   "best": {
@@ -9169,28 +9405,60 @@
   "no_rate_count": 0
  },
  "rodalink-malaysia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:06:39Z",
+  "last_status": "no_rate",
+  "name": "Rodalink Malaysia",
+  "no_rate_count": 1
  },
  "roeferdi-life-sciences": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:07:18Z",
+  "last_status": "no_rate",
+  "name": "Roeferdi Life Sciences",
+  "no_rate_count": 1
  },
  "romensa": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:07:57Z",
+  "last_status": "no_rate",
+  "name": "Romensa",
+  "no_rate_count": 1
  },
  "roscani": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:08:35Z",
+  "last_status": "no_rate",
+  "name": "Roscani",
+  "no_rate_count": 1
  },
  "rove-hotels-global": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:09:14Z",
+  "last_status": "no_rate",
+  "name": "Rove Hotels (GLOBAL)",
+  "no_rate_count": 1
  },
  "roxy-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:09:53Z",
+  "last_status": "no_rate",
+  "name": "Roxy Online - Stream",
+  "no_rate_count": 1
  },
  "royal-brunei-airlines-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:10:31Z",
+  "last_status": "no_rate",
+  "name": "Royal Brunei Airlines",
+  "no_rate_count": 1
  },
  "rracing": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:11:11Z",
+  "last_status": "no_rate",
+  "name": "RRACING",
+  "no_rate_count": 1
  },
  "rudy-my": {
   "first_seen": "2026-12-21T03:39:43Z"
