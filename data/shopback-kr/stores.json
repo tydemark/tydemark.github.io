@@ -546,18 +546,53 @@
    "value": 11.0
   },
   "category": "여행",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 5.5
-   }
+    "value": 11.0
+   },
+   "tiers": [
+    {
+     "label": "숙소",
+     "rate": {
+      "unit": "%",
+      "value": 11.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.5
+     }
+    },
+    {
+     "label": "렌터카",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "즐길 거리",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-21T15:16:45Z",
+  "current_since": "2026-12-22T15:21:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:30:29Z",
+  "last_checked": "2026-12-22T15:21:24Z",
   "last_status": "ok",
   "name": "부킹닷컴 코리아 (Booking.com Korea)",
   "no_rate_count": 0
@@ -2182,24 +2217,24 @@
  },
  "iherb": {
   "best": {
-   "at": "2026-12-21T03:50:44Z",
+   "at": "2026-12-22T15:16:21Z",
    "unit": "%",
    "up_to": false,
-   "value": 0.5
+   "value": 6.0
   },
   "category": "헬스·뷰티",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 0.5
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-21T03:50:44Z",
+  "current_since": "2026-12-22T15:16:21Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T04:11:09Z",
+  "last_checked": "2026-12-22T15:16:21Z",
   "last_status": "ok",
   "name": "아이허브 (iHerb.com)",
   "no_rate_count": 0
@@ -3766,7 +3801,7 @@
   "current_since": "2026-12-22T08:27:42Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T08:27:42Z",
+  "last_checked": "2026-12-22T15:26:26Z",
   "last_status": "ok",
   "name": "카타르 항공 (Qatar Airways)",
   "no_rate_count": 0
@@ -4823,18 +4858,53 @@
    "value": 18.0
   },
   "category": "여행",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 6.0
-   }
+    "value": 10.0
+   },
+   "tiers": [
+    {
+     "label": "렌터카",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
+    },
+    {
+     "label": "공항 픽업",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "호텔 & 숙소",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-21T15:11:44Z",
+  "current_since": "2026-12-22T15:11:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:29:32Z",
+  "last_checked": "2026-12-22T15:11:20Z",
   "last_status": "ok",
   "name": "트립닷컴 (Trip.com)",
   "no_rate_count": 0
