@@ -2656,7 +2656,7 @@
   "current_since": "2026-12-20T17:12:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:10:35Z",
+  "last_checked": "2026-12-22T04:20:46Z",
   "last_status": "ok",
   "name": "Cinch",
   "no_rate_count": 0,
@@ -3230,7 +3230,7 @@
   "current_since": "2026-12-20T17:17:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:21:04Z",
+  "last_checked": "2026-12-22T04:26:33Z",
   "last_status": "ok",
   "name": "Crocs",
   "no_rate_count": 0
@@ -4153,24 +4153,56 @@
  },
  "electrolux-sg": {
   "best": {
-   "at": "2026-12-19T10:46:34Z",
+   "at": "2026-12-22T04:03:27Z",
    "unit": "%",
-   "up_to": false,
-   "value": 2.5
+   "up_to": true,
+   "value": 5.2
   },
   "category": "Electronics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 5.2
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.5
+   },
+   "tiers": [
+    {
+     "label": "Small Domestic Appliances",
+     "rate": {
+      "unit": "%",
+      "value": 5.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Major Domestic Appliances",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.65
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 5.2
    }
   },
-  "current_since": "2026-12-19T10:46:34Z",
+  "current_since": "2026-12-22T04:03:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T16:16:40Z",
+  "last_checked": "2026-12-22T04:03:27Z",
   "last_status": "ok",
   "name": "Electrolux",
   "no_rate_count": 0
@@ -4377,7 +4409,7 @@
   "current_since": "2026-12-20T17:10:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:07:36Z",
+  "last_checked": "2026-12-22T04:19:07Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -4763,7 +4795,7 @@
   "current_since": "2026-12-20T17:14:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:16:34Z",
+  "last_checked": "2026-12-22T04:24:04Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -6420,7 +6452,7 @@
   "current_since": "2026-12-20T17:10:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:06:07Z",
+  "last_checked": "2026-12-22T04:18:18Z",
   "last_status": "ok",
   "name": "H&M",
   "no_rate_count": 0
@@ -6874,7 +6906,7 @@
   "current_since": "2026-12-20T17:14:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:15:05Z",
+  "last_checked": "2026-12-22T04:23:15Z",
   "last_status": "ok",
   "name": "iHerb",
   "no_rate_count": 0
@@ -7280,7 +7312,7 @@
   "current_since": "2026-12-20T17:18:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:24:04Z",
+  "last_checked": "2026-12-22T04:28:12Z",
   "last_status": "ok",
   "name": "JD Sports",
   "no_rate_count": 0
@@ -10021,7 +10053,7 @@
   "current_since": "2026-12-20T17:17:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:22:34Z",
+  "last_checked": "2026-12-22T04:27:22Z",
   "last_status": "ok",
   "name": "New Balance",
   "no_rate_count": 0
@@ -11513,7 +11545,7 @@
   "current_since": "2026-12-20T17:11:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:09:06Z",
+  "last_checked": "2026-12-22T04:19:56Z",
   "last_status": "ok",
   "name": "Puma SG",
   "no_rate_count": 0
@@ -12535,7 +12567,7 @@
   "current_since": "2026-12-20T17:15:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:18:04Z",
+  "last_checked": "2026-12-22T04:24:54Z",
   "last_status": "ok",
   "name": "Selfridges",
   "no_rate_count": 0
@@ -13627,7 +13659,7 @@
   "current_since": "2026-12-20T01:57:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:09:34Z",
+  "last_checked": "2026-12-22T04:04:16Z",
   "last_status": "ok",
   "name": "Strawberrynet SG",
   "no_rate_count": 0
@@ -13644,14 +13676,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 30.0
    }
   },
   "current_since": "2026-12-20T01:58:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:11:16Z",
+  "last_checked": "2026-12-22T04:05:06Z",
   "last_status": "ok",
   "name": "Stress Free Car Rental",
   "no_rate_count": 0
@@ -13703,7 +13735,7 @@
   "current_since": "2026-12-20T02:01:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:12:57Z",
+  "last_checked": "2026-12-22T04:05:56Z",
   "last_status": "ok",
   "name": "Sun PhuQuoc Airways",
   "no_rate_count": 0
@@ -13727,7 +13759,7 @@
   "current_since": "2026-12-20T02:01:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:14:39Z",
+  "last_checked": "2026-12-22T04:06:46Z",
   "last_status": "ok",
   "name": "Sun Siyam Resorts (GLOBAL)",
   "no_rate_count": 0
@@ -13779,7 +13811,7 @@
   "current_since": "2026-12-20T02:05:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:16:20Z",
+  "last_checked": "2026-12-22T04:07:35Z",
   "last_status": "ok",
   "name": "Superalink",
   "no_rate_count": 0
@@ -13842,7 +13874,7 @@
   "current_since": "2026-12-20T17:12:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:12:06Z",
+  "last_checked": "2026-12-22T04:21:36Z",
   "last_status": "ok",
   "name": "Surfshark VPN",
   "no_rate_count": 0
@@ -13866,17 +13898,18 @@
   "current_since": "2026-12-20T02:09:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:18:02Z",
+  "last_checked": "2026-12-22T04:08:25Z",
   "last_status": "ok",
   "name": "Survey Wall",
   "no_rate_count": 0
  },
  "susenji": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:19:44Z",
+  "last_checked": "2026-12-22T04:09:14Z",
   "last_status": "no_rate",
   "name": "Susenji SG",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T04:09:14Z"
  },
  "suunto": {
   "best": {
@@ -13897,7 +13930,7 @@
   "current_since": "2026-12-20T02:10:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:21:26Z",
+  "last_checked": "2026-12-22T04:10:04Z",
   "last_status": "ok",
   "name": "SUUNTO",
   "no_rate_count": 0
@@ -13936,7 +13969,7 @@
   "current_since": "2026-12-20T02:12:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:23:08Z",
+  "last_checked": "2026-12-22T04:10:53Z",
   "last_status": "ok",
   "name": "Swarovski",
   "no_rate_count": 0
@@ -14026,17 +14059,18 @@
   "current_since": "2026-12-20T02:17:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:24:49Z",
+  "last_checked": "2026-12-22T04:11:42Z",
   "last_status": "ok",
   "name": "Swissotel Hotels & Resort",
   "no_rate_count": 0
  },
  "swiss-belhotel": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:26:31Z",
+  "last_checked": "2026-12-22T04:12:32Z",
   "last_status": "no_rate",
   "name": "Swiss Belhotel Hotels and Resorts",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T04:12:32Z"
  },
  "swiss-butchery": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -14130,7 +14164,7 @@
   "current_since": "2026-12-20T02:57:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:28:12Z",
+  "last_checked": "2026-12-22T04:13:22Z",
   "last_status": "ok",
   "name": "Taylor Morris Eyewear",
   "no_rate_count": 0
@@ -14147,14 +14181,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.0
    }
   },
   "current_since": "2026-12-20T02:57:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:29:54Z",
+  "last_checked": "2026-12-22T04:14:11Z",
   "last_status": "ok",
   "name": "TCL Singapore",
   "no_rate_count": 0
@@ -14178,17 +14212,23 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 20.0
    }
   },
   "current_since": "2026-12-20T02:59:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:31:35Z",
+  "last_checked": "2026-12-22T04:15:00Z",
   "last_status": "ok",
   "name": "Temu",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   {
+    "lead": "Temu terms and conditions",
+    "text": "Cashback capped at RM190 per order"
+   }
+  ]
  },
  "terrablush": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -14311,10 +14351,11 @@
  },
  "the-little-flower-at-the-end-of-the-rainbow": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:46:01Z",
+  "last_checked": "2026-12-22T04:15:49Z",
   "last_status": "no_rate",
   "name": "The Little Flower At The End Of The Rainbow",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T04:15:49Z"
  },
  "the-min-list": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -14349,7 +14390,7 @@
   "current_since": "2026-12-20T03:12:43Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:51:03Z",
+  "last_checked": "2026-12-22T04:16:39Z",
   "last_status": "ok",
   "name": "The New York Times Store",
   "no_rate_count": 0
@@ -14370,10 +14411,11 @@
  },
  "the-outnet": {
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T03:56:05Z",
+  "last_checked": "2026-12-22T04:17:29Z",
   "last_status": "no_rate",
   "name": "THE OUTNET",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T04:17:29Z"
  },
  "the-peppy-curator": {
   "first_seen": "2026-12-19T03:29:04Z",
@@ -15363,7 +15405,7 @@
   "current_since": "2026-12-20T17:13:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:13:35Z",
+  "last_checked": "2026-12-22T04:22:26Z",
   "last_status": "ok",
   "name": "Uniqlo",
   "no_rate_count": 0
@@ -16412,7 +16454,7 @@
   "current_since": "2026-12-20T17:16:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T21:19:34Z",
+  "last_checked": "2026-12-22T04:25:43Z",
   "last_status": "ok",
   "name": "ZALORA",
   "no_rate_count": 0

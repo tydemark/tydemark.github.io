@@ -7,5 +7,46 @@
    "value": 2.5
   },
   "to": "2026-12-21T16:16:40Z"
+ },
+ {
+  "from": "2026-12-22T04:03:27Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 5.2
+  },
+  "standard": {
+   "unit": "%",
+   "value": 2.5
+  },
+  "tiers": [
+   {
+    "label": "Small Domestic Appliances",
+    "rate": {
+     "unit": "%",
+     "value": 5.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Major Domestic Appliances",
+    "rate": {
+     "unit": "%",
+     "value": 4.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.65
+    }
+   }
+  ],
+  "to": "2026-12-22T04:03:27Z",
+  "upsized": {
+   "unit": "%",
+   "value": 5.2
+  }
  }
 ]
