@@ -17747,16 +17747,100 @@
   "no_rate_count": 0
  },
  "klook": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:51:41Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-21T23:51:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:51:41Z",
+  "last_status": "ok",
+  "name": "Klook",
+  "no_rate_count": 0
  },
  "kneadcats": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:52:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Pets",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T23:52:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:52:16Z",
+  "last_status": "ok",
+  "name": "Knead Cats",
+  "no_rate_count": 0
  },
  "knetbooks": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:52:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Books & Stationery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T23:52:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:52:51Z",
+  "last_status": "ok",
+  "name": "Knetbooks",
+  "no_rate_count": 0
  },
  "kodak-photo-printer": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:53:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T23:53:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:53:25Z",
+  "last_status": "ok",
+  "name": "Kodak Photo Printer",
+  "no_rate_count": 0
  },
  "kohls": {
   "best": {
@@ -17783,127 +17867,988 @@
   "no_rate_count": 0
  },
  "kollyy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:54:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-21T23:54:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:54:00Z",
+  "last_status": "ok",
+  "name": "Kollyy",
+  "no_rate_count": 0
  },
  "koolay": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:54:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 14.0
+   }
+  },
+  "current_since": "2026-12-21T23:54:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:54:35Z",
+  "last_status": "ok",
+  "name": "Koolay",
+  "no_rate_count": 0
  },
  "kroger-wireless": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:55:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T23:55:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:55:10Z",
+  "last_status": "ok",
+  "name": "Kroger Wireless",
+  "no_rate_count": 0
  },
  "kspperformance": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:55:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Transport",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T23:55:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:55:45Z",
+  "last_status": "ok",
+  "name": "KSP Performance",
+  "no_rate_count": 0
  },
  "kush-queen": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:56:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T23:56:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:56:20Z",
+  "last_status": "ok",
+  "name": "Kush Queen",
+  "no_rate_count": 0
  },
  "ladders": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:56:54Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T23:56:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:56:54Z",
+  "last_status": "ok",
+  "name": "Ladders",
+  "no_rate_count": 0
  },
  "lagence": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:57:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T23:57:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:57:28Z",
+  "last_status": "ok",
+  "name": "L'AGENCE",
+  "no_rate_count": 0
  },
  "laifen": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:58:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-21T23:58:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:58:03Z",
+  "last_status": "ok",
+  "name": "Laifen",
+  "no_rate_count": 0
  },
  "lalalai": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:58:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 15.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-21T23:58:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:58:37Z",
+  "last_status": "ok",
+  "name": "Lalal.ai",
+  "no_rate_count": 0
  },
  "lalo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:59:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T23:59:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:59:11Z",
+  "last_status": "ok",
+  "name": "Lalo",
+  "no_rate_count": 0
  },
  "lancome": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-21T23:59:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-21T23:59:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-21T23:59:46Z",
+  "last_status": "ok",
+  "name": "Lancome",
+  "no_rate_count": 0
  },
  "lands-end": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:00:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T00:00:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:00:21Z",
+  "last_status": "ok",
+  "name": "Lands' End",
+  "no_rate_count": 0
  },
  "laneige": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:00:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T00:00:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:00:56Z",
+  "last_status": "ok",
+  "name": "Laneige",
+  "no_rate_count": 0
  },
  "larroude": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:01:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T00:01:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:01:31Z",
+  "last_status": "ok",
+  "name": "Larroudé",
+  "no_rate_count": 0
  },
  "latam-airlines": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:02:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-22T00:02:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:02:05Z",
+  "last_status": "ok",
+  "name": "LATAM Airlines",
+  "no_rate_count": 0
  },
  "laura-geller": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:02:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T00:02:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:02:40Z",
+  "last_status": "ok",
+  "name": "Laura Geller",
+  "no_rate_count": 0
  },
  "lawdepot": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:03:13Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-22T00:03:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:03:13Z",
+  "last_status": "ok",
+  "name": "LawDepot",
+  "no_rate_count": 0
  },
  "le-specs": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:03:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-22T00:03:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:03:48Z",
+  "last_status": "ok",
+  "name": "Le Specs",
+  "no_rate_count": 0
  },
  "lean1": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:04:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T00:04:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:04:23Z",
+  "last_status": "ok",
+  "name": "Lean1",
+  "no_rate_count": 0
  },
  "lecreuset": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:04:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.2
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.2
+   }
+  },
+  "current_since": "2026-12-22T00:04:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:04:58Z",
+  "last_status": "ok",
+  "name": "Le Creuset",
+  "no_rate_count": 0
  },
  "legalzoom": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:05:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T00:05:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:05:31Z",
+  "last_status": "ok",
+  "name": "LegalZoom",
+  "no_rate_count": 0
  },
  "lego": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:06:06Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T00:06:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:06:06Z",
+  "last_status": "ok",
+  "name": "LEGO",
+  "no_rate_count": 0
  },
  "leica-camera": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:06:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-22T00:06:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:06:40Z",
+  "last_status": "ok",
+  "name": "Leica Camera",
+  "no_rate_count": 0
  },
  "lenscrafters": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:07:15Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T00:07:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:07:15Z",
+  "last_status": "ok",
+  "name": "LensCrafters",
+  "no_rate_count": 0
  },
  "lenses-for-less": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:07:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Lifestyle",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T00:07:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:07:49Z",
+  "last_status": "ok",
+  "name": "Lenses For Less",
+  "no_rate_count": 0
  },
  "leset": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:08:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T00:08:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:08:24Z",
+  "last_status": "ok",
+  "name": "LESET",
+  "no_rate_count": 0
  },
  "levis": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:08:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-22T00:08:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:08:59Z",
+  "last_status": "ok",
+  "name": "Levi's",
+  "no_rate_count": 0
  },
  "levoit": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:09:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T00:09:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:09:34Z",
+  "last_status": "ok",
+  "name": "Levoit",
+  "no_rate_count": 0
  },
  "lg": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:10:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T00:10:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:10:08Z",
+  "last_status": "ok",
+  "name": "LG Electronics",
+  "no_rate_count": 0
  },
  "libernovo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:10:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T00:10:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:10:43Z",
+  "last_status": "ok",
+  "name": "LiberNovo",
+  "no_rate_count": 0
  },
  "liberty-tax": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:11:17Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 15.0
+   }
+  },
+  "current_since": "2026-12-22T00:11:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:11:17Z",
+  "last_status": "ok",
+  "name": "Liberty Tax",
+  "no_rate_count": 0
  },
  "libidex": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:11:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T00:11:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:11:52Z",
+  "last_status": "ok",
+  "name": "Libidex",
+  "no_rate_count": 0
  },
  "life-is-good": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:12:27Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T00:12:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:12:27Z",
+  "last_status": "ok",
+  "name": "Life is Good",
+  "no_rate_count": 0
  },
  "liffner": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:13:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T00:13:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:13:02Z",
+  "last_status": "ok",
+  "name": "LIFFNER",
+  "no_rate_count": 0
  },
  "liforme": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:13:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T00:13:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:13:36Z",
+  "last_status": "ok",
+  "name": "Liforme",
+  "no_rate_count": 0
  },
  "lightailing": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:14:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T00:14:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:14:11Z",
+  "last_status": "ok",
+  "name": "Lightailing",
+  "no_rate_count": 0
  },
  "lightinthebox": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:14:46Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 14.0
+  },
+  "category": "Market Places",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 14.0
+   }
+  },
+  "current_since": "2026-12-22T00:14:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:14:46Z",
+  "last_status": "ok",
+  "name": "Lightinthebox",
+  "no_rate_count": 0
  },
  "lilicloth": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:15:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.5
+   }
+  },
+  "current_since": "2026-12-22T00:15:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:15:21Z",
+  "last_status": "ok",
+  "name": "Lilicloth",
+  "no_rate_count": 0
  },
  "lillian-vernon": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:15:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Market Places",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T00:15:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:15:55Z",
+  "last_status": "ok",
+  "name": "Lillian Vernon",
+  "no_rate_count": 0
  },
  "lilysilk": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:16:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T00:16:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:16:29Z",
+  "last_status": "ok",
+  "name": "LILYSILK",
+  "no_rate_count": 0
  },
  "lilysilk-factory-store": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T00:17:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T00:17:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T00:17:04Z",
+  "last_status": "ok",
+  "name": "LILYSILK Factory Store",
+  "no_rate_count": 0
  },
  "linsy-home": {
   "first_seen": "2026-12-21T03:39:43Z"
