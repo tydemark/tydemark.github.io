@@ -9580,24 +9580,24 @@
  },
  "expedia": {
   "best": {
-   "at": "2026-12-21T03:56:32Z",
+   "at": "2026-12-21T23:49:33Z",
    "unit": "%",
    "up_to": true,
-   "value": 8.0
+   "value": 10.0
   },
   "category": "Reisen",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 8.0
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T03:56:32Z",
+  "current_since": "2026-12-21T23:49:33Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-21T03:56:32Z",
+  "last_checked": "2026-12-21T23:49:33Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -15498,18 +15498,18 @@
    "value": 12.0
   },
   "category": "Reisen",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 12.0
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T17:57:23Z",
+  "current_since": "2026-12-21T23:50:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-21T17:57:23Z",
+  "last_checked": "2026-12-21T23:50:07Z",
   "last_status": "ok",
   "name": "Klook",
   "no_rate_count": 0
@@ -20946,34 +20946,244 @@
   "no_rate_count": 0
  },
  "onyx-cookware": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:51:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T23:51:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:51:19Z",
+  "last_status": "ok",
+  "name": "Onyx Cookware",
+  "no_rate_count": 0
  },
  "ooni": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:51:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T23:51:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:51:54Z",
+  "last_status": "ok",
+  "name": "Ooni",
+  "no_rate_count": 0
  },
  "openferry": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:52:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-21T23:52:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:52:29Z",
+  "last_status": "ok",
+  "name": "Open Ferry",
+  "no_rate_count": 0
  },
  "opodo": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:53:04Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T23:53:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:53:04Z",
+  "last_status": "ok",
+  "name": "Opodo",
+  "no_rate_count": 0
  },
  "oral-b": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:53:38Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "Gesundheit",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-21T23:53:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:53:38Z",
+  "last_status": "ok",
+  "name": "Oral-B",
+  "no_rate_count": 0
  },
  "orbitz": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:54:14Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-21T23:54:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:54:14Z",
+  "last_status": "ok",
+  "name": "Orbitz",
+  "no_rate_count": 0
  },
  "orion": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:54:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T23:54:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:54:49Z",
+  "last_status": "ok",
+  "name": "Orion",
+  "no_rate_count": 0
  },
  "orthomolsport": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:55:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Gesundheit",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-21T23:55:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:55:24Z",
+  "last_status": "ok",
+  "name": "Orthomol sport",
+  "no_rate_count": 0
  },
  "otelo": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:55:59Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 80.0
+  },
+  "category": "Telekommunikation",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 80.0
+   }
+  },
+  "current_since": "2026-12-21T23:55:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:55:59Z",
+  "last_status": "ok",
+  "name": "otelo",
+  "no_rate_count": 0
  },
  "otterbox": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:56:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-21T23:56:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:56:34Z",
+  "last_status": "ok",
+  "name": "Otterbox",
+  "no_rate_count": 0
  },
  "otto": {
   "best": {
@@ -21000,97 +21210,748 @@
   "no_rate_count": 0
  },
  "ottogourmet": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:57:10Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Lebensmittel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-21T23:57:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:57:10Z",
+  "last_status": "ok",
+  "name": "Otto Gourmet",
+  "no_rate_count": 0
  },
  "ottooffice": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:57:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Marktplatz",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T23:57:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:57:44Z",
+  "last_status": "ok",
+  "name": "OTTO Office",
+  "no_rate_count": 0
  },
  "outdooractive": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:58:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-21T23:58:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:58:18Z",
+  "last_status": "ok",
+  "name": "Outdooractive",
+  "no_rate_count": 0
  },
  "outlet46-de": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:58:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T23:58:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:58:54Z",
+  "last_status": "ok",
+  "name": "outlet46.de",
+  "no_rate_count": 0
  },
  "outspot": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:59:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-21T23:59:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:59:29Z",
+  "last_status": "ok",
+  "name": "Outspot",
+  "no_rate_count": 0
  },
  "ovs": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:00:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T00:00:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:00:03Z",
+  "last_status": "ok",
+  "name": "OVS Fashion",
+  "no_rate_count": 0
  },
  "packtive": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:00:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T00:00:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:00:38Z",
+  "last_status": "ok",
+  "name": "Packtive",
+  "no_rate_count": 0
  },
  "paintball": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:01:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Aktivitäten",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-22T00:01:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:01:12Z",
+  "last_status": "ok",
+  "name": "Paintball",
+  "no_rate_count": 0
  },
  "palladium": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:01:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T00:01:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:01:48Z",
+  "last_status": "ok",
+  "name": "Palladium",
+  "no_rate_count": 0
  },
  "pan-pacific-hotels-group": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:02:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T00:02:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:02:23Z",
+  "last_status": "ok",
+  "name": "Pan Pacific Hotels Group",
+  "no_rate_count": 0
  },
  "paper-sons": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:02:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-22T00:02:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:02:58Z",
+  "last_status": "ok",
+  "name": "Paper & Sons",
+  "no_rate_count": 0
  },
  "papique": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:03:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Kosmetika",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T00:03:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:03:34Z",
+  "last_status": "ok",
+  "name": "Papique",
+  "no_rate_count": 0
  },
  "papudesign": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:04:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T00:04:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:04:09Z",
+  "last_status": "ok",
+  "name": "Papudesign",
+  "no_rate_count": 0
  },
  "paramount-plus": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:04:43Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 5.5
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-22T00:04:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:04:43Z",
+  "last_status": "ok",
+  "name": "Paramount+",
+  "no_rate_count": 0
  },
  "parfuemerie-pieper": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:05:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Kosmetika",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T00:05:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:05:17Z",
+  "last_status": "ok",
+  "name": "Parfümerie Pieper",
+  "no_rate_count": 0
  },
  "parfumgroup": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:05:52Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Kosmetika",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T00:05:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:05:52Z",
+  "last_status": "ok",
+  "name": "Parfumgroup",
+  "no_rate_count": 0
  },
  "parfums-club": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:06:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Schönheitsdienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T00:06:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:06:26Z",
+  "last_status": "ok",
+  "name": "Parfums Club",
+  "no_rate_count": 0
  },
  "paris-city-vision": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:07:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T00:07:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:07:01Z",
+  "last_status": "ok",
+  "name": "Paris City Vision",
+  "no_rate_count": 0
  },
  "park-hotel-group": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:07:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-22T00:07:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:07:37Z",
+  "last_status": "ok",
+  "name": "Park Hotel Group",
+  "no_rate_count": 0
  },
  "parken-und-fliegen": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:08:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T00:08:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:08:12Z",
+  "last_status": "ok",
+  "name": "Parken und Fliegen",
+  "no_rate_count": 0
  },
  "parship": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:08:47Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 25.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-22T00:08:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:08:47Z",
+  "last_status": "ok",
+  "name": "Parship",
+  "no_rate_count": 0
  },
  "party": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:09:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Marktplatz",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T00:09:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:09:23Z",
+  "last_status": "ok",
+  "name": "Party",
+  "no_rate_count": 0
  },
  "path-social": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:09:58Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Online Lernen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T00:09:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:09:58Z",
+  "last_status": "ok",
+  "name": "Path Social",
+  "no_rate_count": 0
  },
  "patriziapepe": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:10:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T00:10:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:10:34Z",
+  "last_status": "ok",
+  "name": "Patrizia Pepe",
+  "no_rate_count": 0
  },
  "paul-valentine": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:11:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T00:11:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:11:09Z",
+  "last_status": "ok",
+  "name": "Paul Valentine",
+  "no_rate_count": 0
  },
  "payone": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:11:43Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 90.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 90.0
+   }
+  },
+  "current_since": "2026-12-22T00:11:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:11:43Z",
+  "last_status": "ok",
+  "name": "PAYONE",
+  "no_rate_count": 0
  },
  "pepejeans": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:12:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T00:12:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:12:18Z",
+  "last_status": "ok",
+  "name": "Pepe Jeans",
+  "no_rate_count": 0
  },
  "perfumesclub": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:12:53Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.5
+  },
+  "category": "Kosmetika",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-22T00:12:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:12:53Z",
+  "last_status": "ok",
+  "name": "Perfume's Club",
+  "no_rate_count": 0
  },
  "peter-hahn": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:13:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T00:13:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:13:28Z",
+  "last_status": "ok",
+  "name": "Peter Hahn",
+  "no_rate_count": 0
  },
  "petotal": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:14:02Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Haustiere",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T00:14:02Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:14:02Z",
+  "last_status": "ok",
+  "name": "petotal",
+  "no_rate_count": 0
  },
  "petshop24": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T00:14:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Haustiere",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T00:14:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T00:14:38Z",
+  "last_status": "ok",
+  "name": "Petshop24",
+  "no_rate_count": 0
  },
  "pflanzenkolle": {
   "first_seen": "2026-12-21T03:40:02Z"
@@ -21381,7 +22242,51 @@
   "first_seen": "2026-12-21T03:40:02Z"
  },
  "samsung": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-21T23:50:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   },
+   "tiers": [
+    {
+     "label": "Auf valide Bestellungen aus der Kategorie TV",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     }
+    },
+    {
+     "label": "Auf valide Bestellungen aus der Kategorie Mobil",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     }
+    },
+    {
+     "label": "Auf valide Bestellungen aus der Kategorie Home Appliance",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-21T23:50:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-21T23:50:43Z",
+  "last_status": "ok",
+  "name": "Samsung",
+  "no_rate_count": 0
  },
  "sandisk": {
   "first_seen": "2026-12-21T03:40:02Z"
@@ -22030,18 +22935,18 @@
    "value": 18.0
   },
   "category": "Reisen",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 18.0
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-21T03:48:30Z",
+  "current_since": "2026-12-21T23:48:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-21T03:48:30Z",
+  "last_checked": "2026-12-21T23:48:58Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
