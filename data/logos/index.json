@@ -18347,6 +18347,129 @@
    "www.carhartt.com 200"
   ]
  },
+ "carid": {
+  "checked": "2026-12-22T14:11:02Z",
+  "name": "CARiD",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.carid.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "cariloha": {
+  "checked": "2026-12-22T14:11:06Z",
+  "domain": "cariloha.com",
+  "file": "cariloha.png",
+  "name": "Cariloha",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cariloha.com 200"
+  ]
+ },
+ "caringcrystals": {
+  "checked": "2026-12-22T14:11:18Z",
+  "domain": "www.caringcrystals.com",
+  "name": "Caring Crystals",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.caringcrystals.com.sg 0",
+   "caringcrystals.com.sg 0",
+   "www.caringcrystals.sg 0",
+   "caringcrystals.sg 0",
+   "www.caringcrystals.com 200"
+  ],
+  "why": "no icon"
+ },
+ "carla": {
+  "checked": "2026-12-22T14:11:26Z",
+  "domain": "carla.com",
+  "file": "carla.png",
+  "name": "Carla",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carla.com 0",
+   "carla.com 200"
+  ]
+ },
+ "carlazampatti": {
+  "checked": "2026-12-22T14:11:30Z",
+  "domain": "www.carlazampatti.com.au",
+  "file": "carlazampatti.png",
+  "name": "Carla Zampatti",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carlazampatti.com.au 200"
+  ]
+ },
+ "carloine": {
+  "checked": "2026-12-22T14:11:34Z",
+  "name": "Carloine \u5361\u863f\u7433",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.carloine.com 0",
+   "carloine.com 0"
+  ],
+  "why": "no site found"
+ },
+ "carlsgolfland": {
+  "checked": "2026-12-22T14:11:37Z",
+  "domain": "www.carlsgolfland.com",
+  "file": "carlsgolfland.png",
+  "name": "Carl's Golfland",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carlsgolfland.com 200"
+  ]
+ },
+ "carluex": {
+  "checked": "2026-12-22T14:11:40Z",
+  "domain": "www.carluex.com",
+  "file": "carluex.jpg",
+  "name": "Carluex",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carluex.com 200"
+  ]
+ },
+ "carmatsculture": {
+  "checked": "2026-12-22T14:11:44Z",
+  "domain": "www.carmatsculture.com.au",
+  "file": "carmatsculture.jpg",
+  "name": "CarMatsCulture",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carmatsculture.com.au 200"
+  ]
+ },
+ "carmellimocom": {
+  "checked": "2026-12-22T14:11:54Z",
+  "name": "CarmelLimo.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.carmellimo.com 200 other",
+   "www.carmellimocom.com 0",
+   "carmellimocom.com 0",
+   "www.carmellimo-com.com 0",
+   "carmellimo-com.com 0"
+  ],
+  "why": "no site found"
+ },
  "carmensol": {
   "checked": "2026-12-21T11:57:41Z",
   "domain": "carmensol.com",
@@ -18357,6 +18480,65 @@
   "status": "ok",
   "tried": [
    "www.carmensol.com 200"
+  ]
+ },
+ "carmodsaustralia": {
+  "checked": "2026-12-22T14:13:14Z",
+  "name": "Car Mods Australia",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.carmods.com.au 0",
+   "carmods.com.au 0",
+   "www.carmods.com 0",
+   "carmods.com 0",
+   "www.car-mods.com.au 0",
+   "car-mods.com.au 0",
+   "www.car-mods.com 404"
+  ],
+  "why": "no site found"
+ },
+ "carmore": {
+  "checked": "2026-12-22T14:13:14Z",
+  "name": "\uce74\ubaa8\uc544 (Carmore)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "carnivoreclub": {
+  "checked": "2026-12-22T14:13:19Z",
+  "domain": "carnivoreclub.com",
+  "file": "carnivoreclub.png",
+  "name": "Carnivore Club",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carnivoreclub.com 200"
+  ]
+ },
+ "carolina": {
+  "checked": "2026-12-22T14:13:20Z",
+  "name": "Carolina",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.carolina.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "carolinalifestyle": {
+  "checked": "2026-12-22T14:13:29Z",
+  "domain": "carolinalifestyle.com",
+  "file": "carolinalifestyle.png",
+  "name": "Carolina Lifestyle",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carolinalifestyle.com.au 0",
+   "carolinalifestyle.com.au 200"
   ]
  },
  "carouselchecks": {
@@ -18371,6 +18553,111 @@
    "www.carouselchecks.com 200"
   ]
  },
+ "carpartgo": {
+  "checked": "2026-12-22T14:13:29Z",
+  "name": "\u8eca\u767e\u8cfc (CARPARTGO)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "carpartscom": {
+  "checked": "2026-12-22T14:13:34Z",
+  "domain": "www.carparts.com",
+  "file": "carpartscom.png",
+  "name": "CarParts.com",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carparts.com 200"
+  ]
+ },
+ "carput": {
+  "checked": "2026-12-22T14:13:36Z",
+  "name": "Carput",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.carput.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "carreratoys": {
+  "checked": "2026-12-22T14:13:47Z",
+  "name": "Carrera Toys",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.carreratoys.com 0",
+   "carreratoys.com 0",
+   "www.carrera-toys.com 200 other",
+   "www.carrera.com 0",
+   "carrera.com 0"
+  ],
+  "why": "no site found"
+ },
+ "carrieelizabeth": {
+  "checked": "2026-12-22T14:13:57Z",
+  "domain": "carrieelizabeth.com",
+  "name": "Carrie Elizabeth",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.carrieelizabeth.com.au 0",
+   "carrieelizabeth.com.au 0",
+   "www.carrieelizabeth.com 200"
+  ],
+  "why": "no icon"
+ },
+ "carriekjewellery": {
+  "checked": "2026-12-22T14:14:31Z",
+  "name": "Carrie K Jewellery",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.carriekjewellery.com.sg 0",
+   "carriekjewellery.com.sg 0",
+   "www.carriekjewellery.sg 0",
+   "carriekjewellery.sg 0",
+   "www.carriekjewellery.com 0",
+   "carriekjewellery.com 0",
+   "www.carrie-k-jewellery.com.sg 0",
+   "carrie-k-jewellery.com.sg 0",
+   "www.carrie-k-jewellery.sg 0",
+   "carrie-k-jewellery.sg 0",
+   "www.carrie-k-jewellery.com 0",
+   "carrie-k-jewellery.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "carrislabelle": {
+  "checked": "2026-12-22T14:14:46Z",
+  "domain": "www.carrislabelle.com",
+  "file": "carrislabelle.png",
+  "name": "Carrislabelle",
+  "px": 169,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carrislabelle.com.sg 0",
+   "carrislabelle.com.sg 0",
+   "www.carrislabelle.sg 0",
+   "carrislabelle.sg 0",
+   "www.carrislabelle.com 200"
+  ]
+ },
+ "cars24": {
+  "checked": "2026-12-22T14:14:53Z",
+  "domain": "www.cars24.com.au",
+  "file": "cars24.svg",
+  "name": "Cars24",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cars24.com.au 200"
+  ]
+ },
  "carters": {
   "checked": "2026-12-21T10:59:04Z",
   "name": "Carter's",
@@ -18383,6 +18670,36 @@
    "www.carter.com robots"
   ],
   "why": "store site refused"
+ },
+ "carvertical": {
+  "checked": "2026-12-22T14:14:56Z",
+  "domain": "www.carvertical.com",
+  "file": "carvertical.ico",
+  "name": "carVertical",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carvertical.com 200"
+  ]
+ },
+ "casaandina": {
+  "checked": "2026-12-22T14:15:13Z",
+  "domain": "www.casa-andina.com",
+  "file": "casaandina.png",
+  "name": "Casa Andina",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.casaandina.com.au 0",
+   "casaandina.com.au 0",
+   "www.casaandina.com 0",
+   "casaandina.com 0",
+   "www.casa-andina.com.au 0",
+   "casa-andina.com.au 0",
+   "www.casa-andina.com 200"
+  ]
  },
  "casablanca": {
   "checked": "2026-12-21T11:57:57Z",
@@ -18411,6 +18728,122 @@
    "www.casadei.com 200"
   ]
  },
+ "casademontecristo": {
+  "checked": "2026-12-22T14:15:24Z",
+  "name": "Casa de Montecristo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.casademontecristo.com 200 other",
+   "www.casa-de-montecristo.com 0",
+   "casa-de-montecristo.com 0",
+   "www.casade.com 0",
+   "casade.com 0"
+  ],
+  "why": "no site found"
+ },
+ "casaemma": {
+  "checked": "2026-12-22T14:16:06Z",
+  "name": "Casa Emma",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.casaemma.com 0",
+   "casaemma.com 0",
+   "www.casa-emma.com 0",
+   "casa-emma.com 0"
+  ],
+  "why": "no site found"
+ },
+ "casall": {
+  "checked": "2026-12-22T14:16:10Z",
+  "domain": "www.casall.com",
+  "file": "casall.png",
+  "name": "Casall",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.casall.com 200"
+  ]
+ },
+ "casamoda": {
+  "checked": "2026-12-22T14:16:13Z",
+  "domain": "www.casamoda.com",
+  "file": "casamoda.png",
+  "name": "CASAMODA",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.casamoda.com 200"
+  ]
+ },
+ "casamoro": {
+  "checked": "2026-12-22T14:16:20Z",
+  "name": "Casa Moro",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.casamoro.com 403",
+   "www.casa-moro.com 0",
+   "casa-moro.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "casashares": {
+  "checked": "2026-12-22T14:17:00Z",
+  "name": "Casa Shares",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.casashares.com 0",
+   "casashares.com 0",
+   "www.casa-shares.com 0",
+   "casa-shares.com 0"
+  ],
+  "why": "no site found"
+ },
+ "caseable": {
+  "checked": "2026-12-22T14:17:10Z",
+  "domain": "caseable.com",
+  "file": "caseable.png",
+  "name": "caseable",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.caseable.co.nz 0",
+   "caseable.co.nz 0",
+   "www.caseable.com 200"
+  ]
+ },
+ "caseclub": {
+  "checked": "2026-12-22T14:17:15Z",
+  "domain": "www.caseclub.com",
+  "file": "caseclub.png",
+  "name": "Case Club",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.caseclub.com 200"
+  ]
+ },
+ "casefactorie": {
+  "checked": "2026-12-22T14:17:24Z",
+  "name": "Casefactorie",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.casefactorie.com.sg 0",
+   "casefactorie.com.sg 0",
+   "www.casefactorie.sg 0",
+   "casefactorie.sg 0",
+   "www.casefactorie.com robots"
+  ],
+  "why": "store site refused"
+ },
  "casemate": {
   "checked": "2026-12-21T10:59:10Z",
   "domain": "www.casemate.com",
@@ -18437,6 +18870,18 @@
    "www.casetify.com 200"
   ]
  },
+ "caseystoys": {
+  "checked": "2026-12-22T14:17:31Z",
+  "domain": "www.caseystoys.com.au",
+  "file": "caseystoys.png",
+  "name": "Casey's Toys",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.caseystoys.com.au 200"
+  ]
+ },
  "cashbackpromocodesvouchers": {
   "checked": "2026-12-21T03:09:52Z",
   "name": "Cashback, Promo Codes + Vouchers",
@@ -18457,6 +18902,16 @@
    "www.cashback.com.sg 0"
   ],
   "why": "no site found"
+ },
+ "casio": {
+  "checked": "2026-12-22T14:17:33Z",
+  "name": "Casio",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.casio.com 403"
+  ],
+  "why": "store site refused"
  },
  "casper": {
   "checked": "2026-12-21T11:58:06Z",
@@ -18482,6 +18937,66 @@
    "www.castlery.com.au 200"
   ]
  },
+ "castore": {
+  "checked": "2026-12-22T14:17:43Z",
+  "domain": "castore.com",
+  "file": "castore.png",
+  "name": "Castore",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.castore.com.au 0",
+   "castore.com.au 0",
+   "www.castore.com 200"
+  ]
+ },
+ "catalo": {
+  "checked": "2026-12-22T14:17:46Z",
+  "domain": "www.catalo.com",
+  "file": "catalo.png",
+  "name": "CATALO \u5bb6\u5f97\u8def",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.catalo.com 200"
+  ]
+ },
+ "catalog": {
+  "checked": "2026-12-22T14:17:49Z",
+  "name": "Catalog",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.catalog.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "catalogfavorites": {
+  "checked": "2026-12-22T14:17:55Z",
+  "name": "Catalog Favorites",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.catalogfavorites.com robots",
+   "www.catalog-favorites.com 0",
+   "catalog-favorites.com 0",
+   "www.catalog.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "catbird": {
+  "checked": "2026-12-22T14:18:31Z",
+  "name": "Catbird",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.catbird.com 0",
+   "catbird.com 0"
+  ],
+  "why": "no site found"
+ },
  "catfootwear": {
   "checked": "2026-12-21T11:58:17Z",
   "domain": "www.catfootwear.com",
@@ -18492,6 +19007,119 @@
   "status": "ok",
   "tried": [
    "www.catfootwear.com 200"
+  ]
+ },
+ "cathaycineplexes": {
+  "checked": "2026-12-22T14:18:59Z",
+  "domain": "cathay.com.sg",
+  "file": "cathaycineplexes.ico",
+  "name": "Cathay Cineplexes",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cathaycineplexes.com.sg 0",
+   "cathaycineplexes.com.sg 0",
+   "www.cathaycineplexes.sg 0",
+   "cathaycineplexes.sg 0",
+   "www.cathaycineplexes.com 200 other",
+   "www.cathay-cineplexes.com.sg 0",
+   "cathay-cineplexes.com.sg 0",
+   "www.cathay-cineplexes.sg 0",
+   "cathay-cineplexes.sg 0",
+   "www.cathay-cineplexes.com 0",
+   "cathay-cineplexes.com 0",
+   "www.cathay.com.sg 200"
+  ]
+ },
+ "cathaypacific": {
+  "checked": "2026-12-22T14:20:22Z",
+  "name": "Cathay Pacific",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cathaypacific.com.au 0",
+   "cathaypacific.com.au 0",
+   "www.cathaypacific.com 0",
+   "cathaypacific.com 0",
+   "www.cathay-pacific.com.au 0",
+   "cathay-pacific.com.au 0",
+   "www.cathay-pacific.com 0",
+   "cathay-pacific.com 0",
+   "www.cathay.com.au 530"
+  ],
+  "why": "store site answered 530"
+ },
+ "cathaypacificairways": {
+  "checked": "2026-12-22T14:21:05Z",
+  "name": "Cathay Pacific Airways",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cathaypacificairways.com 0",
+   "cathaypacificairways.com 0",
+   "www.cathay-pacific-airways.com 0",
+   "cathay-pacific-airways.com 0",
+   "www.cathaypacific.com 0",
+   "cathaypacific.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cathkidston": {
+  "checked": "2026-12-22T14:21:08Z",
+  "name": "Cath Kidston",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cathkidston.com robots",
+   "www.cath-kidston.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "catlink": {
+  "checked": "2026-12-22T14:21:10Z",
+  "name": "Catlink",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.catlink.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "catofashions": {
+  "checked": "2026-12-22T14:21:15Z",
+  "name": "Cato Fashions",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.catofashions.com robots",
+   "www.cato-fashions.com 0",
+   "cato-fashions.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "catsgarage": {
+  "checked": "2026-12-22T14:21:20Z",
+  "domain": "catsgarage.com.sg",
+  "file": "catsgarage.jpg",
+  "name": "CATS GARAGE",
+  "px": 960,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.catsgarage.com.sg 200"
+  ]
+ },
+ "catsplay": {
+  "checked": "2026-12-22T14:21:24Z",
+  "domain": "www.catsplay.com",
+  "file": "catsplay.png",
+  "name": "Cats Play",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.catsplay.com 200"
   ]
  },
  "caudalie": {
@@ -18516,6 +19144,81 @@
   ],
   "why": "store site refused"
  },
+ "caw": {
+  "checked": "2026-12-22T14:21:28Z",
+  "domain": "caw.com",
+  "file": "caw.png",
+  "name": "Caw\u00f6",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.caw.com 200"
+  ]
+ },
+ "cbcrabcakescom": {
+  "checked": "2026-12-22T14:21:39Z",
+  "name": "CBCrabCakes.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cbcrabcakes.com 200 other",
+   "www.cbcrabcakescom.com 0",
+   "cbcrabcakescom.com 0",
+   "www.cbcrabcakes-com.com 0",
+   "cbcrabcakes-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cbdforlife": {
+  "checked": "2026-12-22T14:21:47Z",
+  "name": "CBD For Life",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cbdforlife.com 200 other",
+   "www.cbd-for-life.com 0",
+   "cbd-for-life.com 0",
+   "www.cbdfor.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "cbdmall": {
+  "checked": "2026-12-22T14:21:52Z",
+  "domain": "www.cbdmall.com",
+  "file": "cbdmall.png",
+  "name": "CBD Mall",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cbdmall.com 200"
+  ]
+ },
+ "cbdmd": {
+  "checked": "2026-12-22T14:21:55Z",
+  "domain": "www.cbdmd.com",
+  "file": "cbdmd.png",
+  "name": "cbdMD",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cbdmd.com 200"
+  ]
+ },
+ "cberries": {
+  "checked": "2026-12-22T14:22:01Z",
+  "name": "C-Berries",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cberries.com 403",
+   "www.c-berries.com 0",
+   "c-berries.com 0"
+  ],
+  "why": "store site refused"
+ },
  "ccba": {
   "checked": "2026-12-21T11:59:08Z",
   "name": "CCBA\u300c\u4f4e\u606f\u6e05\u300d\u7d50\u9918\u8f49\u6236\u8a08\u756b",
@@ -18526,6 +19229,18 @@
    "ccba.com 0"
   ],
   "why": "no site found"
+ },
+ "ccell": {
+  "checked": "2026-12-22T14:22:05Z",
+  "domain": "www.ccell.com",
+  "file": "ccell.png",
+  "name": "CCELL",
+  "px": 300,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ccell.com 200"
+  ]
  },
  "ccleaner": {
   "checked": "2026-12-21T10:59:16Z",
@@ -18574,6 +19289,42 @@
   ],
   "why": "store site refused"
  },
+ "cdon": {
+  "checked": "2026-12-22T14:22:10Z",
+  "domain": "cdon.se",
+  "file": "cdon.png",
+  "name": "CDON",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cdon.com 200"
+  ]
+ },
+ "ce4less": {
+  "checked": "2026-12-22T14:22:24Z",
+  "domain": "ce4less.com",
+  "file": "ce4less.png",
+  "name": "CE4Less",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ce4less.com 200"
+  ]
+ },
+ "cecil": {
+  "checked": "2026-12-22T14:22:31Z",
+  "domain": "www.cecil.de",
+  "file": "cecil.png",
+  "name": "CECIL",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cecil.com 200"
+  ]
+ },
  "celebrationbox": {
   "checked": "2026-12-20T17:08:22Z",
   "domain": "www.celebrationbox.co.nz",
@@ -18581,6 +19332,59 @@
   "name": "Celebration Box",
   "px": 32,
   "status": "ok"
+ },
+ "celebritycruises": {
+  "checked": "2026-12-22T14:22:34Z",
+  "name": "Celebrity Cruises",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.celebritycruises.com robots",
+   "www.celebrity-cruises.com robots",
+   "www.celebrity.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "celestyalcruises": {
+  "checked": "2026-12-22T14:22:39Z",
+  "domain": "celestyal.com",
+  "name": "Celestyal Cruises",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.celestyalcruises.com 200"
+  ],
+  "why": "no icon"
+ },
+ "cellarsau": {
+  "checked": "2026-12-22T14:22:41Z",
+  "name": "Cellars AU",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cellars.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "cellexir": {
+  "checked": "2026-12-22T14:22:43Z",
+  "name": "Cellexir",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cellexir.com 404"
+  ],
+  "why": "no site found"
+ },
+ "cellini": {
+  "checked": "2026-12-22T14:22:44Z",
+  "name": "Cellini",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cellini.com robots"
+  ],
+  "why": "store site refused"
  },
  "cellucor": {
   "checked": "2026-12-21T11:59:23Z",
@@ -18592,6 +19396,142 @@
   "status": "ok",
   "tried": [
    "www.cellucor.com 200"
+  ]
+ },
+ "celyndaco": {
+  "checked": "2026-12-22T14:22:56Z",
+  "name": "Celynda & Co",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.celyndaandco.com 0",
+   "celyndaandco.com 0",
+   "www.celynda-and-co.com 0",
+   "celynda-and-co.com 0",
+   "www.celyndaand.com 0",
+   "celyndaand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "centarahotelsresorts": {
+  "checked": "2026-12-22T14:23:04Z",
+  "domain": "www.centarahotelsandresorts.com",
+  "name": "Centara Hotels & Resorts",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.centarahotelsandresorts.co.nz 0",
+   "centarahotelsandresorts.co.nz 0",
+   "www.centarahotelsandresorts.com 200"
+  ],
+  "why": "no icon"
+ },
+ "centerforveinrestoration": {
+  "checked": "2026-12-22T14:24:01Z",
+  "domain": "www.centerforvein.com",
+  "file": "centerforveinrestoration.png",
+  "name": "Center for Vein Restoration",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.centerforveinrestoration.com.au 0",
+   "centerforveinrestoration.com.au 0",
+   "www.centerforveinrestoration.com 0",
+   "centerforveinrestoration.com 0",
+   "www.center-for-vein-restoration.com.au 0",
+   "center-for-vein-restoration.com.au 0",
+   "www.center-for-vein-restoration.com 0",
+   "center-for-vein-restoration.com 0",
+   "www.centerforvein.com.au 0",
+   "centerforvein.com.au 0",
+   "www.centerforvein.com 200"
+  ]
+ },
+ "central": {
+  "checked": "2026-12-22T14:24:04Z",
+  "domain": "www.central.com",
+  "file": "central.png",
+  "name": "Central",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.central.com 200"
+  ]
+ },
+ "centurylink": {
+  "checked": "2026-12-22T14:24:09Z",
+  "name": "CenturyLink",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.centurylink.com 0",
+   "centurylink.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cerebelly": {
+  "checked": "2026-12-22T14:24:13Z",
+  "domain": "cerebelly.com",
+  "file": "cerebelly.png",
+  "name": "Cerebelly",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cerebelly.com 200"
+  ]
+ },
+ "ceremonia": {
+  "checked": "2026-12-22T14:24:18Z",
+  "domain": "ceremonia.com",
+  "file": "ceremonia.png",
+  "name": "Ceremonia",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ceremonia.com 200"
+  ]
+ },
+ "certifiedpiedmontese": {
+  "checked": "2026-12-22T14:24:32Z",
+  "name": "Certified Piedmontese",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.certifiedpiedmontese.com 0",
+   "certifiedpiedmontese.com 0",
+   "www.certified-piedmontese.com 0",
+   "certified-piedmontese.com 0",
+   "www.certified.com 0",
+   "certified.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "cestnormal": {
+  "checked": "2026-12-22T14:24:37Z",
+  "domain": "cestnormal.com",
+  "file": "cestnormal.png",
+  "name": "cest normal",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cestnormal.com 200"
+  ]
+ },
+ "cgocotton": {
+  "checked": "2026-12-22T14:24:42Z",
+  "domain": "cgocotton.com",
+  "file": "cgocotton.jpg",
+  "name": "CGO Cotton",
+  "px": 60,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cgocotton.com 200"
   ]
  },
  "champion": {
@@ -33844,6 +34784,18 @@
   ],
   "why": "no site found"
  },
+ "thrivemarket": {
+  "checked": "2026-12-22T14:09:44Z",
+  "domain": "thrivemarket.com",
+  "file": "thrivemarket.ico",
+  "name": "Thrive Market",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thrivemarket.com 200"
+  ]
+ },
  "tibber": {
   "checked": "2026-12-22T05:57:11Z",
   "domain": "tibber.com:443",
@@ -33886,6 +34838,18 @@
    "www.ticketnetwork.com robots"
   ],
   "why": "store site refused"
+ },
+ "ticketsmarter": {
+  "checked": "2026-12-22T14:09:48Z",
+  "domain": "www.ticketsmarter.com",
+  "file": "ticketsmarter.png",
+  "name": "TicketSmarter",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ticketsmarter.com 200"
+  ]
  },
  "ticombo": {
   "checked": "2026-12-21T17:03:54Z",
@@ -33981,6 +34945,18 @@
   ],
   "why": "store site answered 468"
  },
+ "timex": {
+  "checked": "2026-12-22T14:09:53Z",
+  "domain": "timex.com",
+  "file": "timex.png",
+  "name": "Timex",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.timex.com 200"
+  ]
+ },
  "tineco": {
   "checked": "2026-12-21T06:09:28Z",
   "name": "Tineco",
@@ -34011,6 +34987,18 @@
   ],
   "why": "no icon"
  },
+ "tireseasy": {
+  "checked": "2026-12-22T14:09:57Z",
+  "domain": "www.tires-easy.com",
+  "file": "tireseasy.ico",
+  "name": "Tires Easy",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tireseasy.com 200"
+  ]
+ },
  "tmall": {
   "checked": "2026-12-21T05:06:11Z",
   "domain": "www.tmall.com",
@@ -34023,6 +35011,36 @@
    "www.tmall.com.au 0",
    "tmall.com.au 0",
    "www.tmall.com 200"
+  ]
+ },
+ "tmobile5ghomeinternet": {
+  "checked": "2026-12-22T14:10:09Z",
+  "name": "T-Mobile 5G Home Internet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tmobile5ghomeinternet.com 0",
+   "tmobile5ghomeinternet.com 0",
+   "www.t-mobile-5g-home-internet.com 0",
+   "t-mobile-5g-home-internet.com 0",
+   "www.tmobile5ghome.com 0",
+   "tmobile5ghome.com 0"
+  ],
+  "why": "no site found"
+ },
+ "tmobilefiber": {
+  "checked": "2026-12-22T14:10:20Z",
+  "domain": "www.t-mobile.com",
+  "file": "tmobilefiber.ico",
+  "name": "T-Mobile Fiber",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tmobilefiber.com 200 other",
+   "www.t-mobile-fiber.com 0",
+   "t-mobile-fiber.com 0",
+   "www.tmobile.com 200"
   ]
  },
  "tommyhilfiger": {
@@ -34067,6 +35085,19 @@
   "tried": [
    "www.totalgym.com 200"
   ]
+ },
+ "totalwine": {
+  "checked": "2026-12-22T14:10:31Z",
+  "name": "Total Wine",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.totalwine.com 403",
+   "www.total-wine.com 0",
+   "total-wine.com 0",
+   "www.total.com 403"
+  ],
+  "why": "store site refused"
  },
  "tottenhamhotspur": {
   "checked": "2026-12-21T06:09:38Z",
@@ -34179,6 +35210,17 @@
   ],
   "why": "no site found"
  },
+ "travismathew": {
+  "checked": "2026-12-22T14:10:36Z",
+  "domain": "travismathew.com",
+  "file": "travismathew.svg",
+  "name": "TravisMathew",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.travismathew.com 200"
+  ]
+ },
  "trendmicro": {
   "checked": "2026-12-20T21:55:58Z",
   "domain": "www.trendmicro.com",
@@ -34187,6 +35229,18 @@
   "px": 48,
   "rule": 2,
   "status": "ok"
+ },
+ "tribesigns": {
+  "checked": "2026-12-22T14:10:41Z",
+  "domain": "tribesigns.com",
+  "file": "tribesigns.png",
+  "name": "Tribesigns",
+  "px": 160,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tribesigns.com 200"
+  ]
  },
  "tripadvisor": {
   "checked": "2026-12-20T23:03:49Z",
@@ -34244,6 +35298,33 @@
   ],
   "why": "store site closed to robots"
  },
+ "trueclassictees": {
+  "checked": "2026-12-22T14:10:53Z",
+  "domain": "www.trueclassictees.com",
+  "file": "trueclassictees.png",
+  "name": "True Classic Tees",
+  "px": 250,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.trueclassictees.com 200 other",
+   "www.true-classic-tees.com 0",
+   "true-classic-tees.com 0",
+   "www.trueclassic.com 200"
+  ]
+ },
+ "truniagen": {
+  "checked": "2026-12-22T14:10:56Z",
+  "domain": "www.truniagen.com",
+  "file": "truniagen.jpg",
+  "name": "Tru Niagen",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.truniagen.com 200"
+  ]
+ },
  "ttline": {
   "checked": "2026-12-22T05:57:27Z",
   "name": "TT-Line",
@@ -34254,6 +35335,17 @@
    "www.tt-line.com robots"
   ],
   "why": "store site refused"
+ },
+ "tuftpaw": {
+  "checked": "2026-12-22T14:11:00Z",
+  "domain": "www.tuftandpaw.com",
+  "file": "tuftpaw.svg",
+  "name": "Tuft & Paw",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tuftandpaw.com 200"
+  ]
  },
  "tuicruises": {
   "checked": "2026-12-22T07:14:44Z",
