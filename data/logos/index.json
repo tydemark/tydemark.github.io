@@ -19534,6 +19534,81 @@
    "www.cgocotton.com 200"
   ]
  },
+ "chacha": {
+  "checked": "2026-12-22T15:01:33Z",
+  "name": "CHA CHA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chacha.com 0",
+   "chacha.com 0",
+   "www.cha-cha.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "chaco": {
+  "checked": "2026-12-22T15:01:38Z",
+  "domain": "www.chacos.com",
+  "file": "chaco.png",
+  "name": "Chaco",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chaco.com 200"
+  ]
+ },
+ "chadwicks": {
+  "checked": "2026-12-22T15:01:45Z",
+  "domain": "www.chadwicks.com",
+  "file": "chadwicks.gif",
+  "name": "Chadwicks",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chadwicks.com 200"
+  ]
+ },
+ "chagee": {
+  "checked": "2026-12-22T15:01:52Z",
+  "domain": "www.chagee.com.sg",
+  "file": "chagee.ico",
+  "name": "CHAGEE",
+  "px": 128,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chagee.com.sg 200"
+  ]
+ },
+ "chairkingbackyardstore": {
+  "checked": "2026-12-22T15:02:04Z",
+  "domain": "chairking.com",
+  "file": "chairkingbackyardstore.png",
+  "name": "Chair King Backyard Store",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chairkingbackyard.com 0",
+   "chairkingbackyard.com 0",
+   "www.chair-king-backyard.com 0",
+   "chair-king-backyard.com 0",
+   "www.chairking.com 200"
+  ]
+ },
+ "chairorigin": {
+  "checked": "2026-12-22T15:02:08Z",
+  "name": "ChairOrigin",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chairorigin.com 0",
+   "chairorigin.com 0"
+  ],
+  "why": "no site found"
+ },
  "champion": {
   "checked": "2026-12-21T03:10:33Z",
   "domain": "sites.google.com",
@@ -19544,6 +19619,67 @@
   "status": "ok",
   "tried": [
    "www.champion.co.nz 200"
+  ]
+ },
+ "champssports": {
+  "checked": "2026-12-22T15:02:13Z",
+  "domain": "www.champssports.com",
+  "file": "champssports.png",
+  "name": "Champs Sports",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.champssports.com 200"
+  ]
+ },
+ "chanalaihotelsandresorts": {
+  "checked": "2026-12-22T15:02:39Z",
+  "name": "Chanalai Hotels and Resorts",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chanalaihotelsandresorts.com.au 0",
+   "chanalaihotelsandresorts.com.au 0",
+   "www.chanalaihotelsandresorts.com 0",
+   "chanalaihotelsandresorts.com 0",
+   "www.chanalai-hotels-and-resorts.com.au 0",
+   "chanalai-hotels-and-resorts.com.au 0",
+   "www.chanalai-hotels-and-resorts.com 0",
+   "chanalai-hotels-and-resorts.com 0",
+   "www.chanalaihotelsand.com.au 0",
+   "chanalaihotelsand.com.au 0",
+   "www.chanalaihotelsand.com 0",
+   "chanalaihotelsand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "changegroup": {
+  "checked": "2026-12-22T15:02:47Z",
+  "domain": "corp.changegroup.com",
+  "file": "changegroup.ico",
+  "name": "Changegroup",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.changegroup.com 200"
+  ]
+ },
+ "changelingerie": {
+  "checked": "2026-12-22T15:03:04Z",
+  "domain": "www.change.com",
+  "file": "changelingerie.ico",
+  "name": "CHANGE Lingerie",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.changelingerie.com 0",
+   "changelingerie.com 0",
+   "www.change-lingerie.com 0",
+   "change-lingerie.com 0",
+   "www.change.com 200"
   ]
  },
  "chantecaille": {
@@ -19580,6 +19716,30 @@
    "www.chappywrap.com 200"
   ]
  },
+ "charbroil": {
+  "checked": "2026-12-22T15:03:08Z",
+  "domain": "www.charbroil.com",
+  "file": "charbroil.png",
+  "name": "Char-Broil",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.charbroil.com 200"
+  ]
+ },
+ "charlescolvard": {
+  "checked": "2026-12-22T15:03:13Z",
+  "domain": "www.charlesandcolvard.com",
+  "file": "charlescolvard.png",
+  "name": "Charles & Colvard",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.charlesandcolvard.com 200"
+  ]
+ },
  "charleskeith": {
   "checked": "2026-12-20T23:52:43Z",
   "name": "Charles & Keith",
@@ -19610,6 +19770,35 @@
   "rule": 2,
   "status": "ok"
  },
+ "charlielolas": {
+  "checked": "2026-12-22T15:03:26Z",
+  "name": "Charlie & Lola's",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.charlieandlolas.com 0",
+   "charlieandlolas.com 0",
+   "www.charlie-and-lola-s.com 0",
+   "charlie-and-lola-s.com 0",
+   "www.charlieandlola.com 0",
+   "charlieandlola.com 0"
+  ],
+  "why": "no site found"
+ },
+ "charlottestone": {
+  "checked": "2026-12-22T15:03:35Z",
+  "domain": "charlotte-stone.com",
+  "file": "charlottestone.png",
+  "name": "Charlotte Stone",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.charlottestone.com 0",
+   "charlottestone.com 0",
+   "www.charlotte-stone.com 200"
+  ]
+ },
  "charlottetilbury": {
   "checked": "2026-12-21T10:11:50Z",
   "domain": "www.charlottetilbury.com",
@@ -19622,6 +19811,157 @@
    "www.charlottetilbury.com.au 0",
    "charlottetilbury.com.au 0",
    "www.charlottetilbury.com 200"
+  ]
+ },
+ "charlottetilburybeauty": {
+  "checked": "2026-12-22T15:03:51Z",
+  "domain": "www.charlottetilbury.com",
+  "file": "charlottetilburybeauty.png",
+  "name": "Charlotte Tilbury Beauty",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.charlottetilburybeauty.com 0",
+   "charlottetilburybeauty.com 0",
+   "www.charlotte-tilbury-beauty.com 0",
+   "charlotte-tilbury-beauty.com 0",
+   "www.charlottetilbury.com 200"
+  ]
+ },
+ "chaseorganic": {
+  "checked": "2026-12-22T15:03:53Z",
+  "name": "ChaseOrganic \u5929\u7136\u9078\u54c1",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chaseorganic.com 404"
+  ],
+  "why": "no site found"
+ },
+ "chaser": {
+  "checked": "2026-12-22T15:03:56Z",
+  "name": "Chaser",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chaser.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "chatriumhotelsandresidences": {
+  "checked": "2026-12-22T15:04:26Z",
+  "name": "Chatrium Hotels and Residences",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chatriumhotelsandresidences.com.au 0",
+   "chatriumhotelsandresidences.com.au 0",
+   "www.chatriumhotelsandresidences.com 0",
+   "chatriumhotelsandresidences.com 0",
+   "www.chatrium-hotels-and-residences.com.au 0",
+   "chatrium-hotels-and-residences.com.au 0",
+   "www.chatrium-hotels-and-residences.com 0",
+   "chatrium-hotels-and-residences.com 0",
+   "www.chatriumhotelsand.com.au 0",
+   "chatriumhotelsand.com.au 0",
+   "www.chatriumhotelsand.com 0",
+   "chatriumhotelsand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cheak": {
+  "checked": "2026-12-22T15:04:43Z",
+  "domain": "www.cheak.com",
+  "file": "cheak.png",
+  "name": "Cheak",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cheak.com.sg 0",
+   "cheak.com.sg 0",
+   "www.cheak.sg 0",
+   "cheak.sg 0",
+   "www.cheak.com 200"
+  ]
+ },
+ "cheapcaribbeanvacations": {
+  "checked": "2026-12-22T15:04:52Z",
+  "name": "Cheap Caribbean Vacations",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cheapcaribbeanvacations.com 200 other",
+   "www.cheap-caribbean-vacations.com 0",
+   "cheap-caribbean-vacations.com 0",
+   "www.cheapcaribbean.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "cheapcruises": {
+  "checked": "2026-12-22T15:04:56Z",
+  "domain": "www.cheapcruises.com",
+  "file": "cheapcruises.ico",
+  "name": "Cheap Cruises",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cheapcruises.com 200"
+  ]
+ },
+ "cheapenergy": {
+  "checked": "2026-12-22T15:05:37Z",
+  "name": "Cheap Energy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cheapenergy.com 403",
+   "www.cheap-energy.com 200 other",
+   "www.cheap.com 0",
+   "cheap.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "cheapestairportparking": {
+  "checked": "2026-12-22T15:05:47Z",
+  "name": "Cheapest Airport Parking",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cheapestairportparking.com robots",
+   "www.cheapest-airport-parking.com 0",
+   "cheapest-airport-parking.com 0",
+   "www.cheapestairport.com 0",
+   "cheapestairport.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "cheapflightnow": {
+  "checked": "2026-12-22T15:05:57Z",
+  "name": "CheapFlightNow",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cheapflightnow.co.nz 0",
+   "cheapflightnow.co.nz 0",
+   "www.cheapflightnow.com robots",
+   "www.cheapflightnow.nz 0",
+   "cheapflightnow.nz 0"
+  ],
+  "why": "store site refused"
+ },
+ "cheapflightsfares": {
+  "checked": "2026-12-22T15:06:02Z",
+  "domain": "www.cheapflightsfares.com",
+  "file": "cheapflightsfares.ico",
+  "name": "Cheapflightsfares",
+  "px": 20,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cheapflightsfares.com 200"
   ]
  },
  "cheapoair": {
@@ -19669,6 +20009,32 @@
   ],
   "why": "no icon"
  },
+ "check24mietwagen": {
+  "checked": "2026-12-22T15:06:19Z",
+  "domain": "www.check24.de",
+  "file": "check24mietwagen.png",
+  "name": "Check24 Mietwagen",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.check24mietwagen.com 0",
+   "check24mietwagen.com 0",
+   "www.check24-mietwagen.com 0",
+   "check24-mietwagen.com 0",
+   "www.check24.com 200"
+  ]
+ },
+ "check2check": {
+  "checked": "2026-12-22T15:06:22Z",
+  "name": "Check2Check",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.check2check.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "checkmybodyhealth": {
   "checked": "2026-12-21T12:01:36Z",
   "name": "Check My Body Health",
@@ -19689,6 +20055,20 @@
    "checkmybody.co.nz 0"
   ],
   "why": "no site found"
+ },
+ "checkmybodyhealthaustralia": {
+  "checked": "2026-12-22T15:06:32Z",
+  "domain": "uk.checkmybodyhealth.com",
+  "file": "checkmybodyhealthaustralia.png",
+  "name": "Check My Body Health Australia",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.checkmybodyhealth.com.au 0",
+   "checkmybodyhealth.com.au 0",
+   "www.checkmybodyhealth.com 200"
+  ]
  },
  "checksinthemail": {
   "checked": "2026-12-21T12:01:42Z",
@@ -19714,6 +20094,71 @@
    "www.checksunlimited.com 200"
   ]
  },
+ "chefgood": {
+  "checked": "2026-12-22T15:06:54Z",
+  "domain": "chefgood.com.au",
+  "file": "chefgood.ico",
+  "name": "Chefgood",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chefgood.com.au 0",
+   "chefgood.com.au 200"
+  ]
+ },
+ "chefpaw": {
+  "checked": "2026-12-22T15:06:58Z",
+  "domain": "www.chefpaw.com",
+  "file": "chefpaw.png",
+  "name": "ChefPaw",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chefpaw.com 200"
+  ]
+ },
+ "chegginc": {
+  "checked": "2026-12-22T15:08:26Z",
+  "name": "Chegg Inc",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chegginc.com.au 0",
+   "chegginc.com.au 0",
+   "www.chegginc.com 0",
+   "chegginc.com 0",
+   "www.chegg-inc.com.au 0",
+   "chegg-inc.com.au 0",
+   "www.chegg-inc.com 0",
+   "chegg-inc.com 0",
+   "www.chegg.com.au 0",
+   "chegg.com.au 0",
+   "www.chegg.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "chelseamegastore": {
+  "checked": "2026-12-22T15:08:48Z",
+  "domain": "www.chelsea.com",
+  "file": "chelseamegastore.png",
+  "name": "Chelsea Megastore",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chelseamegastore.com.au 0",
+   "chelseamegastore.com.au 0",
+   "www.chelseamegastore.com 403",
+   "www.chelsea-megastore.com.au 0",
+   "chelsea-megastore.com.au 0",
+   "www.chelsea-megastore.com 0",
+   "chelsea-megastore.com 0",
+   "www.chelsea.com.au 200 other",
+   "www.chelsea.com 200"
+  ]
+ },
  "chemicalguys": {
   "checked": "2026-12-21T12:01:51Z",
   "domain": "www.chemicalguys.com",
@@ -19724,6 +20169,18 @@
   "status": "ok",
   "tried": [
    "www.chemicalguys.com 200"
+  ]
+ },
+ "chemistdirect": {
+  "checked": "2026-12-22T15:08:52Z",
+  "domain": "www.chemistdirect.com.au",
+  "file": "chemistdirect.jpg",
+  "name": "Chemist Direct",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chemistdirect.com.au 200"
   ]
  },
  "chemistwarehouse": {
@@ -19747,6 +20204,98 @@
    "www.cherley.com 404"
   ],
   "why": "no site found"
+ },
+ "cherryaffairs": {
+  "checked": "2026-12-22T15:09:01Z",
+  "domain": "www.cherryaffairs.sg",
+  "file": "cherryaffairs.png",
+  "name": "Cherry Affairs",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cherryaffairs.com.sg 0",
+   "cherryaffairs.com.sg 0",
+   "www.cherryaffairs.sg 200"
+  ]
+ },
+ "cherryvintage": {
+  "checked": "2026-12-22T15:09:10Z",
+  "name": "Cherry Vintage",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cherryvintage.com 403",
+   "www.cherry-vintage.com 525",
+   "www.cherry.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "cherubbaby": {
+  "checked": "2026-12-22T15:09:16Z",
+  "domain": "cherubbaby.com.au",
+  "file": "cherubbaby.png",
+  "name": "Cherub Baby",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cherubbaby.com.au 200"
+  ]
+ },
+ "cheryls": {
+  "checked": "2026-12-22T15:09:21Z",
+  "domain": "www.cheryls.com",
+  "file": "cheryls.png",
+  "name": "Cheryl's",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cheryls.com 200"
+  ]
+ },
+ "cherylscookies": {
+  "checked": "2026-12-22T15:10:37Z",
+  "domain": "www.cheryls.com",
+  "file": "cherylscookies.png",
+  "name": "Cheryl's Cookies",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cherylscookies.com 0",
+   "cherylscookies.com 0",
+   "www.cheryl-s-cookies.com 0",
+   "cheryl-s-cookies.com 0",
+   "www.cheryls.com 200"
+  ]
+ },
+ "chesapeakefinefoods": {
+  "checked": "2026-12-22T15:10:50Z",
+  "name": "Chesapeake Fine Foods",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chesapeakefinefoods.com 0",
+   "chesapeakefinefoods.com 0",
+   "www.chesapeake-fine-foods.com 0",
+   "chesapeake-fine-foods.com 0",
+   "www.chesapeakefine.com 0",
+   "chesapeakefine.com 0"
+  ],
+  "why": "no site found"
+ },
+ "chevignon": {
+  "checked": "2026-12-22T15:10:55Z",
+  "domain": "chevignon.com",
+  "file": "chevignon.svg",
+  "name": "Chevignon",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chevignon.com 200"
+  ]
  },
  "chewy": {
   "checked": "2026-12-21T07:44:36Z",
@@ -19785,6 +20334,16 @@
    "www.chicco.com 200"
   ]
  },
+ "chiccoshop": {
+  "checked": "2026-12-22T15:10:58Z",
+  "name": "ChiccoShop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chiccoshop.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "chichilondon": {
   "checked": "2026-12-21T12:02:15Z",
   "name": "Chi Chi London",
@@ -19799,6 +20358,16 @@
   ],
   "why": "store site refused"
  },
+ "chickslifestyle": {
+  "checked": "2026-12-22T15:11:01Z",
+  "name": "ChicksLifeStyle (\u96de\u4ed4\u561c)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chickslifestyle.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "chicme": {
   "checked": "2026-12-21T03:10:41Z",
   "domain": "www.chicme.com",
@@ -19811,6 +20380,18 @@
    "www.chicme.co.nz 0",
    "chicme.co.nz 0",
    "www.chicme.com 200"
+  ]
+ },
+ "chicos": {
+  "checked": "2026-12-22T15:11:05Z",
+  "domain": "www.chicos.com",
+  "file": "chicos.ico",
+  "name": "Chico's",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chicos.com 200"
   ]
  },
  "chiefnutrition": {
@@ -19834,6 +20415,123 @@
    "www.chief-nutrition.nz 0",
    "chief-nutrition.nz 0"
   ]
+ },
+ "chienchitow": {
+  "checked": "2026-12-22T15:11:23Z",
+  "domain": "www.chienchitow.com",
+  "file": "chienchitow.png",
+  "name": "Chien Chi Tow",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chienchitow.com.sg 0",
+   "chienchitow.com.sg 0",
+   "www.chienchitow.sg 0",
+   "chienchitow.sg 0",
+   "www.chienchitow.com 200"
+  ]
+ },
+ "chilimobil": {
+  "checked": "2026-12-22T15:11:28Z",
+  "name": "Chilimobil",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chilimobil.com 0",
+   "chilimobil.com 0"
+  ],
+  "why": "no site found"
+ },
+ "chilishop24": {
+  "checked": "2026-12-22T15:11:39Z",
+  "domain": "www.chili-shop24.com",
+  "file": "chilishop24.png",
+  "name": "Chili-Shop24",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chilishop24.com 0",
+   "chilishop24.com 0",
+   "www.chili-shop24.com 200"
+  ]
+ },
+ "chillsim": {
+  "checked": "2026-12-22T15:11:42Z",
+  "name": "ChillSim",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chillsim.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "chipolo": {
+  "checked": "2026-12-22T15:11:50Z",
+  "domain": "chipolo.net",
+  "file": "chipolo.png",
+  "name": "Chipolo",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chipolo.com 200"
+  ]
+ },
+ "chiropedic": {
+  "checked": "2026-12-22T15:11:53Z",
+  "domain": "www.chiropedic.com.au",
+  "file": "chiropedic.jpg",
+  "name": "Chiropedic",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chiropedic.com.au 200"
+  ]
+ },
+ "chirp": {
+  "checked": "2026-12-22T15:12:30Z",
+  "name": "Chirp",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chirp.com 0",
+   "chirp.com 0"
+  ],
+  "why": "no site found"
+ },
+ "chocolatebellesthe": {
+  "checked": "2026-12-22T15:12:43Z",
+  "domain": "chocolate.com",
+  "file": "chocolatebellesthe.png",
+  "name": "Chocolate Belles (The)",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.chocolatebelles.com 0",
+   "chocolatebelles.com 0",
+   "www.chocolate-belles.com 0",
+   "chocolate-belles.com 0",
+   "www.chocolate.com 200"
+  ]
+ },
+ "chocolatefriends": {
+  "checked": "2026-12-22T15:13:01Z",
+  "name": "Chocolate & Friends",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.chocolateandfriends.com 0",
+   "chocolateandfriends.com 0",
+   "www.chocolate-and-friends.com 0",
+   "chocolate-and-friends.com 0",
+   "www.chocolateand.com 0",
+   "chocolateand.com 403"
+  ],
+  "why": "store site refused"
  },
  "chowsangsang": {
   "checked": "2026-12-21T03:11:47Z",
@@ -35454,6 +36152,20 @@
   ],
   "why": "store site closed to robots"
  },
+ "ufcstore": {
+  "checked": "2026-12-22T14:58:13Z",
+  "domain": "www.ufc.com",
+  "file": "ufcstore.png",
+  "name": "UFC Store",
+  "px": 200,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ufc.com.au 0",
+   "ufc.com.au 0",
+   "www.ufc.com 200"
+  ]
+ },
  "ugg": {
   "checked": "2026-12-21T10:16:19Z",
   "name": "UGG",
@@ -35487,6 +36199,18 @@
    "www.ugreen.com 200"
   ]
  },
+ "ulike": {
+  "checked": "2026-12-22T14:58:17Z",
+  "domain": "www.ulike.com",
+  "file": "ulike.png",
+  "name": "Ulike",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ulike.com 200"
+  ]
+ },
  "ultabeauty": {
   "checked": "2026-12-21T20:52:47Z",
   "domain": "www.ulta.com",
@@ -35497,6 +36221,21 @@
   "status": "ok",
   "tried": [
    "www.ultabeauty.com 200"
+  ]
+ },
+ "ultramobile": {
+  "checked": "2026-12-22T14:58:30Z",
+  "domain": "ultra.com",
+  "file": "ultramobile.png",
+  "name": "Ultra Mobile",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ultramobile.com robots",
+   "www.ultra-mobile.com 0",
+   "ultra-mobile.com 200 other",
+   "www.ultra.com 200"
   ]
  },
  "ultraviolette": {
@@ -35531,6 +36270,18 @@
   "px": 180,
   "status": "ok"
  },
+ "underpar": {
+  "checked": "2026-12-22T14:58:35Z",
+  "domain": "www.underpar.com",
+  "file": "underpar.png",
+  "name": "UnderPar",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.underpar.com 200"
+  ]
+ },
  "unepiece": {
   "checked": "2026-12-21T06:10:15Z",
   "domain": "unepiece.com",
@@ -35559,6 +36310,16 @@
    "www.unice.com 200"
   ]
  },
+ "unifury": {
+  "checked": "2026-12-22T14:58:39Z",
+  "name": "Unifury",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.unifury.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "unionbay": {
   "checked": "2026-12-21T20:52:51Z",
   "domain": "www.unionbay.com",
@@ -35576,6 +36337,31 @@
   "name": "Uniqlo",
   "status": "none"
  },
+ "uniquevintage": {
+  "checked": "2026-12-22T14:58:46Z",
+  "domain": "www.unique-vintage.com",
+  "file": "uniquevintage.png",
+  "name": "Unique Vintage",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.uniquevintage.com 0",
+   "uniquevintage.com 200"
+  ]
+ },
+ "untilgone": {
+  "checked": "2026-12-22T14:58:51Z",
+  "domain": "untilgone.com",
+  "file": "untilgone.ico",
+  "name": "UntilGone",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.untilgone.com 200"
+  ]
+ },
  "untouchedworld": {
   "checked": "2026-12-21T06:10:25Z",
   "domain": "www.untouchedworld.com",
@@ -35590,6 +36376,20 @@
    "www.untouchedworld.com 200"
   ]
  },
+ "uperfect": {
+  "checked": "2026-12-22T14:59:01Z",
+  "domain": "uperfect.com",
+  "file": "uperfect.png",
+  "name": "UPERFECT",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.uperfect.co.nz 0",
+   "uperfect.co.nz 0",
+   "www.uperfect.com 200"
+  ]
+ },
  "uppababy": {
   "checked": "2026-12-21T17:05:05Z",
   "domain": "uppababy.com.au",
@@ -35600,6 +36400,30 @@
    "www.uppababy.com.au 200"
   ],
   "why": "no icon"
+ },
+ "urbanstar": {
+  "checked": "2026-12-22T14:59:06Z",
+  "name": "URBANSTAR",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.urbanstar.com 0",
+   "urbanstar.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ursime": {
+  "checked": "2026-12-22T14:59:15Z",
+  "domain": "www.ursime.com",
+  "file": "ursime.webp",
+  "name": "Ursime",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ursime.com.au 0",
+   "ursime.com.au 0",
+   "www.ursime.com 200"
+  ]
  },
  "vaio": {
   "checked": "2026-12-21T20:52:57Z",
@@ -35663,6 +36487,31 @@
   ],
   "why": "no site found"
  },
+ "vegamour": {
+  "checked": "2026-12-22T14:59:20Z",
+  "domain": "vegamour.com",
+  "file": "vegamour.png",
+  "name": "Vegamour",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.vegamour.com 200"
+  ]
+ },
+ "vegascom": {
+  "checked": "2026-12-22T14:59:29Z",
+  "name": "Vegas.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.vegas.com 200 other",
+   "www.vegascom.com 200 other",
+   "www.vegas-com.com 0",
+   "vegas-com.com 0"
+  ],
+  "why": "no site found"
+ },
  "verabradley": {
   "checked": "2026-12-21T20:53:24Z",
   "domain": "verabradley.com",
@@ -35698,6 +36547,33 @@
   "tried": [
    "www.veritickets.com 200"
   ]
+ },
+ "verizon": {
+  "checked": "2026-12-22T14:59:32Z",
+  "domain": "www.verizon.com",
+  "file": "verizon.ico",
+  "name": "Verizon",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.verizon.com 200"
+  ]
+ },
+ "verizonhomeinternet": {
+  "checked": "2026-12-22T15:00:49Z",
+  "name": "Verizon Home Internet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.verizonhomeinternet.com 0",
+   "verizonhomeinternet.com 0",
+   "www.verizon-home-internet.com 0",
+   "verizon-home-internet.com 0",
+   "www.verizonhome.com 0",
+   "verizonhome.com 0"
+  ],
+  "why": "no site found"
  },
  "vevor": {
   "checked": "2026-12-21T10:16:24Z",
@@ -35743,6 +36619,18 @@
    "www.viator.co.nz 403"
   ],
   "why": "store site answered 403"
+ },
+ "victrola": {
+  "checked": "2026-12-22T15:00:54Z",
+  "domain": "www.victrola.com",
+  "file": "victrola.png",
+  "name": "Victrola",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.victrola.com 200"
+  ]
  },
  "vidaglow": {
   "checked": "2026-12-21T06:11:29Z",
