@@ -10246,37 +10246,98 @@
   "no_rate_count": 1
  },
  "soluxe-nutrition": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:14:11Z",
+  "last_status": "no_rate",
+  "name": "Soluxe Nutrition",
+  "no_rate_count": 1
  },
  "solvil-et-titus": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:14:49Z",
+  "last_status": "no_rate",
+  "name": "Solvil-et-Titus",
+  "no_rate_count": 1
  },
  "sonos-malaysia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:15:27Z",
+  "last_status": "no_rate",
+  "name": "Sonos",
+  "no_rate_count": 1
  },
  "sooka-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T02:16:07Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 25.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-22T02:16:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:16:07Z",
+  "last_status": "ok",
+  "name": "Sooka",
+  "no_rate_count": 0
  },
  "soonaru": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:16:45Z",
+  "last_status": "no_rate",
+  "name": "Soonaru",
+  "no_rate_count": 1
  },
  "sorella-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:17:24Z",
+  "last_status": "no_rate",
+  "name": "Sorella",
+  "no_rate_count": 1
  },
  "sound-of-flowers": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:18:02Z",
+  "last_status": "no_rate",
+  "name": "Sound of Flowers",
+  "no_rate_count": 1
  },
  "southern-crescent": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:18:41Z",
+  "last_status": "no_rate",
+  "name": "Southern Crescent",
+  "no_rate_count": 1
  },
  "space": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:19:19Z",
+  "last_status": "no_rate",
+  "name": "SPACE",
+  "no_rate_count": 1
  },
  "spee-dydiy": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:19:57Z",
+  "last_status": "no_rate",
+  "name": "SPEE & DYDIY",
+  "no_rate_count": 1
  },
  "sports-paragon": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:20:36Z",
+  "last_status": "no_rate",
+  "name": "Sports Paragon",
+  "no_rate_count": 1
  },
  "spritzer": {
   "best": {
@@ -10303,19 +10364,112 @@
   "no_rate_count": 0
  },
  "sq-infinit": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:21:14Z",
+  "last_status": "no_rate",
+  "name": "SQ-infinit",
+  "no_rate_count": 1
  },
  "sscus-store": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:21:53Z",
+  "last_status": "no_rate",
+  "name": "SSCUS Store",
+  "no_rate_count": 1
  },
  "ssense": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T02:22:32Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.5
+   },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     }
+    },
+    {
+     "label": "Markdown Products",
+     "rate": {
+      "unit": "%",
+      "value": 0.5
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-22T02:22:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:22:32Z",
+  "last_status": "ok",
+  "name": "SSENSE",
+  "no_rate_count": 0
  },
  "stealplug": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:23:11Z",
+  "last_status": "no_rate",
+  "name": "STEALPLUG",
+  "no_rate_count": 1
  },
  "stockx": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T02:23:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   },
+   "tiers": [
+    {
+     "label": "Sneakers, Shoes, Apparel, Streetwear, Collectibles, Handbags, Watches, Electronics, Trading Cards, Accessories",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     }
+    },
+    {
+     "label": "All Others",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-22T02:23:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:23:50Z",
+  "last_status": "ok",
+  "name": "StockX",
+  "no_rate_count": 0
  },
  "strawberrynet-com": {
   "best": {
@@ -10342,10 +10496,35 @@
   "no_rate_count": 0
  },
  "stressfreecarrental-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T02:24:29Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 30.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-22T02:24:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:24:29Z",
+  "last_status": "ok",
+  "name": "Stress Free Car Rental",
+  "no_rate_count": 0
  },
  "styleper": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:25:07Z",
+  "last_status": "no_rate",
+  "name": "Styleper",
+  "no_rate_count": 1
  },
  "stylevana-my": {
   "best": {
@@ -10372,31 +10551,118 @@
   "no_rate_count": 0
  },
  "sub-concept-store": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:25:45Z",
+  "last_status": "no_rate",
+  "name": "SUB Concept Store",
+  "no_rate_count": 1
  },
  "sueka-sueka": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:26:24Z",
+  "last_status": "no_rate",
+  "name": "Sueka Sueka",
+  "no_rate_count": 1
  },
  "sugarhome": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:27:02Z",
+  "last_status": "no_rate",
+  "name": "SUGARHOME",
+  "no_rate_count": 1
  },
  "suit-millenia-collection": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:27:40Z",
+  "last_status": "no_rate",
+  "name": "Suit Millenia Collection",
+  "no_rate_count": 1
  },
  "sun-phuquoc-airways-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T02:28:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.45
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.45
+   }
+  },
+  "current_since": "2026-12-22T02:28:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:28:19Z",
+  "last_status": "ok",
+  "name": "Sun PhuQuoc Airways",
+  "no_rate_count": 0
  },
  "sun-siyam-resorts": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T02:28:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T02:28:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:28:58Z",
+  "last_status": "ok",
+  "name": "Sun Siyam Resorts (GLOBAL)",
+  "no_rate_count": 0
  },
  "superalink": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T02:29:38Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 14.0
+   }
+  },
+  "current_since": "2026-12-22T02:29:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:29:38Z",
+  "last_status": "ok",
+  "name": "Superalink",
+  "no_rate_count": 0
  },
  "superdry": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:30:16Z",
+  "last_status": "no_rate",
+  "name": "Superdry",
+  "no_rate_count": 1
  },
  "supermama-lab": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:30:54Z",
+  "last_status": "no_rate",
+  "name": "Supermama Lab",
+  "no_rate_count": 1
  },
  "surfshark": {
   "best": {
@@ -10427,10 +10693,35 @@
   "no_rate_count": 0
  },
  "suunto": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T02:31:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T02:31:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:31:34Z",
+  "last_status": "ok",
+  "name": "SUUNTO",
+  "no_rate_count": 0
  },
  "swan-heritage": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:32:13Z",
+  "last_status": "no_rate",
+  "name": "Swan Heritage",
+  "no_rate_count": 1
  },
  "swarovski": {
   "best": {
@@ -10485,19 +10776,39 @@
   "no_rate_count": 0
  },
  "sweetdream": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:32:51Z",
+  "last_status": "no_rate",
+  "name": "SweetDream",
+  "no_rate_count": 1
  },
  "sweetpeachier": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:33:29Z",
+  "last_status": "no_rate",
+  "name": "SweetPeachier",
+  "no_rate_count": 1
  },
  "syomirizwa-gupta": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:34:08Z",
+  "last_status": "no_rate",
+  "name": "SYOMIRIZWA GUPTA",
+  "no_rate_count": 1
  },
  "take-a-seat-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:34:46Z",
+  "last_status": "no_rate",
+  "name": "Take A Seat",
+  "no_rate_count": 1
  },
  "tangankraf": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:35:25Z",
+  "last_status": "no_rate",
+  "name": "tangankraf",
+  "no_rate_count": 1
  },
  "taobao": {
   "best": {
@@ -10524,10 +10835,35 @@
   "no_rate_count": 0
  },
  "tbm-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T02:36:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.4
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.4
+   }
+  },
+  "current_since": "2026-12-22T02:36:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:36:04Z",
+  "last_status": "ok",
+  "name": "TBM",
+  "no_rate_count": 0
  },
  "tea-hitam-nusantara": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:36:42Z",
+  "last_status": "no_rate",
+  "name": "TEA HITAM NUSANTARA",
+  "no_rate_count": 1
  },
  "tealive": {
   "best": {
@@ -10570,10 +10906,18 @@
   "no_rate_count": 0
  },
  "telekong": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:37:21Z",
+  "last_status": "no_rate",
+  "name": "Telekong",
+  "no_rate_count": 1
  },
  "telekungtea": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:37:59Z",
+  "last_status": "no_rate",
+  "name": "Telekung Tea",
+  "no_rate_count": 1
  },
  "temu": {
   "best": {
@@ -10622,10 +10966,18 @@
   ]
  },
  "temujanji": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:38:38Z",
+  "last_status": "no_rate",
+  "name": "Temujanji",
+  "no_rate_count": 1
  },
  "tfc-football": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T02:39:17Z",
+  "last_status": "no_rate",
+  "name": "TFC Football",
+  "no_rate_count": 1
  },
  "thai-odyssey": {
   "first_seen": "2026-12-21T03:39:43Z"

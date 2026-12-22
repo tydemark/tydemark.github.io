@@ -1,0 +1,34 @@
+[
+ {
+  "from": "2026-12-22T02:22:32Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 2.5
+  },
+  "tiers": [
+   {
+    "label": "New Customer",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Existing Customer",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    }
+   },
+   {
+    "label": "Markdown Products",
+    "rate": {
+     "unit": "%",
+     "value": 0.5
+    }
+   }
+  ],
+  "to": "2026-12-22T02:22:32Z"
+ }
+]
