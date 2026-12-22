@@ -3033,7 +3033,7 @@
    "value": 10.0
   },
   "category": "旅遊",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
@@ -3042,44 +3042,44 @@
    },
    "tiers": [
     {
-     "label": "租車",
+     "label": "住宿",
      "rate": {
       "unit": "%",
       "value": 10.0
      },
      "standard": {
       "unit": "%",
+      "value": 5.5
+     }
+    },
+    {
+     "label": "機票",
+     "rate": {
+      "unit": "$",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "租車",
+     "rate": {
+      "unit": "%",
       "value": 3.5
-     }
-    },
-    {
-     "label": "當地玩樂",
-     "rate": {
-      "unit": "%",
-      "value": 5.5
      },
      "standard": {
       "unit": "%",
-      "value": 2.5
-     }
-    },
-    {
-     "label": "住宿",
-     "rate": {
-      "unit": "%",
-      "value": 5.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.5
+      "value": 3.5
      }
     }
    ]
   },
-  "current_since": "2026-12-21T16:19:10Z",
+  "current_since": "2026-12-22T21:12:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T14:35:59Z",
+  "last_checked": "2026-12-22T21:12:03Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -4109,7 +4109,7 @@
   "current_since": "2026-12-21T16:14:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T14:35:04Z",
+  "last_checked": "2026-12-22T21:07:01Z",
   "last_status": "ok",
   "name": "HopeGoo",
   "no_rate_count": 0
@@ -9269,7 +9269,7 @@
   "current_since": "2026-12-22T14:15:38Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T14:15:38Z",
+  "last_checked": "2026-12-22T21:02:00Z",
   "last_status": "ok",
   "name": "Turkish Airlines",
   "no_rate_count": 0
@@ -9577,7 +9577,7 @@
    "value": 420.0
   },
   "category": "旅遊",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "$",
@@ -9597,6 +9597,17 @@
      }
     },
     {
+     "label": "長線郵輪旅行團(只適用於 2 人或以上的訂單）",
+     "rate": {
+      "unit": "$",
+      "value": 400.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 160.0
+     }
+    },
+    {
      "label": "長線旅行團(只適用於 2 人或以上的訂單)",
      "rate": {
       "unit": "$",
@@ -9606,24 +9617,13 @@
       "unit": "$",
       "value": 180.0
      }
-    },
-    {
-     "label": "長線郵輪旅行團(只適用於 2 人或以上的訂單）",
-     "rate": {
-      "unit": "$",
-      "value": 320.0
-     },
-     "standard": {
-      "unit": "$",
-      "value": 160.0
-     }
     }
    ]
   },
-  "current_since": "2026-12-22T04:09:07Z",
+  "current_since": "2026-12-22T21:22:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T14:37:49Z",
+  "last_checked": "2026-12-22T21:22:05Z",
   "last_status": "ok",
   "name": "Wing On Travel (永安旅遊)",
   "no_rate_count": 0
@@ -9850,7 +9850,7 @@
   "current_since": "2026-12-21T16:24:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T14:36:54Z",
+  "last_checked": "2026-12-22T21:17:04Z",
   "last_status": "ok",
   "name": "Zalora",
   "no_rate_count": 0
