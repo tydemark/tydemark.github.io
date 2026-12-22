@@ -9461,22 +9461,97 @@
   "no_rate_count": 1
  },
  "rudy-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:18:08Z",
+  "last_status": "no_rate",
+  "name": "Rudy MY",
+  "no_rate_count": 1
  },
  "ruruhoney": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:18:46Z",
+  "last_status": "no_rate",
+  "name": "RURUHONEY",
+  "no_rate_count": 1
  },
  "ruuji": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:19:25Z",
+  "last_status": "no_rate",
+  "name": "Ruuji",
+  "no_rate_count": 1
  },
  "rydges-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T01:20:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-22T01:20:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:20:04Z",
+  "last_status": "ok",
+  "name": "Rydges",
+  "no_rate_count": 0
  },
  "saii-resorts-global": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T01:20:43Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T01:20:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:20:43Z",
+  "last_status": "ok",
+  "name": "SAii Resorts (GLOBAL)",
+  "no_rate_count": 0
  },
  "sakura-mobile": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T01:21:21Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 9.0
+   }
+  },
+  "current_since": "2026-12-22T01:21:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:21:21Z",
+  "last_status": "ok",
+  "name": "Sakura Mobile",
+  "no_rate_count": 0
  },
  "samsonite": {
   "best": {
@@ -9574,10 +9649,18 @@
   "no_rate_count": 0
  },
  "sarra": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:22:00Z",
+  "last_status": "no_rate",
+  "name": "Sarra",
+  "no_rate_count": 1
  },
  "sas-group-store": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:22:39Z",
+  "last_status": "no_rate",
+  "name": "SAS GROUP STORE",
+  "no_rate_count": 1
  },
  "sasa": {
   "best": {
@@ -9644,19 +9727,72 @@
   "no_rate_count": 0
  },
  "saturday-club": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:23:17Z",
+  "last_status": "no_rate",
+  "name": "Saturday Club",
+  "no_rate_count": 1
  },
  "scarffeya": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:23:56Z",
+  "last_status": "no_rate",
+  "name": "Scarffeya",
+  "no_rate_count": 1
  },
  "seagm": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T01:24:34Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 0.32
+  },
+  "category": "Games",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 0.32
+   },
+   "tiers": [
+    {
+     "label": "New Customers",
+     "rate": {
+      "unit": "%",
+      "value": 0.32
+     }
+    },
+    {
+     "label": "Existing Customers",
+     "rate": {
+      "unit": "%",
+      "value": 0.2
+     }
+    }
+   ]
+  },
+  "current_since": "2026-12-22T01:24:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:24:34Z",
+  "last_status": "ok",
+  "name": "SEAGM",
+  "no_rate_count": 0
  },
  "sellection-instalment": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:25:13Z",
+  "last_status": "no_rate",
+  "name": "Sellection Instalment",
+  "no_rate_count": 1
  },
  "semuauntukdia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:25:51Z",
+  "last_status": "no_rate",
+  "name": "Semuauntukdia",
+  "no_rate_count": 1
  },
  "sephora": {
   "best": {
@@ -9705,25 +9841,53 @@
   ]
  },
  "shaabaya-exclusive": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:26:29Z",
+  "last_status": "no_rate",
+  "name": "Shaabaya Exclusive",
+  "no_rate_count": 1
  },
  "shafika-maslan": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:27:08Z",
+  "last_status": "no_rate",
+  "name": "Shafika Maslan",
+  "no_rate_count": 1
  },
  "shapee": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:27:47Z",
+  "last_status": "no_rate",
+  "name": "SHAPEE",
+  "no_rate_count": 1
  },
  "shashaglam-co": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:28:25Z",
+  "last_status": "no_rate",
+  "name": "SHASHAGLAM.CO",
+  "no_rate_count": 1
  },
  "shawlpublika": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:29:04Z",
+  "last_status": "no_rate",
+  "name": "ShawlPublika",
+  "no_rate_count": 1
  },
  "she-dazzle": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:29:42Z",
+  "last_status": "no_rate",
+  "name": "She Dazzle",
+  "no_rate_count": 1
  },
  "shefumart": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:30:20Z",
+  "last_status": "no_rate",
+  "name": "Shefumart",
+  "no_rate_count": 1
  },
  "shein-my": {
   "best": {
@@ -9766,7 +9930,11 @@
   "no_rate_count": 0
  },
  "shera-lee": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:30:59Z",
+  "last_status": "no_rate",
+  "name": "Shera Lee",
+  "no_rate_count": 1
  },
  "shopee-official-store": {
   "best": {
@@ -9812,13 +9980,59 @@
   ]
  },
  "shopify-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T01:31:37Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 79.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 79.0
+   }
+  },
+  "current_since": "2026-12-22T01:31:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:31:37Z",
+  "last_status": "ok",
+  "name": "Shopify",
+  "no_rate_count": 0
  },
  "showcase": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:32:16Z",
+  "last_status": "no_rate",
+  "name": "Showcase",
+  "no_rate_count": 1
  },
  "simoptions-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T01:32:55Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-22T01:32:55Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:32:55Z",
+  "last_status": "ok",
+  "name": "SimOptions",
+  "no_rate_count": 0
  },
  "simplywholesale": {
   "best": {
@@ -9845,22 +10059,80 @@
   "no_rate_count": 0
  },
  "sincero": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:33:33Z",
+  "last_status": "no_rate",
+  "name": "Sincero",
+  "no_rate_count": 1
  },
  "singapore-airlines": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T01:34:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.2
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.2
+   }
+  },
+  "current_since": "2026-12-22T01:34:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:34:12Z",
+  "last_status": "ok",
+  "name": "Singapore Airlines",
+  "no_rate_count": 0
  },
  "siti-khadijah": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:34:51Z",
+  "last_status": "no_rate",
+  "name": "Siti Khadijah",
+  "no_rate_count": 1
  },
  "sixt": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T01:35:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T01:35:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:35:30Z",
+  "last_status": "ok",
+  "name": "Sixt",
+  "no_rate_count": 0
  },
  "siyhoox": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:36:08Z",
+  "last_status": "no_rate",
+  "name": "SIYHOOX",
+  "no_rate_count": 1
  },
  "skatescape-store": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:36:47Z",
+  "last_status": "no_rate",
+  "name": "Skatescape Store",
+  "no_rate_count": 1
  },
  "sky-scanner": {
   "best": {
@@ -9887,34 +10159,91 @@
   "no_rate_count": 0
  },
  "skynfyx": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:37:25Z",
+  "last_status": "no_rate",
+  "name": "SkynFyx",
+  "no_rate_count": 1
  },
  "sleeping-llama": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:38:04Z",
+  "last_status": "no_rate",
+  "name": "Sleeping Llama",
+  "no_rate_count": 1
  },
  "slimworld-malaysia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:38:42Z",
+  "last_status": "no_rate",
+  "name": "SlimWorld Malaysia",
+  "no_rate_count": 1
  },
  "smart-security": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:39:20Z",
+  "last_status": "no_rate",
+  "name": "Smart Security",
+  "no_rate_count": 1
  },
  "snaprentals-my": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T01:39:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Travel",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T01:39:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:39:59Z",
+  "last_status": "ok",
+  "name": "Snap Rentals",
+  "no_rate_count": 0
  },
  "so-lingerie": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:40:38Z",
+  "last_status": "no_rate",
+  "name": "SO Lingerie",
+  "no_rate_count": 1
  },
  "soft-snug": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:41:16Z",
+  "last_status": "no_rate",
+  "name": "Soft Snug",
+  "no_rate_count": 1
  },
  "soji-official": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:41:54Z",
+  "last_status": "no_rate",
+  "name": "SOJI OFFICIAL",
+  "no_rate_count": 1
  },
  "solar-time": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:42:33Z",
+  "last_status": "no_rate",
+  "name": "Solar Time",
+  "no_rate_count": 1
  },
  "soles-union": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T01:43:12Z",
+  "last_status": "no_rate",
+  "name": "Soles Union",
+  "no_rate_count": 1
  },
  "soluxe-nutrition": {
   "first_seen": "2026-12-21T03:39:43Z"
