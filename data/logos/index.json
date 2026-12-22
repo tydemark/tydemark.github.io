@@ -17063,6 +17063,28 @@
   "tried": [],
   "why": "no site found"
  },
+ "byojet": {
+  "checked": "2026-12-22T13:06:23Z",
+  "name": "BYOJet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.byojet.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "byrna": {
+  "checked": "2026-12-22T13:06:28Z",
+  "domain": "byrna.com",
+  "file": "byrna.png",
+  "name": "Byrna",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.byrna.com 200"
+  ]
+ },
  "byrokko": {
   "checked": "2026-12-21T11:56:22Z",
   "domain": "www.byrokko.com",
@@ -17074,6 +17096,161 @@
   "tried": [
    "www.byrokko.com 200"
   ]
+ },
+ "byrokkoworld": {
+  "checked": "2026-12-22T13:06:41Z",
+  "domain": "www.byrokko.com",
+  "file": "byrokkoworld.ico",
+  "name": "Byrokko World",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.byrokkoworld.com 0",
+   "byrokkoworld.com 0",
+   "www.byrokko-world.com 0",
+   "byrokko-world.com 0",
+   "www.byrokko.com 200"
+  ]
+ },
+ "bysarahahmad": {
+  "checked": "2026-12-22T13:06:58Z",
+  "domain": "bysarahahmad.com",
+  "file": "bysarahahmad.png",
+  "name": "By Sarah Ahmad",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.bysarahahmad.com 200"
+  ]
+ },
+ "bysymakamal": {
+  "checked": "2026-12-22T13:07:02Z",
+  "name": "Bysymakamal",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.bysymakamal.com 0",
+   "bysymakamal.com 0"
+  ],
+  "why": "no site found"
+ },
+ "bytesizetechnologiespteltd": {
+  "checked": "2026-12-22T13:07:41Z",
+  "name": "Byte Size Technologies Pte. Ltd.",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.bytesizetechnologiespteltd.com.sg 0",
+   "bytesizetechnologiespteltd.com.sg 0",
+   "www.bytesizetechnologiespteltd.sg 0",
+   "bytesizetechnologiespteltd.sg 0",
+   "www.bytesizetechnologiespteltd.com 0",
+   "bytesizetechnologiespteltd.com 0",
+   "www.byte-size-technologies-pte-ltd.com.sg 0",
+   "byte-size-technologies-pte-ltd.com.sg 0",
+   "www.byte-size-technologies-pte-ltd.sg 0",
+   "byte-size-technologies-pte-ltd.sg 0",
+   "www.byte-size-technologies-pte-ltd.com 0",
+   "byte-size-technologies-pte-ltd.com 0"
+  ],
+  "why": "no site found"
+ },
+ "byzoomfitness": {
+  "checked": "2026-12-22T13:07:48Z",
+  "domain": "byzoomfitness.com",
+  "file": "byzoomfitness.png",
+  "name": "Byzoom Fitness",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.byzoomfitness.com 200"
+  ]
+ },
+ "cabanalife": {
+  "checked": "2026-12-22T13:07:52Z",
+  "domain": "www.cabanalife.com",
+  "file": "cabanalife.png",
+  "name": "Cabana Life",
+  "px": 30,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cabanalife.com 200"
+  ]
+ },
+ "cabaret": {
+  "checked": "2026-12-22T13:07:56Z",
+  "name": "Cabaret",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cabaret.com 0",
+   "cabaret.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cabeau": {
+  "checked": "2026-12-22T13:08:01Z",
+  "domain": "cabeau.com",
+  "file": "cabeau.png",
+  "name": "Cabeau",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cabeau.com 200"
+  ]
+ },
+ "cabelas": {
+  "checked": "2026-12-22T13:08:12Z",
+  "name": "Cabela's",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cabelas.com robots",
+   "www.cabela-s.com 0",
+   "cabela-s.com 0",
+   "www.cabela.com 0",
+   "cabela.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "cablemelbourne": {
+  "checked": "2026-12-22T13:08:17Z",
+  "domain": "www.cablemelbourne.com",
+  "file": "cablemelbourne.png",
+  "name": "Cable Melbourne",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cablemelbourne.com.au 200"
+  ]
+ },
+ "caddis": {
+  "checked": "2026-12-22T13:08:22Z",
+  "domain": "www.caddis.com",
+  "file": "caddis.png",
+  "name": "Caddis",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.caddis.com 200"
+  ]
+ },
+ "caddydaddy": {
+  "checked": "2026-12-22T13:08:25Z",
+  "name": "CaddyDaddy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.caddydaddy.com 307"
+  ],
+  "why": "no site found"
  },
  "cadence": {
   "checked": "2026-12-21T11:56:23Z",
@@ -17097,6 +17274,99 @@
   ],
   "why": "no site found"
  },
+ "cafebrittgourmetcoffee": {
+  "checked": "2026-12-22T13:09:03Z",
+  "name": "Cafe Britt Gourmet Coffee",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cafebrittgourmetcoffee.com.sg 0",
+   "cafebrittgourmetcoffee.com.sg 0",
+   "www.cafebrittgourmetcoffee.sg 0",
+   "cafebrittgourmetcoffee.sg 0",
+   "www.cafebrittgourmetcoffee.com 0",
+   "cafebrittgourmetcoffee.com 0",
+   "www.cafe-britt-gourmet-coffee.com.sg 0",
+   "cafe-britt-gourmet-coffee.com.sg 0",
+   "www.cafe-britt-gourmet-coffee.sg 0",
+   "cafe-britt-gourmet-coffee.sg 0",
+   "www.cafe-britt-gourmet-coffee.com 0",
+   "cafe-britt-gourmet-coffee.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cafgo": {
+  "checked": "2026-12-22T13:09:09Z",
+  "name": "Caf\u00e9go",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cafgo.com 403",
+   "www.caf-go.com 0",
+   "caf-go.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "caftanist": {
+  "checked": "2026-12-22T13:09:14Z",
+  "domain": "caftanist.com",
+  "name": "Caftanist",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.caftanist.com 200"
+  ],
+  "why": "no icon"
+ },
+ "cairebeauty": {
+  "checked": "2026-12-22T13:09:18Z",
+  "domain": "www.cairebeauty.com",
+  "file": "cairebeauty.png",
+  "name": "Caire Beauty",
+  "px": 228,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cairebeauty.com 200"
+  ]
+ },
+ "cakerush": {
+  "checked": "2026-12-22T13:09:22Z",
+  "name": "CakeRush",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cakerush.com 0",
+   "cakerush.com 0"
+  ],
+  "why": "no site found"
+ },
+ "calaqisya": {
+  "checked": "2026-12-22T13:09:27Z",
+  "domain": "calaqisya.com",
+  "file": "calaqisya.png",
+  "name": "Calaqisya",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.calaqisya.com 200"
+  ]
+ },
+ "calblanquebeds": {
+  "checked": "2026-12-22T13:09:37Z",
+  "name": "Calblanque Beds",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.calblanquebeds.com 0",
+   "calblanquebeds.com 0",
+   "www.calblanque-beds.com 0",
+   "calblanque-beds.com 0",
+   "www.calblanque.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "calendarscom": {
   "checked": "2026-12-21T07:34:19Z",
   "name": "Calendars.com",
@@ -17110,6 +17380,33 @@
    "calendars-com.com 0"
   ],
   "why": "store site refused"
+ },
+ "calgee": {
+  "checked": "2026-12-22T13:09:42Z",
+  "domain": "calgee.com",
+  "file": "calgee.png",
+  "name": "Calgee",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.calgee.com 200"
+  ]
+ },
+ "calistogroup": {
+  "checked": "2026-12-22T13:10:33Z",
+  "name": "Calisto Group",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.calistogroup.com 0",
+   "calistogroup.com 0",
+   "www.calisto-group.com 0",
+   "calisto-group.com 0",
+   "www.calisto.com 0",
+   "calisto.com 0"
+  ],
+  "why": "no site found"
  },
  "callawayapparel": {
   "checked": "2026-12-21T11:56:41Z",
@@ -17125,6 +17422,35 @@
    "www.callaway.com 200"
   ]
  },
+ "callawaygolf": {
+  "checked": "2026-12-22T13:11:16Z",
+  "domain": "www.callaway.com",
+  "file": "callawaygolf.png",
+  "name": "Callaway Golf",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.callawaygolf.com 429",
+   "www.callaway-golf.com 0",
+   "callaway-golf.com 0",
+   "www.callaway.com 200"
+  ]
+ },
+ "callawaygolfpreowned": {
+  "checked": "2026-12-22T13:11:27Z",
+  "name": "Callaway Golf Pre-Owned",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.callawaygolfpreowned.com 429",
+   "www.callaway-golf-pre-owned.com 0",
+   "callaway-golf-pre-owned.com 0",
+   "www.callawaygolfpre.com 0",
+   "callawaygolfpre.com 0"
+  ],
+  "why": "store site refused"
+ },
  "callie": {
   "checked": "2026-12-21T10:11:35Z",
   "domain": "www.callie.com",
@@ -17137,6 +17463,33 @@
    "www.callie.com 200"
   ]
  },
+ "calmi": {
+  "checked": "2026-12-22T13:11:32Z",
+  "domain": "calmi.com",
+  "file": "calmi.png",
+  "name": "Calmi",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.calmi.com 200"
+  ]
+ },
+ "calumetphotovideo": {
+  "checked": "2026-12-22T13:11:49Z",
+  "name": "Calumet Photo Video",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.calumetphotovideo.com 0",
+   "calumetphotovideo.com 0",
+   "www.calumet-photo-video.com 0",
+   "calumet-photo-video.com 0",
+   "www.calumetphoto.com 0",
+   "calumetphoto.com 0"
+  ],
+  "why": "no site found"
+ },
  "calvinklein": {
   "checked": "2026-12-20T12:56:34Z",
   "domain": "www.calvinklein.co.nz",
@@ -17144,6 +17497,92 @@
   "name": "Calvin Klein",
   "px": 180,
   "status": "ok"
+ },
+ "calzedonia": {
+  "checked": "2026-12-22T13:11:54Z",
+  "domain": "www.calzedonia.com",
+  "file": "calzedonia.ico",
+  "name": "Calzedonia",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.calzedonia.com 200"
+  ]
+ },
+ "camaron": {
+  "checked": "2026-12-22T13:11:58Z",
+  "name": "Camaron \u5361\u99ac\u9f8d",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.camaron.com 0",
+   "camaron.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cambridgesatchel": {
+  "checked": "2026-12-22T13:12:43Z",
+  "domain": "cambridge.com",
+  "file": "cambridgesatchel.png",
+  "name": "Cambridge Satchel",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cambridgesatchel.com 200 other",
+   "www.cambridge-satchel.com 0",
+   "cambridge-satchel.com 0",
+   "www.cambridge.com 200"
+  ]
+ },
+ "cambridgesatchelcompany": {
+  "checked": "2026-12-22T13:12:51Z",
+  "name": "Cambridge Satchel Company",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cambridgesatchelcompany.com 403",
+   "www.cambridge-satchel-company.com 0",
+   "cambridge-satchel-company.com 0",
+   "www.cambridgesatchel.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "cameo": {
+  "checked": "2026-12-22T13:12:55Z",
+  "domain": "www.cameo.com.au",
+  "name": "Cameo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cameo.com.au 200"
+  ],
+  "why": "no icon"
+ },
+ "camerahouse": {
+  "checked": "2026-12-22T13:12:58Z",
+  "domain": "www.camerahouse.com.au",
+  "file": "camerahouse.ico",
+  "name": "Camera House",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.camerahouse.com.au 200"
+  ]
+ },
+ "camerapro": {
+  "checked": "2026-12-22T13:13:04Z",
+  "domain": "www.camerapro.com.au",
+  "file": "camerapro.ico",
+  "name": "CameraPro",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.camerapro.com.au 200"
+  ]
  },
  "camilla": {
   "checked": "2026-12-21T11:56:46Z",
@@ -17157,6 +17596,30 @@
    "www.camilla.com.au 200"
   ]
  },
+ "camillerose": {
+  "checked": "2026-12-22T13:13:08Z",
+  "domain": "www.camillerose.com",
+  "file": "camillerose.png",
+  "name": "Camille Rose",
+  "px": 14,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.camillerose.com 200"
+  ]
+ },
+ "caminyc": {
+  "checked": "2026-12-22T13:13:12Z",
+  "domain": "www.caminyc.com",
+  "file": "caminyc.png",
+  "name": "Cami NYC",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.caminyc.com 200"
+  ]
+ },
  "camper": {
   "checked": "2026-12-20T23:49:20Z",
   "name": "Camper",
@@ -17167,6 +17630,45 @@
   ],
   "why": "store site closed to robots"
  },
+ "camperdays": {
+  "checked": "2026-12-22T13:13:18Z",
+  "domain": "www.camperdays.com",
+  "file": "camperdays.png",
+  "name": "Camperdays",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.camperdays.com 200"
+  ]
+ },
+ "campingandco": {
+  "checked": "2026-12-22T13:13:26Z",
+  "domain": "fr.camping-and-co.com",
+  "file": "campingandco.png",
+  "name": "Camping and Co",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.campingandco.com 200"
+  ]
+ },
+ "campingworld": {
+  "checked": "2026-12-22T13:13:37Z",
+  "domain": "www.camping.com",
+  "file": "campingworld.png",
+  "name": "Camping World",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.campingworld.com 200 other",
+   "www.camping-world.com 0",
+   "camping-world.com 0",
+   "www.camping.com 200"
+  ]
+ },
  "camplify": {
   "checked": "2026-12-20T14:04:07Z",
   "domain": "www.camplify.co.nz",
@@ -17174,6 +17676,16 @@
   "name": "Camplify",
   "px": 100,
   "status": "ok"
+ },
+ "campmor": {
+  "checked": "2026-12-22T13:13:39Z",
+  "name": "Campmor",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.campmor.com 403"
+  ],
+  "why": "store site refused"
  },
  "canadapetcare": {
   "checked": "2026-12-21T11:56:52Z",
@@ -17185,6 +17697,45 @@
   "status": "ok",
   "tried": [
    "www.canadapetcare.com 200"
+  ]
+ },
+ "canam": {
+  "checked": "2026-12-22T13:13:45Z",
+  "domain": "www.canam.com",
+  "file": "canam.png",
+  "name": "Can-Am",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.canam.com 200"
+  ]
+ },
+ "cancare": {
+  "checked": "2026-12-22T13:13:59Z",
+  "name": "Can-Care",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cancare.com 0",
+   "cancare.com 0",
+   "www.can-care.com 0",
+   "can-care.com 0"
+  ],
+  "why": "no site found"
+ },
+ "candlesdirect": {
+  "checked": "2026-12-22T13:14:09Z",
+  "domain": "www.candles.com",
+  "file": "candlesdirect.ico",
+  "name": "Candles Direct",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.candlesdirect.com 200 other",
+   "www.candles-direct.com 200 other",
+   "www.candles.com 200"
   ]
  },
  "candlewoodsuites": {
@@ -17200,6 +17751,20 @@
    "candlewoodsuites.com.au 0",
    "www.candlewoodsuites.com 200"
   ]
+ },
+ "caneeboutique": {
+  "checked": "2026-12-22T13:14:20Z",
+  "name": "CANEE BOUTIQUE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.caneeboutique.com 0",
+   "caneeboutique.com 0",
+   "www.canee-boutique.com 0",
+   "canee-boutique.com 0",
+   "www.canee.com 200 other"
+  ],
+  "why": "no site found"
  },
  "canningvale": {
   "checked": "2026-12-20T23:50:11Z",
@@ -17227,6 +17792,42 @@
    "www.canon.com 200"
   ]
  },
+ "canstar": {
+  "checked": "2026-12-22T13:14:22Z",
+  "name": "Canstar",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.canstar.com.au 406"
+  ],
+  "why": "store site answered 406"
+ },
+ "canterbury": {
+  "checked": "2026-12-22T13:14:31Z",
+  "domain": "www.canterbury.com",
+  "file": "canterbury.png",
+  "name": "Canterbury",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.canterbury.co.nz 0",
+   "canterbury.co.nz 0",
+   "www.canterbury.com 200"
+  ]
+ },
+ "canvasback": {
+  "checked": "2026-12-22T13:14:37Z",
+  "domain": "www.canvasback.com",
+  "file": "canvasback.png",
+  "name": "Canvasback",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.canvasback.com 200"
+  ]
+ },
  "canvaschamp": {
   "checked": "2026-12-21T11:57:04Z",
   "domain": "www.canvaschamp.com",
@@ -17237,6 +17838,30 @@
   "status": "ok",
   "tried": [
    "www.canvaschamp.com 200"
+  ]
+ },
+ "canvascultures": {
+  "checked": "2026-12-22T13:14:42Z",
+  "domain": "canvascultures.com",
+  "file": "canvascultures.png",
+  "name": "Canvas Cultures",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.canvascultures.com 200"
+  ]
+ },
+ "canvasdiscount": {
+  "checked": "2026-12-22T13:14:48Z",
+  "domain": "www.canvasdiscount.com",
+  "file": "canvasdiscount.png",
+  "name": "CanvasDiscount",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.canvasdiscount.com 200"
   ]
  },
  "canvashq": {
@@ -17251,6 +17876,18 @@
    "www.canvashq.com 200"
   ]
  },
+ "canvasonsalecom": {
+  "checked": "2026-12-22T13:15:05Z",
+  "domain": "www.canvasonsale.com",
+  "file": "canvasonsalecom.png",
+  "name": "Canvasonsale.com",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.canvasonsale.com 200"
+  ]
+ },
  "canvaspeople": {
   "checked": "2026-12-21T11:57:20Z",
   "domain": "www.canvaspeople.com",
@@ -17261,6 +17898,77 @@
   "status": "ok",
   "tried": [
    "www.canvaspeople.com 200"
+  ]
+ },
+ "canvaspop": {
+  "checked": "2026-12-22T13:15:07Z",
+  "name": "CanvasPop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.canvaspop.com 202"
+  ],
+  "why": "no site found"
+ },
+ "canvaspress": {
+  "checked": "2026-12-22T13:15:12Z",
+  "domain": "canvaspress.com",
+  "file": "canvaspress.ico",
+  "name": "Canvas Press",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.canvaspress.com 200"
+  ]
+ },
+ "caoyansuo": {
+  "checked": "2026-12-22T13:15:16Z",
+  "name": "\u8278\u7814\u6240 Caoyansuo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.caoyansuo.com 0",
+   "caoyansuo.com 0"
+  ],
+  "why": "no site found"
+ },
+ "capalbosgiftbaskets": {
+  "checked": "2026-12-22T13:15:34Z",
+  "name": "Capalbos Gift Baskets",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.capalbosgiftbaskets.com 0",
+   "capalbosgiftbaskets.com robots",
+   "www.capalbos-gift-baskets.com 0",
+   "capalbos-gift-baskets.com 0",
+   "www.capalbosgift.com 0",
+   "capalbosgift.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "capalbosonline": {
+  "checked": "2026-12-22T13:15:39Z",
+  "name": "Capalbos Online",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.capalbos.com 0",
+   "capalbos.com 0"
+  ],
+  "why": "no site found"
+ },
+ "capalus": {
+  "checked": "2026-12-22T13:15:45Z",
+  "domain": "capalus.com",
+  "file": "capalus.png",
+  "name": "capalus",
+  "px": 1043,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.capalus.com 200"
   ]
  },
  "capcut": {
@@ -17275,6 +17983,356 @@
    "www.capcut.com.au 0",
    "capcut.com.au 0",
    "www.capcut.com 200"
+  ]
+ },
+ "capida": {
+  "checked": "2026-12-22T13:15:49Z",
+  "name": "Capida",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.capida.com 0",
+   "capida.com 0"
+  ],
+  "why": "no site found"
+ },
+ "capitolhotel": {
+  "checked": "2026-12-22T13:16:01Z",
+  "domain": "capitol-hotel.com",
+  "file": "capitolhotel.ico",
+  "name": "Capitol Hotel",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.capitolhotel.com 200 other",
+   "www.capitol-hotel.com 200"
+  ]
+ },
+ "caprice": {
+  "checked": "2026-12-22T13:16:07Z",
+  "domain": "namebrokers.com",
+  "file": "caprice.png",
+  "name": "Caprice",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.caprice.com 200"
+  ]
+ },
+ "capsautowerkz": {
+  "checked": "2026-12-22T13:16:31Z",
+  "name": "Caps Autowerkz",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.capsautowerkz.com.sg 200 other",
+   "www.capsautowerkz.sg 0",
+   "capsautowerkz.sg 0",
+   "www.capsautowerkz.com 0",
+   "capsautowerkz.com 0",
+   "www.caps-autowerkz.com.sg 0",
+   "caps-autowerkz.com.sg 0",
+   "www.caps-autowerkz.sg 0",
+   "caps-autowerkz.sg 0",
+   "www.caps-autowerkz.com 0",
+   "caps-autowerkz.com 0"
+  ],
+  "why": "no site found"
+ },
+ "capsuljewelry": {
+  "checked": "2026-12-22T13:16:45Z",
+  "name": "Capsul Jewelry",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.capsuljewelry.com 200 other",
+   "www.capsul-jewelry.com 0",
+   "capsul-jewelry.com 0",
+   "www.capsul.com 0",
+   "capsul.com 0"
+  ],
+  "why": "no site found"
+ },
+ "captainbeauty": {
+  "checked": "2026-12-22T13:16:53Z",
+  "name": "Captain Beauty",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.captainbeauty.com 200 other",
+   "www.captain-beauty.com 0",
+   "captain-beauty.com 0",
+   "www.captain.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "captainmail": {
+  "checked": "2026-12-22T13:16:59Z",
+  "name": "Captain Mail",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.captainmail.com 403",
+   "www.captain-mail.com 0",
+   "captain-mail.com 0",
+   "www.captain.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "capterritory": {
+  "checked": "2026-12-22T13:17:03Z",
+  "name": "Capterritory",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.capterritory.com 0",
+   "capterritory.com 0"
+  ],
+  "why": "no site found"
+ },
+ "capucinne": {
+  "checked": "2026-12-22T13:17:07Z",
+  "domain": "www.capucinne.com",
+  "file": "capucinne.png",
+  "name": "Capucinne",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.capucinne.com 200"
+  ]
+ },
+ "caramelscarves": {
+  "checked": "2026-12-22T13:17:20Z",
+  "name": "Caramel Scarves",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.caramelscarves.com 200 other",
+   "www.caramel-scarves.com 0",
+   "caramel-scarves.com 0",
+   "www.caramel.com 0",
+   "caramel.com 0"
+  ],
+  "why": "no site found"
+ },
+ "caravanrvcamping": {
+  "checked": "2026-12-22T13:17:24Z",
+  "domain": "www.caravanrvcamping.com.au",
+  "file": "caravanrvcamping.png",
+  "name": "Caravan RV Camping",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.caravanrvcamping.com.au 200"
+  ]
+ },
+ "carbon38": {
+  "checked": "2026-12-22T13:17:29Z",
+  "domain": "carbon38.com",
+  "file": "carbon38.png",
+  "name": "Carbon38",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carbon38.com 200"
+  ]
+ },
+ "carbonite": {
+  "checked": "2026-12-22T13:17:34Z",
+  "domain": "www.carbonite.com",
+  "file": "carbonite.svg",
+  "name": "Carbonite",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carbonite.com 200"
+  ]
+ },
+ "carbynefitness": {
+  "checked": "2026-12-22T13:18:05Z",
+  "domain": "www.carbyne.com.sg",
+  "file": "carbynefitness.png",
+  "name": "Carbyne Fitness",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carbynefitness.com.sg 0",
+   "carbynefitness.com.sg 0",
+   "www.carbynefitness.sg 0",
+   "carbynefitness.sg 0",
+   "www.carbynefitness.com 0",
+   "carbynefitness.com 0",
+   "www.carbyne-fitness.com.sg 0",
+   "carbyne-fitness.com.sg 0",
+   "www.carbyne-fitness.sg 0",
+   "carbyne-fitness.sg 0",
+   "www.carbyne-fitness.com 0",
+   "carbyne-fitness.com 0"
+  ]
+ },
+ "carcovers": {
+  "checked": "2026-12-22T13:18:08Z",
+  "domain": "www.carcovers.com",
+  "file": "carcovers.ico",
+  "name": "Car Covers",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carcovers.com 200"
+  ]
+ },
+ "cardboardcutoutstandees": {
+  "checked": "2026-12-22T13:18:13Z",
+  "domain": "cardboardcutoutstandees.com",
+  "name": "Cardboard Cutout Standees",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cardboardcutoutstandees.com 200"
+  ],
+  "why": "no icon"
+ },
+ "cardcash": {
+  "checked": "2026-12-22T13:18:17Z",
+  "domain": "www.cardcash.com",
+  "file": "cardcash.ico",
+  "name": "CardCash",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cardcash.com 200"
+  ]
+ },
+ "cardiologycoffee": {
+  "checked": "2026-12-22T13:18:22Z",
+  "domain": "cardiologycoffee.com",
+  "file": "cardiologycoffee.png",
+  "name": "Cardiology Coffee",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cardiologycoffee.com 200"
+  ]
+ },
+ "cardsnacks": {
+  "checked": "2026-12-22T13:18:24Z",
+  "name": "CardSnacks",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cardsnacks.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "care": {
+  "checked": "2026-12-22T13:18:28Z",
+  "domain": "www.care.com",
+  "file": "care.ico",
+  "name": "\u84d3\u819a\u7f8e Care+",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.care.com 200"
+  ]
+ },
+ "careerio": {
+  "checked": "2026-12-22T13:18:33Z",
+  "domain": "career.io",
+  "file": "careerio.png",
+  "name": "Career.io",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.career.io 200"
+  ]
+ },
+ "careofbeds": {
+  "checked": "2026-12-22T13:18:47Z",
+  "name": "Care of Beds",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.careofbeds.com 200 other",
+   "www.care-of-beds.com 0",
+   "care-of-beds.com 0",
+   "www.careof.com 0",
+   "careof.com 0"
+  ],
+  "why": "no site found"
+ },
+ "careofposters": {
+  "checked": "2026-12-22T13:18:51Z",
+  "domain": "www.careofposters.com",
+  "file": "careofposters.png",
+  "name": "Care of Posters",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.careofposters.com 200"
+  ]
+ },
+ "carex": {
+  "checked": "2026-12-22T13:18:55Z",
+  "domain": "carex.com",
+  "file": "carex.png",
+  "name": "Carex",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.carex.com 200"
+  ]
+ },
+ "careyou": {
+  "checked": "2026-12-22T13:19:00Z",
+  "domain": "www.careyou.com.au",
+  "file": "careyou.png",
+  "name": "Care You",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.careyou.com.au 200"
+  ]
+ },
+ "carfinance2u": {
+  "checked": "2026-12-22T13:19:11Z",
+  "name": "CarFinance2U",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.carfinance2u.co.nz 200 other",
+   "www.carfinance2u.com 0",
+   "carfinance2u.com 0",
+   "www.carfinance2u.nz 0",
+   "carfinance2u.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "cargoworks": {
+  "checked": "2026-12-22T13:19:51Z",
+  "domain": "www.cargo-works.com",
+  "file": "cargoworks.jpg",
+  "name": "Cargo Works",
+  "px": 50,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cargoworks.com 0",
+   "cargoworks.com 0",
+   "www.cargo-works.com 200"
   ]
  },
  "carhartt": {
@@ -32084,6 +33142,18 @@
   "name": "Swarovski",
   "status": "none"
  },
+ "sweat": {
+  "checked": "2026-12-22T13:04:42Z",
+  "domain": "www.sweat.com.au",
+  "file": "sweat.png",
+  "name": "SWEAT",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sweat.com.au 200"
+  ]
+ },
  "sweelee": {
   "checked": "2026-12-21T10:15:19Z",
   "domain": "www.sweelee.com.sg",
@@ -32117,6 +33187,18 @@
   ],
   "why": "no site found"
  },
+ "sylvane": {
+  "checked": "2026-12-22T13:04:46Z",
+  "domain": "www.sylvane.com",
+  "file": "sylvane.png",
+  "name": "Sylvane",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sylvane.com 200"
+  ]
+ },
  "t2tea": {
   "checked": "2026-12-20T22:06:40Z",
   "domain": "www.t2tea.com",
@@ -32149,6 +33231,32 @@
   "rule": 2,
   "status": "ok"
  },
+ "talbots": {
+  "checked": "2026-12-22T13:04:50Z",
+  "domain": "www.talbots.com",
+  "file": "talbots.ico",
+  "name": "Talbots",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.talbots.com 200"
+  ]
+ },
+ "tangacom": {
+  "checked": "2026-12-22T13:05:01Z",
+  "name": "Tanga.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tanga.com 200 other",
+   "www.tangacom.com 0",
+   "tangacom.com 0",
+   "www.tanga-com.com 0",
+   "tanga-com.com 0"
+  ],
+  "why": "no site found"
+ },
  "taobao": {
   "checked": "2026-12-21T09:11:36Z",
   "name": "Taobao",
@@ -32170,6 +33278,20 @@
    "www.target.com.au 429"
   ],
   "why": "store site answered 429"
+ },
+ "targetoptical": {
+  "checked": "2026-12-22T13:05:09Z",
+  "domain": "www.target.com",
+  "file": "targetoptical.png",
+  "name": "Target Optical",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.targetoptical.com robots",
+   "www.target-optical.com 403",
+   "www.target.com 200"
+  ]
  },
  "targus": {
   "checked": "2026-12-22T05:56:58Z",
@@ -32197,6 +33319,18 @@
   ],
   "why": "no site found"
  },
+ "tartecosmetics": {
+  "checked": "2026-12-22T13:05:15Z",
+  "domain": "tartecosmetics.com",
+  "file": "tartecosmetics.jpg",
+  "name": "Tarte Cosmetics",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tartecosmetics.com 200"
+  ]
+ },
  "tatcha": {
   "checked": "2026-12-21T19:58:20Z",
   "domain": "tatcha.com",
@@ -32208,6 +33342,16 @@
   "tried": [
    "www.tatcha.com 200"
   ]
+ },
+ "taxact": {
+  "checked": "2026-12-22T13:05:18Z",
+  "name": "TaxAct",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.taxact.com 200 other"
+  ],
+  "why": "no site found"
  },
  "taylormorriseyewear": {
   "checked": "2026-12-21T06:08:33Z",
@@ -32239,6 +33383,18 @@
   "status": "ok",
   "tried": [
    "www.tchibo.com 200"
+  ]
+ },
+ "tcl": {
+  "checked": "2026-12-22T13:05:23Z",
+  "domain": "us.tcl.com",
+  "file": "tcl.png",
+  "name": "TCL",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tcl.com 200"
   ]
  },
  "teleflora": {
@@ -32314,6 +33470,18 @@
   "px": 180,
   "status": "ok"
  },
+ "theayurvedaexperience": {
+  "checked": "2026-12-22T13:05:36Z",
+  "domain": "theayurvedaexperience.com",
+  "file": "theayurvedaexperience.png",
+  "name": "The Ayurveda Experience",
+  "px": 30,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theayurvedaexperience.com 200"
+  ]
+ },
  "thebodyshop": {
   "checked": "2026-12-21T17:01:44Z",
   "domain": "www.thebodyshop.com.au",
@@ -32356,6 +33524,31 @@
   "rule": 2,
   "status": "ok"
  },
+ "theeconomist": {
+  "checked": "2026-12-22T13:05:45Z",
+  "name": "The Economist",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.theeconomist.com 0",
+   "theeconomist.com 0",
+   "www.the-economist.com 0",
+   "the-economist.com 0"
+  ],
+  "why": "no site found"
+ },
+ "thefuturerocks": {
+  "checked": "2026-12-22T13:05:49Z",
+  "domain": "thefuturerocks.com",
+  "file": "thefuturerocks.png",
+  "name": "The Future Rocks",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thefuturerocks.com 200"
+  ]
+ },
  "thegiftbasketstore": {
   "checked": "2026-12-21T19:58:51Z",
   "name": "The Gift Basket Store",
@@ -32369,6 +33562,18 @@
    "www.thegift.com 200 other"
   ],
   "why": "no site found"
+ },
+ "thegreatcourses": {
+  "checked": "2026-12-22T13:05:54Z",
+  "domain": "www.thegreatcourses.com",
+  "file": "thegreatcourses.png",
+  "name": "The Great Courses",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thegreatcourses.com 200"
+  ]
  },
  "thehut": {
   "checked": "2026-12-21T17:02:12Z",
@@ -32398,6 +33603,44 @@
    "www.theiconic.co.nz robots"
   ],
   "why": "store site closed to robots"
+ },
+ "theinkeylist": {
+  "checked": "2026-12-22T13:06:05Z",
+  "domain": "www.theinkeylist.com",
+  "file": "theinkeylist.png",
+  "name": "The INKEY List",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theinkeylist.com.au 0",
+   "theinkeylist.com.au 0",
+   "www.theinkeylist.com 200"
+  ]
+ },
+ "theirishstore": {
+  "checked": "2026-12-22T13:06:10Z",
+  "domain": "www.theirish.com",
+  "file": "theirishstore.ico",
+  "name": "The Irish Store",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theirish.com 200"
+  ]
+ },
+ "thejacketmaker": {
+  "checked": "2026-12-22T13:06:15Z",
+  "domain": "www.thejacketmaker.com.au",
+  "file": "thejacketmaker.png",
+  "name": "The Jacket Maker",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thejacketmaker.com.au 200"
+  ]
  },
  "theladyshake": {
   "checked": "2026-12-20T22:08:02Z",
@@ -32543,6 +33786,18 @@
   ],
   "why": "store site refused"
  },
+ "thetightspot": {
+  "checked": "2026-12-22T13:06:19Z",
+  "domain": "www.thetightspot.com",
+  "file": "thetightspot.jpg",
+  "name": "The Tight Spot",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thetightspot.com 200"
+  ]
+ },
  "thetravelstore": {
   "checked": "2026-12-22T04:01:10Z",
   "domain": "www.thetravel.com",
@@ -32557,6 +33812,18 @@
    "www.thetravel.sg 0",
    "thetravel.sg 0",
    "www.thetravel.com 200"
+  ]
+ },
+ "thewalkingcompany": {
+  "checked": "2026-12-22T13:06:22Z",
+  "domain": "www.thewalkingcompany.com",
+  "file": "thewalkingcompany.png",
+  "name": "The Walking Company",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thewalkingcompany.com 200"
   ]
  },
  "thinlizzy": {
