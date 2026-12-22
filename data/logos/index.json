@@ -21326,6 +21326,14 @@
   ],
   "why": "no site found"
  },
+ "cjcjthemarket": {
+  "checked": "2026-12-22T16:58:36Z",
+  "name": "CJ\ub354\ub9c8\ucf13 (CJthemarket)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
  "cjonstyle": {
   "checked": "2026-12-21T11:53:14Z",
   "name": "CJ ONSTYLE",
@@ -21346,6 +21354,18 @@
    "cj-onstyle.com 0"
   ],
   "why": "no site found"
+ },
+ "claires": {
+  "checked": "2026-12-22T16:58:39Z",
+  "domain": "www.claires.com",
+  "file": "claires.png",
+  "name": "Claire's",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.claires.com 200"
+  ]
  },
  "clarins": {
   "checked": "2026-12-21T07:44:38Z",
@@ -21369,9 +21389,81 @@
    "www.clarks.com.au 200"
   ]
  },
+ "classbento": {
+  "checked": "2026-12-22T16:58:47Z",
+  "domain": "classbento.com.au",
+  "file": "classbento.png",
+  "name": "ClassBento",
+  "px": 1030,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.classbento.com.au 200"
+  ]
+ },
+ "classicworld": {
+  "checked": "2026-12-22T16:58:54Z",
+  "domain": "www.classic-world.com",
+  "name": "Classic World",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.classicworld.com 200 other",
+   "www.classic-world.com 200"
+  ],
+  "why": "no icon"
+ },
+ "classtracker": {
+  "checked": "2026-12-22T16:58:59Z",
+  "domain": "classtracker.com",
+  "file": "classtracker.png",
+  "name": "Class Tracker",
+  "px": 58,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.classtracker.com 200"
+  ]
+ },
+ "cleancopenhagen": {
+  "checked": "2026-12-22T16:59:07Z",
+  "domain": "cleancopenhagen.dk",
+  "name": "CleanCopenhagen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cleancopenhagen.com 0",
+   "cleancopenhagen.com 200"
+  ],
+  "why": "no icon"
+ },
+ "cleanemail": {
+  "checked": "2026-12-22T16:59:19Z",
+  "domain": "cleanemail.com:443",
+  "file": "cleanemail.png",
+  "name": "Clean Email",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cleanemail.co.nz 0",
+   "cleanemail.co.nz 0",
+   "www.cleanemail.com 200"
+  ]
+ },
  "clearly": {
   "checked": "2026-12-21T03:12:04Z",
   "name": "Clearly",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.clearly.co.nz robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "clearlyconz": {
+  "checked": "2026-12-22T16:59:21Z",
+  "name": "Clearly.co.nz",
   "rule": 3,
   "status": "none",
   "tried": [
@@ -21390,6 +21482,96 @@
   "tried": [
    "www.clearlyfiltered.com 200"
   ]
+ },
+ "clearpure": {
+  "checked": "2026-12-22T17:00:11Z",
+  "domain": "mediaoptions.com",
+  "file": "clearpure.png",
+  "name": "\u6f84\u7cb9 Clear Pure",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clearpure.com 0",
+   "clearpure.com 0",
+   "www.clear-pure.com 0",
+   "clear-pure.com 0",
+   "www.clear.com 200"
+  ]
+ },
+ "clearstem": {
+  "checked": "2026-12-22T17:00:16Z",
+  "domain": "clearstem.com",
+  "file": "clearstem.png",
+  "name": "CLEARSTEM",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clearstem.com 200"
+  ]
+ },
+ "clearviewcruises": {
+  "checked": "2026-12-22T17:00:26Z",
+  "domain": "www.clearviewsydneyharbourcruises.com.au",
+  "file": "clearviewcruises.ico",
+  "name": "Clearview Cruises",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clearviewcruises.com.au 200"
+  ]
+ },
+ "cledepeaubeaute": {
+  "checked": "2026-12-22T17:01:12Z",
+  "name": "Cle de Peau Beaute",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cledepeaubeaute.com 200 other",
+   "www.cle-de-peau-beaute.com 0",
+   "cle-de-peau-beaute.com 0",
+   "www.cledepeau.com 0",
+   "cledepeau.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cleva": {
+  "checked": "2026-12-22T17:01:17Z",
+  "domain": "www.cleva.com",
+  "file": "cleva.jpg",
+  "name": "CLEVA",
+  "px": 500,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cleva.com 200"
+  ]
+ },
+ "clevguard": {
+  "checked": "2026-12-22T17:01:28Z",
+  "domain": "www.clevguard.com",
+  "file": "clevguard.ico",
+  "name": "ClevGuard",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clevguard.co.nz 0",
+   "clevguard.co.nz 0",
+   "www.clevguard.com 200"
+  ]
+ },
+ "clickandprint": {
+  "checked": "2026-12-22T17:01:31Z",
+  "name": "clickandprint",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.clickandprint.com 403"
+  ],
+  "why": "store site refused"
  },
  "clickboat": {
   "checked": "2026-12-21T10:12:03Z",
@@ -21423,6 +21605,32 @@
    "www.clickandgrow.com 200"
   ]
  },
+ "clickinks": {
+  "checked": "2026-12-22T17:01:43Z",
+  "domain": "www.clickinks.com",
+  "file": "clickinks.ico",
+  "name": "ClickInks",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clickinks.com 200"
+  ]
+ },
+ "clickinkscom": {
+  "checked": "2026-12-22T17:01:53Z",
+  "name": "ClickInks.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.clickinks.com 200 other",
+   "www.clickinkscom.com 0",
+   "clickinkscom.com 0",
+   "www.clickinks-com.com 0",
+   "clickinks-com.com 0"
+  ],
+  "why": "no site found"
+ },
  "clickmeeting": {
   "checked": "2026-12-21T12:03:00Z",
   "domain": "clickmeeting.com",
@@ -21433,6 +21641,18 @@
   "status": "ok",
   "tried": [
    "www.clickmeeting.com 200"
+  ]
+ },
+ "cliganic": {
+  "checked": "2026-12-22T17:01:57Z",
+  "domain": "www.cliganic.com",
+  "file": "cliganic.png",
+  "name": "Cliganic",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cliganic.com 200"
   ]
  },
  "clinique": {
@@ -21447,6 +21667,20 @@
    "www.clinique.co.nz 200"
   ]
  },
+ "clipstudiopaint": {
+  "checked": "2026-12-22T17:02:09Z",
+  "name": "Clip Studio Paint",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.clipstudiopaint.com 403",
+   "www.clip-studio-paint.com 0",
+   "clip-studio-paint.com 0",
+   "www.clipstudio.com 0",
+   "clipstudio.com 0"
+  ],
+  "why": "store site refused"
+ },
  "clixo": {
   "checked": "2026-12-21T12:03:06Z",
   "domain": "clixo.com",
@@ -21457,6 +21691,124 @@
   "status": "ok",
   "tried": [
    "www.clixo.com 200"
+  ]
+ },
+ "clockscolours": {
+  "checked": "2026-12-22T17:02:13Z",
+  "domain": "www.clocksandcolours.com",
+  "file": "clockscolours.jpg",
+  "name": "Clocks & Colours",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clocksandcolours.com 200"
+  ]
+ },
+ "clot": {
+  "checked": "2026-12-22T17:02:18Z",
+  "domain": "clot.com",
+  "name": "CLOT",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.clot.com 200"
+  ],
+  "why": "no icon"
+ },
+ "clothingbaba": {
+  "checked": "2026-12-22T17:02:23Z",
+  "domain": "clothingbaba.com",
+  "file": "clothingbaba.png",
+  "name": "ClothingBaba",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clothingbaba.com 200"
+  ]
+ },
+ "clothingmanagementconsultants": {
+  "checked": "2026-12-22T17:02:47Z",
+  "name": "Clothing Management Consultants",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.clothingmanagementconsultants.com.au 0",
+   "clothingmanagementconsultants.com.au 0",
+   "www.clothingmanagementconsultants.com 0",
+   "clothingmanagementconsultants.com 0",
+   "www.clothing-management-consultants.com.au 0",
+   "clothing-management-consultants.com.au 0",
+   "www.clothing-management-consultants.com 0",
+   "clothing-management-consultants.com 0",
+   "www.clothingmanagement.com.au 0",
+   "clothingmanagement.com.au 0",
+   "www.clothingmanagement.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "cloudpaper": {
+  "checked": "2026-12-22T17:03:20Z",
+  "domain": "www.cloud.com",
+  "name": "Cloud Paper",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cloudpaper.com 200 other",
+   "www.cloud-paper.com 0",
+   "cloud-paper.com 0",
+   "www.cloud.com 200"
+  ],
+  "why": "no icon"
+ },
+ "cloudphone": {
+  "checked": "2026-12-22T17:03:47Z",
+  "domain": "www.cloud.com",
+  "name": "Cloud Phone",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cloudphone.com 200 other",
+   "www.cloud-phone.com 200 other",
+   "www.cloud.com 200"
+  ],
+  "why": "no icon"
+ },
+ "cloudwaterfilters": {
+  "checked": "2026-12-22T17:03:52Z",
+  "domain": "www.cloudwaterfilters.com",
+  "file": "cloudwaterfilters.png",
+  "name": "Cloud Water Filters",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cloudwaterfilters.com 200"
+  ]
+ },
+ "clout9": {
+  "checked": "2026-12-22T17:03:58Z",
+  "domain": "clout9.com.sg",
+  "file": "clout9.png",
+  "name": "Clout9",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clout9.com.sg 200"
+  ]
+ },
+ "cloversoft": {
+  "checked": "2026-12-22T17:04:08Z",
+  "domain": "cloversoft.com.sg",
+  "file": "cloversoft.png",
+  "name": "Cloversoft",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cloversoft.com.sg 200"
   ]
  },
  "club21": {
@@ -21473,6 +21825,256 @@
    "www.club21.com 200"
   ]
  },
+ "clubclio": {
+  "checked": "2026-12-22T17:04:08Z",
+  "name": "\ud074\ub9ac\uc624 (Clubclio)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "clubhousegolf": {
+  "checked": "2026-12-22T17:05:57Z",
+  "domain": "www.clubhouse.com",
+  "file": "clubhousegolf.ico",
+  "name": "Clubhouse Golf",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clubhousegolf.com 0",
+   "clubhousegolf.com 0",
+   "www.clubhouse-golf.com 200 other",
+   "www.clubhouse.com 200"
+  ]
+ },
+ "clubmed": {
+  "checked": "2026-12-22T17:06:02Z",
+  "domain": "www.clubmed.us",
+  "file": "clubmed.ico",
+  "name": "Club Med",
+  "px": 150,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clubmed.com 200"
+  ]
+ },
+ "clubofwine": {
+  "checked": "2026-12-22T17:06:18Z",
+  "domain": "clubof.com",
+  "file": "clubofwine.png",
+  "name": "Club of Wine",
+  "px": 86,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clubofwine.com 0",
+   "clubofwine.com 0",
+   "www.club-of-wine.com 0",
+   "club-of-wine.com 0",
+   "www.clubof.com 200"
+  ]
+ },
+ "clubsofamerica": {
+  "checked": "2026-12-22T17:06:30Z",
+  "domain": "expireddomains.com",
+  "file": "clubsofamerica.ico",
+  "name": "Clubs of America",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clubsofamerica.com 200 other",
+   "www.clubs-of-america.com 0",
+   "clubs-of-america.com 0",
+   "www.clubsof.com 200"
+  ]
+ },
+ "clubsofamericagiftofthemonthclubs": {
+  "checked": "2026-12-22T17:06:43Z",
+  "name": "Clubs of America Gift-of-the-Month-Clubs",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.clubsofamericagiftofthemonthclubs.com 0",
+   "clubsofamericagiftofthemonthclubs.com 0",
+   "www.clubs-of-america-gift-of-the-month-clubs.com 0",
+   "clubs-of-america-gift-of-the-month-clubs.com 0",
+   "www.clubsofamericagiftofthemonth.com 0",
+   "clubsofamericagiftofthemonth.com 0"
+  ],
+  "why": "no site found"
+ },
+ "clubx": {
+  "checked": "2026-12-22T17:06:46Z",
+  "domain": "www.clubx.com.au",
+  "file": "clubx.png",
+  "name": "Club X",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clubx.com.au 200"
+  ]
+ },
+ "clutter": {
+  "checked": "2026-12-22T17:06:50Z",
+  "domain": "www.clutter.com",
+  "file": "clutter.png",
+  "name": "Clutter",
+  "px": 114,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.clutter.com 200"
+  ]
+ },
+ "cmfrtweightedblankets": {
+  "checked": "2026-12-22T17:07:03Z",
+  "name": "CMFRT Weighted Blankets",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cmfrtweightedblankets.com 0",
+   "cmfrtweightedblankets.com 0",
+   "www.cmfrt-weighted-blankets.com 0",
+   "cmfrt-weighted-blankets.com 0",
+   "www.cmfrtweighted.com 0",
+   "cmfrtweighted.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cmhkfibrebroadbandcmhk": {
+  "checked": "2026-12-22T17:07:16Z",
+  "name": "CMHK Fibre Broadband (\u4e2d\u570b\u79fb\u52d5CMHK \u5149\u7e96\u5bec\u983b)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cmhkfibrebroadband.com 0",
+   "cmhkfibrebroadband.com 0",
+   "www.cmhk-fibre-broadband.com 0",
+   "cmhk-fibre-broadband.com 0",
+   "www.cmhkfibre.com 0",
+   "cmhkfibre.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cmhkmobileplancmhk": {
+  "checked": "2026-12-22T17:07:28Z",
+  "name": "CMHK Mobile Plan (\u4e2d\u570b\u79fb\u52d5CMHK \u624b\u6a5f\u8a08\u5283)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cmhkmobileplan.com 0",
+   "cmhkmobileplan.com 0",
+   "www.cmhk-mobile-plan.com 0",
+   "cmhk-mobile-plan.com 0",
+   "www.cmhkmobile.com 0",
+   "cmhkmobile.com 0"
+  ],
+  "why": "no site found"
+ },
+ "cndirect": {
+  "checked": "2026-12-22T17:07:41Z",
+  "name": "CNDirect",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cndirect.co.nz 0",
+   "cndirect.co.nz 0",
+   "www.cndirect.com 0",
+   "cndirect.com 0",
+   "www.cndirect.nz 0",
+   "cndirect.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "coach": {
+  "checked": "2026-12-22T17:07:45Z",
+  "domain": "www.coach.com.au",
+  "name": "Coach",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.coach.com.au 200"
+  ],
+  "why": "no icon"
+ },
+ "coachnz": {
+  "checked": "2026-12-22T17:07:48Z",
+  "domain": "www.coach.co.nz",
+  "file": "coachnz.ico",
+  "name": "Coach NZ",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.coach.co.nz 200"
+  ]
+ },
+ "coalatree": {
+  "checked": "2026-12-22T17:07:53Z",
+  "domain": "coalatree.com",
+  "file": "coalatree.png",
+  "name": "Coalatree",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.coalatree.com 200"
+  ]
+ },
+ "cobraelectronics": {
+  "checked": "2026-12-22T17:08:04Z",
+  "domain": "www.cobra.com",
+  "file": "cobraelectronics.png",
+  "name": "Cobra Electronics",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cobraelectronics.com 200 other",
+   "www.cobra-electronics.com 0",
+   "cobra-electronics.com 0",
+   "www.cobra.com 200"
+  ]
+ },
+ "cobragolf": {
+  "checked": "2026-12-22T17:08:08Z",
+  "domain": "www.cobragolf.com",
+  "file": "cobragolf.png",
+  "name": "Cobra Golf",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cobragolf.com 200"
+  ]
+ },
+ "cocktailored": {
+  "checked": "2026-12-22T17:08:13Z",
+  "domain": "cocktailored.com",
+  "file": "cocktailored.png",
+  "name": "Cocktailored",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cocktailored.com 200"
+  ]
+ },
+ "cocoavia": {
+  "checked": "2026-12-22T17:08:17Z",
+  "domain": "www.cocoavia.com",
+  "file": "cocoavia.svg",
+  "name": "CocoaVia",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cocoavia.com 200"
+  ]
+ },
  "cocoeve": {
   "checked": "2026-12-21T03:12:54Z",
   "domain": "www.cocoandeve.com",
@@ -21487,6 +22089,30 @@
    "www.cocoandeve.com 200"
   ]
  },
+ "cocokind": {
+  "checked": "2026-12-22T17:08:21Z",
+  "domain": "www.cocokind.com",
+  "file": "cocokind.png",
+  "name": "Cocokind",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cocokind.com 200"
+  ]
+ },
+ "cocolab": {
+  "checked": "2026-12-22T17:08:27Z",
+  "domain": "cocolab.com",
+  "file": "cocolab.png",
+  "name": "CocoLab",
+  "px": 28,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cocolab.com 200"
+  ]
+ },
  "cocomi": {
   "checked": "2026-12-21T12:03:16Z",
   "name": "COCOMI",
@@ -21498,6 +22124,43 @@
    "www.cocomi.sg 202"
   ],
   "why": "store site answered 202"
+ },
+ "coconu": {
+  "checked": "2026-12-22T17:08:36Z",
+  "domain": "coconu.com",
+  "file": "coconu.png",
+  "name": "Coconu",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.coconu.com.au 0",
+   "coconu.com.au 0",
+   "www.coconu.com 200"
+  ]
+ },
+ "cocoonbysealy": {
+  "checked": "2026-12-22T17:08:41Z",
+  "domain": "www.cocoon.com",
+  "name": "Cocoon by Sealy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.cocoon.com 200"
+  ],
+  "why": "no icon"
+ },
+ "cocunat": {
+  "checked": "2026-12-22T17:08:46Z",
+  "domain": "secure.cocunat.com",
+  "file": "cocunat.png",
+  "name": "Cocunat",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.cocunat.com 200"
+  ]
  },
  "codashop": {
   "checked": "2026-12-21T03:13:03Z",
@@ -21511,6 +22174,71 @@
    "www.codashop.com.au 0",
    "codashop.com.au 0",
    "www.codashop.com 200"
+  ]
+ },
+ "codecademy": {
+  "checked": "2026-12-22T17:08:50Z",
+  "domain": "www.codecademy.com",
+  "file": "codecademy.png",
+  "name": "Codecademy",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.codecademy.com 200"
+  ]
+ },
+ "coffeebeantealeaf": {
+  "checked": "2026-12-22T17:10:22Z",
+  "name": "Coffee Bean & Tea Leaf",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.coffeebeanandtealeaf.com 0",
+   "coffeebeanandtealeaf.com 0",
+   "www.coffee-bean-and-tea-leaf.com 0",
+   "coffee-bean-and-tea-leaf.com 0",
+   "www.coffeebeanandtea.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "coffeefriend": {
+  "checked": "2026-12-22T17:10:27Z",
+  "domain": "www.coffeefriend.group",
+  "file": "coffeefriend.ico",
+  "name": "Coffee Friend",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.coffeefriend.com 200"
+  ]
+ },
+ "coffeeorg": {
+  "checked": "2026-12-22T17:10:32Z",
+  "domain": "coffee.org",
+  "file": "coffeeorg.png",
+  "name": "Coffee.org",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.coffeeorg.com 200"
+  ]
+ },
+ "coffeesolutionsbypacificcoffee": {
+  "checked": "2026-12-22T17:10:45Z",
+  "domain": "www.keurig.com",
+  "file": "coffeesolutionsbypacificcoffee.jpg",
+  "name": "Coffee Solutions by Pacific Coffee (\u7d9c\u5408\u5496\u5561\u65b9\u6848\u90e8)",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.coffeesolutions.com 0",
+   "coffeesolutions.com 0",
+   "www.coffee-solutions.com 403",
+   "www.coffee.com 200"
   ]
  },
  "coggles": {
@@ -21527,6 +22255,44 @@
    "coggles.nz 0"
   ],
   "why": "no site found"
+ },
+ "coinbase": {
+  "checked": "2026-12-22T17:10:52Z",
+  "domain": "www.coinbase.com",
+  "file": "coinbase.png",
+  "name": "Coinbase",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.coinbase.com.au 200"
+  ]
+ },
+ "colaresearchclub": {
+  "checked": "2026-12-22T17:11:03Z",
+  "name": "Cola Research Club \u53ef\u6a02\u7814\u7a76\u793e",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.colaresearchclub.com 500",
+   "www.cola-research-club.com 0",
+   "cola-research-club.com 0",
+   "www.colaresearch.com 0",
+   "colaresearch.com 0"
+  ],
+  "why": "no site found"
+ },
+ "coldwatercreek": {
+  "checked": "2026-12-22T17:11:07Z",
+  "domain": "www.coldwatercreek.com",
+  "file": "coldwatercreek.ico",
+  "name": "Coldwater Creek",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.coldwatercreek.com 200"
+  ]
  },
  "colehaan": {
   "checked": "2026-12-21T07:44:43Z",
@@ -21548,6 +22314,138 @@
    "www.coleman.com 403"
   ],
   "why": "store site refused"
+ },
+ "colemanfurniture": {
+  "checked": "2026-12-22T17:11:14Z",
+  "domain": "colemanfurniture.com",
+  "name": "Coleman Furniture",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.colemanfurniture.com 200"
+  ],
+  "why": "no icon"
+ },
+ "coles": {
+  "checked": "2026-12-22T17:11:15Z",
+  "name": "Coles",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.coles.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "colettehayman": {
+  "checked": "2026-12-22T17:11:20Z",
+  "domain": "www.colettehayman.com.au",
+  "file": "colettehayman.png",
+  "name": "Colette Hayman",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.colettehayman.co.nz 200"
+  ]
+ },
+ "colleenrothschildbeauty": {
+  "checked": "2026-12-22T17:11:34Z",
+  "domain": "colleenrothschild.com",
+  "file": "colleenrothschildbeauty.png",
+  "name": "Colleen Rothschild Beauty",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.colleenrothschildbeauty.com 0",
+   "colleenrothschildbeauty.com 0",
+   "www.colleen-rothschild-beauty.com 0",
+   "colleen-rothschild-beauty.com 0",
+   "www.colleenrothschild.com 200"
+  ]
+ },
+ "collegehunks": {
+  "checked": "2026-12-22T17:11:39Z",
+  "domain": "www.collegehunkshaulingjunk.com",
+  "file": "collegehunks.png",
+  "name": "College Hunks",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.collegehunks.com 200"
+  ]
+ },
+ "collegeteamtrains": {
+  "checked": "2026-12-22T17:11:43Z",
+  "domain": "www.collegeteamtrains.com",
+  "name": "College Team Trains",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.collegeteamtrains.com 200"
+  ],
+  "why": "no icon"
+ },
+ "colmar": {
+  "checked": "2026-12-22T17:11:47Z",
+  "domain": "www.colmar.com",
+  "file": "colmar.png",
+  "name": "Colmar",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.colmar.com 200"
+  ]
+ },
+ "colonialcandle": {
+  "checked": "2026-12-22T17:11:52Z",
+  "domain": "colonialcandle.com",
+  "file": "colonialcandle.png",
+  "name": "Colonial Candle",
+  "px": 165,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.colonialcandle.com 200"
+  ]
+ },
+ "colonyclothing": {
+  "checked": "2026-12-22T17:12:20Z",
+  "domain": "www.colony.com.sg",
+  "file": "colonyclothing.ico",
+  "name": "Colony Clothing",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.colonyclothing.com.sg 0",
+   "colonyclothing.com.sg 0",
+   "www.colonyclothing.sg 0",
+   "colonyclothing.sg 0",
+   "www.colonyclothing.com 200 other",
+   "www.colony-clothing.com.sg 0",
+   "colony-clothing.com.sg 0",
+   "www.colony-clothing.sg 0",
+   "colony-clothing.sg 0",
+   "www.colony-clothing.com 0",
+   "colony-clothing.com 0",
+   "www.colony.com.sg 200"
+  ]
+ },
+ "colorblast": {
+  "checked": "2026-12-22T17:12:28Z",
+  "domain": "www.color.com",
+  "file": "colorblast.svg",
+  "name": "Color Blast",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.colorblast.com 200 other",
+   "www.color-blast.com robots",
+   "www.color.com 200"
+  ]
  },
  "colorfulimages": {
   "checked": "2026-12-21T12:04:11Z",
@@ -37964,6 +38862,20 @@
   ],
   "why": "store site refused"
  },
+ "wolfbadger": {
+  "checked": "2026-12-22T16:58:02Z",
+  "name": "Wolf & Badger",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wolfandbadger.com 403",
+   "www.wolf-and-badger.com 0",
+   "wolf-and-badger.com 0",
+   "www.wolfand.com 0",
+   "wolfand.com 0"
+  ],
+  "why": "store site refused"
+ },
  "wolt": {
   "checked": "2026-12-22T08:20:17Z",
   "name": "Wolt",
@@ -38183,6 +39095,18 @@
    "www.xtool.com 200"
   ]
  },
+ "xtratuf": {
+  "checked": "2026-12-22T16:58:07Z",
+  "domain": "xtratuf.com",
+  "file": "xtratuf.png",
+  "name": "Xtratuf",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.xtratuf.com 200"
+  ]
+ },
  "yamazakihome": {
   "checked": "2026-12-21T17:07:25Z",
   "name": "Yamazaki Home",
@@ -38193,6 +39117,19 @@
   ],
   "why": "store site closed to robots"
  },
+ "yankeecandle": {
+  "checked": "2026-12-22T16:58:16Z",
+  "name": "Yankee Candle",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.yankeecandle.com 403",
+   "www.yankee-candle.com 0",
+   "yankee-candle.com 0",
+   "www.yankee.com 204"
+  ],
+  "why": "store site refused"
+ },
  "yd": {
   "checked": "2026-12-21T06:19:01Z",
   "name": "yd.",
@@ -38200,6 +39137,18 @@
   "status": "none",
   "tried": [],
   "why": "short name"
+ },
+ "yesglasses": {
+  "checked": "2026-12-22T16:58:22Z",
+  "domain": "www.yesglasses.com",
+  "file": "yesglasses.png",
+  "name": "Yesglasses",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.yesglasses.com 200"
+  ]
  },
  "yesstyle": {
   "checked": "2026-12-21T10:16:53Z",
@@ -38253,6 +39202,18 @@
   ],
   "why": "no site found"
  },
+ "younbeauty": {
+  "checked": "2026-12-22T16:58:26Z",
+  "domain": "www.younbeauty.com",
+  "file": "younbeauty.png",
+  "name": "Youn Beauty",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.younbeauty.com 200"
+  ]
+ },
  "yslbeauty": {
   "checked": "2026-12-21T17:08:01Z",
   "name": "YSL Beauty",
@@ -38262,6 +39223,18 @@
    "www.yslbeauty.com.au 403"
   ],
   "why": "store site answered 403"
+ },
+ "yummie": {
+  "checked": "2026-12-22T16:58:30Z",
+  "domain": "www.yummie.com",
+  "file": "yummie.png",
+  "name": "Yummie",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.yummie.com 200"
+  ]
  },
  "yvesrocher": {
   "checked": "2026-12-21T17:08:06Z",
@@ -38333,6 +39306,18 @@
    "www.zeelool.com 200"
   ]
  },
+ "zennioptical": {
+  "checked": "2026-12-22T16:58:35Z",
+  "domain": "www.zennioptical.com",
+  "file": "zennioptical.png",
+  "name": "Zenni Optical",
+  "px": 716,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.zennioptical.com 200"
+  ]
+ },
  "zooplus": {
   "checked": "2026-12-21T17:08:24Z",
   "domain": "www.zooplus.com",
@@ -38344,6 +39329,16 @@
   "tried": [
    "www.zooplus.com 200"
   ]
+ },
+ "zoro": {
+  "checked": "2026-12-22T16:58:36Z",
+  "name": "Zoro",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.zoro.com robots"
+  ],
+  "why": "store site refused"
  },
  "zuhause": {
   "checked": "2026-12-21T19:59:22Z",
