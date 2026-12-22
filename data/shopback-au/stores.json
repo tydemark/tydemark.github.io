@@ -11742,7 +11742,7 @@
   "current_since": "2026-12-20T13:04:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T04:28:51Z",
+  "last_checked": "2026-12-22T06:01:51Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -29901,7 +29901,7 @@
   "current_since": "2026-12-20T02:02:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:29:45Z",
+  "last_checked": "2026-12-22T06:02:22Z",
   "last_status": "ok",
   "name": "Skin Control",
   "no_rate_count": 0
@@ -29942,14 +29942,49 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 4.2
-   }
+   },
+   "tiers": [
+    {
+     "label": "Flights",
+     "rate": {
+      "unit": "$",
+      "value": 6.48
+     },
+     "standard": {
+      "unit": "$",
+      "value": 5.44
+     }
+    },
+    {
+     "label": "Hotels",
+     "rate": {
+      "unit": "%",
+      "value": 4.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.2
+     }
+    },
+    {
+     "label": "Car Rental",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    }
+   ]
   },
   "current_since": "2026-12-20T02:03:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:30:16Z",
+  "last_checked": "2026-12-22T06:02:53Z",
   "last_status": "ok",
   "name": "Skyscanner",
   "no_rate_count": 0
@@ -29972,7 +30007,7 @@
   "current_since": "2026-12-20T02:04:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:30:48Z",
+  "last_checked": "2026-12-22T06:03:24Z",
   "last_status": "ok",
   "name": "Sleep and Beyond",
   "no_rate_count": 0
@@ -29996,7 +30031,7 @@
   "current_since": "2026-12-20T02:04:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:31:18Z",
+  "last_checked": "2026-12-22T06:03:54Z",
   "last_status": "ok",
   "name": "Sleep Firm",
   "no_rate_count": 0
@@ -30020,7 +30055,7 @@
   "current_since": "2026-12-20T02:05:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:31:49Z",
+  "last_checked": "2026-12-22T06:04:25Z",
   "last_status": "ok",
   "name": "Sleep Republic",
   "no_rate_count": 0
@@ -30044,7 +30079,7 @@
   "current_since": "2026-12-20T02:05:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:32:20Z",
+  "last_checked": "2026-12-22T06:04:56Z",
   "last_status": "ok",
   "name": "Sleeping Giant",
   "no_rate_count": 0
@@ -30060,14 +30095,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 10.5
    }
   },
   "current_since": "2026-12-20T02:06:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:32:52Z",
+  "last_checked": "2026-12-22T06:05:27Z",
   "last_status": "ok",
   "name": "Sleepyhead USA",
   "no_rate_count": 0
@@ -30084,14 +30119,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 3.0
    }
   },
   "current_since": "2026-12-20T02:06:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:33:23Z",
+  "last_checked": "2026-12-22T06:05:58Z",
   "last_status": "ok",
   "name": "Smart Buy Glasses",
   "no_rate_count": 0
@@ -30115,7 +30150,7 @@
   "current_since": "2026-12-20T02:07:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:33:55Z",
+  "last_checked": "2026-12-22T06:06:28Z",
   "last_status": "ok",
   "name": "Smash Products",
   "no_rate_count": 0
@@ -30147,7 +30182,7 @@
   "current_since": "2026-12-20T02:07:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:34:26Z",
+  "last_checked": "2026-12-22T06:06:59Z",
   "last_status": "ok",
   "name": "Snap Rentals",
   "no_rate_count": 0
@@ -30179,7 +30214,7 @@
   "current_since": "2026-12-20T02:08:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:34:57Z",
+  "last_checked": "2026-12-22T06:07:30Z",
   "last_status": "ok",
   "name": "Snapfish",
   "no_rate_count": 0
@@ -30203,7 +30238,7 @@
   "current_since": "2026-12-20T02:08:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:35:28Z",
+  "last_checked": "2026-12-22T06:08:00Z",
   "last_status": "ok",
   "name": "Snooza Pet Products",
   "no_rate_count": 0
@@ -30270,14 +30305,14 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
     "value": 9.0
    }
   },
   "current_since": "2026-12-20T02:10:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:36:00Z",
+  "last_checked": "2026-12-22T06:08:31Z",
   "last_status": "ok",
   "name": "SNOW",
   "no_rate_count": 0
@@ -30301,7 +30336,7 @@
   "current_since": "2026-12-20T02:10:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:36:30Z",
+  "last_checked": "2026-12-22T06:09:02Z",
   "last_status": "ok",
   "name": "Solar Sumo",
   "no_rate_count": 0
@@ -30325,7 +30360,7 @@
   "current_since": "2026-12-20T02:11:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:37:02Z",
+  "last_checked": "2026-12-22T06:09:33Z",
   "last_status": "ok",
   "name": "Solbari",
   "no_rate_count": 0
@@ -30349,17 +30384,18 @@
   "current_since": "2026-12-20T02:11:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:37:33Z",
+  "last_checked": "2026-12-22T06:10:04Z",
   "last_status": "ok",
   "name": "Sommer Swim",
   "no_rate_count": 0
  },
  "sonia-rykiel": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:38:04Z",
+  "last_checked": "2026-12-22T06:10:36Z",
   "last_status": "no_rate",
   "name": "Sonia Rykiel",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T06:10:36Z"
  },
  "sonos": {
   "best": {
@@ -30404,7 +30440,7 @@
   "current_since": "2026-12-21T03:38:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:38:35Z",
+  "last_checked": "2026-12-22T06:11:06Z",
   "last_status": "ok",
   "name": "Sony",
   "no_rate_count": 0
@@ -30476,7 +30512,7 @@
   "current_since": "2026-12-20T02:14:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:39:06Z",
+  "last_checked": "2026-12-22T06:11:38Z",
   "last_status": "ok",
   "name": "Spacetalk",
   "no_rate_count": 0
@@ -30500,7 +30536,7 @@
   "current_since": "2026-12-20T02:15:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:41:18Z",
+  "last_checked": "2026-12-22T06:12:08Z",
   "last_status": "ok",
   "name": "Specsavers",
   "no_rate_count": 0
@@ -30556,7 +30592,7 @@
   "current_since": "2026-12-20T02:15:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:41:50Z",
+  "last_checked": "2026-12-22T06:12:39Z",
   "last_status": "ok",
   "name": "Speedo",
   "no_rate_count": 0
@@ -30580,7 +30616,7 @@
   "current_since": "2026-12-20T02:16:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:42:21Z",
+  "last_checked": "2026-12-22T06:13:10Z",
   "last_status": "ok",
   "name": "Spicers Retreats",
   "no_rate_count": 0
@@ -30671,26 +30707,18 @@
    "value": 5.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 5.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 1.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 5.0
    }
   },
-  "current_since": "2026-12-20T02:17:49Z",
+  "current_since": "2026-12-22T06:13:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:42:53Z",
+  "last_checked": "2026-12-22T06:13:42Z",
   "last_status": "ok",
   "name": "Sportsgirl",
   "no_rate_count": 0
@@ -30714,7 +30742,7 @@
   "current_since": "2026-12-20T02:18:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:43:25Z",
+  "last_checked": "2026-12-22T06:14:13Z",
   "last_status": "ok",
   "name": "Spotlight",
   "no_rate_count": 0
@@ -30762,7 +30790,7 @@
   "current_since": "2026-12-20T02:19:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:43:57Z",
+  "last_checked": "2026-12-22T06:14:44Z",
   "last_status": "ok",
   "name": "St. Agni",
   "no_rate_count": 0
@@ -30786,7 +30814,7 @@
   "current_since": "2026-12-20T02:19:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:44:29Z",
+  "last_checked": "2026-12-22T06:15:16Z",
   "last_status": "ok",
   "name": "St Frock",
   "no_rate_count": 0
@@ -30810,7 +30838,7 @@
   "current_since": "2026-12-20T02:20:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:45:00Z",
+  "last_checked": "2026-12-22T06:15:46Z",
   "last_status": "ok",
   "name": "Stadium Goods",
   "no_rate_count": 0
@@ -30834,7 +30862,7 @@
   "current_since": "2026-12-20T02:20:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:45:32Z",
+  "last_checked": "2026-12-22T06:16:18Z",
   "last_status": "ok",
   "name": "Star RV",
   "no_rate_count": 0
@@ -30858,7 +30886,7 @@
   "current_since": "2026-12-20T02:21:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:46:04Z",
+  "last_checked": "2026-12-22T06:16:49Z",
   "last_status": "ok",
   "name": "Staybridge Suites",
   "no_rate_count": 0
@@ -30882,7 +30910,7 @@
   "current_since": "2026-12-20T02:22:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:46:35Z",
+  "last_checked": "2026-12-22T06:17:20Z",
   "last_status": "ok",
   "name": "Stayz",
   "no_rate_count": 0
@@ -30914,7 +30942,7 @@
   "current_since": "2026-12-20T02:22:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:47:08Z",
+  "last_checked": "2026-12-22T06:17:51Z",
   "last_status": "ok",
   "name": "Step One",
   "no_rate_count": 0
@@ -30962,7 +30990,7 @@
   "current_since": "2026-12-20T02:23:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:47:39Z",
+  "last_checked": "2026-12-22T06:18:23Z",
   "last_status": "ok",
   "name": "StrawberryNet",
   "no_rate_count": 0
@@ -30986,7 +31014,7 @@
   "current_since": "2026-12-20T02:24:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:48:10Z",
+  "last_checked": "2026-12-22T06:18:53Z",
   "last_status": "ok",
   "name": "Stress Free Car Rental",
   "no_rate_count": 0
@@ -31010,7 +31038,7 @@
   "current_since": "2026-12-21T03:48:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:48:42Z",
+  "last_checked": "2026-12-22T06:19:24Z",
   "last_status": "ok",
   "name": "Stylerunner",
   "no_rate_count": 0
@@ -31047,26 +31075,18 @@
    "value": 10.5
   },
   "category": "Cosmetics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.5
-   },
-   "standard": {
-    "unit": "%",
     "value": 2.5
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.5
    }
   },
-  "current_since": "2026-12-20T02:25:40Z",
+  "current_since": "2026-12-22T06:19:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:49:13Z",
+  "last_checked": "2026-12-22T06:19:55Z",
   "last_status": "ok",
   "name": "Stylevana",
   "no_rate_count": 0
@@ -31090,7 +31110,7 @@
   "current_since": "2026-12-21T03:49:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:49:45Z",
+  "last_checked": "2026-12-22T06:20:27Z",
   "last_status": "ok",
   "name": "SUBTYPE",
   "no_rate_count": 0
@@ -31114,7 +31134,7 @@
   "current_since": "2026-12-20T02:57:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:50:17Z",
+  "last_checked": "2026-12-22T06:20:58Z",
   "last_status": "ok",
   "name": "Summi Summi",
   "no_rate_count": 0
@@ -31138,7 +31158,7 @@
   "current_since": "2026-12-20T02:58:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:50:48Z",
+  "last_checked": "2026-12-22T06:21:29Z",
   "last_status": "ok",
   "name": "Sun Siyam Resorts",
   "no_rate_count": 0
@@ -31161,7 +31181,7 @@
   "current_since": "2026-12-20T02:58:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:51:20Z",
+  "last_checked": "2026-12-22T06:22:00Z",
   "last_status": "ok",
   "name": "Sunber Hair",
   "no_rate_count": 0
@@ -31206,42 +31226,18 @@
    "value": 14.0
   },
   "category": "Home & Living",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 14.0
-   },
-   "tiers": [
-    {
-     "label": "Orders over $150",
-     "rate": {
-      "unit": "%",
-      "value": 14.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 10.0
-     }
-    },
-    {
-     "label": "Orders under $150",
-     "rate": {
-      "unit": "%",
-      "value": 8.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.0
-     }
-    }
-   ]
+    "value": 10.0
+   }
   },
-  "current_since": "2026-12-20T02:59:35Z",
+  "current_since": "2026-12-22T06:22:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:52:23Z",
+  "last_checked": "2026-12-22T06:22:31Z",
   "last_status": "ok",
   "name": "SUNNYLiFE",
   "no_rate_count": 0
@@ -31265,7 +31261,7 @@
   "current_since": "2026-12-20T03:00:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:52:54Z",
+  "last_checked": "2026-12-22T06:23:02Z",
   "last_status": "ok",
   "name": "Sunwarrior",
   "no_rate_count": 0
@@ -31313,17 +31309,18 @@
   "current_since": "2026-12-20T03:01:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:53:26Z",
+  "last_checked": "2026-12-22T06:23:33Z",
   "last_status": "ok",
   "name": "Superalink",
   "no_rate_count": 0
  },
  "supercheap-auto": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:53:58Z",
+  "last_checked": "2026-12-22T06:24:04Z",
   "last_status": "no_rate",
   "name": "Supercheap Auto",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T06:24:04Z"
  },
  "superdry": {
   "best": {
@@ -31333,26 +31330,18 @@
    "value": 10.5
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.5
-   },
-   "standard": {
-    "unit": "%",
     "value": 2.4
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.5
    }
   },
-  "current_since": "2026-12-20T03:02:10Z",
+  "current_since": "2026-12-22T06:24:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:54:29Z",
+  "last_checked": "2026-12-22T06:24:36Z",
   "last_status": "ok",
   "name": "Superdry",
   "no_rate_count": 0
@@ -31376,7 +31365,7 @@
   "current_since": "2026-12-20T03:02:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:55:00Z",
+  "last_checked": "2026-12-22T06:25:07Z",
   "last_status": "ok",
   "name": "Superhuman Mail",
   "no_rate_count": 0
@@ -31400,7 +31389,7 @@
   "current_since": "2026-12-20T03:03:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:55:31Z",
+  "last_checked": "2026-12-22T06:25:38Z",
   "last_status": "ok",
   "name": "Superspares",
   "no_rate_count": 0
@@ -31424,7 +31413,7 @@
   "current_since": "2026-12-20T03:03:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:56:02Z",
+  "last_checked": "2026-12-22T06:26:09Z",
   "last_status": "ok",
   "name": "Supplement Mart",
   "no_rate_count": 0
@@ -31448,7 +31437,7 @@
   "current_since": "2026-12-20T03:04:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:56:34Z",
+  "last_checked": "2026-12-22T06:26:40Z",
   "last_status": "ok",
   "name": "Supre",
   "no_rate_count": 0
@@ -31472,7 +31461,7 @@
   "current_since": "2026-12-20T03:04:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:57:06Z",
+  "last_checked": "2026-12-22T06:27:11Z",
   "last_status": "ok",
   "name": "Surf Dive 'n Ski",
   "no_rate_count": 0
@@ -31503,10 +31492,11 @@
  },
  "survey": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:57:38Z",
+  "last_checked": "2026-12-22T06:27:42Z",
   "last_status": "no_rate",
   "name": "Survey",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T06:27:42Z"
  },
  "survey-wall": {
   "best": {
@@ -31527,7 +31517,7 @@
   "current_since": "2026-12-20T03:06:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:58:09Z",
+  "last_checked": "2026-12-22T06:28:13Z",
   "last_status": "ok",
   "name": "Survey Wall",
   "no_rate_count": 0
@@ -31551,7 +31541,7 @@
   "current_since": "2026-12-20T03:06:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:58:42Z",
+  "last_checked": "2026-12-22T06:28:44Z",
   "last_status": "ok",
   "name": "Sussan",
   "no_rate_count": 0
@@ -31583,17 +31573,18 @@
   "current_since": "2026-12-20T03:07:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:59:14Z",
+  "last_checked": "2026-12-22T06:29:15Z",
   "last_status": "ok",
   "name": "SUUNTO",
   "no_rate_count": 0
  },
  "suzanne-grae": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T03:59:46Z",
+  "last_checked": "2026-12-22T06:29:47Z",
   "last_status": "no_rate",
   "name": "Suzanne Grae",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T06:29:47Z"
  },
  "swann-communications": {
   "best": {
@@ -31614,7 +31605,7 @@
   "current_since": "2026-12-20T03:08:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T04:00:17Z",
+  "last_checked": "2026-12-22T06:30:17Z",
   "last_status": "ok",
   "name": "Swann Communications",
   "no_rate_count": 0
@@ -31627,18 +31618,18 @@
    "value": 7.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.0
+    "value": 2.0
    }
   },
-  "current_since": "2026-12-20T03:08:51Z",
+  "current_since": "2026-12-22T06:30:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T04:00:48Z",
+  "last_checked": "2026-12-22T06:30:48Z",
   "last_status": "ok",
   "name": "Swarovski",
   "no_rate_count": 0
@@ -31662,7 +31653,7 @@
   "current_since": "2026-12-20T03:09:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T04:01:20Z",
+  "last_checked": "2026-12-22T06:31:19Z",
   "last_status": "ok",
   "name": "SWEAT",
   "no_rate_count": 0
@@ -31686,17 +31677,18 @@
   "current_since": "2026-12-20T03:09:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T04:01:51Z",
+  "last_checked": "2026-12-22T06:31:50Z",
   "last_status": "ok",
   "name": "Swisse",
   "no_rate_count": 0
  },
  "sydney-airport-parking": {
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-21T04:02:23Z",
+  "last_checked": "2026-12-22T06:32:21Z",
   "last_status": "no_rate",
   "name": "Sydney Airport Parking",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-21T06:32:21Z"
  },
  "sydney-tower-eye": {
   "best": {
