@@ -26482,25 +26482,172 @@
   "no_rate_count": 0
  },
  "swb": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:03:29Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 95.0
+  },
+  "category": "Telekommunikation",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 95.0
+   }
+  },
+  "current_since": "2026-12-22T05:03:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:03:29Z",
+  "last_status": "ok",
+  "name": "swb",
+  "no_rate_count": 0
  },
  "tado": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:04:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Versorgungsunternehmen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T05:04:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:04:04Z",
+  "last_status": "ok",
+  "name": "tado",
+  "no_rate_count": 0
  },
  "takko": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:04:38Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T05:04:38Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:04:38Z",
+  "last_status": "ok",
+  "name": "Takko",
+  "no_rate_count": 0
  },
  "tamaris": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:05:13Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T05:05:13Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:05:13Z",
+  "last_status": "ok",
+  "name": "Tamaris",
+  "no_rate_count": 0
  },
  "targobank": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:05:48Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Investition",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-22T05:05:48Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:05:48Z",
+  "last_status": "ok",
+  "name": "Targobank",
+  "no_rate_count": 0
  },
  "targus": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:06:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T05:06:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:06:24Z",
+  "last_status": "ok",
+  "name": "Targus",
+  "no_rate_count": 0
  },
  "tarifcheck": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:06:59Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-22T05:06:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:06:59Z",
+  "last_status": "ok",
+  "name": "Tarifcheck.de",
+  "no_rate_count": 0
  },
  "tchibo": {
   "best": {
@@ -26527,16 +26674,100 @@
   "no_rate_count": 0
  },
  "teaballs": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:07:35Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Gesundheit",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T05:07:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:07:35Z",
+  "last_status": "ok",
+  "name": "Teaballs",
+  "no_rate_count": 0
  },
  "telefonicaesimflag": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:08:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Telekommunikation",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T05:08:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:08:09Z",
+  "last_status": "ok",
+  "name": "Telefonica eSimFLAG",
+  "no_rate_count": 0
  },
  "telekom": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:08:43Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 50.0
+  },
+  "category": "Telekommunikation",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 50.0
+   }
+  },
+  "current_since": "2026-12-22T05:08:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:08:43Z",
+  "last_status": "ok",
+  "name": "Telekom",
+  "no_rate_count": 0
  },
  "tempur": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:09:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T05:09:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:09:19Z",
+  "last_status": "ok",
+  "name": "Tempur",
+  "no_rate_count": 0
  },
  "temu": {
   "best": {
@@ -26563,16 +26794,100 @@
   "no_rate_count": 0
  },
  "tennis-point": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:09:54Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T05:09:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:09:54Z",
+  "last_status": "ok",
+  "name": "Tennis-Point",
+  "no_rate_count": 0
  },
  "teppich-de": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:10:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T05:10:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:10:29Z",
+  "last_status": "ok",
+  "name": "teppich.de",
+  "no_rate_count": 0
  },
  "terracanis": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:11:04Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Haustiere",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T05:11:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:11:04Z",
+  "last_status": "ok",
+  "name": "Terra Canis",
+  "no_rate_count": 0
  },
  "tessabit": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:11:39Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T05:11:39Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:11:39Z",
+  "last_status": "ok",
+  "name": "Tessabit",
+  "no_rate_count": 0
  },
  "thalia": {
   "best": {
@@ -26599,79 +26914,604 @@
   "no_rate_count": 0
  },
  "the-north-face": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:12:14Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T05:12:14Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:12:14Z",
+  "last_status": "ok",
+  "name": "The North Face",
+  "no_rate_count": 0
  },
  "the-outnet": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:12:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T05:12:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:12:49Z",
+  "last_status": "ok",
+  "name": "THE OUTNET",
+  "no_rate_count": 0
  },
  "the-social-hub": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:13:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-22T05:13:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:13:25Z",
+  "last_status": "ok",
+  "name": "The Social Hub",
+  "no_rate_count": 0
  },
  "thedoublef": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:14:00Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T05:14:00Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:14:00Z",
+  "last_status": "ok",
+  "name": "The Double F",
+  "no_rate_count": 0
  },
  "thefemalecompany": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:14:35Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "Gesundheit",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T05:14:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:14:35Z",
+  "last_status": "ok",
+  "name": "The Female Company",
+  "no_rate_count": 0
  },
  "thejewellershop": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:15:10Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Schönheitsdienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T05:15:10Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:15:10Z",
+  "last_status": "ok",
+  "name": "Thejewellershop",
+  "no_rate_count": 0
  },
  "thelongevitystore": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:15:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 12.0
+  },
+  "category": "Gesundheit",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 12.0
+   }
+  },
+  "current_since": "2026-12-22T05:15:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:15:46Z",
+  "last_status": "ok",
+  "name": "The Longevity Store",
+  "no_rate_count": 0
  },
  "theplantparty": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:16:21Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Gesundheit",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T05:16:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:16:21Z",
+  "last_status": "ok",
+  "name": "The plant party",
+  "no_rate_count": 0
  },
  "tibber": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:16:56Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Versorgungsunternehmen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-22T05:16:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:16:56Z",
+  "last_status": "ok",
+  "name": "Tibber",
+  "no_rate_count": 0
  },
  "timarco": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:17:31Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T05:17:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:17:31Z",
+  "last_status": "ok",
+  "name": "Timarco",
+  "no_rate_count": 0
  },
  "timberland": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:18:06Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T05:18:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:18:06Z",
+  "last_status": "ok",
+  "name": "Timberland",
+  "no_rate_count": 0
  },
  "tineco": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:18:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T05:18:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:18:42Z",
+  "last_status": "ok",
+  "name": "Tineco",
+  "no_rate_count": 0
  },
  "tiqets": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:19:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T05:19:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:19:17Z",
+  "last_status": "ok",
+  "name": "Tiqets",
+  "no_rate_count": 0
  },
  "tommy-hilfiger": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:19:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T05:19:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:19:52Z",
+  "last_status": "ok",
+  "name": "Tommy Hilfiger",
+  "no_rate_count": 0
  },
  "tomtop": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:20:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T05:20:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:20:28Z",
+  "last_status": "ok",
+  "name": "TomTop",
+  "no_rate_count": 0
  },
  "toom": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:21:03Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.5
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-22T05:21:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:21:03Z",
+  "last_status": "ok",
+  "name": "toom Baumarkt",
+  "no_rate_count": 0
  },
  "topparfumerie": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:21:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Kosmetika",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T05:21:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:21:37Z",
+  "last_status": "ok",
+  "name": "Top Parfümerie",
+  "no_rate_count": 0
  },
  "topparken": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:22:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T05:22:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:22:12Z",
+  "last_status": "ok",
+  "name": "TopParken",
+  "no_rate_count": 0
  },
  "touridat": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:22:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T05:22:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:22:47Z",
+  "last_status": "ok",
+  "name": "touriDat",
+  "no_rate_count": 0
  },
  "tourlane": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:23:22Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T05:23:22Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:23:22Z",
+  "last_status": "ok",
+  "name": "Tourlane",
+  "no_rate_count": 0
  },
  "trade-republic": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:23:57Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 20.0
+  },
+  "category": "Investition",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-22T05:23:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:23:57Z",
+  "last_status": "ok",
+  "name": "Trade Republic",
+  "no_rate_count": 0
  },
  "trainline": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:24:32Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T05:24:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:24:32Z",
+  "last_status": "ok",
+  "name": "Trainline",
+  "no_rate_count": 0
  },
  "transparent": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:25:08Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T05:25:08Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:25:08Z",
+  "last_status": "ok",
+  "name": "TRANSPARENT",
+  "no_rate_count": 0
  },
  "travelscout24": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:25:43Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T05:25:43Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:25:43Z",
+  "last_status": "ok",
+  "name": "TravelScout24",
+  "no_rate_count": 0
  },
  "trendtours": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:26:17Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T05:26:17Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:26:17Z",
+  "last_status": "ok",
+  "name": "trendtours",
+  "no_rate_count": 0
  },
  "trip-com": {
   "best": {
@@ -26698,19 +27538,124 @@
   "no_rate_count": 0
  },
  "tripo": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:26:53Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 40.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 40.0
+   }
+  },
+  "current_since": "2026-12-22T05:26:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:26:53Z",
+  "last_status": "ok",
+  "name": "Tripo",
+  "no_rate_count": 0
  },
  "triumph": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:27:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T05:27:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:27:29Z",
+  "last_status": "ok",
+  "name": "Triumph",
+  "no_rate_count": 0
  },
  "trivago": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:28:04Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 0.4
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 0.4
+   }
+  },
+  "current_since": "2026-12-22T05:28:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:28:04Z",
+  "last_status": "ok",
+  "name": "Trivago",
+  "no_rate_count": 0
  },
  "trolley-de": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:28:40Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "Aktivitäten",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T05:28:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:28:40Z",
+  "last_status": "ok",
+  "name": "trolley.de",
+  "no_rate_count": 0
  },
  "tt-line": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T05:29:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T05:29:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T05:29:15Z",
+  "last_status": "ok",
+  "name": "TT-Line",
+  "no_rate_count": 0
  },
  "tui": {
   "first_seen": "2026-12-21T03:40:02Z"
