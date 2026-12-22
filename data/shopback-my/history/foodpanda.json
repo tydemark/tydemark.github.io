@@ -7,5 +7,29 @@
    "value": 0.25
   },
   "to": "2026-12-22T05:26:57Z"
+ },
+ {
+  "from": "2026-12-22T17:04:25Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 0.5
+  },
+  "tiers": [
+   {
+    "cap": "Capped at RM0.10 per item",
+    "cap_amount": 0.1,
+    "label": "Existing Customer",
+    "rate": {
+     "unit": "%",
+     "value": 0.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.25
+    }
+   }
+  ],
+  "to": "2026-12-22T17:04:25Z"
  }
 ]
