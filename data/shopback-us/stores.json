@@ -28643,70 +28643,519 @@
   "no_rate_count": 0
  },
  "sobelia": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:04:45Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T11:04:45Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:04:45Z",
+  "last_status": "ok",
+  "name": "Sobelia",
+  "no_rate_count": 0
  },
  "sockwell": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:05:20Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.5
+   }
+  },
+  "current_since": "2026-12-22T11:05:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:05:20Z",
+  "last_status": "ok",
+  "name": "SockWell",
+  "no_rate_count": 0
  },
  "sofirefinance": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:05:54Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 150.0
+  },
+  "category": "Investment",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 150.0
+   }
+  },
+  "current_since": "2026-12-22T11:05:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:05:54Z",
+  "last_status": "ok",
+  "name": "SoFi Student Loan Refinance",
+  "no_rate_count": 0
  },
  "sofistadium-tours": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:06:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T11:06:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:06:29Z",
+  "last_status": "ok",
+  "name": "SoFi Stadium Tours",
+  "no_rate_count": 0
  },
  "songmics": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:07:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T11:07:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:07:03Z",
+  "last_status": "ok",
+  "name": "SONGMICS",
+  "no_rate_count": 0
  },
  "sonos": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:07:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T11:07:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:07:37Z",
+  "last_status": "ok",
+  "name": "Sonos",
+  "no_rate_count": 0
  },
  "soul-space": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:08:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Furniture & Decor",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-22T11:08:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:08:12Z",
+  "last_status": "ok",
+  "name": "Soul Space",
+  "no_rate_count": 0
  },
  "soundcore": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:08:47Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T11:08:47Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:08:47Z",
+  "last_status": "ok",
+  "name": "Soundcore",
+  "no_rate_count": 0
  },
  "speediance": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:09:21Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T11:09:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:09:21Z",
+  "last_status": "ok",
+  "name": "Speediance",
+  "no_rate_count": 0
  },
  "spelab": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:09:56Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T11:09:56Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:09:56Z",
+  "last_status": "ok",
+  "name": "Spelab",
+  "no_rate_count": 0
  },
  "spermcheck": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:10:30Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T11:10:30Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:10:30Z",
+  "last_status": "ok",
+  "name": "SpermCheck",
+  "no_rate_count": 0
  },
  "spirithalloween": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:11:05Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-22T11:11:05Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:11:05Z",
+  "last_status": "ok",
+  "name": "Spirit Halloween",
+  "no_rate_count": 0
  },
  "spirits-and-spice": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:11:40Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Food Delivery",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T11:11:40Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:11:40Z",
+  "last_status": "ok",
+  "name": "Spirits & Spice",
+  "no_rate_count": 0
  },
  "spitfire-audio": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:12:15Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 4.0
+   },
+   "was": {
+    "unit": "$",
+    "value": 49.0
+   }
+  },
+  "current_since": "2026-12-22T11:12:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:12:15Z",
+  "last_status": "ok",
+  "name": "Spitfire Audio",
+  "no_rate_count": 0
  },
  "spocket": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:12:49Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-22T11:12:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:12:49Z",
+  "last_status": "ok",
+  "name": "Spocket",
+  "no_rate_count": 0
  },
  "spokeo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:13:24Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T11:13:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:13:24Z",
+  "last_status": "ok",
+  "name": "Spokeo",
+  "no_rate_count": 0
  },
  "spreadshirt": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:13:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T11:13:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:13:57Z",
+  "last_status": "ok",
+  "name": "Spreadshirt",
+  "no_rate_count": 0
  },
  "spytecgps": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:14:32Z",
+  "last_status": "no_rate",
+  "name": "Spytec gps",
+  "no_rate_count": 1
  },
  "sqairz": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:15:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T11:15:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:15:07Z",
+  "last_status": "ok",
+  "name": "Sqairz",
+  "no_rate_count": 0
  },
  "stacy-adams": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:15:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T11:15:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:15:42Z",
+  "last_status": "ok",
+  "name": "Stacy Adams",
+  "no_rate_count": 0
  },
  "stadium-goods": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:16:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T11:16:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:16:16Z",
+  "last_status": "ok",
+  "name": "Stadium Goods",
+  "no_rate_count": 0
  },
  "stampscom": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:16:51Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T11:16:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:16:51Z",
+  "last_status": "ok",
+  "name": "Stamps.com",
+  "no_rate_count": 0
  },
  "staples": {
   "best": {
@@ -28733,73 +29182,556 @@
   "no_rate_count": 0
  },
  "staples-print-and-marketing": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:17:26Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T11:17:26Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:17:26Z",
+  "last_status": "ok",
+  "name": "Staples Print & Marketing",
+  "no_rate_count": 0
  },
  "stdcheckcom": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:18:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 25.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 25.0
+   }
+  },
+  "current_since": "2026-12-22T11:18:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:18:01Z",
+  "last_status": "ok",
+  "name": "STDCheck.com",
+  "no_rate_count": 0
  },
  "steep-and-cheap": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:18:34Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T11:18:34Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:18:34Z",
+  "last_status": "ok",
+  "name": "Steep and Cheap",
+  "no_rate_count": 0
  },
  "steffies": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:19:09Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T11:19:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:19:09Z",
+  "last_status": "ok",
+  "name": "Steffie's",
+  "no_rate_count": 0
  },
  "stellar": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:19:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T11:19:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:19:44Z",
+  "last_status": "ok",
+  "name": "Stellar",
+  "no_rate_count": 0
  },
  "stepone": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:20:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T11:20:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:20:18Z",
+  "last_status": "ok",
+  "name": "Step One",
+  "no_rate_count": 0
  },
  "stokke": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:20:52Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.5
+  },
+  "category": "Baby & Toddler",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.5
+   }
+  },
+  "current_since": "2026-12-22T11:20:52Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:20:52Z",
+  "last_status": "ok",
+  "name": "Stokke",
+  "no_rate_count": 0
  },
  "stop-and-shop": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:21:27Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 4.99
+  },
+  "category": "Market Places",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 4.99
+   }
+  },
+  "current_since": "2026-12-22T11:21:27Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:21:27Z",
+  "last_status": "ok",
+  "name": "Stop & Shop",
+  "no_rate_count": 0
  },
  "straight-talk": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:22:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Telco",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T11:22:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:22:01Z",
+  "last_status": "ok",
+  "name": "Straight Talk",
+  "no_rate_count": 0
  },
  "strangerthings": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:22:36Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.75
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.75
+   }
+  },
+  "current_since": "2026-12-22T11:22:36Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:22:36Z",
+  "last_status": "ok",
+  "name": "Stranger Things: The First Shadow on Broadway",
+  "no_rate_count": 0
  },
  "stuart-weitzman-outlet": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:23:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T11:23:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:23:11Z",
+  "last_status": "ok",
+  "name": "Stuart Weitzman Outlet",
+  "no_rate_count": 0
  },
  "stubhub": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:23:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 11.0
+  },
+  "category": "Activities",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 11.0
+   }
+  },
+  "current_since": "2026-12-22T11:23:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:23:44Z",
+  "last_status": "ok",
+  "name": "StubHub",
+  "no_rate_count": 0
  },
  "stutterheim": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:24:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T11:24:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:24:19Z",
+  "last_status": "ok",
+  "name": "Stutterheim",
+  "no_rate_count": 0
  },
  "stylevana": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:24:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.5
+   }
+  },
+  "current_since": "2026-12-22T11:24:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:24:53Z",
+  "last_status": "ok",
+  "name": "Stylevana",
+  "no_rate_count": 0
  },
  "stylewe": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:25:28Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.5
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.5
+   }
+  },
+  "current_since": "2026-12-22T11:25:28Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:25:28Z",
+  "last_status": "ok",
+  "name": "Stylewe",
+  "no_rate_count": 0
  },
  "suit-negozi": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:26:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Fashion",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T11:26:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:26:03Z",
+  "last_status": "ok",
+  "name": "SUIT Negozi",
+  "no_rate_count": 0
  },
  "sulwhasoo": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:26:37Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T11:26:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:26:37Z",
+  "last_status": "ok",
+  "name": "Sulwhasoo",
+  "no_rate_count": 0
  },
  "sunber-hair": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:27:11Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Beauty Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T11:27:11Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:27:11Z",
+  "last_status": "ok",
+  "name": "Sunber Hair",
+  "no_rate_count": 0
  },
  "sunday-riley": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:27:46Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.5
+  },
+  "category": "Cosmetics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.5
+   }
+  },
+  "current_since": "2026-12-22T11:27:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:27:46Z",
+  "last_status": "ok",
+  "name": "Sunday Riley",
+  "no_rate_count": 0
  },
  "support": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:28:20Z",
+   "unit": "$",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T11:28:20Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:28:20Z",
+  "last_status": "ok",
+  "name": "Support.com",
+  "no_rate_count": 0
  },
  "surfshark": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:28:54Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 30.0
+  },
+  "category": "Tools & Services",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-22T11:28:54Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:28:54Z",
+  "last_status": "ok",
+  "name": "Surfshark",
+  "no_rate_count": 0
  },
  "suunto": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:29:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Electronics",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T11:29:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:29:29Z",
+  "last_status": "ok",
+  "name": "SUUNTO",
+  "no_rate_count": 0
  },
  "swanwick-sleep": {
-  "first_seen": "2026-12-21T03:39:43Z"
+  "best": {
+   "at": "2026-12-22T11:30:04Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Health",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T11:30:04Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:39:43Z",
+  "last_checked": "2026-12-22T11:30:04Z",
+  "last_status": "ok",
+  "name": "Swanwick Sleep",
+  "no_rate_count": 0
  },
  "swarovski": {
   "first_seen": "2026-12-21T03:39:43Z"
