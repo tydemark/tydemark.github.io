@@ -21954,118 +21954,916 @@
   "no_rate_count": 0
  },
  "pflanzenkolle": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:12:31Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "Gesundheit",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T01:12:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:12:31Z",
+  "last_status": "ok",
+  "name": "Pflanzen Kölle",
+  "no_rate_count": 0
  },
  "pharmamarket": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:13:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 1.0
+  },
+  "category": "Gesundheit",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-22T01:13:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:13:07Z",
+  "last_status": "ok",
+  "name": "Pharmamarket",
+  "no_rate_count": 0
  },
  "phase-6": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:13:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Online Lernen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T01:13:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:13:41Z",
+  "last_status": "ok",
+  "name": "phase-6",
+  "no_rate_count": 0
  },
  "philips-ph": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:14:15Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T01:14:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:14:15Z",
+  "last_status": "ok",
+  "name": "Philips Health",
+  "no_rate_count": 0
  },
  "philipshue": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:14:50Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T01:14:50Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:14:50Z",
+  "last_status": "ok",
+  "name": "Philips Hue",
+  "no_rate_count": 0
  },
  "pinguin-druck": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:15:25Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T01:15:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:15:25Z",
+  "last_status": "ok",
+  "name": "Pinguin Druck",
+  "no_rate_count": 0
  },
  "pinko": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:16:01Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T01:16:01Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:16:01Z",
+  "last_status": "ok",
+  "name": "Pinko",
+  "no_rate_count": 0
  },
  "pkwteile": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:16:35Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Transport",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T01:16:35Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:16:35Z",
+  "last_status": "ok",
+  "name": "pkwteile",
+  "no_rate_count": 0
  },
  "placetel": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:17:09Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 1.0
+  },
+  "category": "Telekommunikation",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 1.0
+   }
+  },
+  "current_since": "2026-12-22T01:17:09Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:17:09Z",
+  "last_status": "ok",
+  "name": "Placetel",
+  "no_rate_count": 0
  },
  "plaud": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:17:44Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Elektronik",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T01:17:44Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:17:44Z",
+  "last_status": "ok",
+  "name": "Plaud",
+  "no_rate_count": 0
  },
  "poco": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:18:18Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T01:18:18Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:18:18Z",
+  "last_status": "ok",
+  "name": "Poco",
+  "no_rate_count": 0
  },
  "polarno-pyret": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:18:53Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T01:18:53Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:18:53Z",
+  "last_status": "ok",
+  "name": "Polarn O. Pyret",
+  "no_rate_count": 0
  },
  "polo-club": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:19:29Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T01:19:29Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:19:29Z",
+  "last_status": "ok",
+  "name": "Polo Club",
+  "no_rate_count": 0
  },
  "ponyhuetchen": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:20:03Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 10.0
+  },
+  "category": "Schönheitsdienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-22T01:20:03Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:20:03Z",
+  "last_status": "ok",
+  "name": "Ponyhuetchen",
+  "no_rate_count": 0
  },
  "porta": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:20:37Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T01:20:37Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:20:37Z",
+  "last_status": "ok",
+  "name": "Porta",
+  "no_rate_count": 0
  },
  "porzellantreff": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:21:12Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T01:21:12Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:21:12Z",
+  "last_status": "ok",
+  "name": "Porzellantreff",
+  "no_rate_count": 0
  },
  "postbank": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:21:46Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 200.0
+  },
+  "category": "Investition",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 200.0
+   }
+  },
+  "current_since": "2026-12-22T01:21:46Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:21:46Z",
+  "last_status": "ok",
+  "name": "Postbank",
+  "no_rate_count": 0
  },
  "postcode-lotterie": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:22:21Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 20.0
+   }
+  },
+  "current_since": "2026-12-22T01:22:21Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:22:21Z",
+  "last_status": "ok",
+  "name": "Postcode Lotterie",
+  "no_rate_count": 0
  },
  "praktiker": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:22:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T01:22:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:22:57Z",
+  "last_status": "ok",
+  "name": "Praktiker",
+  "no_rate_count": 0
  },
  "precon": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:23:32Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Gesundheit",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T01:23:32Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:23:32Z",
+  "last_status": "ok",
+  "name": "Precon",
+  "no_rate_count": 0
  },
  "prediger": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:24:07Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T01:24:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:24:07Z",
+  "last_status": "ok",
+  "name": "Prediger",
+  "no_rate_count": 0
  },
  "preisvergleich-de": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:24:41Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 30.0
+  },
+  "category": "Versorgungsunternehmen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-22T01:24:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:24:41Z",
+  "last_status": "ok",
+  "name": "Preisvergleich.de",
+  "no_rate_count": 0
  },
  "preply-learners": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:25:15Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 35.0
+  },
+  "category": "Online Lernen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 35.0
+   }
+  },
+  "current_since": "2026-12-22T01:25:15Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:25:15Z",
+  "last_status": "ok",
+  "name": "Preply Learners",
+  "no_rate_count": 0
  },
  "printus": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:25:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Bücher und Schreibwaren",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-22T01:25:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:25:49Z",
+  "last_status": "ok",
+  "name": "Printus",
+  "no_rate_count": 0
  },
  "private-internet-access-vpn": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:26:23Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 100.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 100.0
+   }
+  },
+  "current_since": "2026-12-22T01:26:23Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:26:23Z",
+  "last_status": "ok",
+  "name": "Private Internet Access VPN",
+  "no_rate_count": 0
  },
  "prophete": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:26:57Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T01:26:57Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:26:57Z",
+  "last_status": "ok",
+  "name": "Prophete",
+  "no_rate_count": 0
  },
  "proton": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:27:31Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 30.0
+  },
+  "category": "Werkzeuge und Dienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 30.0
+   }
+  },
+  "current_since": "2026-12-22T01:27:31Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:27:31Z",
+  "last_status": "ok",
+  "name": "Proton",
+  "no_rate_count": 0
  },
  "puella": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:28:06Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "category": "Kosmetika",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T01:28:06Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:28:06Z",
+  "last_status": "ok",
+  "name": "Puella",
+  "no_rate_count": 0
  },
  "pull-and-bear": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:28:41Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T01:28:41Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:28:41Z",
+  "last_status": "ok",
+  "name": "Pull&Bear",
+  "no_rate_count": 0
  },
  "puma": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:29:16Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 3.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T01:29:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:29:16Z",
+  "last_status": "ok",
+  "name": "Puma",
+  "no_rate_count": 0
  },
  "puretheraprorx": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:29:49Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 0.0
+  },
+  "category": "Fitness",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 0.0
+   }
+  },
+  "current_since": "2026-12-22T01:29:49Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:29:49Z",
+  "last_status": "ok",
+  "name": "Pure TheraPro Rx",
+  "no_rate_count": 0
  },
  "purish": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:30:24Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 8.0
+  },
+  "category": "Schönheitsdienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 8.0
+   }
+  },
+  "current_since": "2026-12-22T01:30:24Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:30:24Z",
+  "last_status": "ok",
+  "name": "Purish",
+  "no_rate_count": 0
  },
  "puritimanuka": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:30:58Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 7.0
+  },
+  "category": "Kosmetika",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 7.0
+   }
+  },
+  "current_since": "2026-12-22T01:30:58Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:30:58Z",
+  "last_status": "ok",
+  "name": "PURITI Manuka",
+  "no_rate_count": 0
  },
  "puzzle-de": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:31:33Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T01:31:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:31:33Z",
+  "last_status": "ok",
+  "name": "Puzzle.de",
+  "no_rate_count": 0
  },
  "pyur": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:32:07Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 150.0
+  },
+  "category": "Telekommunikation",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 150.0
+   }
+  },
+  "current_since": "2026-12-22T01:32:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:32:07Z",
+  "last_status": "ok",
+  "name": "PŸUR",
+  "no_rate_count": 0
  },
  "qatar-airways": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:32:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.8
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.8
+   }
+  },
+  "current_since": "2026-12-22T01:32:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:32:42Z",
+  "last_status": "ok",
+  "name": "Qatar Airways",
+  "no_rate_count": 0
  },
  "quelle": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:33:16Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T01:33:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:33:16Z",
+  "last_status": "ok",
+  "name": "Quelle",
+  "no_rate_count": 0
  },
  "quiksilver": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:33:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.5
+   }
+  },
+  "current_since": "2026-12-22T01:33:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:33:51Z",
+  "last_status": "ok",
+  "name": "Quiksilver",
+  "no_rate_count": 0
  },
  "qvc": {
   "best": {
@@ -22092,25 +22890,172 @@
   "no_rate_count": 0
  },
  "rabot-energy": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:34:25Z",
+   "unit": "$",
+   "up_to": true,
+   "value": 60.0
+  },
+  "category": "Versorgungsunternehmen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "$",
+    "up_to": true,
+    "value": 60.0
+   }
+  },
+  "current_since": "2026-12-22T01:34:25Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:34:25Z",
+  "last_status": "ok",
+  "name": "Rabot Energy",
+  "no_rate_count": 0
  },
  "radisson-hotels": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:34:59Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 2.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 2.0
+   }
+  },
+  "current_since": "2026-12-22T01:34:59Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:34:59Z",
+  "last_status": "ok",
+  "name": "Radisson Hotels",
+  "no_rate_count": 0
  },
  "rakutentravel": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:35:33Z",
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "category": "Reisen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": true,
+    "value": 10.0
+   }
+  },
+  "current_since": "2026-12-22T01:35:33Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:35:33Z",
+  "last_status": "ok",
+  "name": "Rakuten Travel",
+  "no_rate_count": 0
  },
  "rapunzelofsweden": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:36:07Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 3.0
+  },
+  "category": "Schönheitsdienstleistungen",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 3.0
+   }
+  },
+  "current_since": "2026-12-22T01:36:07Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:36:07Z",
+  "last_status": "ok",
+  "name": "Rapunzel of Sweden",
+  "no_rate_count": 0
  },
  "rasendoktor": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:36:42Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "category": "Möbel und Dekoration",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 4.0
+   }
+  },
+  "current_since": "2026-12-22T01:36:42Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:36:42Z",
+  "last_status": "ok",
+  "name": "Rasendoktor",
+  "no_rate_count": 0
  },
  "rasenkante24": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:37:16Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 5.0
+  },
+  "category": "Lebensstil",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 5.0
+   }
+  },
+  "current_since": "2026-12-22T01:37:16Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:37:16Z",
+  "last_status": "ok",
+  "name": "Rasenkante24",
+  "no_rate_count": 0
  },
  "ray-ban": {
-  "first_seen": "2026-12-21T03:40:02Z"
+  "best": {
+   "at": "2026-12-22T01:37:51Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 6.0
+  },
+  "category": "Mode",
+  "changes": 0,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 6.0
+   }
+  },
+  "current_since": "2026-12-22T01:37:51Z",
+  "details_read": true,
+  "first_seen": "2026-12-21T03:40:02Z",
+  "last_checked": "2026-12-22T01:37:51Z",
+  "last_status": "ok",
+  "name": "Ray-Ban",
+  "no_rate_count": 0
  },
  "readly": {
   "first_seen": "2026-12-21T03:40:02Z"
