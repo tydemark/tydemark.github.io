@@ -438,19 +438,19 @@
    "value": 30.0
   },
   "category": "Marketplace",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 30.0
+    "value": 10.0
    },
    "tiers": [
     {
-     "label": "Activity Trackers & Pedometers, Smart Watch, Wearable Lainnya (maks 12,5rb)",
+     "label": "Aksesoris Action Cam, Filter Lensa, Tripod, Monopod & Mount (maks 10rb)",
      "rate": {
       "unit": "%",
-      "value": 30.0
+      "value": 10.0
      },
      "standard": {
       "unit": "%",
@@ -458,10 +458,10 @@
      }
     },
     {
-     "label": "Android (maks 42,5rb)",
+     "label": "Kamera Prosumer (maks 25rb)",
      "rate": {
       "unit": "%",
-      "value": 30.0
+      "value": 10.0
      },
      "standard": {
       "unit": "%",
@@ -469,10 +469,10 @@
      }
     },
     {
-     "label": "Tablet Android, Tablet Lainnya (maks 37,5rb)",
+     "label": "Kamera Mirrorless, Action Cam, Kamera Video Profesional, Lensa Kamera (maks 50rb)",
      "rate": {
       "unit": "%",
-      "value": 30.0
+      "value": 10.0
      },
      "standard": {
       "unit": "%",
@@ -481,10 +481,10 @@
     }
    ]
   },
-  "current_since": "2026-12-21T03:42:05Z",
+  "current_since": "2026-12-22T17:12:36Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T04:02:29Z",
+  "last_checked": "2026-12-22T17:12:36Z",
   "last_status": "ok",
   "name": "Blibli",
   "no_rate_count": 0
@@ -3721,24 +3721,24 @@
  },
  "watsons": {
   "best": {
-   "at": "2026-12-21T03:43:24Z",
+   "at": "2026-12-22T17:17:38Z",
    "unit": "%",
    "up_to": false,
-   "value": 4.5
+   "value": 7.0
   },
   "category": "Kecantikan",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 4.5
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-21T03:43:24Z",
+  "current_since": "2026-12-22T17:17:38Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-22T04:04:19Z",
+  "last_checked": "2026-12-22T17:17:38Z",
   "last_status": "ok",
   "name": "Watsons",
   "no_rate_count": 0
