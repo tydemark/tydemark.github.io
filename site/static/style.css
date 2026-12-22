@@ -1,5 +1,7 @@
 /* Tydemark v5. Navy ink, one sea-green accent, amber for rates below usual.
    Spacing steps: 4 8 12 16 24 32 48 72. */
+@font-face{font-family:Inter;font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-var.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:500 700;font-display:swap;src:url(fonts/space-grotesk-var.woff2) format("woff2")}
 :root{--ink:#0B1B2B;--ink2:#112538;--ink3:#18324A;--ink-line:#22384C;--on-ink:#C9D5DF;--on-ink-dim:#93A7B8;
 --paper:#F4F6F5;--card:#FFFFFF;--line:#E3E8EC;--line-soft:#EEF2F4;--muted:#56657A;--body:#2A3A49;
 --sea:#0B6E69;--sea-dark:#08524E;--sea-soft:#E3F1EF;--sea-bright:#12A594;--foam:#7FD1C7;
@@ -307,3 +309,15 @@ td.r small.cap{text-align:right}
 .hero-card .hc-cap{display:block;margin-top:-4px;font-size:13px;color:var(--muted)}
 img.pm{width:14px;height:14px;margin-right:5px;vertical-align:-2px;border-radius:3px;object-fit:contain}
 .site-card .n img.pm{width:20px;height:20px;margin-right:8px;vertical-align:-2px;border-radius:4px}
+
+/* Consent banner, only rendered when brand.consent.enabled is true */
+.consent{position:fixed;left:16px;right:16px;bottom:16px;z-index:50;max-width:720px;margin:0 auto;background:var(--card);color:var(--body);border:1px solid var(--line);border-radius:var(--r);box-shadow:0 8px 32px rgba(11,27,43,.18);padding:22px 24px}
+.consent h2{font-size:19px;color:var(--ink)}.consent p{margin:8px 0 0;font-size:15px}
+.consent fieldset{border:0;margin:14px 0 0;padding:0}.consent label{display:flex;gap:10px;align-items:flex-start;margin-top:10px;font-size:15px}
+.consent label input{margin-top:4px;width:18px;height:18px;accent-color:var(--sea)}
+.consent-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.consent-actions button{flex:1 1 160px;min-height:46px;padding:0 18px;border-radius:12px;font:600 15px var(--sans);cursor:pointer;border:1.5px solid var(--sea);background:var(--sea);color:#fff}
+.consent-actions button.alt{background:transparent;color:var(--sea-dark)}
+.consent-actions button:focus-visible,.consent-link:focus-visible{outline:3px solid var(--foam);outline-offset:2px}
+.consent-link{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

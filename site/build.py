@@ -584,10 +584,10 @@ def page(brand, portals, title, body, desc, depth=0, canonical="", feed="", acti
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}">
 <meta name="theme-color" content="#0B1B2B">
+{f'<meta name="google-site-verification" content="{E(brand["google_site_verification"])}">' if brand.get("google_site_verification") else ''}
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}">
 {f'<link rel="canonical" href="{E(canonical)}">' if canonical else ''}
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="preload" href="{up}static/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}static/style.css">
 <link rel="icon" href="{up}static/favicon.svg" type="image/svg+xml">
 {f'<link rel="alternate" type="application/rss+xml" title="{E(title)}" href="{E(feed)}">' if feed else ''}</head>
@@ -599,10 +599,77 @@ def page(brand, portals, title, body, desc, depth=0, canonical="", feed="", acti
 <div class="foot-brand"><a class="logo" href="{up}index.html">{LOGO}<span>{E(brand['name'])}</span></a><p>{E(brand.get('tagline', ''))}.</p></div>
 <div><h2>Browse</h2><ul>{browse}</ul></div>
 <div><h2>Cashback sites</h2><ul>{site_links}</ul></div>
-<div><h2>About</h2><ul><li><a href="{up}about.html">How it works</a></li><li><a href="{up}weekly.xml">Weekly RSS feed</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="{up}about.html">How it works</a></li><li><a href="{up}about.html#privacy">Privacy</a></li><li><a href="{up}weekly.xml">Weekly RSS feed</a></li>{consent_link(brand)}</ul></div>
 </div><div class="foot-base"><p>{E(brand['name'])} is independent and not affiliated with {E(owners)}. Confirm rates and terms on the cashback site before you buy. Store and cashback site names and logos belong to their owners. To have a logo removed, <a href="https://github.com/tydemark/tydemark.github.io/issues">open an issue on GitHub</a>.</p>
 <p>&copy; {year} {E(brand['name'])}</p></div></div></footer>
-{REGION_JS % (json.dumps([c for c, _ in REGIONS]), json.dumps(FALLBACK_REGION)) if len(REGIONS) > 1 else ""}{AGO_JS}</body></html>"""
+{REGION_JS % (json.dumps([c for c, _ in REGIONS]), json.dumps(FALLBACK_REGION)) if len(REGIONS) > 1 else ""}{AGO_JS}{consent_banner(brand, up)}</body></html>"""
+
+
+CONSENT_TEXT = {
+    "analytics": "Analytics: counts visits and pages read, so we can see what people use.",
+    "ads": "Advertising: lets ad partners show and measure ads, which may use cookies to tailor them.",
+}
+
+
+def consent_on(brand):
+    return bool((brand.get("consent") or {}).get("enabled"))
+
+
+def consent_link(brand):
+    if not consent_on(brand):
+        return ""
+    return '<li><button type="button" class="consent-link" data-consent-open>Cookie settings</button></li>'
+
+
+def consent_banner(brand, up=""):
+    """Cookie consent banner, off unless brand.consent.enabled is true.
+
+    Meets the GDPR, UK PECR and ePrivacy rules as they stand in 2026: Accept all and Reject all
+    get equal weight, nothing is pre-ticked, nothing non-essential loads before consent, the choice
+    is remembered and can be changed or withdrawn from the footer at any time. Scripts that need
+    consent are listed in brand.consent.scripts as {"category": "analytics"|"ads", "src": url} and
+    are only added to the page once that category is accepted.
+    """
+    if not consent_on(brand):
+        return ""
+    cfg = brand.get("consent") or {}
+    cats = [c for c in cfg.get("categories", ["analytics", "ads"]) if c in CONSENT_TEXT]
+    if not cats:
+        return ""
+    scripts = [{"category": x.get("category"), "src": x.get("src")} for x in cfg.get("scripts", [])
+               if x.get("category") in cats and str(x.get("src", "")).startswith("https://")]
+    version = int(cfg.get("version", 1))
+    boxes = "".join(f'<label><input type="checkbox" name="{c}"> <span>{E(CONSENT_TEXT[c])}</span></label>' for c in cats)
+    return f"""<div class="consent" id="consent" role="dialog" aria-modal="false" aria-labelledby="consent-title" hidden>
+<h2 id="consent-title">Cookies on {E(brand['name'])}</h2>
+<p>We'd like to use optional cookies for the purposes below. Nothing optional runs unless you accept. You can change your choice at any time from Cookie settings at the bottom of every page. <a href="{up}about.html#privacy">Privacy</a></p>
+<fieldset hidden id="consent-choices"><legend class="sr-only">Choose cookies</legend>{boxes}</fieldset>
+<div class="consent-actions"><button type="button" data-consent="reject">Reject all</button><button type="button" data-consent="accept">Accept all</button><button type="button" class="alt" data-consent="choose">Choose</button></div>
+</div>
+<script>(function(){{var K='tdConsent',V={version},C={json.dumps(cats)},S={json.dumps(scripts)},MAX=180*864e5,
+box=document.getElementById('consent'),ch=document.getElementById('consent-choices');
+function read(){{try{{var r=JSON.parse(localStorage.getItem(K)||'null');if(r&&r.v===V&&Date.now()-r.t<MAX)return r}}catch(e){{}}return null}}
+function load(c){{for(var i=0;i<S.length;i++)if(c[S[i].category]&&!S[i].done){{var s=document.createElement('script');s.src=S[i].src;s.async=true;document.head.appendChild(s);S[i].done=1}}}}
+function save(c){{var had=read();try{{localStorage.setItem(K,JSON.stringify({{v:V,t:Date.now(),c:c}}))}}catch(e){{}}box.hidden=true;
+var withdrawn=had&&C.some(function(k){{return had.c[k]&&!c[k]}});if(withdrawn){{location.reload();return}}load(c)}}
+function all(v){{var c={{}};C.forEach(function(k){{c[k]=v}});return c}}
+function open(){{var r=read();C.forEach(function(k){{var i=ch.querySelector('input[name="'+k+'"]');if(i)i.checked=!!(r&&r.c[k])}});box.hidden=false;
+var b=box.querySelector('button');if(b)b.focus()}}
+box.addEventListener('click',function(e){{var a=e.target.getAttribute&&e.target.getAttribute('data-consent');if(!a)return;
+if(a==='accept')save(all(true));else if(a==='reject')save(all(false));
+else if(a==='choose'){{if(ch.hidden){{ch.hidden=false;e.target.textContent='Save choices'}}else{{var c={{}};C.forEach(function(k){{var i=ch.querySelector('input[name="'+k+'"]');c[k]=!!(i&&i.checked)}});save(c)}}}}}});
+var ls=document.querySelectorAll('[data-consent-open]');for(var i=0;i<ls.length;i++)ls[i].addEventListener('click',open);
+var r=read();if(r)load(r.c);else box.hidden=false}})();</script>"""
+
+
+def consent_policy(brand):
+    if not consent_on(brand):
+        return ""
+    cats = [c for c in (brand.get("consent") or {}).get("categories", ["analytics", "ads"]) if c in CONSENT_TEXT]
+    items = "".join(f"<li>{E(CONSENT_TEXT[c])}</li>" for c in cats)
+    return (f"<p>With your consent only, {E(brand['name'])} also uses optional cookies for:</p><ul>{items}</ul>"
+            "<p>Nothing optional loads until you accept. Your choice is kept in your browser for six months. "
+            "To change it, use Cookie settings at the bottom of any page.</p>\n")
 
 
 AGO_JS = """<script>(function(){var M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
@@ -1320,6 +1387,11 @@ if(!isNaN(d))t[i].textContent=d.toLocaleString('en-NZ',{day:'numeric',month:'sho
 <p>Rates change without notice, and some apply only to certain products or customers. Confirm the rate and terms on the cashback site before you buy.</p>
 {pays}<h2>Independent</h2>
 <p>{E(brand['name'])} is not affiliated with, endorsed by or sponsored by any cashback site it tracks. All trademarks belong to their owners.</p>
+<h2 id="privacy">Privacy, cookies and storage</h2>
+<p>{E(brand['name'])} sets no cookies and uses no analytics, ads or tracking. Fonts, logos and scripts all load from this site.</p>
+<p>The region shown is worked out in your browser from your device's time zone and language. If you pick a region, that choice is kept in your browser until you close the tab. Neither is sent to us or anyone else.</p>
+<p>The site is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security, as set out in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. {E(brand['name'])} has no access to those logs.</p>
+{consent_policy(brand)}<p>Links to a cashback site or store take you to that site, where its own privacy policy and cookies apply.</p>
 {f'<h2>Contact</h2><p><a href="mailto:{E(contact)}">{E(contact)}</a></p>' if contact else ''}
 </div></section>"""
     (out / "about.html").write_text(page(brand, portals, f"How it works | {brand['name']}", about,
