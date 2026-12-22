@@ -474,7 +474,7 @@
   "current_since": "2026-12-21T04:20:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:20:20Z",
+  "last_checked": "2026-12-22T17:53:59Z",
   "last_status": "ok",
   "name": "Aegean Airlines",
   "no_rate_count": 0
@@ -498,7 +498,7 @@
   "current_since": "2026-12-21T04:20:54Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:20:54Z",
+  "last_checked": "2026-12-22T17:54:33Z",
   "last_status": "ok",
   "name": "AG Jeans",
   "no_rate_count": 0
@@ -522,7 +522,7 @@
   "current_since": "2026-12-21T04:21:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:21:28Z",
+  "last_checked": "2026-12-22T17:55:08Z",
   "last_status": "ok",
   "name": "AG Jeans Outlet",
   "no_rate_count": 0
@@ -546,7 +546,7 @@
   "current_since": "2026-12-21T04:22:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:22:03Z",
+  "last_checked": "2026-12-22T17:55:43Z",
   "last_status": "ok",
   "name": "Agency Skincare",
   "no_rate_count": 0
@@ -594,7 +594,7 @@
   "current_since": "2026-12-21T04:22:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:22:37Z",
+  "last_checked": "2026-12-22T17:56:18Z",
   "last_status": "ok",
   "name": "AGV",
   "no_rate_count": 0
@@ -618,7 +618,7 @@
   "current_since": "2026-12-21T04:23:11Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:23:11Z",
+  "last_checked": "2026-12-22T17:56:53Z",
   "last_status": "ok",
   "name": "Aimee Kestenberg",
   "no_rate_count": 0
@@ -642,7 +642,7 @@
   "current_since": "2026-12-21T04:23:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:23:46Z",
+  "last_checked": "2026-12-22T17:57:27Z",
   "last_status": "ok",
   "name": "Aiper",
   "no_rate_count": 0
@@ -666,31 +666,31 @@
   "current_since": "2026-12-21T04:24:19Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:24:19Z",
+  "last_checked": "2026-12-22T17:58:02Z",
   "last_status": "ok",
   "name": "Air India",
   "no_rate_count": 0
  },
  "airalo": {
   "best": {
-   "at": "2026-12-21T04:24:53Z",
+   "at": "2026-12-22T17:58:36Z",
    "unit": "%",
    "up_to": false,
-   "value": 10.0
+   "value": 20.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
+    "value": 20.0
    }
   },
-  "current_since": "2026-12-21T04:24:53Z",
+  "current_since": "2026-12-22T17:58:36Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:24:53Z",
+  "last_checked": "2026-12-22T17:58:36Z",
   "last_status": "ok",
   "name": "Airalo",
   "no_rate_count": 0
@@ -714,7 +714,7 @@
   "current_since": "2026-12-21T04:25:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:25:28Z",
+  "last_checked": "2026-12-22T17:59:11Z",
   "last_status": "ok",
   "name": "AirAsia",
   "no_rate_count": 0
@@ -738,7 +738,7 @@
   "current_since": "2026-12-21T04:26:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:26:02Z",
+  "last_checked": "2026-12-22T17:59:44Z",
   "last_status": "ok",
   "name": "Airport Rental Cars",
   "no_rate_count": 0
@@ -762,7 +762,7 @@
   "current_since": "2026-12-21T04:26:36Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:26:36Z",
+  "last_checked": "2026-12-22T18:00:18Z",
   "last_status": "ok",
   "name": "Airwallex",
   "no_rate_count": 0,
@@ -792,7 +792,7 @@
   "current_since": "2026-12-21T04:27:11Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:27:11Z",
+  "last_checked": "2026-12-22T18:00:53Z",
   "last_status": "ok",
   "name": "AKAR",
   "no_rate_count": 0
@@ -816,7 +816,7 @@
   "current_since": "2026-12-21T04:27:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:27:46Z",
+  "last_checked": "2026-12-22T18:01:28Z",
   "last_status": "ok",
   "name": "AKT London",
   "no_rate_count": 0
@@ -840,7 +840,7 @@
   "current_since": "2026-12-21T04:28:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:28:20Z",
+  "last_checked": "2026-12-22T18:02:01Z",
   "last_status": "ok",
   "name": "Alamo",
   "no_rate_count": 0
@@ -864,7 +864,7 @@
   "current_since": "2026-12-21T04:28:54Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:28:54Z",
+  "last_checked": "2026-12-22T18:02:36Z",
   "last_status": "ok",
   "name": "Alaska Mileage Plan – Points.com",
   "no_rate_count": 0
@@ -888,7 +888,7 @@
   "current_since": "2026-12-21T04:29:29Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:29:29Z",
+  "last_checked": "2026-12-22T18:03:11Z",
   "last_status": "ok",
   "name": "Alaska Air",
   "no_rate_count": 0
@@ -912,7 +912,7 @@
   "current_since": "2026-12-21T04:30:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:30:03Z",
+  "last_checked": "2026-12-22T18:03:44Z",
   "last_status": "ok",
   "name": "Alaskan Leather Company",
   "no_rate_count": 0
@@ -966,7 +966,7 @@
   "current_since": "2026-12-21T04:30:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:30:37Z",
+  "last_checked": "2026-12-22T18:04:19Z",
   "last_status": "ok",
   "name": "AlivingHome",
   "no_rate_count": 0
@@ -990,7 +990,7 @@
   "current_since": "2026-12-21T04:31:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:31:12Z",
+  "last_checked": "2026-12-22T18:04:53Z",
   "last_status": "ok",
   "name": "Allegra K",
   "no_rate_count": 0
@@ -1014,7 +1014,7 @@
   "current_since": "2026-12-21T04:31:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:31:46Z",
+  "last_checked": "2026-12-22T18:05:28Z",
   "last_status": "ok",
   "name": "Alleyoop",
   "no_rate_count": 0
@@ -1038,7 +1038,7 @@
   "current_since": "2026-12-21T04:32:21Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:32:21Z",
+  "last_checked": "2026-12-22T18:06:03Z",
   "last_status": "ok",
   "name": "ALLPOWERS",
   "no_rate_count": 0
@@ -1062,7 +1062,7 @@
   "current_since": "2026-12-21T04:32:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:32:56Z",
+  "last_checked": "2026-12-22T18:06:37Z",
   "last_status": "ok",
   "name": "ALOHAS",
   "no_rate_count": 0
@@ -1086,7 +1086,7 @@
   "current_since": "2026-12-21T04:33:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:33:30Z",
+  "last_checked": "2026-12-22T18:07:12Z",
   "last_status": "ok",
   "name": "Alo Yoga",
   "no_rate_count": 0
@@ -1110,7 +1110,7 @@
   "current_since": "2026-12-21T04:34:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:34:04Z",
+  "last_checked": "2026-12-22T18:07:46Z",
   "last_status": "ok",
   "name": "AlphaBiolabs",
   "no_rate_count": 0
@@ -1134,7 +1134,7 @@
   "current_since": "2026-12-21T04:34:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:34:39Z",
+  "last_checked": "2026-12-22T18:08:21Z",
   "last_status": "ok",
   "name": "Alphamarts",
   "no_rate_count": 0
@@ -1158,7 +1158,7 @@
   "current_since": "2026-12-21T04:35:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:35:14Z",
+  "last_checked": "2026-12-22T18:08:56Z",
   "last_status": "ok",
   "name": "Alpinestars",
   "no_rate_count": 0
@@ -1182,7 +1182,7 @@
   "current_since": "2026-12-21T04:35:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:35:49Z",
+  "last_checked": "2026-12-22T18:09:30Z",
   "last_status": "ok",
   "name": "Alpyn Beauty",
   "no_rate_count": 0
@@ -1206,7 +1206,7 @@
   "current_since": "2026-12-21T04:36:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:36:23Z",
+  "last_checked": "2026-12-22T18:10:04Z",
   "last_status": "ok",
   "name": "Alternative Airlines",
   "no_rate_count": 0
@@ -1230,7 +1230,7 @@
   "current_since": "2026-12-21T04:36:57Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:36:57Z",
+  "last_checked": "2026-12-22T18:10:38Z",
   "last_status": "ok",
   "name": "Altium",
   "no_rate_count": 0
@@ -1254,7 +1254,7 @@
   "current_since": "2026-12-21T04:37:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:37:31Z",
+  "last_checked": "2026-12-22T18:11:13Z",
   "last_status": "ok",
   "name": "Amana",
   "no_rate_count": 0
@@ -1278,7 +1278,7 @@
   "current_since": "2026-12-21T04:38:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:38:06Z",
+  "last_checked": "2026-12-22T18:11:47Z",
   "last_status": "ok",
   "name": "Amanda Uprichard",
   "no_rate_count": 0
@@ -1302,7 +1302,7 @@
   "current_since": "2026-12-21T04:38:40Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:38:40Z",
+  "last_checked": "2026-12-22T18:12:21Z",
   "last_status": "ok",
   "name": "Amazfit",
   "no_rate_count": 0
@@ -1326,7 +1326,7 @@
   "current_since": "2026-12-21T04:39:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:39:14Z",
+  "last_checked": "2026-12-22T18:12:54Z",
   "last_status": "ok",
   "name": "Amazon Music",
   "no_rate_count": 0
@@ -1350,7 +1350,7 @@
   "current_since": "2026-12-21T04:39:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:39:48Z",
+  "last_checked": "2026-12-22T18:13:28Z",
   "last_status": "ok",
   "name": "Ameliorate",
   "no_rate_count": 0
@@ -1374,7 +1374,7 @@
   "current_since": "2026-12-21T04:40:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:40:23Z",
+  "last_checked": "2026-12-22T18:14:03Z",
   "last_status": "ok",
   "name": "American Fighter",
   "no_rate_count": 0
@@ -1398,7 +1398,7 @@
   "current_since": "2026-12-21T04:40:57Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:40:57Z",
+  "last_checked": "2026-12-22T18:14:36Z",
   "last_status": "ok",
   "name": "American Standard",
   "no_rate_count": 0
@@ -1422,7 +1422,7 @@
   "current_since": "2026-12-21T04:41:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:41:32Z",
+  "last_checked": "2026-12-22T18:15:11Z",
   "last_status": "ok",
   "name": "American Tourister",
   "no_rate_count": 0
@@ -1446,7 +1446,7 @@
   "current_since": "2026-12-21T04:42:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:42:07Z",
+  "last_checked": "2026-12-22T18:15:45Z",
   "last_status": "ok",
   "name": "Americanbookworm",
   "no_rate_count": 0
@@ -1470,7 +1470,7 @@
   "current_since": "2026-12-21T04:42:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T04:42:41Z",
+  "last_checked": "2026-12-22T18:16:20Z",
   "last_status": "ok",
   "name": "AMIClubwear",
   "no_rate_count": 0
@@ -1494,7 +1494,7 @@
   "current_since": "2026-12-21T05:09:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T05:09:37Z",
+  "last_checked": "2026-12-22T18:16:55Z",
   "last_status": "ok",
   "name": "AMIRO",
   "no_rate_count": 0
@@ -1518,7 +1518,7 @@
   "current_since": "2026-12-21T05:10:11Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T05:10:11Z",
+  "last_checked": "2026-12-22T18:17:30Z",
   "last_status": "ok",
   "name": "Amore Mall",
   "no_rate_count": 0
@@ -1542,7 +1542,7 @@
   "current_since": "2026-12-21T05:10:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T05:10:46Z",
+  "last_checked": "2026-12-22T18:18:04Z",
   "last_status": "ok",
   "name": "AP Beauty",
   "no_rate_count": 0
@@ -1566,7 +1566,7 @@
   "current_since": "2026-12-21T05:11:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T05:11:20Z",
+  "last_checked": "2026-12-22T18:18:39Z",
   "last_status": "ok",
   "name": "Amotopart",
   "no_rate_count": 0
@@ -1590,7 +1590,7 @@
   "current_since": "2026-12-21T05:11:55Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-21T05:11:55Z",
+  "last_checked": "2026-12-22T18:19:14Z",
   "last_status": "ok",
   "name": "Anastasia Beverly Hills",
   "no_rate_count": 0
