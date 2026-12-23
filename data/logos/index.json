@@ -30185,6 +30185,60 @@
   ],
   "why": "no site found"
  },
+ "easyplumbing": {
+  "checked": "2026-12-23T01:12:02Z",
+  "domain": "easyplumbing.com",
+  "file": "easyplumbing.png",
+  "name": "Easy Plumbing",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.easyplumbing.com 200"
+  ]
+ },
+ "easyrentcars": {
+  "checked": "2026-12-23T01:14:15Z",
+  "name": "Easy Rent Cars",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.easyrentcars.co.nz 0",
+   "easyrentcars.co.nz 0",
+   "www.easyrentcars.com 0",
+   "easyrentcars.com 0",
+   "www.easyrentcars.nz 0",
+   "easyrentcars.nz 0",
+   "www.easy-rent-cars.co.nz 0",
+   "easy-rent-cars.co.nz 0",
+   "www.easy-rent-cars.com 0",
+   "easy-rent-cars.com 0",
+   "www.easy-rent-cars.nz 0",
+   "easy-rent-cars.nz 0"
+  ],
+  "why": "store site answered 404"
+ },
+ "easyship": {
+  "checked": "2026-12-23T01:14:20Z",
+  "domain": "www.easyship.com",
+  "name": "Easyship",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.easyship.com 200"
+  ],
+  "why": "no icon"
+ },
+ "easysim": {
+  "checked": "2026-12-23T01:14:22Z",
+  "name": "EasySim",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.easysim.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "easyspirit": {
   "checked": "2026-12-21T13:18:19Z",
   "domain": "easyspirit.com",
@@ -30195,6 +30249,30 @@
   "status": "ok",
   "tried": [
    "www.easyspirit.com 200"
+  ]
+ },
+ "eatgangster": {
+  "checked": "2026-12-23T01:14:27Z",
+  "domain": "eatgangster.com",
+  "file": "eatgangster.png",
+  "name": "eat G.A.N.G.S.T.E.R.",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.eatgangster.com 200"
+  ]
+ },
+ "eatigo": {
+  "checked": "2026-12-23T01:14:33Z",
+  "domain": "eatigo.com",
+  "file": "eatigo.ico",
+  "name": "Eatigo",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.eatigo.com 200"
   ]
  },
  "eatonhongkong": {
@@ -30211,10 +30289,170 @@
   ],
   "why": "store site refused"
  },
+ "eazy": {
+  "checked": "2026-12-23T01:14:37Z",
+  "name": "eazy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.eazy.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "ebay": {
   "checked": "2026-12-20T17:56:19Z",
   "name": "Ebay",
   "status": "none"
+ },
+ "ebayaustralia": {
+  "checked": "2026-12-23T01:14:39Z",
+  "name": "eBay Australia",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ebay.co.nz robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "ebaylive": {
+  "checked": "2026-12-23T01:15:20Z",
+  "name": "eBay Live",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ebaylive.com 0",
+   "ebaylive.com 0",
+   "www.ebay-live.com 0",
+   "ebay-live.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ebaysellandearn": {
+  "checked": "2026-12-23T01:15:22Z",
+  "name": "eBay - Sell and Earn",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ebay.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "ebayuk": {
+  "checked": "2026-12-23T01:15:47Z",
+  "name": "eBay UK",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ebayuk.co.nz 0",
+   "ebayuk.co.nz 0",
+   "www.ebayuk.com 200 other",
+   "www.ebayuk.nz 0",
+   "ebayuk.nz 0",
+   "www.ebay-uk.co.nz 0",
+   "ebay-uk.co.nz 0",
+   "www.ebay-uk.com 0",
+   "ebay-uk.com 0",
+   "www.ebay-uk.nz 0",
+   "ebay-uk.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "ebayus": {
+  "checked": "2026-12-23T01:16:12Z",
+  "name": "eBay US",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ebayus.com.sg 0",
+   "ebayus.com.sg 0",
+   "www.ebayus.sg 0",
+   "ebayus.sg 0",
+   "www.ebayus.com 0",
+   "ebayus.com 0",
+   "www.ebay-us.com.sg 0",
+   "ebay-us.com.sg 0",
+   "www.ebay-us.sg 0",
+   "ebay-us.sg 0",
+   "www.ebay-us.com 0",
+   "ebay-us.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ebayusa": {
+  "checked": "2026-12-23T01:16:38Z",
+  "name": "eBay USA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ebayusa.co.nz 0",
+   "ebayusa.co.nz 0",
+   "www.ebayusa.com 0",
+   "ebayusa.com 200 other",
+   "www.ebayusa.nz 0",
+   "ebayusa.nz 0",
+   "www.ebay-usa.co.nz 0",
+   "ebay-usa.co.nz 0",
+   "www.ebay-usa.com 0",
+   "ebay-usa.com 0",
+   "www.ebay-usa.nz 0",
+   "ebay-usa.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "eberjey": {
+  "checked": "2026-12-23T01:16:41Z",
+  "name": "Eberjey",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.eberjey.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "ebike24com": {
+  "checked": "2026-12-23T01:16:47Z",
+  "domain": "www.ebike24.com",
+  "file": "ebike24com.webp",
+  "name": "ebike24.com",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ebike24.com 200"
+  ]
+ },
+ "ebookscom": {
+  "checked": "2026-12-23T01:17:29Z",
+  "domain": "go.adomino.com",
+  "file": "ebookscom.png",
+  "name": "eBooks.com",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ebooks.com robots",
+   "www.ebookscom.co.nz 0",
+   "ebookscom.co.nz 0",
+   "www.ebookscom.com 0",
+   "ebookscom.com 0",
+   "www.ebookscom.nz 0",
+   "ebookscom.nz 0",
+   "www.ebooks-com.co.nz 0",
+   "ebooks-com.co.nz 0",
+   "www.ebooks-com.com 0",
+   "ebooks-com.com 0",
+   "www.ebooks-com.nz 0"
+  ]
+ },
+ "ebrix": {
+  "checked": "2026-12-23T01:17:35Z",
+  "name": "Ebrix",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ebrix.com 0",
+   "ebrix.com 0"
+  ],
+  "why": "no site found"
  },
  "eby": {
   "checked": "2026-12-22T20:53:08Z",
@@ -30248,6 +30486,158 @@
   "rule": 2,
   "status": "ok"
  },
+ "eccoshoes": {
+  "checked": "2026-12-23T01:17:36Z",
+  "name": "ECCO Shoes",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.eccoshoes.co.nz robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "eccous": {
+  "checked": "2026-12-23T01:17:36Z",
+  "name": "\uc5d0\ucf54 (ECCO US)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "ecdgermany": {
+  "checked": "2026-12-23T01:17:44Z",
+  "name": "ECD Germany",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ecdgermany.com 0",
+   "ecdgermany.com 0",
+   "www.ecd-germany.com 0",
+   "ecd-germany.com 0"
+  ],
+  "why": "no site found"
+ },
+ "echoinox": {
+  "checked": "2026-12-23T01:17:58Z",
+  "domain": "www.echoinox.com",
+  "file": "echoinox.png",
+  "name": "Echoinox",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.echoinox.com.sg 0",
+   "echoinox.com.sg 0",
+   "www.echoinox.sg 0",
+   "echoinox.sg 0",
+   "www.echoinox.com 200"
+  ]
+ },
+ "echowater": {
+  "checked": "2026-12-23T01:18:03Z",
+  "domain": "echowater.com",
+  "file": "echowater.png",
+  "name": "Echo Water",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.echowater.com 200"
+  ]
+ },
+ "ecko": {
+  "checked": "2026-12-23T01:18:08Z",
+  "domain": "ecko.com",
+  "file": "ecko.png",
+  "name": "ECKO",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ecko.com 200"
+  ]
+ },
+ "eckounltd": {
+  "checked": "2026-12-23T01:18:14Z",
+  "name": "ECKO UNLTD.",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.eckounltd.com robots",
+   "www.ecko-unltd.com 0",
+   "ecko-unltd.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "eclife": {
+  "checked": "2026-12-23T01:18:14Z",
+  "name": "\u826f\u8208\u8cfc\u7269\u7db2 (EcLife)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "ecobee": {
+  "checked": "2026-12-23T01:18:19Z",
+  "domain": "www.ecobee.com",
+  "file": "ecobee.png",
+  "name": "ecobee",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ecobee.com 200"
+  ]
+ },
+ "ecoestic": {
+  "checked": "2026-12-23T01:18:22Z",
+  "domain": "www.ecoestic.com",
+  "file": "ecoestic.png",
+  "name": "Ecoestic",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ecoestic.com 200"
+  ]
+ },
+ "ecoflow": {
+  "checked": "2026-12-23T01:18:28Z",
+  "domain": "www.ecoflow.com",
+  "file": "ecoflow.png",
+  "name": "EcoFlow",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ecoflow.com 200"
+  ]
+ },
+ "ecokids": {
+  "checked": "2026-12-23T01:18:30Z",
+  "name": "Eco Kids",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ecokids.com.au 200"
+  ],
+  "why": "store site answered 200"
+ },
+ "ecokindpettreats": {
+  "checked": "2026-12-23T01:19:23Z",
+  "name": "EcoKind Pet Treats",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ecokindpettreats.com 0",
+   "ecokindpettreats.com 0",
+   "www.ecokind-pet-treats.com 0",
+   "ecokind-pet-treats.com 0",
+   "www.ecokindpet.com 0",
+   "ecokindpet.com 0"
+  ],
+  "why": "no site found"
+ },
  "ecomodernessentials": {
   "checked": "2026-12-20T17:56:24Z",
   "domain": "ecomodernessentials.com.au",
@@ -30268,6 +30658,18 @@
    "www.economybookings.com 200"
   ]
  },
+ "ecoride": {
+  "checked": "2026-12-23T01:19:27Z",
+  "domain": "www.ecoride.com",
+  "file": "ecoride.png",
+  "name": "Ecoride",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ecoride.com 200"
+  ]
+ },
  "ecosa": {
   "checked": "2026-12-20T14:09:05Z",
   "domain": "www.ecosa.co.nz",
@@ -30275,6 +30677,22 @@
   "name": "Ecosa",
   "px": 48,
   "status": "ok"
+ },
+ "ecosamattress": {
+  "checked": "2026-12-23T01:19:41Z",
+  "domain": "www.ecosa.com",
+  "file": "ecosamattress.png",
+  "name": "Ecosa Mattress",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ecosamattress.com 0",
+   "ecosamattress.com 0",
+   "www.ecosa-mattress.com 0",
+   "ecosa-mattress.com 0",
+   "www.ecosa.com 200"
+  ]
  },
  "ecosmetics": {
   "checked": "2026-12-21T14:13:27Z",
@@ -30287,6 +30705,34 @@
   "tried": [
    "www.ecosmetics.com 200"
   ]
+ },
+ "ecostore": {
+  "checked": "2026-12-23T01:20:23Z",
+  "domain": "ecostore.com",
+  "file": "ecostore.png",
+  "name": "Ecostore",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ecostore.co.nz 0",
+   "ecostore.co.nz 0",
+   "www.ecostore.com 200"
+  ]
+ },
+ "ecotricbike": {
+  "checked": "2026-12-23T01:20:33Z",
+  "name": "Ecotric Bike",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ecotricbike.com 0",
+   "ecotricbike.com 0",
+   "www.ecotric-bike.com 0",
+   "ecotric-bike.com 0",
+   "www.ecotric.com 200 other"
+  ],
+  "why": "no site found"
  },
  "ecovacs": {
   "checked": "2026-12-21T13:10:33Z",
@@ -30302,6 +30748,119 @@
    "www.ecovacs.com 200"
   ]
  },
+ "ecowise": {
+  "checked": "2026-12-23T01:20:35Z",
+  "name": "EcoWISE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ecowise.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "ecoworthy": {
+  "checked": "2026-12-23T01:20:40Z",
+  "domain": "www.eco-worthy.com",
+  "file": "ecoworthy.png",
+  "name": "Eco worthy",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ecoworthy.com 200"
+  ]
+ },
+ "ecreamery": {
+  "checked": "2026-12-23T01:20:45Z",
+  "domain": "ecreamery.com",
+  "file": "ecreamery.png",
+  "name": "eCreamery",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ecreamery.com 200"
+  ]
+ },
+ "ecresearch": {
+  "checked": "2026-12-23T01:20:52Z",
+  "domain": "ecresearch.com",
+  "file": "ecresearch.jpg",
+  "name": "EC Research",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ecresearch.com 200"
+  ]
+ },
+ "eddiebauer": {
+  "checked": "2026-12-23T01:20:55Z",
+  "domain": "www.eddiebauer.com",
+  "file": "eddiebauer.png",
+  "name": "Eddie Bauer",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.eddiebauer.com 200"
+  ]
+ },
+ "eddiebauerkids": {
+  "checked": "2026-12-23T01:21:04Z",
+  "domain": "www.eddiebauer.com",
+  "file": "eddiebauerkids.png",
+  "name": "Eddie Bauer Kids",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.eddiebauerkids.com 200 other",
+   "www.eddie-bauer-kids.com 0",
+   "eddie-bauer-kids.com 0",
+   "www.eddiebauer.com 200"
+  ]
+ },
+ "edekasmart": {
+  "checked": "2026-12-23T01:21:17Z",
+  "name": "EDEKA smart",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.edekasmart.com 0",
+   "edekasmart.com 0",
+   "www.edeka-smart.com 0",
+   "edeka-smart.com 0",
+   "www.edeka.com 0",
+   "edeka.com 0"
+  ],
+  "why": "no site found"
+ },
+ "edelnice": {
+  "checked": "2026-12-23T01:21:23Z",
+  "domain": "www.trachtenmode.eu",
+  "file": "edelnice.ico",
+  "name": "Edelnice",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.edelnice.com 200"
+  ]
+ },
+ "edhardy": {
+  "checked": "2026-12-23T01:23:14Z",
+  "name": "ED HARDY",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.edhardy.com 0",
+   "edhardy.com 0",
+   "www.ed-hardy.com 0",
+   "ed-hardy.com 0"
+  ],
+  "why": "no site found"
+ },
  "ediblearrangements": {
   "checked": "2026-12-21T14:13:31Z",
   "domain": "www.ediblearrangements.com",
@@ -30314,6 +30873,59 @@
    "www.ediblearrangements.com 200"
   ]
  },
+ "ediblebeauty": {
+  "checked": "2026-12-23T01:24:26Z",
+  "domain": "www.ediblearrangements.com",
+  "file": "ediblebeauty.png",
+  "name": "Edible Beauty",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ediblebeauty.com.au 0",
+   "ediblebeauty.com.au 0",
+   "www.ediblebeauty.com 200 other",
+   "www.edible-beauty.com.au 0",
+   "edible-beauty.com.au 0",
+   "www.edible-beauty.com 0",
+   "edible-beauty.com 0",
+   "www.edible.com.au 0",
+   "edible.com.au 0",
+   "www.edible.com 200"
+  ]
+ },
+ "edibleblooms": {
+  "checked": "2026-12-23T01:24:30Z",
+  "domain": "www.edibleblooms.com.au",
+  "file": "edibleblooms.png",
+  "name": "Edible Blooms",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.edibleblooms.com.au 200"
+  ]
+ },
+ "edifier": {
+  "checked": "2026-12-23T01:24:30Z",
+  "name": "\u529b\u5b5a\u570b\u969b (Edifier)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "edisons": {
+  "checked": "2026-12-23T01:24:33Z",
+  "domain": "www.edisons.com.au",
+  "file": "edisons.png",
+  "name": "Edisons",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.edisons.com.au 200"
+  ]
+ },
  "edreams": {
   "checked": "2026-12-21T13:10:35Z",
   "name": "eDreams",
@@ -30323,6 +30935,18 @@
    "www.edreams.com.au 403"
   ],
   "why": "store site answered 403"
+ },
+ "educationcom": {
+  "checked": "2026-12-23T01:24:38Z",
+  "domain": "www.education.com",
+  "file": "educationcom.png",
+  "name": "Education.com",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.education.com 200"
+  ]
  },
  "edureka": {
   "checked": "2026-12-21T03:46:02Z",
@@ -30351,6 +30975,114 @@
    "www.edx.com 200"
   ]
  },
+ "eedynamic": {
+  "checked": "2026-12-23T01:25:19Z",
+  "name": "E&E DYNAMIC",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.eandedynamic.com.sg 0",
+   "eandedynamic.com.sg 0",
+   "www.eandedynamic.sg 0",
+   "eandedynamic.sg 0",
+   "www.eandedynamic.com 0",
+   "eandedynamic.com 0",
+   "www.e-and-e-dynamic.com.sg 0",
+   "e-and-e-dynamic.com.sg 0",
+   "www.e-and-e-dynamic.sg 0",
+   "e-and-e-dynamic.sg 0",
+   "www.e-and-e-dynamic.com 0",
+   "e-and-e-dynamic.com 0"
+  ],
+  "why": "no site found"
+ },
+ "eegoodspublic": {
+  "checked": "2026-12-23T01:25:58Z",
+  "name": "E-E Goods Public",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.eegoodspublic.com.sg 0",
+   "eegoodspublic.com.sg 0",
+   "www.eegoodspublic.sg 0",
+   "eegoodspublic.sg 0",
+   "www.eegoodspublic.com 0",
+   "eegoodspublic.com 0",
+   "www.e-e-goods-public.com.sg 0",
+   "e-e-goods-public.com.sg 0",
+   "www.e-e-goods-public.sg 0",
+   "e-e-goods-public.sg 0",
+   "www.e-e-goods-public.com 0",
+   "e-e-goods-public.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "eelement14": {
+  "checked": "2026-12-23T01:25:58Z",
+  "name": "e\u7d61\u76df (Element14)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "efeglasses": {
+  "checked": "2026-12-23T01:26:01Z",
+  "domain": "www.efeglasses.com",
+  "file": "efeglasses.ico",
+  "name": "EFE Glasses",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.efeglasses.com 200"
+  ]
+ },
+ "effyjewelry": {
+  "checked": "2026-12-23T01:26:05Z",
+  "domain": "www.effyjewelry.com",
+  "file": "effyjewelry.png",
+  "name": "Effy Jewelry",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.effyjewelry.com 200"
+  ]
+ },
+ "efilecom": {
+  "checked": "2026-12-23T01:26:09Z",
+  "domain": "www.e-file.com",
+  "file": "efilecom.png",
+  "name": "E-file.com",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.e-file.com 200"
+  ]
+ },
+ "efshop": {
+  "checked": "2026-12-23T01:26:44Z",
+  "name": "\u8863\u8299EFSHOP",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.efshop.com 0",
+   "efshop.com 0"
+  ],
+  "why": "no site found"
+ },
+ "efvaattling": {
+  "checked": "2026-12-23T01:26:49Z",
+  "domain": "www.efvaattling.com",
+  "file": "efvaattling.svg",
+  "name": "Efva Attling",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.efvaattling.com 200"
+  ]
+ },
  "egohome": {
   "checked": "2026-12-21T14:13:36Z",
   "domain": "egohome.com",
@@ -30361,6 +31093,29 @@
   "status": "ok",
   "tried": [
    "www.egohome.com 200"
+  ]
+ },
+ "egoshoes": {
+  "checked": "2026-12-23T01:26:57Z",
+  "name": "EGO Shoes",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.egoshoes.com robots",
+   "www.ego-shoes.com 0",
+   "ego-shoes.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "eharmony": {
+  "checked": "2026-12-23T01:27:00Z",
+  "domain": "www.eharmony.com.au",
+  "file": "eharmony.svg",
+  "name": "eharmony",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.eharmony.com.au 200"
   ]
  },
  "eileenfisher": {
