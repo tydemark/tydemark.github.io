@@ -1,20 +1,20 @@
 {
  "collecting_since": "2026-12-21T03:39:42Z",
  "history_version": 2,
+ "hold_until": "2026-12-23T23:49:12Z",
  "last_ok": "2026-12-23T21:49:16Z",
  "last_run": {
   "changed": 0,
   "checked": 0,
+  "detail": "403 on https://www.shopback.ph/robots.txt",
   "errors": 0,
-  "finished": "2026-12-23T21:50:20Z",
-  "listed": 54,
-  "listed_moved": 0,
+  "finished": "2026-12-23T22:49:12Z",
   "new_stores": 0,
   "no_rate": 0,
-  "requests": 3,
-  "result": "ok",
-  "started": "2026-12-23T21:49:16Z"
+  "requests": 1,
+  "result": "blocked",
+  "started": "2026-12-23T22:49:11Z"
  },
- "refusals_in_a_row": 0,
+ "refusals_in_a_row": 1,
  "sitemap_fetched": "2026-12-21T03:39:42Z"
 }
