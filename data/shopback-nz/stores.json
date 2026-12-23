@@ -2839,7 +2839,7 @@
   "current_since": "2026-12-20T11:11:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T20:26:24Z",
+  "last_checked": "2026-12-23T03:26:54Z",
   "last_status": "ok",
   "name": "DoorDash",
   "no_rate_count": 0
@@ -2863,7 +2863,7 @@
   "current_since": "2026-12-20T11:13:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T20:28:54Z",
+  "last_checked": "2026-12-23T03:27:57Z",
   "last_status": "ok",
   "name": "Dr Martens",
   "no_rate_count": 0
@@ -4583,10 +4583,10 @@
  },
  "how-shopback-works": {
   "first_seen": "2026-12-22T22:53:34Z",
-  "last_checked": "2026-12-22T22:56:14Z",
+  "last_checked": "2026-12-23T03:04:42Z",
   "last_status": "no_rate",
   "name": "How ShopBack Works",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "hp": {
   "best": {
@@ -6044,7 +6044,7 @@
   "current_since": "2026-12-21T16:15:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T20:18:50Z",
+  "last_checked": "2026-12-23T03:23:44Z",
   "last_status": "ok",
   "name": "Lovehoney",
   "no_rate_count": 0
@@ -6380,7 +6380,7 @@
   "current_since": "2026-12-21T16:23:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T20:21:21Z",
+  "last_checked": "2026-12-23T03:24:47Z",
   "last_status": "ok",
   "name": "McAfee",
   "no_rate_count": 0,
@@ -6608,7 +6608,7 @@
   "current_since": "2026-12-21T16:27:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T20:23:52Z",
+  "last_checked": "2026-12-23T03:25:50Z",
   "last_status": "ok",
   "name": "Muscle Nation",
   "no_rate_count": 0
@@ -7792,7 +7792,7 @@
   "current_since": "2026-12-22T21:02:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T21:02:16Z",
+  "last_checked": "2026-12-23T03:29:01Z",
   "last_status": "ok",
   "name": "QT Hotels & Resorts",
   "no_rate_count": 0
@@ -8538,12 +8538,12 @@
    "value": 25.0
   },
   "category": "Lifestyle",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 20.0
+    "value": 25.0
    },
    "standard": {
     "unit": "%",
@@ -8551,13 +8551,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 20.0
+    "value": 25.0
    }
   },
-  "current_since": "2026-12-22T11:58:58Z",
+  "current_since": "2026-12-23T03:05:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T02:35:00Z",
+  "last_checked": "2026-12-23T03:05:46Z",
   "last_status": "ok",
   "name": "Shark Ninja",
   "no_rate_count": 0
@@ -10774,7 +10774,7 @@
   "current_since": "2026-12-19T23:48:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:18:11Z",
+  "last_checked": "2026-12-23T03:06:49Z",
   "last_status": "ok",
   "name": "Volley",
   "no_rate_count": 0
@@ -10822,7 +10822,7 @@
   "current_since": "2026-12-19T23:51:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:20:25Z",
+  "last_checked": "2026-12-23T03:07:53Z",
   "last_status": "ok",
   "name": "Wearnala",
   "no_rate_count": 0
@@ -10846,7 +10846,7 @@
   "current_since": "2026-12-19T23:52:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:21:31Z",
+  "last_checked": "2026-12-23T03:08:56Z",
   "last_status": "ok",
   "name": "Weight Watchers",
   "no_rate_count": 0
@@ -10894,7 +10894,7 @@
   "current_since": "2026-12-19T23:55:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:22:37Z",
+  "last_checked": "2026-12-23T03:10:00Z",
   "last_status": "ok",
   "name": "White Fox Boutique",
   "no_rate_count": 0
@@ -10942,7 +10942,7 @@
   "current_since": "2026-12-19T23:57:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:23:44Z",
+  "last_checked": "2026-12-23T03:11:04Z",
   "last_status": "ok",
   "name": "Wild Secrets",
   "no_rate_count": 0
@@ -10966,7 +10966,7 @@
   "current_since": "2026-12-19T23:59:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:24:50Z",
+  "last_checked": "2026-12-23T03:12:07Z",
   "last_status": "ok",
   "name": "Williams Shoes",
   "no_rate_count": 0
@@ -10990,7 +10990,7 @@
   "current_since": "2026-12-20T00:00:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:25:56Z",
+  "last_checked": "2026-12-23T03:13:11Z",
   "last_status": "ok",
   "name": "Wittner",
   "no_rate_count": 0
@@ -11014,7 +11014,7 @@
   "current_since": "2026-12-20T00:01:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:27:02Z",
+  "last_checked": "2026-12-23T03:14:14Z",
   "last_status": "ok",
   "name": "Wondershare Software",
   "no_rate_count": 0
@@ -11046,7 +11046,7 @@
   "current_since": "2026-12-20T00:02:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:28:08Z",
+  "last_checked": "2026-12-23T03:15:17Z",
   "last_status": "ok",
   "name": "WorldFirst",
   "no_rate_count": 0
@@ -11070,7 +11070,7 @@
   "current_since": "2026-12-20T00:04:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:29:14Z",
+  "last_checked": "2026-12-23T03:16:20Z",
   "last_status": "ok",
   "name": "Wotif",
   "no_rate_count": 0
@@ -11094,7 +11094,7 @@
   "current_since": "2026-12-20T00:05:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:30:22Z",
+  "last_checked": "2026-12-23T03:17:24Z",
   "last_status": "ok",
   "name": "Xandro Lab",
   "no_rate_count": 0
@@ -11118,7 +11118,7 @@
   "current_since": "2026-12-20T00:06:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:31:29Z",
+  "last_checked": "2026-12-23T03:18:27Z",
   "last_status": "ok",
   "name": "Xero",
   "no_rate_count": 0
@@ -11142,7 +11142,7 @@
   "current_since": "2026-12-20T00:08:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:32:35Z",
+  "last_checked": "2026-12-23T03:19:31Z",
   "last_status": "ok",
   "name": "Xhibition",
   "no_rate_count": 0
@@ -11166,7 +11166,7 @@
   "current_since": "2026-12-20T01:12:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:33:42Z",
+  "last_checked": "2026-12-23T03:20:34Z",
   "last_status": "ok",
   "name": "yd.",
   "no_rate_count": 0
@@ -11190,7 +11190,7 @@
   "current_since": "2026-12-20T01:17:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:34:48Z",
+  "last_checked": "2026-12-23T03:21:38Z",
   "last_status": "ok",
   "name": "Ying'nFlo Wan Chai (Hong Kong)",
   "no_rate_count": 0
@@ -11214,7 +11214,7 @@
   "current_since": "2026-12-20T01:22:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T02:35:54Z",
+  "last_checked": "2026-12-23T03:22:41Z",
   "last_status": "ok",
   "name": "Ying'nFlo Wesley Admiralty (Hong Kong)",
   "no_rate_count": 0
