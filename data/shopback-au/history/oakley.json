@@ -106,5 +106,46 @@
    }
   ],
   "to": "2026-12-23T03:22:27Z"
+ },
+ {
+  "from": "2026-12-23T23:20:26Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 9.8
+  },
+  "standard": {
+   "unit": "%",
+   "value": 5.6
+  },
+  "tiers": [
+   {
+    "label": "All Products Except Meta",
+    "rate": {
+     "unit": "%",
+     "value": 9.8
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.6
+    }
+   },
+   {
+    "label": "Meta Products",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.2
+    }
+   }
+  ],
+  "to": "2026-12-23T23:20:26Z",
+  "upsized": {
+   "unit": "%",
+   "value": 9.8
+  }
  }
 ]
