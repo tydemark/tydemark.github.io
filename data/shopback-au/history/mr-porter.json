@@ -59,5 +59,57 @@
    "value": 4.0
   },
   "to": "2026-12-23T02:37:13Z"
+ },
+ {
+  "from": "2026-12-23T22:20:06Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 4.0
+  },
+  "tiers": [
+   {
+    "label": "Full Priced Items",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "Luxury watches",
+    "rate": {
+     "unit": "%",
+     "value": 5.6
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Sale Items",
+    "rate": {
+     "unit": "%",
+     "value": 2.1
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-23T22:20:06Z",
+  "upsized": {
+   "unit": "%",
+   "value": 7.0
+  }
  }
 ]
