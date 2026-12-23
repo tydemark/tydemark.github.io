@@ -418,7 +418,7 @@
   "current_since": "2026-12-22T17:05:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:05:48Z",
+  "last_checked": "2026-12-23T00:03:32Z",
   "last_status": "ok",
   "name": "Airalo",
   "no_rate_count": 0
@@ -642,7 +642,7 @@
   "current_since": "2026-12-22T17:07:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:07:50Z",
+  "last_checked": "2026-12-23T00:06:52Z",
   "last_status": "ok",
   "name": "Allianz Travel Insurance",
   "no_rate_count": 0
@@ -2641,7 +2641,7 @@
   "current_since": "2026-12-22T17:06:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:06:29Z",
+  "last_checked": "2026-12-23T00:04:39Z",
   "last_status": "ok",
   "name": "Cinch",
   "no_rate_count": 0
@@ -3992,7 +3992,7 @@
   "current_since": "2026-12-22T17:08:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:08:31Z",
+  "last_checked": "2026-12-23T00:07:58Z",
   "last_status": "ok",
   "name": "Dyson",
   "no_rate_count": 0
@@ -5313,7 +5313,7 @@
   "current_since": "2026-12-22T17:03:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:03:46Z",
+  "last_checked": "2026-12-23T00:00:13Z",
   "last_status": "ok",
   "name": "foodpanda",
   "no_rate_count": 0,
@@ -7817,7 +7817,7 @@
   "current_since": "2026-12-22T17:05:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:05:07Z",
+  "last_checked": "2026-12-23T00:02:26Z",
   "last_status": "ok",
   "name": "KKday",
   "no_rate_count": 0
@@ -8800,7 +8800,7 @@
   "current_since": "2026-12-20T17:09:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:28:19Z",
+  "last_checked": "2026-12-23T00:11:17Z",
   "last_status": "ok",
   "name": "Lufthansa",
   "no_rate_count": 0
@@ -8879,18 +8879,34 @@
    "value": 9.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 9.0
-   }
+    "value": 3.0
+   },
+   "tiers": [
+    {
+     "label": "Hotels, Cruise, Experience, Insurance, Tours, Car",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "All other activities",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-22T17:04:27Z",
+  "current_since": "2026-12-23T00:01:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:04:27Z",
+  "last_checked": "2026-12-23T00:01:19Z",
   "last_status": "ok",
   "name": "Luxury Escapes",
   "no_rate_count": 0
@@ -9666,7 +9682,7 @@
   "current_since": "2026-12-21T05:20:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:26:57Z",
+  "last_checked": "2026-12-23T00:09:05Z",
   "last_status": "ok",
   "name": "MR PORTER",
   "no_rate_count": 0
@@ -9981,7 +9997,7 @@
   "current_since": "2026-12-21T05:22:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:27:38Z",
+  "last_checked": "2026-12-23T00:10:11Z",
   "last_status": "ok",
   "name": "NET-A-PORTER",
   "no_rate_count": 0
@@ -10845,7 +10861,7 @@
   "current_since": "2026-12-19T21:44:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T22:54:54Z",
+  "last_checked": "2026-12-22T23:46:54Z",
   "last_status": "ok",
   "name": "Pazzion",
   "no_rate_count": 0
@@ -10869,7 +10885,7 @@
   "current_since": "2026-12-19T21:45:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T22:55:47Z",
+  "last_checked": "2026-12-22T23:48:01Z",
   "last_status": "ok",
   "name": "pdfFiller",
   "no_rate_count": 0
@@ -10946,7 +10962,7 @@
   "current_since": "2026-12-19T21:47:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T22:56:39Z",
+  "last_checked": "2026-12-22T23:49:08Z",
   "last_status": "ok",
   "name": "Pedro",
   "no_rate_count": 0
@@ -11024,7 +11040,7 @@
   "current_since": "2026-12-19T21:49:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T22:57:32Z",
+  "last_checked": "2026-12-22T23:50:15Z",
   "last_status": "ok",
   "name": "Perricone MD",
   "no_rate_count": 0
@@ -11055,7 +11071,7 @@
   "current_since": "2026-12-19T21:50:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T22:58:26Z",
+  "last_checked": "2026-12-22T23:51:22Z",
   "last_status": "ok",
   "name": "Pet Department SG",
   "no_rate_count": 0
@@ -11136,7 +11152,7 @@
   "current_since": "2026-12-19T21:53:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:00:11Z",
+  "last_checked": "2026-12-22T23:52:28Z",
   "last_status": "ok",
   "name": "Plaud.Ai",
   "no_rate_count": 0
@@ -11202,7 +11218,7 @@
   "current_since": "2026-12-19T21:56:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:01:04Z",
+  "last_checked": "2026-12-22T23:53:34Z",
   "last_status": "ok",
   "name": "PONEY",
   "no_rate_count": 0
@@ -11234,7 +11250,7 @@
   "current_since": "2026-12-19T21:58:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:02:49Z",
+  "last_checked": "2026-12-22T23:54:41Z",
   "last_status": "ok",
   "name": "Poplook",
   "no_rate_count": 0
@@ -11266,7 +11282,7 @@
   "current_since": "2026-12-19T21:59:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:04:36Z",
+  "last_checked": "2026-12-22T23:55:47Z",
   "last_status": "ok",
   "name": "POSB Everyday Card",
   "no_rate_count": 0
@@ -11290,7 +11306,7 @@
   "current_since": "2026-12-19T21:59:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:05:28Z",
+  "last_checked": "2026-12-22T23:56:53Z",
   "last_status": "ok",
   "name": "Potico.sg",
   "no_rate_count": 0
@@ -11321,7 +11337,7 @@
   "current_since": "2026-12-19T22:00:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-21T23:06:21Z",
+  "last_checked": "2026-12-22T23:58:00Z",
   "last_status": "ok",
   "name": "Preply Learners",
   "no_rate_count": 0
@@ -14924,7 +14940,7 @@
   "current_since": "2026-12-22T17:07:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:07:10Z",
+  "last_checked": "2026-12-23T00:05:45Z",
   "last_status": "ok",
   "name": "Traveloka",
   "no_rate_count": 0
@@ -15051,7 +15067,7 @@
   "current_since": "2026-12-22T17:03:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T17:03:05Z",
+  "last_checked": "2026-12-22T23:59:06Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
