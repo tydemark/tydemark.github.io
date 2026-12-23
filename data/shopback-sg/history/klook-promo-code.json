@@ -6,10 +6,29 @@
    "up_to": true,
    "value": 25.0
   },
-  "to": "2026-12-22T20:04:02Z",
-  "upsized": {
-   "unit": "%",
-   "value": 25.0
-  }
+  "tiers": [
+   {
+    "label": "Klook Travel Insurance",
+    "rate": {
+     "unit": "%",
+     "value": 25.0
+    }
+   },
+   {
+    "label": "Participating Klook eSIM (see T&C)",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    }
+   },
+   {
+    "label": "Hotel & Staycations",
+    "rate": {
+     "unit": "%",
+     "value": 4.5
+    }
+   }
+  ],
+  "to": "2026-12-23T21:02:41Z"
  }
 ]
