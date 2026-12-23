@@ -37578,6 +37578,21 @@
    "www.flextail.com 200"
   ]
  },
+ "flgehotelsvergleichencashback": {
+  "checked": "2026-12-23T07:14:46Z",
+  "name": "Fl\u00fcge & Hotels vergleichen + Cashback",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.flgeandhotelsvergleichencashback.com 0",
+   "flgeandhotelsvergleichencashback.com 0",
+   "www.fl-ge-and-hotels-vergleichen-cashback.com 0",
+   "fl-ge-and-hotels-vergleichen-cashback.com 0",
+   "www.flgeandhotelsvergleichen.com 0",
+   "flgeandhotelsvergleichen.com 0"
+  ],
+  "why": "no site found"
+ },
  "flightcentre": {
   "checked": "2026-12-20T14:11:40Z",
   "domain": "www.flightcentre.co.nz",
@@ -37627,6 +37642,53 @@
   ],
   "why": "store site refused"
  },
+ "flikeze": {
+  "checked": "2026-12-23T07:14:51Z",
+  "domain": "flikeze.com",
+  "file": "flikeze.png",
+  "name": "FliKEZE",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.flikeze.com 200"
+  ]
+ },
+ "flnerie": {
+  "checked": "2026-12-23T07:14:56Z",
+  "domain": "flnerie.com",
+  "name": "Fl\u00e2nerie",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.flnerie.com 200"
+  ],
+  "why": "no icon"
+ },
+ "flockfoods": {
+  "checked": "2026-12-23T07:15:02Z",
+  "domain": "flockfoods.com",
+  "file": "flockfoods.png",
+  "name": "Flock Foods",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.flockfoods.com 200"
+  ]
+ },
+ "flofrankie": {
+  "checked": "2026-12-23T07:15:08Z",
+  "domain": "floandfrankie.com",
+  "file": "flofrankie.png",
+  "name": "Flo & Frankie",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.floandfrankie.com.au 200"
+  ]
+ },
  "floraandfauna": {
   "checked": "2026-12-21T03:51:10Z",
   "domain": "flora-and-fauna.com",
@@ -37647,6 +37709,68 @@
    "www.flora-and-fauna.com 200"
   ]
  },
+ "floralkini": {
+  "checked": "2026-12-23T07:15:13Z",
+  "domain": "www.floralkini.com",
+  "file": "floralkini.png",
+  "name": "Floralkini",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.floralkini.com 200"
+  ]
+ },
+ "floraly": {
+  "checked": "2026-12-23T07:15:17Z",
+  "domain": "www.floraly.com.au",
+  "file": "floraly.png",
+  "name": "Floraly",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.floraly.com.au 200"
+  ]
+ },
+ "floramomentsweb": {
+  "checked": "2026-12-23T07:15:26Z",
+  "domain": "floramoments.sg",
+  "file": "floramomentsweb.png",
+  "name": "Flora Moments - Web",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.floramoments.com.sg 0",
+   "floramoments.com.sg 0",
+   "www.floramoments.sg 200"
+  ]
+ },
+ "floraprima": {
+  "checked": "2026-12-23T07:15:31Z",
+  "domain": "floraprima.com",
+  "file": "floraprima.jpg",
+  "name": "FloraPrima",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.floraprima.com 200"
+  ]
+ },
+ "floraqueen": {
+  "checked": "2026-12-23T07:15:35Z",
+  "domain": "www.floraqueen.com",
+  "file": "floraqueen.png",
+  "name": "FloraQueen",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.floraqueen.com 200"
+  ]
+ },
  "florasis": {
   "checked": "2026-12-21T17:50:47Z",
   "domain": "florasis.com",
@@ -37658,6 +37782,30 @@
   "tried": [
    "www.florasis.com 200"
   ]
+ },
+ "florencebymillsfashion": {
+  "checked": "2026-12-23T07:15:37Z",
+  "name": "florence by mills fashion",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.florence.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "floristerisverige": {
+  "checked": "2026-12-23T07:15:48Z",
+  "name": "Florister i Sverige",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.floristerisverige.com 0",
+   "floristerisverige.com 0",
+   "www.florister-i-sverige.com 0",
+   "florister-i-sverige.com 0",
+   "www.floristeri.com 200 other"
+  ],
+  "why": "no site found"
  },
  "florsheim": {
   "checked": "2026-12-21T11:00:16Z",
@@ -37671,6 +37819,16 @@
    "www.florsheim.com.au 200"
   ]
  },
+ "floryd": {
+  "checked": "2026-12-23T07:15:53Z",
+  "name": "FLORYD",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.floryd.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "floweradvisor": {
   "checked": "2026-12-21T13:21:26Z",
   "domain": "www.floweradvisor.com.sg",
@@ -37681,6 +37839,59 @@
   "status": "ok",
   "tried": [
    "www.floweradvisor.com.sg 200"
+  ]
+ },
+ "flowerchimp": {
+  "checked": "2026-12-23T07:16:01Z",
+  "domain": "www.flowerchimp.sg",
+  "file": "flowerchimp.jpg",
+  "name": "Flower Chimp",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.flowerchimp.com.sg 0",
+   "flowerchimp.com.sg 0",
+   "www.flowerchimp.sg 200"
+  ]
+ },
+ "flowerchimpphilippines": {
+  "checked": "2026-12-23T07:16:14Z",
+  "name": "Flower Chimp Philippines",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.flowerchimpphilippines.com 0",
+   "flowerchimpphilippines.com 0",
+   "www.flower-chimp-philippines.com 0",
+   "flower-chimp-philippines.com 0",
+   "www.flowerchimp.com 0",
+   "flowerchimp.com 0"
+  ],
+  "why": "no site found"
+ },
+ "flowercom": {
+  "checked": "2026-12-23T07:16:18Z",
+  "domain": "www.flower.com",
+  "file": "flowercom.ico",
+  "name": "Flower.com",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.flower.com 200"
+  ]
+ },
+ "flowerdeliverycom": {
+  "checked": "2026-12-23T07:16:23Z",
+  "domain": "www.flowerdelivery.com",
+  "file": "flowerdeliverycom.ico",
+  "name": "FlowerDelivery.com",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.flowerdelivery.com 200"
   ]
  },
  "flowerknows": {
@@ -37699,6 +37910,273 @@
    "www.flower.com 200"
   ]
  },
+ "floweroflifecbd": {
+  "checked": "2026-12-23T07:16:28Z",
+  "domain": "folcbd.com",
+  "file": "floweroflifecbd.png",
+  "name": "Flower of Life CBD",
+  "px": 228,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.floweroflifecbd.com 200"
+  ]
+ },
+ "flowersforeveryone": {
+  "checked": "2026-12-23T07:16:32Z",
+  "domain": "www.flowersforeveryone.com.au",
+  "file": "flowersforeveryone.png",
+  "name": "Flowers for Everyone",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.flowersforeveryone.com.au 200"
+  ]
+ },
+ "flowershopperfumes": {
+  "checked": "2026-12-23T07:16:41Z",
+  "name": "Flower Shop Perfumes",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.flowershopperfumes.com 0",
+   "flowershopperfumes.com 0",
+   "www.flower-shop-perfumes.com 0",
+   "flower-shop-perfumes.com 0",
+   "www.flowershop.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "flowershopping": {
+  "checked": "2026-12-23T07:16:45Z",
+  "domain": "www.flowershopping.com",
+  "file": "flowershopping.png",
+  "name": "Flower Shopping",
+  "px": 695,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.flowershopping.com 200"
+  ]
+ },
+ "flowlife": {
+  "checked": "2026-12-23T07:16:51Z",
+  "domain": "flowlife.com",
+  "file": "flowlife.ico",
+  "name": "Flowlife",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.flowlife.com 200"
+  ]
+ },
+ "flowsg": {
+  "checked": "2026-12-23T07:16:58Z",
+  "domain": "app.flowtheroom.com",
+  "file": "flowsg.png",
+  "name": "Flow SG",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.flow.com.sg 0",
+   "flow.com.sg 200"
+  ]
+ },
+ "floxha": {
+  "checked": "2026-12-23T07:17:11Z",
+  "name": "Floxha",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.floxha.com.sg 0",
+   "floxha.com.sg 0",
+   "www.floxha.sg 0",
+   "floxha.sg 0",
+   "www.floxha.com 0",
+   "floxha.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fluchtrucksackde": {
+  "checked": "2026-12-23T07:17:26Z",
+  "name": "Fluchtrucksack.de",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fluchtrucksackde.com 0",
+   "fluchtrucksackde.com 0",
+   "www.fluchtrucksack-de.com 0",
+   "fluchtrucksack-de.com 0",
+   "www.fluchtrucksack.com 0",
+   "fluchtrucksack.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fluegede": {
+  "checked": "2026-12-23T07:17:30Z",
+  "domain": "www.fluegede.com",
+  "name": "fluege.de",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fluegede.com 200"
+  ],
+  "why": "no icon"
+ },
+ "flug": {
+  "checked": "2026-12-23T07:17:41Z",
+  "domain": "flug.com",
+  "file": "flug.png",
+  "name": "Flug",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.flug.com 200"
+  ]
+ },
+ "flugladen": {
+  "checked": "2026-12-23T07:17:46Z",
+  "name": "Flugladen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.flugladen.com 0",
+   "flugladen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "flujo": {
+  "checked": "2026-12-23T07:17:57Z",
+  "name": "FLUJO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.flujo.com.sg 0",
+   "flujo.com.sg 0",
+   "www.flujo.sg 0",
+   "flujo.sg 0",
+   "www.flujo.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "flybirdfitness": {
+  "checked": "2026-12-23T07:18:20Z",
+  "name": "Flybird Fitness",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.flybirdfitness.com 200 other",
+   "www.flybird-fitness.com 0",
+   "flybird-fitness.com 0",
+   "www.flybird.com 0",
+   "flybird.com 0"
+  ],
+  "why": "no site found"
+ },
+ "flybyjing": {
+  "checked": "2026-12-23T07:18:25Z",
+  "name": "Fly By Jing",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fly.com 0",
+   "fly.com 0"
+  ],
+  "why": "no site found"
+ },
+ "flygbussarna": {
+  "checked": "2026-12-23T07:18:27Z",
+  "name": "Flygbussarna",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.flygbussarna.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "flygfrsening": {
+  "checked": "2026-12-23T07:19:11Z",
+  "name": "Flygf\u00f6rsening",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.flygfrsening.com 0",
+   "flygfrsening.com 0",
+   "www.flygf-rsening.com 0",
+   "flygf-rsening.com 0",
+   "www.flygf.com 0",
+   "flygf.com 0"
+  ],
+  "why": "no site found"
+ },
+ "flyup": {
+  "checked": "2026-12-23T07:19:19Z",
+  "name": "FLY UP \u5e7b\u8272\u8776\u5f71",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.flyup.com 492",
+   "www.fly-up.com 0",
+   "fly-up.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fnsterfilm": {
+  "checked": "2026-12-23T07:19:28Z",
+  "name": "F\u00f6nsterfilm",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fnsterfilm.com 0",
+   "fnsterfilm.com 0",
+   "www.f-nsterfilm.com 0",
+   "f-nsterfilm.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fnstershop": {
+  "checked": "2026-12-23T07:19:36Z",
+  "name": "F\u00f6nstershop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fnstershop.com 0",
+   "fnstershop.com 0",
+   "www.f-nstershop.com 0",
+   "f-nstershop.com 0"
+  ],
+  "why": "no site found"
+ },
+ "foamaccessories": {
+  "checked": "2026-12-23T07:19:46Z",
+  "domain": "foam.nu",
+  "file": "foamaccessories.jpg",
+  "name": "FOAM Accessories",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.foamaccessories.com 0",
+   "foamaccessories.com 0",
+   "www.foam-accessories.com 200"
+  ]
+ },
+ "foco": {
+  "checked": "2026-12-23T07:19:50Z",
+  "domain": "www.foco.com",
+  "file": "foco.png",
+  "name": "FOCO",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.foco.com 200"
+  ]
+ },
  "focuscamera": {
   "checked": "2026-12-21T17:52:45Z",
   "domain": "focuscamera.com",
@@ -37711,6 +38189,147 @@
    "www.focuscamera.com 200"
   ]
  },
+ "focuspoint": {
+  "checked": "2026-12-23T07:19:53Z",
+  "domain": "www.focuspoint.com",
+  "file": "focuspoint.png",
+  "name": "Focus Point",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.focuspoint.com 200"
+  ]
+ },
+ "focusvisionsupplements": {
+  "checked": "2026-12-23T07:20:03Z",
+  "name": "Focus Vision Supplements",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.focusvisionsupplements.com 200 other",
+   "www.focus-vision-supplements.com 0",
+   "focus-vision-supplements.com 0",
+   "www.focusvision.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "focuswater": {
+  "checked": "2026-12-23T07:20:06Z",
+  "domain": "www.focuswater.com.sg",
+  "file": "focuswater.jpg",
+  "name": "focuswater",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.focuswater.com.sg 200"
+  ]
+ },
+ "foderboxen": {
+  "checked": "2026-12-23T07:20:11Z",
+  "name": "Foderboxen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.foderboxen.com 0",
+   "foderboxen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fodors": {
+  "checked": "2026-12-23T07:20:12Z",
+  "name": "Fodors",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fodors.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "folkhemmet": {
+  "checked": "2026-12-23T07:20:17Z",
+  "domain": "folkhemmet.com",
+  "file": "folkhemmet.jpg",
+  "name": "Folkhemmet",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.folkhemmet.com 200"
+  ]
+ },
+ "food": {
+  "checked": "2026-12-23T07:20:32Z",
+  "domain": "www.food.com",
+  "file": "food.png",
+  "name": "Food",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.food.com.sg 0",
+   "food.com.sg 0",
+   "www.food.sg 0",
+   "food.sg 0",
+   "www.food.com 200"
+  ]
+ },
+ "foodbeverages": {
+  "checked": "2026-12-23T07:20:43Z",
+  "name": "Food & Beverages",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.foodandbeverages.com 0",
+   "foodandbeverages.com 0",
+   "www.food-and-beverages.com 0",
+   "food-and-beverages.com 0",
+   "www.foodand.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "fooddelivery": {
+  "checked": "2026-12-23T07:21:42Z",
+  "name": "Food Delivery",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fooddelivery.com.au 0",
+   "fooddelivery.com.au 0",
+   "www.fooddelivery.com 0",
+   "fooddelivery.com 0",
+   "www.food-delivery.com.au 0",
+   "food-delivery.com.au 0",
+   "www.food-delivery.com 0",
+   "food-delivery.com 0"
+  ],
+  "why": "no site found"
+ },
+ "foodline": {
+  "checked": "2026-12-23T07:22:01Z",
+  "domain": "www.foodline.sg",
+  "file": "foodline.png",
+  "name": "FoodLine",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.foodline.com.sg 0",
+   "foodline.com.sg 0",
+   "www.foodline.sg 200"
+  ]
+ },
+ "foodora": {
+  "checked": "2026-12-23T07:22:02Z",
+  "name": "Foodora",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.foodora.com robots"
+  ],
+  "why": "store site refused"
+ },
  "foodpanda": {
   "checked": "2026-12-21T07:35:23Z",
   "name": "foodpanda",
@@ -37720,6 +38339,18 @@
    "www.foodpanda.com.sg robots"
   ],
   "why": "store site closed to robots"
+ },
+ "footdistrict": {
+  "checked": "2026-12-23T07:22:07Z",
+  "domain": "footdistrict.com",
+  "file": "footdistrict.png",
+  "name": "FOOTDISTRICT",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.footdistrict.com 200"
+  ]
  },
  "footjoy": {
   "checked": "2026-12-21T17:52:47Z",
@@ -37738,6 +38369,21 @@
   "name": "Foot Locker",
   "px": 32,
   "status": "ok"
+ },
+ "footlockermalaysiasdnbhd": {
+  "checked": "2026-12-23T07:22:20Z",
+  "name": "Foot Locker Malaysia Sdn Bhd",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.footlockermalaysiasdnbhd.com 0",
+   "footlockermalaysiasdnbhd.com 0",
+   "www.foot-locker-malaysia-sdn-bhd.com 0",
+   "foot-locker-malaysia-sdn-bhd.com 0",
+   "www.footlockermalaysiasdn.com 0",
+   "footlockermalaysiasdn.com 0"
+  ],
+  "why": "no site found"
  },
  "footshop": {
   "checked": "2026-12-21T14:59:25Z",
@@ -37763,6 +38409,18 @@
    "www.forcast.com.au 200"
   ]
  },
+ "forceofnaturemeats": {
+  "checked": "2026-12-23T07:22:25Z",
+  "domain": "forceofnature.com",
+  "file": "forceofnaturemeats.png",
+  "name": "Force of Nature Meats",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.forceofnaturemeats.com 200"
+  ]
+ },
  "fordaccessories": {
   "checked": "2026-12-21T17:53:28Z",
   "domain": "edm-accessories.ford.com",
@@ -37785,6 +38443,39 @@
   "rule": 2,
   "status": "ok"
  },
+ "forever21com": {
+  "checked": "2026-12-23T07:23:33Z",
+  "name": "Forever21.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.forever21.com 200 other",
+   "www.forever21com.co.nz 0",
+   "forever21com.co.nz 0",
+   "www.forever21com.com 0",
+   "forever21com.com 0",
+   "www.forever21com.nz 0",
+   "forever21com.nz 0",
+   "www.forever21-com.co.nz 0",
+   "forever21-com.co.nz 0",
+   "www.forever21-com.com 0",
+   "forever21-com.com 0",
+   "www.forever21-com.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "foreverfeeling": {
+  "checked": "2026-12-23T07:23:37Z",
+  "domain": "www.foreverfeeling.com",
+  "file": "foreverfeeling.jpg",
+  "name": "Forever Feeling",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.foreverfeeling.com 200"
+  ]
+ },
  "forevernew": {
   "checked": "2026-12-20T14:11:49Z",
   "domain": "www.forevernew.co.nz",
@@ -37792,6 +38483,53 @@
   "name": "Forever New",
   "px": 32,
   "status": "ok"
+ },
+ "foria": {
+  "checked": "2026-12-23T07:23:43Z",
+  "name": "Foria",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.foria.com 0",
+   "foria.com 0"
+  ],
+  "why": "no site found"
+ },
+ "forlovelemons": {
+  "checked": "2026-12-23T07:23:48Z",
+  "domain": "forloveandlemons.com",
+  "file": "forlovelemons.png",
+  "name": "For Love & Lemons",
+  "px": 50,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.forloveandlemons.com 200"
+  ]
+ },
+ "formovie": {
+  "checked": "2026-12-23T07:23:52Z",
+  "domain": "www.formovie.com",
+  "file": "formovie.png",
+  "name": "Formovie",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.formovie.com 200"
+  ]
+ },
+ "formsleep": {
+  "checked": "2026-12-23T07:23:57Z",
+  "domain": "formsleep.com",
+  "file": "formsleep.png",
+  "name": "FORM Sleep",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.formsleep.com 200"
+  ]
  },
  "forsake": {
   "checked": "2026-12-21T17:53:32Z",
@@ -37803,6 +38541,140 @@
   "status": "ok",
   "tried": [
    "www.forsake.com 200"
+  ]
+ },
+ "forteforte": {
+  "checked": "2026-12-23T07:24:07Z",
+  "domain": "www.forte-forte.com",
+  "file": "forteforte.png",
+  "name": "forte_forte",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.forteforte.com 0",
+   "forteforte.com 0",
+   "www.forte-forte.com 200"
+  ]
+ },
+ "forthco": {
+  "checked": "2026-12-23T07:24:32Z",
+  "domain": "forth-co.com",
+  "file": "forthco.png",
+  "name": "Forth Co",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.forthco.com.sg 0",
+   "forthco.com.sg 0",
+   "www.forthco.sg 0",
+   "forthco.sg 0",
+   "www.forthco.com 200 other",
+   "www.forth-co.com.sg 0",
+   "forth-co.com.sg 0",
+   "www.forth-co.sg 0",
+   "forth-co.sg 0",
+   "www.forth-co.com 0",
+   "forth-co.com 200"
+  ]
+ },
+ "fortress": {
+  "checked": "2026-12-23T07:24:37Z",
+  "domain": "www.fortress.com",
+  "file": "fortress.ico",
+  "name": "Fortress \u8c50\u6fa4",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fortress.com 200"
+  ]
+ },
+ "fortum": {
+  "checked": "2026-12-23T07:24:41Z",
+  "domain": "www.fortum.com",
+  "file": "fortum.png",
+  "name": "Fortum",
+  "px": 456,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fortum.com 200"
+  ]
+ },
+ "fortunateone": {
+  "checked": "2026-12-23T07:24:47Z",
+  "domain": "au.fortunateone.com",
+  "file": "fortunateone.png",
+  "name": "Fortunate One",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fortunateone.com.au 200"
+  ]
+ },
+ "fortunoffbackyardstore": {
+  "checked": "2026-12-23T07:24:52Z",
+  "domain": "fortunoffbys.com",
+  "file": "fortunoffbackyardstore.png",
+  "name": "Fortunoff Backyard Store",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fortunoffbackyard.com 200"
+  ]
+ },
+ "fortytwo": {
+  "checked": "2026-12-23T07:24:59Z",
+  "domain": "www.fortytwo.sg",
+  "file": "fortytwo.png",
+  "name": "Fortytwo",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fortytwo.com.sg 200"
+  ]
+ },
+ "forwardfwrd": {
+  "checked": "2026-12-23T07:25:03Z",
+  "domain": "forward.com",
+  "file": "forwardfwrd.png",
+  "name": "FORWARD (FWRD)",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.forward.com 200"
+  ]
+ },
+ "foryourparty": {
+  "checked": "2026-12-23T07:25:07Z",
+  "domain": "www.foryourparty.com",
+  "file": "foryourparty.png",
+  "name": "For Your Party",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.foryourparty.com 200"
+  ]
+ },
+ "forzieri": {
+  "checked": "2026-12-23T07:25:14Z",
+  "domain": "www.forzieri.com",
+  "file": "forzieri.png",
+  "name": "Forzieri",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.forzieri.co.nz 0",
+   "forzieri.co.nz 0",
+   "www.forzieri.com 200"
   ]
  },
  "fossil": {
@@ -37831,6 +38703,174 @@
    "www.fostergrant.com 200"
   ]
  },
+ "fotakuten": {
+  "checked": "2026-12-23T07:25:19Z",
+  "domain": "www.fotakuten.com",
+  "name": "Fotakuten",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fotakuten.com 200"
+  ],
+  "why": "no icon"
+ },
+ "fotbollstrjorstore": {
+  "checked": "2026-12-23T07:25:31Z",
+  "name": "Fotbolls Tr\u00f6jor Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fotbollstrjor.com 0",
+   "fotbollstrjor.com 0",
+   "www.fotbolls-tr-jor.com 0",
+   "fotbolls-tr-jor.com 0",
+   "www.fotbollstr.com 0",
+   "fotbollstr.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fotbutiken": {
+  "checked": "2026-12-23T07:25:33Z",
+  "name": "Fotbutiken",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fotbutiken.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "fotilemarketingsdnbhd": {
+  "checked": "2026-12-23T07:25:46Z",
+  "name": "Fotile Marketing Sdn Bhd",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fotilemarketingsdnbhd.com 0",
+   "fotilemarketingsdnbhd.com 0",
+   "www.fotile-marketing-sdn-bhd.com 0",
+   "fotile-marketing-sdn-bhd.com 0",
+   "www.fotilemarketingsdn.com 0",
+   "fotilemarketingsdn.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fotomagneter": {
+  "checked": "2026-12-23T07:25:51Z",
+  "domain": "fotomagneter.se",
+  "file": "fotomagneter.png",
+  "name": "Fotomagneter",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fotomagneter.com 200"
+  ]
+ },
+ "fotspecialen": {
+  "checked": "2026-12-23T07:25:56Z",
+  "name": "Fotspecialen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fotspecialen.com 0",
+   "fotspecialen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fourpointsbysheraton": {
+  "checked": "2026-12-23T07:26:01Z",
+  "name": "Four Points by Sheraton",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fourpoints.com robots",
+   "www.four-points.com 0",
+   "four-points.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "foxcroft": {
+  "checked": "2026-12-23T07:26:05Z",
+  "domain": "www.foxcroft.com",
+  "file": "foxcroft.ico",
+  "name": "Foxcroft",
+  "px": 69,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.foxcroft.com 200"
+  ]
+ },
+ "foxrentacar": {
+  "checked": "2026-12-23T07:26:16Z",
+  "name": "Fox Rent a Car",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.foxrentacar.com 200 other",
+   "www.fox-rent-a-car.com 0",
+   "fox-rent-a-car.com 0",
+   "www.foxrenta.com 0",
+   "foxrenta.com 0"
+  ],
+  "why": "no site found"
+ },
+ "foxriver": {
+  "checked": "2026-12-23T07:26:22Z",
+  "name": "Fox River",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.foxriver.com robots",
+   "www.fox-river.com 0",
+   "fox-river.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "foxtel": {
+  "checked": "2026-12-23T07:27:06Z",
+  "name": "Foxtel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.foxtel.com.au 0",
+   "foxtel.com.au 0",
+   "www.foxtel.com 0",
+   "foxtel.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fragrancedirect": {
+  "checked": "2026-12-23T07:28:53Z",
+  "name": "Fragrance Direct",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fragrancedirect.co.nz 0",
+   "fragrancedirect.co.nz 0",
+   "www.fragrancedirect.com 0",
+   "fragrancedirect.com 0",
+   "www.fragrancedirect.nz 0",
+   "fragrancedirect.nz 0",
+   "www.fragrance-direct.co.nz 0",
+   "fragrance-direct.co.nz 0",
+   "www.fragrance-direct.com 200 other",
+   "www.fragrance-direct.nz 0",
+   "fragrance-direct.nz 0",
+   "www.fragrance.co.nz 0"
+  ],
+  "why": "store site closed to robots"
+ },
+ "fragrancenet": {
+  "checked": "2026-12-23T07:28:54Z",
+  "name": "Fragrance Net",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fragrancenet.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
  "fragrancenetcom": {
   "checked": "2026-12-21T19:51:52Z",
   "name": "FragranceNet.com",
@@ -37845,6 +38885,18 @@
   ],
   "why": "store site refused"
  },
+ "fragranceshopcom": {
+  "checked": "2026-12-23T07:28:57Z",
+  "domain": "www.fragranceshop.com",
+  "file": "fragranceshopcom.png",
+  "name": "FragranceShop.com",
+  "px": 200,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fragranceshop.com 200"
+  ]
+ },
  "fragrancex": {
   "checked": "2026-12-21T13:21:35Z",
   "name": "FragranceX",
@@ -37854,6 +38906,44 @@
    "www.fragrancex.com robots"
   ],
   "why": "store site refused"
+ },
+ "fragrancexcom": {
+  "checked": "2026-12-23T07:29:05Z",
+  "name": "FragranceX.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fragrancex.com robots",
+   "www.fragrancexcom.com 403",
+   "www.fragrancex-com.com 0",
+   "fragrancex-com.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "framebridge": {
+  "checked": "2026-12-23T07:29:09Z",
+  "domain": "www.framebridge.com",
+  "file": "framebridge.jpg",
+  "name": "Framebridge",
+  "px": 114,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.framebridge.com 200"
+  ]
+ },
+ "framedenim": {
+  "checked": "2026-12-23T07:29:19Z",
+  "domain": "www.frame.com",
+  "name": "Frame Denim",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.framedenim.com 200 other",
+   "www.frame-denim.com 200 other",
+   "www.frame.com 200"
+  ],
+  "why": "no icon"
  },
  "framesdirectcom": {
   "checked": "2026-12-21T13:21:45Z",
@@ -37868,6 +38958,17 @@
    "framesdirect-com.com 0"
   ],
   "why": "store site refused"
+ },
+ "framily": {
+  "checked": "2026-12-23T07:29:55Z",
+  "name": "Framily",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.framily.com 0",
+   "framily.com 0"
+  ],
+  "why": "no site found"
  },
  "francesvalentine": {
   "checked": "2026-12-21T19:51:57Z",
