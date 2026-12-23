@@ -403,22 +403,22 @@
    "value": 25.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 25.0
+    "value": 17.0
    },
    "upsized": {
     "unit": "%",
-    "value": 25.0
+    "value": 17.0
    }
   },
-  "current_since": "2026-12-22T06:22:09Z",
+  "current_since": "2026-12-23T06:27:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T06:22:09Z",
+  "last_checked": "2026-12-23T06:27:12Z",
   "last_status": "ok",
   "name": "Airalo",
   "no_rate_count": 0
@@ -461,16 +461,12 @@
     "unit": "%",
     "up_to": false,
     "value": 4.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 4.0
    }
   },
   "current_since": "2026-12-21T03:49:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:29:33Z",
+  "last_checked": "2026-12-23T06:25:17Z",
   "last_status": "ok",
   "name": "Airbnb",
   "no_rate_count": 0
@@ -5782,7 +5778,7 @@
   "current_since": "2026-12-21T03:44:33Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:24:22Z",
+  "last_checked": "2026-12-23T06:22:03Z",
   "last_status": "ok",
   "name": "Klook",
   "no_rate_count": 0
@@ -6083,7 +6079,7 @@
   "current_since": "2026-12-21T03:43:54Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:23:43Z",
+  "last_checked": "2026-12-23T06:21:24Z",
   "last_status": "ok",
   "name": "Lazada",
   "no_rate_count": 0
@@ -8665,7 +8661,7 @@
   "current_since": "2026-12-21T03:45:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:25:40Z",
+  "last_checked": "2026-12-23T06:22:41Z",
   "last_status": "ok",
   "name": "Plaud.Ai",
   "no_rate_count": 0
@@ -9897,7 +9893,7 @@
   "current_since": "2026-12-21T03:41:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:22:25Z",
+  "last_checked": "2026-12-23T06:20:45Z",
   "last_status": "ok",
   "name": "Shopee Official Store",
   "no_rate_count": 0,
@@ -11229,7 +11225,7 @@
   "current_since": "2026-12-21T03:46:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:26:19Z",
+  "last_checked": "2026-12-23T06:23:20Z",
   "last_status": "ok",
   "name": "Tiktok Shop",
   "no_rate_count": 0
@@ -11455,12 +11451,35 @@
     "unit": "%",
     "up_to": true,
     "value": 12.0
-   }
+   },
+   "tiers": [
+    {
+     "label": "Participating eSim (Go Hub and Billion Connect)",
+     "rate": {
+      "unit": "%",
+      "value": 12.0
+     }
+    },
+    {
+     "label": "Car Rental",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Hotels",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    }
+   ]
   },
   "current_since": "2026-12-21T03:49:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:28:55Z",
+  "last_checked": "2026-12-23T06:24:37Z",
   "last_status": "ok",
   "name": "Traveloka",
   "no_rate_count": 0,
@@ -11751,7 +11770,7 @@
   "current_since": "2026-12-22T06:12:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T06:12:22Z",
+  "last_checked": "2026-12-23T06:26:34Z",
   "last_status": "ok",
   "name": "Turkish Airlines",
   "no_rate_count": 0
@@ -11967,7 +11986,7 @@
   "current_since": "2026-12-21T03:48:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:28:16Z",
+  "last_checked": "2026-12-23T06:23:59Z",
   "last_status": "ok",
   "name": "UNIQLO",
   "no_rate_count": 0
@@ -12347,24 +12366,24 @@
  },
  "wemomy": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T04:24:34Z",
+  "last_checked": "2026-12-23T06:02:01Z",
   "last_status": "no_rate",
   "name": "wemo.my",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "westfield": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T04:25:13Z",
+  "last_checked": "2026-12-23T06:02:39Z",
   "last_status": "no_rate",
   "name": "Westfield",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "wickedmy": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:04:56Z",
+  "last_checked": "2026-12-23T06:03:18Z",
   "last_status": "no_rate",
   "name": "Wicked.my",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "wild-my": {
   "best": {
@@ -12385,17 +12404,17 @@
   "current_since": "2026-12-22T05:05:35Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:05:35Z",
+  "last_checked": "2026-12-23T06:03:57Z",
   "last_status": "ok",
   "name": "Wild Cosmetics",
   "no_rate_count": 0
  },
  "windrunner-asia": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:06:14Z",
+  "last_checked": "2026-12-23T06:04:36Z",
   "last_status": "no_rate",
   "name": "WINDRUNNER ASIA",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "wish": {
   "best": {
@@ -12439,38 +12458,38 @@
  },
  "wonder-18": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:06:52Z",
+  "last_checked": "2026-12-23T06:05:15Z",
   "last_status": "no_rate",
   "name": "Wonder 18",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "wonderapy": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:07:31Z",
+  "last_checked": "2026-12-23T06:05:54Z",
   "last_status": "no_rate",
   "name": "WONDERAPY",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "wondermilk": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:08:09Z",
+  "last_checked": "2026-12-23T06:06:32Z",
   "last_status": "no_rate",
   "name": "Wondermilk",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "wondrous-books": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:08:48Z",
+  "last_checked": "2026-12-23T06:07:11Z",
   "last_status": "no_rate",
   "name": "wondrous books",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "world-of-watches-2": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:09:26Z",
+  "last_checked": "2026-12-23T06:07:50Z",
   "last_status": "no_rate",
   "name": "World of Watches",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "worldfirst": {
   "best": {
@@ -12491,17 +12510,17 @@
   "current_since": "2026-12-22T05:10:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:10:06Z",
+  "last_checked": "2026-12-23T06:08:28Z",
   "last_status": "ok",
   "name": "WorldFirst",
   "no_rate_count": 0
  },
  "worthee-cosmetics": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:10:44Z",
+  "last_checked": "2026-12-23T06:09:06Z",
   "last_status": "no_rate",
   "name": "Worthee Cosmetics",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "wps-my": {
   "best": {
@@ -12522,7 +12541,7 @@
   "current_since": "2026-12-22T05:11:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:11:23Z",
+  "last_checked": "2026-12-23T06:09:45Z",
   "last_status": "ok",
   "name": "WPS",
   "no_rate_count": 0
@@ -12546,7 +12565,7 @@
   "current_since": "2026-12-22T05:12:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:12:03Z",
+  "last_checked": "2026-12-23T06:10:24Z",
   "last_status": "ok",
   "name": "Xandro Lab",
   "no_rate_count": 0
@@ -12577,17 +12596,17 @@
  },
  "xnocs": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:12:41Z",
+  "last_checked": "2026-12-23T06:11:03Z",
   "last_status": "no_rate",
   "name": "Xnocs",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "xone": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:13:20Z",
+  "last_checked": "2026-12-23T06:11:42Z",
   "last_status": "no_rate",
   "name": "X.One",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "xppen": {
   "best": {
@@ -12608,17 +12627,17 @@
   "current_since": "2026-12-22T05:13:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:13:59Z",
+  "last_checked": "2026-12-23T06:12:20Z",
   "last_status": "ok",
   "name": "XP-PEN",
   "no_rate_count": 0
  },
  "yintimates": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:14:37Z",
+  "last_checked": "2026-12-23T06:12:59Z",
   "last_status": "no_rate",
   "name": "Yintimates",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "yolofoods": {
   "best": {
@@ -12679,17 +12698,17 @@
   "current_since": "2026-12-22T05:15:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:15:16Z",
+  "last_checked": "2026-12-23T06:13:38Z",
   "last_status": "ok",
   "name": "Yoox",
   "no_rate_count": 0
  },
  "yumnie": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:15:56Z",
+  "last_checked": "2026-12-23T06:14:16Z",
   "last_status": "no_rate",
   "name": "Yumnie",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "zalora": {
   "best": {
@@ -12710,66 +12729,66 @@
   "current_since": "2026-12-21T03:50:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:30:12Z",
+  "last_checked": "2026-12-23T06:25:55Z",
   "last_status": "ok",
   "name": "ZALORA",
   "no_rate_count": 0
  },
  "zarra-zaura-signature": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:16:35Z",
+  "last_checked": "2026-12-23T06:14:55Z",
   "last_status": "no_rate",
   "name": "ZARRA ZAURA SIGNATURE",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "zasch": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:17:14Z",
+  "last_checked": "2026-12-23T06:15:34Z",
   "last_status": "no_rate",
   "name": "ZASCH",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "zee-cloud": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:17:54Z",
+  "last_checked": "2026-12-23T06:16:13Z",
   "last_status": "no_rate",
   "name": "Home & Living",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "zeeta": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:18:33Z",
+  "last_checked": "2026-12-23T06:16:52Z",
   "last_status": "no_rate",
   "name": "ZEETA",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "zero-degreesc": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:19:11Z",
+  "last_checked": "2026-12-23T06:17:31Z",
   "last_status": "no_rate",
   "name": "Zero Degrees°C",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "zeve": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:19:50Z",
+  "last_checked": "2026-12-23T06:18:09Z",
   "last_status": "no_rate",
   "name": "ZEVE",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "zoffya": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:20:28Z",
+  "last_checked": "2026-12-23T06:18:48Z",
   "last_status": "no_rate",
   "name": "ZOFFYA",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "zora-designers": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:21:07Z",
+  "last_checked": "2026-12-23T06:19:26Z",
   "last_status": "no_rate",
   "name": "Zora Designers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "zus-coffee": {
   "best": {
@@ -12797,9 +12816,9 @@
  },
  "zus-coffee-my": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T05:21:46Z",
+  "last_checked": "2026-12-23T06:20:06Z",
   "last_status": "no_rate",
   "name": "Zus Coffee",
-  "no_rate_count": 1
+  "no_rate_count": 2
  }
 }
