@@ -59,5 +59,57 @@
    "value": 1.8
   },
   "to": "2026-12-22T18:04:09Z"
+ },
+ {
+  "from": "2026-12-23T14:42:34Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 5.6
+  },
+  "standard": {
+   "unit": "%",
+   "value": 1.8
+  },
+  "tiers": [
+   {
+    "label": "New Customers",
+    "rate": {
+     "unit": "%",
+     "value": 5.6
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.8
+    }
+   },
+   {
+    "label": "Existing Customers",
+    "rate": {
+     "unit": "%",
+     "value": 4.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.9
+    }
+   },
+   {
+    "label": "VIP Camilla Customers",
+    "rate": {
+     "unit": "%",
+     "value": 0.3
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.3
+    }
+   }
+  ],
+  "to": "2026-12-23T14:42:34Z",
+  "upsized": {
+   "unit": "%",
+   "value": 5.6
+  }
  }
 ]
