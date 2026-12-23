@@ -129,7 +129,7 @@
   "current_since": "2026-12-21T06:16:50Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:44:43Z",
+  "last_checked": "2026-12-23T10:21:34Z",
   "last_status": "ok",
   "name": "Accor Live Limitless",
   "no_rate_count": 0
@@ -362,7 +362,7 @@
   "current_since": "2026-12-22T05:23:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T12:26:26Z",
+  "last_checked": "2026-12-23T10:28:38Z",
   "last_status": "ok",
   "name": "Agoda",
   "no_rate_count": 0
@@ -454,7 +454,7 @@
   "current_since": "2026-12-21T06:11:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:40:14Z",
+  "last_checked": "2026-12-23T10:17:40Z",
   "last_status": "ok",
   "name": "AirAsia Travel",
   "no_rate_count": 0
@@ -502,7 +502,7 @@
   "current_since": "2026-12-21T06:14:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:42:48Z",
+  "last_checked": "2026-12-23T10:20:16Z",
   "last_status": "ok",
   "name": "Airpaz",
   "no_rate_count": 0
@@ -526,7 +526,7 @@
   "current_since": "2026-12-21T05:26:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:33:07Z",
+  "last_checked": "2026-12-23T10:10:32Z",
   "last_status": "ok",
   "name": "Airwallex",
   "no_rate_count": 0,
@@ -536,59 +536,67 @@
  },
  "aisha-wong-accessories": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:33:46Z",
+  "last_checked": "2026-12-23T10:11:11Z",
   "last_status": "no_rate",
   "name": "Aisha Wong Accessories",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T10:11:11Z"
  },
  "aishah-baby-store": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:34:25Z",
+  "last_checked": "2026-12-23T10:11:50Z",
   "last_status": "no_rate",
   "name": "Aishah Baby Store",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T10:11:50Z"
  },
  "akudesign": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:35:04Z",
+  "last_checked": "2026-12-23T10:12:28Z",
   "last_status": "no_rate",
   "name": "Akudesign",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T10:12:28Z"
  },
  "al-lecca": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:35:42Z",
+  "last_checked": "2026-12-23T10:13:07Z",
   "last_status": "no_rate",
   "name": "AL-LECCA",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T10:13:07Z"
  },
  "aldo-shoes": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:36:21Z",
+  "last_checked": "2026-12-23T10:13:46Z",
   "last_status": "no_rate",
   "name": "Noble Footwear Malaysia Sdn Bhd",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T10:13:46Z"
  },
  "alfa-and-friends": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:36:59Z",
+  "last_checked": "2026-12-23T10:14:25Z",
   "last_status": "no_rate",
   "name": "ALFA and Friends",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T10:14:25Z"
  },
  "alfaro": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:37:38Z",
+  "last_checked": "2026-12-23T10:15:04Z",
   "last_status": "no_rate",
   "name": "ALFARO",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T10:15:04Z"
  },
  "alha-alfa": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:38:16Z",
+  "last_checked": "2026-12-23T10:15:42Z",
   "last_status": "no_rate",
   "name": "Alha Alfa",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T10:15:42Z"
  },
  "aliexpress-coupon": {
   "best": {
@@ -634,10 +642,11 @@
  },
  "alpha-white": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:38:56Z",
+  "last_checked": "2026-12-23T10:16:21Z",
   "last_status": "no_rate",
   "name": "Alpha White",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T10:16:21Z"
  },
  "alternative-airlines": {
   "best": {
@@ -797,7 +806,7 @@
   "current_since": "2026-12-21T05:23:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:30:33Z",
+  "last_checked": "2026-12-23T10:07:57Z",
   "last_status": "ok",
   "name": "American Tourister",
   "no_rate_count": 0
@@ -981,7 +990,7 @@
   "current_since": "2026-12-21T06:20:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:48:01Z",
+  "last_checked": "2026-12-23T10:24:46Z",
   "last_status": "ok",
   "name": "Apple Music",
   "no_rate_count": 0
@@ -1005,7 +1014,7 @@
   "current_since": "2026-12-21T06:17:29Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:45:23Z",
+  "last_checked": "2026-12-23T10:22:12Z",
   "last_status": "ok",
   "name": "Apple Store Online",
   "no_rate_count": 0
@@ -1948,7 +1957,7 @@
   "current_since": "2026-12-21T06:12:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:41:30Z",
+  "last_checked": "2026-12-23T10:18:58Z",
   "last_status": "ok",
   "name": "BusOnlineTicket",
   "no_rate_count": 0
@@ -2118,7 +2127,7 @@
   "current_since": "2026-12-21T05:20:35Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:27:59Z",
+  "last_checked": "2026-12-23T10:05:21Z",
   "last_status": "ok",
   "name": "Casetify",
   "no_rate_count": 0
@@ -2878,7 +2887,7 @@
   "current_since": "2026-12-21T05:23:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:31:12Z",
+  "last_checked": "2026-12-23T10:08:36Z",
   "last_status": "ok",
   "name": "Disney Store",
   "no_rate_count": 0
@@ -3081,7 +3090,7 @@
   "current_since": "2026-12-21T06:11:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:40:52Z",
+  "last_checked": "2026-12-23T10:18:19Z",
   "last_status": "ok",
   "name": "Easybook",
   "no_rate_count": 0
@@ -3880,7 +3889,7 @@
   "current_since": "2026-12-21T05:22:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:29:54Z",
+  "last_checked": "2026-12-23T10:07:18Z",
   "last_status": "ok",
   "name": "Flower Advisor",
   "no_rate_count": 0
@@ -4779,7 +4788,7 @@
   "current_since": "2026-12-21T06:13:35Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:42:09Z",
+  "last_checked": "2026-12-23T10:19:38Z",
   "last_status": "ok",
   "name": "Hotels.com",
   "no_rate_count": 0
@@ -4817,7 +4826,7 @@
   "current_since": "2026-12-21T06:19:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:47:21Z",
+  "last_checked": "2026-12-23T10:24:08Z",
   "last_status": "ok",
   "name": "HP",
   "no_rate_count": 0
@@ -4848,7 +4857,7 @@
   "current_since": "2026-12-21T06:22:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:49:58Z",
+  "last_checked": "2026-12-23T10:26:42Z",
   "last_status": "ok",
   "name": "Huawei",
   "no_rate_count": 0
@@ -4966,7 +4975,7 @@
   "current_since": "2026-12-21T17:07:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T12:24:27Z",
+  "last_checked": "2026-12-23T10:27:21Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -5167,7 +5176,7 @@
   "current_since": "2026-12-21T06:15:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:44:05Z",
+  "last_checked": "2026-12-23T10:20:55Z",
   "last_status": "ok",
   "name": "iShopChangi",
   "no_rate_count": 0
@@ -6193,7 +6202,7 @@
   "current_since": "2026-12-21T05:19:57Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:27:20Z",
+  "last_checked": "2026-12-23T10:04:43Z",
   "last_status": "ok",
   "name": "LEGO.com",
   "no_rate_count": 0
@@ -7541,7 +7550,7 @@
   "current_since": "2026-12-21T05:24:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:31:50Z",
+  "last_checked": "2026-12-23T10:09:15Z",
   "last_status": "ok",
   "name": "NBA League Pass",
   "no_rate_count": 0
@@ -8230,7 +8239,7 @@
   "current_since": "2026-12-21T06:21:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:49:19Z",
+  "last_checked": "2026-12-23T10:26:03Z",
   "last_status": "ok",
   "name": "OPPO",
   "no_rate_count": 0
@@ -8614,7 +8623,7 @@
   "current_since": "2026-12-21T05:25:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:32:29Z",
+  "last_checked": "2026-12-23T10:09:53Z",
   "last_status": "ok",
   "name": "Pets Wonderland",
   "no_rate_count": 0
@@ -9041,7 +9050,7 @@
   "current_since": "2026-12-21T17:07:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T12:25:27Z",
+  "last_checked": "2026-12-23T10:28:00Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
@@ -9522,7 +9531,7 @@
   "current_since": "2026-12-21T05:21:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:28:37Z",
+  "last_checked": "2026-12-23T10:06:00Z",
   "last_status": "ok",
   "name": "Samsonite",
   "no_rate_count": 0
@@ -9569,7 +9578,7 @@
   "current_since": "2026-12-21T06:18:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:46:02Z",
+  "last_checked": "2026-12-23T10:22:51Z",
   "last_status": "ok",
   "name": "Samsung",
   "no_rate_count": 0
@@ -9593,7 +9602,7 @@
   "current_since": "2026-12-21T06:20:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:48:40Z",
+  "last_checked": "2026-12-23T10:25:25Z",
   "last_status": "ok",
   "name": "Samsung Corporate & Education Store",
   "no_rate_count": 0
@@ -11193,7 +11202,7 @@
   "current_since": "2026-12-21T06:10:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:39:35Z",
+  "last_checked": "2026-12-23T10:17:00Z",
   "last_status": "ok",
   "name": "tiket.com",
   "no_rate_count": 0
@@ -11393,7 +11402,7 @@
   "current_since": "2026-12-21T05:19:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:26:42Z",
+  "last_checked": "2026-12-23T10:04:04Z",
   "last_status": "ok",
   "name": "Total Image",
   "no_rate_count": 0
@@ -11568,7 +11577,7 @@
   "current_since": "2026-12-22T17:03:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T17:03:47Z",
+  "last_checked": "2026-12-23T10:29:17Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0,
@@ -11809,7 +11818,7 @@
   "current_since": "2026-12-21T05:21:52Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:29:16Z",
+  "last_checked": "2026-12-23T10:06:39Z",
   "last_status": "ok",
   "name": "Typo",
   "no_rate_count": 0
@@ -12581,7 +12590,7 @@
   "current_since": "2026-12-21T06:18:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T08:46:42Z",
+  "last_checked": "2026-12-23T10:23:30Z",
   "last_status": "ok",
   "name": "Xiaomi",
   "no_rate_count": 0
