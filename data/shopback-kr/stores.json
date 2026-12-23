@@ -127,7 +127,7 @@
    "value": 20.0
   },
   "category": "여행",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
@@ -147,6 +147,17 @@
      }
     },
     {
+     "label": "숙소",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
+    },
+    {
      "label": "즐길 거리 (공항 이동 교통편 포함)",
      "rate": {
       "unit": "%",
@@ -156,24 +167,13 @@
       "unit": "%",
       "value": 3.5
      }
-    },
-    {
-     "label": "숙소",
-     "rate": {
-      "unit": "%",
-      "value": 8.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.5
-     }
     }
    ]
   },
-  "current_since": "2026-12-22T17:23:23Z",
+  "current_since": "2026-12-23T12:12:44Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T00:00:03Z",
+  "last_checked": "2026-12-23T12:12:44Z",
   "last_status": "ok",
   "name": "아고다 (Agoda)",
   "no_rate_count": 0
@@ -197,7 +197,7 @@
   "current_since": "2026-12-22T17:28:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T00:05:04Z",
+  "last_checked": "2026-12-23T12:13:38Z",
   "last_status": "ok",
   "name": "에어알로(airalo)",
   "no_rate_count": 0
@@ -592,7 +592,7 @@
   "current_since": "2026-12-22T15:21:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T05:29:03Z",
+  "last_checked": "2026-12-23T12:18:57Z",
   "last_status": "ok",
   "name": "부킹닷컴 코리아 (Booking.com Korea)",
   "no_rate_count": 0
@@ -1558,7 +1558,7 @@
   "current_since": "2026-12-22T06:08:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T03:04:39Z",
+  "last_checked": "2026-12-23T12:14:31Z",
   "last_status": "ok",
   "name": "파페치 (Farfetch)",
   "no_rate_count": 0
@@ -2225,7 +2225,7 @@
   "current_since": "2026-12-22T20:14:15Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T03:09:41Z",
+  "last_checked": "2026-12-23T12:15:25Z",
   "last_status": "ok",
   "name": "호프고 (HopeGoo)",
   "no_rate_count": 0
@@ -2249,7 +2249,7 @@
   "current_since": "2026-12-22T03:08:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T23:55:02Z",
+  "last_checked": "2026-12-23T12:11:52Z",
   "last_status": "ok",
   "name": "호텔스닷컴 (Hotels.com Korea)",
   "no_rate_count": 0
@@ -2297,7 +2297,7 @@
   "current_since": "2026-12-22T15:16:21Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T05:27:43Z",
+  "last_checked": "2026-12-23T12:18:04Z",
   "last_status": "ok",
   "name": "아이허브 (iHerb.com)",
   "no_rate_count": 0
@@ -2321,7 +2321,7 @@
   "current_since": "2026-12-22T06:26:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T03:14:42Z",
+  "last_checked": "2026-12-23T12:16:18Z",
   "last_status": "ok",
   "name": "인터컨티넨탈 호텔 (IHG)",
   "no_rate_count": 0
@@ -3866,7 +3866,7 @@
   "current_since": "2026-12-22T08:27:42Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T05:30:24Z",
+  "last_checked": "2026-12-23T12:19:51Z",
   "last_status": "ok",
   "name": "카타르 항공 (Qatar Airways)",
   "no_rate_count": 0
@@ -4840,7 +4840,7 @@
   "current_since": "2026-12-21T07:57:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:11:32Z",
+  "last_checked": "2026-12-23T11:54:52Z",
   "last_status": "ok",
   "name": "도요타렌트카 (Toyota Rent)",
   "no_rate_count": 0
@@ -4864,7 +4864,7 @@
   "current_since": "2026-12-21T07:57:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:12:29Z",
+  "last_checked": "2026-12-23T11:55:46Z",
   "last_status": "ok",
   "name": "트레블로시티 (Travelocity)",
   "no_rate_count": 0
@@ -4888,7 +4888,7 @@
   "current_since": "2026-12-21T07:58:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:13:26Z",
+  "last_checked": "2026-12-23T11:56:39Z",
   "last_status": "ok",
   "name": "트래블로카 (Traveloka)",
   "no_rate_count": 0
@@ -4947,7 +4947,7 @@
   "current_since": "2026-12-22T15:11:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T04:03:54Z",
+  "last_checked": "2026-12-23T12:17:10Z",
   "last_status": "ok",
   "name": "트립닷컴 (Trip.com)",
   "no_rate_count": 0
@@ -4971,7 +4971,7 @@
   "current_since": "2026-12-21T07:58:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:14:22Z",
+  "last_checked": "2026-12-23T11:57:33Z",
   "last_status": "ok",
   "name": "트립비토즈 (Tripbtoz)",
   "no_rate_count": 0
@@ -4995,7 +4995,7 @@
   "current_since": "2026-12-21T07:59:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:15:19Z",
+  "last_checked": "2026-12-23T11:58:27Z",
   "last_status": "ok",
   "name": "트라이포 (Tripo)",
   "no_rate_count": 0
@@ -5019,7 +5019,7 @@
   "current_since": "2026-12-21T09:19:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:16:16Z",
+  "last_checked": "2026-12-23T11:59:22Z",
   "last_status": "ok",
   "name": "트리바고 (Trivago)",
   "no_rate_count": 0
@@ -5043,7 +5043,7 @@
   "current_since": "2026-12-21T09:21:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:17:13Z",
+  "last_checked": "2026-12-23T12:00:15Z",
   "last_status": "ok",
   "name": "티스테이션 (tstation)",
   "no_rate_count": 0
@@ -5067,7 +5067,7 @@
   "current_since": "2026-12-21T09:23:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:18:09Z",
+  "last_checked": "2026-12-23T12:01:09Z",
   "last_status": "ok",
   "name": "땡처리닷컴 (072com)",
   "no_rate_count": 0
@@ -5091,7 +5091,7 @@
   "current_since": "2026-12-22T10:19:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T23:50:00Z",
+  "last_checked": "2026-12-23T12:10:58Z",
   "last_status": "ok",
   "name": "터키항공 (Turkish Airlines)",
   "no_rate_count": 0
@@ -5115,7 +5115,7 @@
   "current_since": "2026-12-21T09:26:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:20:03Z",
+  "last_checked": "2026-12-23T12:02:04Z",
   "last_status": "ok",
   "name": "우비지 (Ubigi)",
   "no_rate_count": 0
@@ -5139,7 +5139,7 @@
   "current_since": "2026-12-21T09:28:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:21:01Z",
+  "last_checked": "2026-12-23T12:02:58Z",
   "last_status": "ok",
   "name": "어그 (Ugg)",
   "no_rate_count": 0
@@ -5163,7 +5163,7 @@
   "current_since": "2026-12-21T09:30:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:21:58Z",
+  "last_checked": "2026-12-23T12:03:51Z",
   "last_status": "ok",
   "name": "유심사 (Usimsa)",
   "no_rate_count": 0
@@ -5187,7 +5187,7 @@
   "current_since": "2026-12-21T09:32:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:22:54Z",
+  "last_checked": "2026-12-23T12:04:44Z",
   "last_status": "ok",
   "name": "버진애틀랜틱항공 (Virgin Atlantic Airways)",
   "no_rate_count": 0
@@ -5211,7 +5211,7 @@
   "current_since": "2026-12-21T09:34:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:23:51Z",
+  "last_checked": "2026-12-23T12:05:37Z",
   "last_status": "ok",
   "name": "더블유컨셉 (WConcept)",
   "no_rate_count": 0
@@ -5235,7 +5235,7 @@
   "current_since": "2026-12-21T09:36:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:24:48Z",
+  "last_checked": "2026-12-23T12:06:31Z",
   "last_status": "ok",
   "name": "와인닷컴 (Wine.com)",
   "no_rate_count": 0
@@ -5259,7 +5259,7 @@
   "current_since": "2026-12-21T09:37:55Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:25:45Z",
+  "last_checked": "2026-12-23T12:07:25Z",
   "last_status": "ok",
   "name": "샤오미 (Xiaomi)",
   "no_rate_count": 0
@@ -5291,7 +5291,7 @@
   "current_since": "2026-12-21T09:39:44Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:26:42Z",
+  "last_checked": "2026-12-23T12:08:18Z",
   "last_status": "ok",
   "name": "예스24 (Yes24)",
   "no_rate_count": 0
@@ -5315,7 +5315,7 @@
   "current_since": "2026-12-21T09:41:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:27:38Z",
+  "last_checked": "2026-12-23T12:09:11Z",
   "last_status": "ok",
   "name": "육스 아시아 (YOOX ASIA)",
   "no_rate_count": 0
@@ -5339,7 +5339,7 @@
   "current_since": "2026-12-21T09:43:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T10:28:35Z",
+  "last_checked": "2026-12-23T12:10:05Z",
   "last_status": "ok",
   "name": "쟈딕 앤 볼테르 (Zadig & Voltaire)",
   "no_rate_count": 0
