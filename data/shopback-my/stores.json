@@ -1878,22 +1878,41 @@
    "value": 9.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 9.0
+    "value": 5.5
    },
-   "upsized": {
-    "unit": "%",
-    "value": 9.0
-   }
+   "tiers": [
+    {
+     "label": "Stays",
+     "rate": {
+      "unit": "%",
+      "value": 5.5
+     }
+    },
+    {
+     "label": "Car Rental",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Attractions",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-22T17:05:04Z",
+  "current_since": "2026-12-23T17:03:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T13:32:56Z",
+  "last_checked": "2026-12-23T17:03:47Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -3675,22 +3694,43 @@
    "value": 11.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 11.0
+    "value": 5.5
    },
-   "upsized": {
-    "unit": "%",
-    "value": 11.0
-   }
+   "tiers": [
+    {
+     "label": "Hotels",
+     "rate": {
+      "unit": "%",
+      "value": 5.5
+     }
+    },
+    {
+     "label": "Activities",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     }
+    },
+    {
+     "cap": "Capped at RM2.50 per item",
+     "cap_amount": 2.5,
+     "label": "Flights",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-22T17:05:42Z",
+  "current_since": "2026-12-23T17:04:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T13:33:49Z",
+  "last_checked": "2026-12-23T17:04:26Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0,
@@ -3804,17 +3844,19 @@
  },
  "famsy-mall": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T15:58:30Z",
+  "last_checked": "2026-12-23T17:07:41Z",
   "last_status": "no_rate",
   "name": "FAMSY MALL",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:07:41Z"
  },
  "fana-couture": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T15:59:08Z",
+  "last_checked": "2026-12-23T17:08:20Z",
   "last_status": "no_rate",
   "name": "Fana Couture",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:08:20Z"
  },
  "fanatical": {
   "best": {
@@ -3851,24 +3893,26 @@
   "current_since": "2026-12-21T15:02:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T15:59:47Z",
+  "last_checked": "2026-12-23T17:08:59Z",
   "last_status": "ok",
   "name": "Fanatical",
   "no_rate_count": 0
  },
  "fareastflora": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:00:26Z",
+  "last_checked": "2026-12-23T17:09:38Z",
   "last_status": "no_rate",
   "name": "FarEastFlora",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:09:38Z"
  },
  "farfallamode": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:01:05Z",
+  "last_checked": "2026-12-23T17:10:16Z",
   "last_status": "no_rate",
   "name": "FarfallaMode",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:10:16Z"
  },
  "farfetch": {
   "best": {
@@ -3889,45 +3933,50 @@
   "current_since": "2026-12-21T15:04:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:01:44Z",
+  "last_checked": "2026-12-23T17:10:55Z",
   "last_status": "ok",
   "name": "Farfetch",
   "no_rate_count": 0
  },
  "fashrevo": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:02:24Z",
+  "last_checked": "2026-12-23T17:11:34Z",
   "last_status": "no_rate",
   "name": "FashRevo",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:11:34Z"
  },
  "fast-goods-group": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:03:04Z",
+  "last_checked": "2026-12-23T17:12:12Z",
   "last_status": "no_rate",
   "name": "Fast Goods Group",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:12:12Z"
  },
  "fatberry": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:03:46Z",
+  "last_checked": "2026-12-23T17:12:53Z",
   "last_status": "no_rate",
   "name": "Stores Malaysia - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:12:53Z"
  },
  "fatina-couture": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:04:26Z",
+  "last_checked": "2026-12-23T17:13:32Z",
   "last_status": "no_rate",
   "name": "Fatina Couture",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:13:32Z"
  },
  "fatyra": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:05:04Z",
+  "last_checked": "2026-12-23T17:14:11Z",
   "last_status": "no_rate",
   "name": "Fatyra",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:14:11Z"
  },
  "favful": {
   "best": {
@@ -3948,59 +3997,66 @@
   "current_since": "2026-12-21T15:08:21Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:05:44Z",
+  "last_checked": "2026-12-23T17:14:49Z",
   "last_status": "ok",
   "name": "Favful",
   "no_rate_count": 0
  },
  "felancy-my": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:06:22Z",
+  "last_checked": "2026-12-23T17:15:29Z",
   "last_status": "no_rate",
   "name": "Felancy",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:15:29Z"
  },
  "fellas-store": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:07:01Z",
+  "last_checked": "2026-12-23T17:16:08Z",
   "last_status": "no_rate",
   "name": "Fellas.Store",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:16:08Z"
  },
  "femmenistamy": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:07:40Z",
+  "last_checked": "2026-12-23T17:16:47Z",
   "last_status": "no_rate",
   "name": "FemmenistaMY",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:16:47Z"
  },
  "fever": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:08:18Z",
+  "last_checked": "2026-12-23T17:17:26Z",
   "last_status": "no_rate",
   "name": "Fever",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:17:26Z"
  },
  "fifarasol": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:08:58Z",
+  "last_checked": "2026-12-23T17:18:04Z",
   "last_status": "no_rate",
   "name": "Fifarasol",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:18:04Z"
  },
  "finest-touch": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:09:36Z",
+  "last_checked": "2026-12-23T17:18:43Z",
   "last_status": "no_rate",
   "name": "Finest Touch",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:18:43Z"
  },
  "fipper-slipper": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:10:15Z",
+  "last_checked": "2026-12-23T17:19:22Z",
   "last_status": "no_rate",
   "name": "Fipper Slipper",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:19:22Z"
  },
  "firefly": {
   "best": {
@@ -4021,17 +4077,18 @@
   "current_since": "2026-12-21T15:13:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:10:54Z",
+  "last_checked": "2026-12-23T17:20:00Z",
   "last_status": "ok",
   "name": "Firefly Airlines",
   "no_rate_count": 0
  },
  "fiziwoo": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:11:33Z",
+  "last_checked": "2026-12-23T17:20:39Z",
   "last_status": "no_rate",
   "name": "Fiziwoo",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:20:39Z"
  },
  "flower-advisor": {
   "best": {
@@ -4092,7 +4149,7 @@
   "current_since": "2026-12-21T15:14:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:12:12Z",
+  "last_checked": "2026-12-23T17:21:19Z",
   "last_status": "ok",
   "name": "Focus Point",
   "no_rate_count": 0
@@ -4142,10 +4199,11 @@
  },
  "foot-locker": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:12:51Z",
+  "last_checked": "2026-12-23T17:21:57Z",
   "last_status": "no_rate",
   "name": "Foot Locker Malaysia Sdn Bhd",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:21:57Z"
  },
  "foreo": {
   "best": {
@@ -4166,73 +4224,82 @@
   "current_since": "2026-12-21T15:16:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:13:31Z",
+  "last_checked": "2026-12-23T17:22:37Z",
   "last_status": "ok",
   "name": "FOREO",
   "no_rate_count": 0
  },
  "fotile-marketing-sdn-bhd": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:14:10Z",
+  "last_checked": "2026-12-23T17:23:16Z",
   "last_status": "no_rate",
   "name": "Fotile Marketing Sdn Bhd",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:23:16Z"
  },
  "fruitsmore": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:14:49Z",
+  "last_checked": "2026-12-23T17:23:55Z",
   "last_status": "no_rate",
   "name": "FruitsMore",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:23:55Z"
  },
  "fugeelah": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:15:29Z",
+  "last_checked": "2026-12-23T17:24:34Z",
   "last_status": "no_rate",
   "name": "Fugeelah",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:24:34Z"
  },
  "fulry": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:16:07Z",
+  "last_checked": "2026-12-23T17:25:12Z",
   "last_status": "no_rate",
   "name": "Fulry",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:25:12Z"
  },
  "furniture-direct": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:16:46Z",
+  "last_checked": "2026-12-23T17:25:52Z",
   "last_status": "no_rate",
   "name": "Furniture Direct",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:25:52Z"
  },
  "fustaann": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:17:25Z",
+  "last_checked": "2026-12-23T17:26:30Z",
   "last_status": "no_rate",
   "name": "FUSTAANN",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:26:30Z"
  },
  "futuristic-lock": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:18:04Z",
+  "last_checked": "2026-12-23T17:27:09Z",
   "last_status": "no_rate",
   "name": "Futuristic Lock",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:27:09Z"
  },
  "fuzana-mokhtaza": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:18:44Z",
+  "last_checked": "2026-12-23T17:27:48Z",
   "last_status": "no_rate",
   "name": "Fuzana Mokhtaza",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:27:48Z"
  },
  "gaias-home": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T16:19:23Z",
+  "last_checked": "2026-12-23T17:28:27Z",
   "last_status": "no_rate",
   "name": "Gaias Home",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T17:28:27Z"
  },
  "gardenofwellness-my": {
   "best": {
@@ -5093,52 +5160,60 @@
  },
  "iherb": {
   "best": {
-   "at": "2026-12-21T03:53:31Z",
+   "at": "2026-12-23T17:03:08Z",
    "unit": "%",
    "up_to": false,
-   "value": 0.5
+   "value": 7.0
   },
   "category": "Health",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 0.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-21T03:53:31Z",
+  "current_since": "2026-12-23T17:03:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T07:25:54Z",
+  "last_checked": "2026-12-23T17:03:08Z",
   "last_status": "ok",
   "name": "iHerb",
   "no_rate_count": 0
  },
  "ihg-hotels-resorts": {
   "best": {
-   "at": "2026-12-21T17:07:18Z",
+   "at": "2026-12-23T17:06:24Z",
    "unit": "%",
    "up_to": false,
-   "value": 6.0
+   "value": 7.5
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 6.0
+    "value": 7.5
    },
    "upsized": {
     "unit": "%",
-    "value": 6.0
+    "value": 7.5
    }
   },
-  "current_since": "2026-12-21T17:07:18Z",
+  "current_since": "2026-12-23T17:06:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T10:27:21Z",
+  "last_checked": "2026-12-23T17:06:24Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -5821,24 +5896,28 @@
  },
  "kiehls": {
   "best": {
-   "at": "2026-12-21T05:09:42Z",
+   "at": "2026-12-23T17:05:45Z",
    "unit": "%",
    "up_to": false,
-   "value": 7.0
+   "value": 8.4
   },
   "category": "Cosmetics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.0
+    "value": 8.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
    }
   },
-  "current_since": "2026-12-21T05:09:42Z",
+  "current_since": "2026-12-23T17:05:45Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T08:46:40Z",
+  "last_checked": "2026-12-23T17:05:45Z",
   "last_status": "ok",
   "name": "Kiehl’s",
   "no_rate_count": 0
@@ -6086,24 +6165,28 @@
  },
  "lancome": {
   "best": {
-   "at": "2026-12-21T05:09:02Z",
+   "at": "2026-12-23T17:05:06Z",
    "unit": "%",
    "up_to": false,
-   "value": 7.0
+   "value": 10.0
   },
   "category": "Beauty Services",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.0
+    "value": 10.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T05:09:02Z",
+  "current_since": "2026-12-23T17:05:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T08:46:01Z",
+  "last_checked": "2026-12-23T17:05:06Z",
   "last_status": "ok",
   "name": "Lancôme",
   "no_rate_count": 0
@@ -9150,28 +9233,28 @@
  },
  "puma": {
   "best": {
-   "at": "2026-12-21T03:58:01Z",
+   "at": "2026-12-23T17:07:03Z",
    "unit": "%",
    "up_to": false,
-   "value": 5.0
+   "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 5.0
+    "value": 10.0
    },
    "upsized": {
     "unit": "%",
-    "value": 5.0
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T03:58:01Z",
+  "current_since": "2026-12-23T17:07:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T07:29:45Z",
+  "last_checked": "2026-12-23T17:07:03Z",
   "last_status": "ok",
   "name": "Puma MY",
   "no_rate_count": 0
