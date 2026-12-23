@@ -74,5 +74,37 @@
    "value": 8.0
   },
   "to": "2026-12-23T05:09:17Z"
+ },
+ {
+  "from": "2026-12-23T13:26:00Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "tiers": [
+   {
+    "label": "New Petbarn Customers (NonFood)",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "Existing Petbarn Customers (NonFood)",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    }
+   },
+   {
+    "label": "Providore, ProBalance, Leaps & Bounds, & The Nosh Project",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-23T13:26:00Z"
  }
 ]
