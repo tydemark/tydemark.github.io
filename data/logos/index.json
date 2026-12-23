@@ -42692,10 +42692,365 @@
   ],
   "why": "store site refused"
  },
+ "golfpartner": {
+  "checked": "2026-12-23T11:50:13Z",
+  "name": "GOLF Partner",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.golfpartner.com 0",
+   "golfpartner.com 0",
+   "www.golf-partner.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "golvpoolen": {
+  "checked": "2026-12-23T11:50:18Z",
+  "name": "Golvpoolen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.golvpoolen.com 0",
+   "golvpoolen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "gomaji": {
+  "checked": "2026-12-23T11:50:23Z",
+  "domain": "www.gomaji.com",
+  "file": "gomaji.png",
+  "name": "GOMAJI \u5920\u9ebb\u5409",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gomaji.com 200"
+  ]
+ },
+ "gomo": {
+  "checked": "2026-12-23T11:50:31Z",
+  "domain": "www.gomo.sg",
+  "file": "gomo.svg",
+  "name": "GOMO",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gomo.com.sg 0",
+   "gomo.com.sg 0",
+   "www.gomo.sg 200"
+  ]
+ },
+ "gongyoungshop": {
+  "checked": "2026-12-23T11:50:31Z",
+  "name": "\uacf5\uc601\uc1fc\ud551 (gongyoungshop)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "goodamerican": {
+  "checked": "2026-12-23T11:50:35Z",
+  "domain": "www.goodamerican.com",
+  "file": "goodamerican.png",
+  "name": "Good American",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goodamerican.com 200"
+  ]
+ },
+ "goodamericanjeans": {
+  "checked": "2026-12-23T11:50:40Z",
+  "domain": "goodamericanjeans.com",
+  "file": "goodamericanjeans.jpg",
+  "name": "Good American Jeans",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goodamericanjeans.com 200"
+  ]
+ },
+ "goodaynordic": {
+  "checked": "2026-12-23T11:50:54Z",
+  "domain": "gooday.com",
+  "file": "goodaynordic.png",
+  "name": "Gooday Nordic",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goodaynordic.com 0",
+   "goodaynordic.com 0",
+   "www.gooday-nordic.com 0",
+   "gooday-nordic.com 0",
+   "www.gooday.com 200"
+  ]
+ },
+ "goodbuyz": {
+  "checked": "2026-12-23T11:51:00Z",
+  "domain": "goodbuyz.com.au",
+  "file": "goodbuyz.png",
+  "name": "Good Buyz",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goodbuyz.com.au 200"
+  ]
+ },
+ "goodchop": {
+  "checked": "2026-12-23T11:51:03Z",
+  "domain": "www.goodchop.com",
+  "file": "goodchop.ico",
+  "name": "Good Chop",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goodchop.com 200"
+  ]
+ },
+ "gooddogpeople": {
+  "checked": "2026-12-23T11:51:42Z",
+  "domain": "www.gooddog.com",
+  "file": "gooddogpeople.ico",
+  "name": "Good Dog People",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gooddogpeople.com.sg 0",
+   "gooddogpeople.com.sg 0",
+   "www.gooddogpeople.sg 0",
+   "gooddogpeople.sg 0",
+   "www.gooddogpeople.com 0",
+   "gooddogpeople.com 0",
+   "www.good-dog-people.com.sg 0",
+   "good-dog-people.com.sg 0",
+   "www.good-dog-people.sg 0",
+   "good-dog-people.sg 0",
+   "www.good-dog-people.com 0",
+   "good-dog-people.com 0"
+  ]
+ },
+ "goodfoodyou": {
+  "checked": "2026-12-23T11:51:42Z",
+  "name": "\u597d\u6b50\u98df\u5eab (Good Food You)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "goodlanekl": {
+  "checked": "2026-12-23T11:51:52Z",
+  "domain": "goodlanekl.com",
+  "name": "goodlanekl",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.goodlanekl.com 200"
+  ],
+  "why": "no icon"
+ },
+ "goodlife360": {
+  "checked": "2026-12-23T11:52:02Z",
+  "name": "Good Life 360",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.goodlife360.com 403",
+   "www.good-life-360.com 0",
+   "good-life-360.com 0",
+   "www.goodlife.com 0",
+   "goodlife.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "goodlifeproteins": {
+  "checked": "2026-12-23T11:52:07Z",
+  "domain": "goodlifeproteins.com",
+  "file": "goodlifeproteins.png",
+  "name": "GoodLife Proteins",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goodlifeproteins.com 200"
+  ]
+ },
+ "goodliving": {
+  "checked": "2026-12-23T11:52:09Z",
+  "name": "GoodLiving",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.goodliving.com.sg 404"
+  ],
+  "why": "store site answered 404"
+ },
+ "goodmorningsnoresolution": {
+  "checked": "2026-12-23T11:52:14Z",
+  "domain": "goodmorningsnoresolution.com",
+  "file": "goodmorningsnoresolution.png",
+  "name": "Good Morning Snore Solution",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goodmorningsnoresolution.com 200"
+  ]
+ },
+ "goodpairsocks": {
+  "checked": "2026-12-23T11:52:20Z",
+  "domain": "www.goodpairsocks.com",
+  "file": "goodpairsocks.webp",
+  "name": "Good Pair Socks",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goodpairsocks.com 200"
+  ]
+ },
+ "goodtel": {
+  "checked": "2026-12-23T11:52:29Z",
+  "domain": "www.goodtel.com.au",
+  "file": "goodtel.png",
+  "name": "Goodtel",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goodtel.com.au 200"
+  ]
+ },
+ "goodtogo": {
+  "checked": "2026-12-23T11:52:43Z",
+  "domain": "www.goodto.com",
+  "file": "goodtogo.png",
+  "name": "Good To-Go",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goodtogo.com 200 other",
+   "www.good-to-go.com 0",
+   "good-to-go.com 0",
+   "www.goodto.com 200"
+  ]
+ },
+ "goodvibes": {
+  "checked": "2026-12-23T11:52:47Z",
+  "domain": "www.goodvibes.com",
+  "file": "goodvibes.png",
+  "name": "Good Vibes",
+  "px": 120,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goodvibes.com 200"
+  ]
+ },
+ "googlestore": {
+  "checked": "2026-12-23T11:52:50Z",
+  "domain": "www.google.com",
+  "file": "googlestore.ico",
+  "name": "Google Store",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.google.com 200"
+  ]
+ },
  "googleworkspace": {
   "checked": "2026-12-20T18:03:24Z",
   "name": "Google Workspace",
   "status": "none"
+ },
+ "googoogaga": {
+  "checked": "2026-12-23T11:52:58Z",
+  "domain": "www.googoogaga.com",
+  "name": "GOOGOOGAGA \u5495\u5495\u560e\u560e",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.googoogaga.com 200"
+  ],
+  "why": "no icon"
+ },
+ "goop": {
+  "checked": "2026-12-23T11:53:00Z",
+  "name": "goop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.goop.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "gopopstation": {
+  "checked": "2026-12-23T11:53:06Z",
+  "domain": "www.gopopstation.com",
+  "file": "gopopstation.jpg",
+  "name": "GopopStation",
+  "px": 1080,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gopopstation.com 200"
+  ]
+ },
+ "gorgeous": {
+  "checked": "2026-12-23T11:53:11Z",
+  "name": "Gorgeous \u6377\u7345\u8155\u9336",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gorgeous.com 0",
+   "gorgeous.com 0"
+  ],
+  "why": "no site found"
+ },
+ "gorillasports": {
+  "checked": "2026-12-23T11:53:16Z",
+  "domain": "shops.gorillasports.com",
+  "name": "Gorilla Sports",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gorillasports.com 200"
+  ],
+  "why": "no icon"
+ },
+ "gorillawear": {
+  "checked": "2026-12-23T11:53:24Z",
+  "domain": "gorillawear.com",
+  "file": "gorillawear.png",
+  "name": "Gorilla Wear",
+  "px": 15,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gorillawear.com 200"
+  ]
+ },
+ "gorittacampingstore": {
+  "checked": "2026-12-23T11:53:39Z",
+  "domain": "goritta.com",
+  "file": "gorittacampingstore.png",
+  "name": "Goritta Camping Store",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gorittacamping.com 0",
+   "gorittacamping.com 0",
+   "www.goritta-camping.com 0",
+   "goritta-camping.com 0",
+   "www.goritta.com 200"
+  ]
  },
  "gorjana": {
   "checked": "2026-12-21T20:50:22Z",
@@ -42717,6 +43072,66 @@
   "px": 32,
   "status": "ok"
  },
+ "goskills": {
+  "checked": "2026-12-23T11:53:43Z",
+  "domain": "www.goskills.com",
+  "file": "goskills.png",
+  "name": "GoSkills",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goskills.com 200"
+  ]
+ },
+ "gossby": {
+  "checked": "2026-12-23T11:53:48Z",
+  "domain": "gossby.com",
+  "file": "gossby.png",
+  "name": "Gossby",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gossby.com 200"
+  ]
+ },
+ "gothamcigars": {
+  "checked": "2026-12-23T11:53:53Z",
+  "domain": "www.gothamcigars.com",
+  "file": "gothamcigars.png",
+  "name": "Gotham Cigars",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gothamcigars.com 200"
+  ]
+ },
+ "gother": {
+  "checked": "2026-12-23T11:53:58Z",
+  "domain": "www.gother.com",
+  "file": "gother.ico",
+  "name": "Gother",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gother.com 200"
+  ]
+ },
+ "gotogate": {
+  "checked": "2026-12-23T11:54:03Z",
+  "domain": "us.gotogate.com",
+  "file": "gotogate.ico",
+  "name": "Gotogate",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gotogate.com 200"
+  ]
+ },
  "gotomeeting": {
   "checked": "2026-12-21T03:53:36Z",
   "domain": "www.goto.com",
@@ -42727,6 +43142,78 @@
   "status": "ok",
   "tried": [
    "www.gotomeeting.com.au 200"
+  ]
+ },
+ "gotprint": {
+  "checked": "2026-12-23T11:54:07Z",
+  "name": "GotPrint",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gotprint.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "gotyourgear": {
+  "checked": "2026-12-23T11:54:12Z",
+  "domain": "gotyourgear.com",
+  "file": "gotyourgear.png",
+  "name": "Got Your Gear",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gotyourgear.com 0",
+   "gotyourgear.com 200"
+  ]
+ },
+ "gourmesso": {
+  "checked": "2026-12-23T11:54:16Z",
+  "domain": "www.gourmesso.com",
+  "file": "gourmesso.png",
+  "name": "Gourmesso",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gourmesso.com 200"
+  ]
+ },
+ "gourmetbasket": {
+  "checked": "2026-12-23T11:54:23Z",
+  "domain": "gourmetbasket.com.au",
+  "file": "gourmetbasket.ico",
+  "name": "Gourmet Basket",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gourmetbasket.com.au 200"
+  ]
+ },
+ "gourmetfoodstore": {
+  "checked": "2026-12-23T11:54:29Z",
+  "domain": "www.gourmetdash.com",
+  "file": "gourmetfoodstore.png",
+  "name": "Gourmet Food Store",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gourmetfood.com 200 other",
+   "www.gourmet-food.com 200"
+  ]
+ },
+ "gourmetgiftbaskets": {
+  "checked": "2026-12-23T11:54:32Z",
+  "domain": "www.gourmetgiftbaskets.com",
+  "file": "gourmetgiftbaskets.png",
+  "name": "Gourmet Gift Baskets",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gourmetgiftbaskets.com 200"
   ]
  },
  "gourmetgiftbasketscom": {
@@ -42740,6 +43227,18 @@
   "tried": [
    "www.gourmetgiftbaskets.com 200"
   ]
+ },
+ "gourmetmonthlyclubs": {
+  "checked": "2026-12-23T11:54:41Z",
+  "name": "Gourmet Monthly Clubs",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gourmetmonthlyclubs.com 200 other",
+   "www.gourmet-monthly-clubs.com 200 other",
+   "www.gourmetmonthly.com 200 other"
+  ],
+  "why": "no site found"
  },
  "govee": {
   "checked": "2026-12-21T14:16:39Z",
@@ -42755,6 +43254,201 @@
    "www.govee.com 200"
   ]
  },
+ "gowabi": {
+  "checked": "2026-12-23T11:54:46Z",
+  "domain": "www.gowabi.com",
+  "file": "gowabi.png",
+  "name": "GoWabi",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gowabi.com 200"
+  ]
+ },
+ "gowifi": {
+  "checked": "2026-12-23T11:54:51Z",
+  "name": "GoWiFi",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gowifi.com 0",
+   "gowifi.com 0"
+  ],
+  "why": "no site found"
+ },
+ "gowildmall": {
+  "checked": "2026-12-23T11:55:35Z",
+  "name": "Go Wild Mall",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gowildmall.com 200 other",
+   "www.go-wild-mall.com 0",
+   "go-wild-mall.com 0",
+   "www.gowild.com 0",
+   "gowild.com 0"
+  ],
+  "why": "no site found"
+ },
+ "goya": {
+  "checked": "2026-12-23T11:55:44Z",
+  "domain": "www.goya.sg",
+  "file": "goya.svg",
+  "name": "Goya",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.goya.com.sg 0",
+   "goya.com.sg 0",
+   "www.goya.sg 200"
+  ]
+ },
+ "gpen": {
+  "checked": "2026-12-23T11:55:50Z",
+  "domain": "gpen.com",
+  "file": "gpen.png",
+  "name": "G Pen",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gpen.com 200"
+  ]
+ },
+ "grabgifts": {
+  "checked": "2026-12-23T11:55:53Z",
+  "name": "GrabGifts",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.grabgifts.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "graciousstyle": {
+  "checked": "2026-12-23T11:55:58Z",
+  "domain": "www.graciousstyle.com",
+  "file": "graciousstyle.png",
+  "name": "Gracious Style",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.graciousstyle.com 200"
+  ]
+ },
+ "graco": {
+  "checked": "2026-12-23T11:56:01Z",
+  "domain": "www.graco.com",
+  "file": "graco.ico",
+  "name": "Graco",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.graco.com 200"
+  ]
+ },
+ "graflantz": {
+  "checked": "2026-12-23T11:56:07Z",
+  "domain": "graflantz.com",
+  "file": "graflantz.jpg",
+  "name": "Graf Lantz",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.graflantz.com 200"
+  ]
+ },
+ "grahambrown": {
+  "checked": "2026-12-23T11:57:26Z",
+  "name": "Graham & Brown",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.grahamandbrown.co.nz 0",
+   "grahamandbrown.co.nz 0",
+   "www.grahamandbrown.com 0",
+   "grahamandbrown.com 0",
+   "www.grahamandbrown.nz 0",
+   "grahamandbrown.nz 0",
+   "www.graham-and-brown.co.nz 0",
+   "graham-and-brown.co.nz 0",
+   "www.graham-and-brown.com 0",
+   "graham-and-brown.com 0",
+   "www.graham-and-brown.nz 0",
+   "graham-and-brown.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "grailed": {
+  "checked": "2026-12-23T11:57:28Z",
+  "name": "Grailed",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.grailed.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "grailskin": {
+  "checked": "2026-12-23T11:57:50Z",
+  "domain": "grailskin.com",
+  "file": "grailskin.png",
+  "name": "Grail Skin",
+  "px": 300,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grailskin.com.sg 0",
+   "grailskin.com.sg 0",
+   "www.grailskin.sg 0",
+   "grailskin.sg 0",
+   "www.grailskin.com 200"
+  ]
+ },
+ "grain": {
+  "checked": "2026-12-23T11:57:55Z",
+  "domain": "grain.com.sg",
+  "file": "grain.png",
+  "name": "Grain",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grain.com.sg 200"
+  ]
+ },
+ "gramedia": {
+  "checked": "2026-12-23T11:58:04Z",
+  "domain": "www.gramedia.com",
+  "file": "gramedia.png",
+  "name": "Gramedia",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gramedia.com 200"
+  ]
+ },
+ "gramediadigital": {
+  "checked": "2026-12-23T11:58:36Z",
+  "domain": "www.gramedia.com",
+  "file": "gramediadigital.png",
+  "name": "Gramedia Digital",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gramediadigital.com 0",
+   "gramediadigital.com 0",
+   "www.gramedia-digital.com 0",
+   "gramedia-digital.com 0",
+   "www.gramedia.com 200"
+  ]
+ },
  "grammarly": {
   "checked": "2026-12-21T15:55:57Z",
   "domain": "www.grammarly.com.au",
@@ -42766,6 +43460,214 @@
   ],
   "why": "no icon"
  },
+ "grandado": {
+  "checked": "2026-12-23T11:58:39Z",
+  "domain": "www.grandado.com",
+  "file": "grandado.svg",
+  "name": "Grandado",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grandado.com 200"
+  ]
+ },
+ "grandbazaarist": {
+  "checked": "2026-12-23T11:58:43Z",
+  "domain": "www.grandbazaarist.com",
+  "file": "grandbazaarist.png",
+  "name": "Grandbazaarist",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grandbazaarist.com 200"
+  ]
+ },
+ "grandecosmetics": {
+  "checked": "2026-12-23T11:58:48Z",
+  "domain": "grandecosmetics.com",
+  "file": "grandecosmetics.png",
+  "name": "Grande Cosmetics",
+  "px": 1024,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grandecosmetics.com 200"
+  ]
+ },
+ "grandfloralartstudio": {
+  "checked": "2026-12-23T11:58:56Z",
+  "domain": "www.grandfloralartstudio.com",
+  "file": "grandfloralartstudio.png",
+  "name": "Grand floral art studio",
+  "px": 300,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grandfloralartstudio.com 200"
+  ]
+ },
+ "grandhyatthongkong": {
+  "checked": "2026-12-23T11:58:56Z",
+  "name": "\u9999\u6e2f\u541b\u6085\u9152\u5e97 (Grand Hyatt Hong Kong)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "grandslamny": {
+  "checked": "2026-12-23T11:59:12Z",
+  "name": "Grand Slam NY",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.grandslamny.com 0",
+   "grandslamny.com 0",
+   "www.grand-slam-ny.com 0",
+   "grand-slam-ny.com 0",
+   "www.grandslam.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "granit": {
+  "checked": "2026-12-23T11:59:15Z",
+  "domain": "www.granit.com",
+  "file": "granit.png",
+  "name": "GRANIT",
+  "px": 351,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.granit.com 200"
+  ]
+ },
+ "granjoy": {
+  "checked": "2026-12-23T11:59:29Z",
+  "domain": "granjoy.com",
+  "file": "granjoy.svg",
+  "name": "Granjoy",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.granjoy.com.sg 0",
+   "granjoy.com.sg 0",
+   "www.granjoy.sg 0",
+   "granjoy.sg 0",
+   "www.granjoy.com 200"
+  ]
+ },
+ "grasslandbeef": {
+  "checked": "2026-12-23T11:59:41Z",
+  "domain": "www.grassland.com",
+  "file": "grasslandbeef.png",
+  "name": "Grassland Beef",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grasslandbeef.com robots",
+   "www.grassland-beef.com 0",
+   "grassland-beef.com 0",
+   "www.grassland.com 200"
+  ]
+ },
+ "graviditetskollen": {
+  "checked": "2026-12-23T11:59:50Z",
+  "domain": "www.graviditetskollen.nu",
+  "name": "Graviditetskollen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.graviditetskollen.com 200"
+  ],
+  "why": "no icon"
+ },
+ "greatearth": {
+  "checked": "2026-12-23T11:59:55Z",
+  "domain": "greatearth.com",
+  "file": "greatearth.png",
+  "name": "Great Earth",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.greatearth.com 200"
+  ]
+ },
+ "greatermedical": {
+  "checked": "2026-12-23T12:00:02Z",
+  "name": "Greater Medical",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.greatermedical.com robots",
+   "www.greater-medical.com 0",
+   "greater-medical.com 0",
+   "www.greater.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "greatlife": {
+  "checked": "2026-12-23T12:00:07Z",
+  "name": "Greatlife",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.greatlife.com 0",
+   "greatlife.com 0"
+  ],
+  "why": "no site found"
+ },
+ "greatlowcarbbreadcompany": {
+  "checked": "2026-12-23T12:00:26Z",
+  "name": "Great Low Carb Bread Company",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.greatlowcarbbreadcompany.com 0",
+   "greatlowcarbbreadcompany.com 0",
+   "www.great-low-carb-bread-company.com 0",
+   "great-low-carb-bread-company.com 0",
+   "www.greatlowcarbbread.com 0",
+   "greatlowcarbbread.com 0"
+  ],
+  "why": "no site found"
+ },
+ "greattime": {
+  "checked": "2026-12-23T12:00:38Z",
+  "domain": "great.com",
+  "file": "greattime.png",
+  "name": "Great Time",
+  "px": 300,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.greattime.com 200 other",
+   "www.great-time.com 0",
+   "great-time.com 0",
+   "www.great.com 200"
+  ]
+ },
+ "greatvaluevacations": {
+  "checked": "2026-12-23T12:00:41Z",
+  "domain": "www.greatvaluevacations.com",
+  "file": "greatvaluevacations.png",
+  "name": "Great Value Vacations",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.greatvaluevacations.com 200"
+  ]
+ },
+ "greenbox": {
+  "checked": "2026-12-23T12:00:41Z",
+  "name": "\u7121\u6bd2\u8fb2 (Greenbox)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
  "greenchef": {
   "checked": "2026-12-21T20:50:29Z",
   "domain": "www.greenchef.com",
@@ -42776,6 +43678,87 @@
   "status": "ok",
   "tried": [
    "www.greenchef.com 200"
+  ]
+ },
+ "greencomfort": {
+  "checked": "2026-12-23T12:00:50Z",
+  "domain": "green-comfort.dk",
+  "file": "greencomfort.png",
+  "name": "Green Comfort",
+  "px": 33,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.greencomfort.com 200 other",
+   "www.green-comfort.com 200"
+  ]
+ },
+ "greencrossvets": {
+  "checked": "2026-12-23T12:00:54Z",
+  "domain": "www.greencrossvets.com.au",
+  "file": "greencrossvets.ico",
+  "name": "Greencross Vets",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.greencrossvets.com.au 200"
+  ]
+ },
+ "greenely": {
+  "checked": "2026-12-23T12:00:59Z",
+  "domain": "www.greenely.com",
+  "name": "Greenely",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.greenely.com 200"
+  ],
+  "why": "no icon"
+ },
+ "greenfee365com": {
+  "checked": "2026-12-23T12:01:10Z",
+  "name": "GreenFee365.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.greenfee365.com 200 other",
+   "www.greenfee365com.com 0",
+   "greenfee365com.com 0",
+   "www.greenfee365-com.com 0",
+   "greenfee365-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "greengadgets": {
+  "checked": "2026-12-23T12:01:28Z",
+  "domain": "www.green.com.au",
+  "name": "Green Gadgets",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.greengadgets.com.au 200 other",
+   "www.greengadgets.com 200 other",
+   "www.green-gadgets.com.au 0",
+   "green-gadgets.com.au 0",
+   "www.green-gadgets.com 200 other",
+   "www.green.com.au 200"
+  ],
+  "why": "no icon"
+ },
+ "greenmangaming": {
+  "checked": "2026-12-23T12:01:39Z",
+  "domain": "www.greenman.com",
+  "file": "greenmangaming.png",
+  "name": "Green Man Gaming",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.greenmangaming.com 200 other",
+   "www.green-man-gaming.com 0",
+   "green-man-gaming.com 0",
+   "www.greenman.com 200"
   ]
  },
  "greenpan": {
@@ -42790,6 +43773,93 @@
    "www.greenpan.com.au 200"
   ]
  },
+ "greenvines": {
+  "checked": "2026-12-23T12:01:39Z",
+  "name": "\u7da0\u85e4\u751f\u6a5f (Greenvines)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "greenworks": {
+  "checked": "2026-12-23T12:01:42Z",
+  "domain": "www.greenworks.com",
+  "name": "Greenworks",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.greenworks.com 200"
+  ],
+  "why": "no icon"
+ },
+ "gregnorman": {
+  "checked": "2026-12-23T12:01:47Z",
+  "domain": "shark.com",
+  "file": "gregnorman.webp",
+  "name": "Greg Norman",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gregnorman.com 200"
+  ]
+ },
+ "gregory": {
+  "checked": "2026-12-23T12:01:49Z",
+  "name": "Gregory",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gregory.com 307"
+  ],
+  "why": "no site found"
+ },
+ "greyonlineortenhill": {
+  "checked": "2026-12-23T12:02:15Z",
+  "name": "Grey Online [Ortenhill]",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.greyortenhill.com.sg 0",
+   "greyortenhill.com.sg 0",
+   "www.greyortenhill.sg 0",
+   "greyortenhill.sg 0",
+   "www.greyortenhill.com 0",
+   "greyortenhill.com 0",
+   "www.grey-ortenhill.com.sg 0",
+   "grey-ortenhill.com.sg 0",
+   "www.grey-ortenhill.sg 0",
+   "grey-ortenhill.sg 0",
+   "www.grey-ortenhill.com 0",
+   "grey-ortenhill.com 0"
+  ],
+  "why": "no site found"
+ },
+ "greystateapparel": {
+  "checked": "2026-12-23T12:02:26Z",
+  "name": "Grey State Apparel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.greystateapparel.com 200 other",
+   "www.grey-state-apparel.com 0",
+   "grey-state-apparel.com 0",
+   "www.greystate.com 0",
+   "greystate.com 0"
+  ],
+  "why": "no site found"
+ },
+ "grifo210": {
+  "checked": "2026-12-23T12:02:31Z",
+  "domain": "www.grifo210.com",
+  "file": "grifo210.png",
+  "name": "Grifo210",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grifo210.com 200"
+  ]
+ },
  "grillmastersclub": {
   "checked": "2026-12-21T14:16:49Z",
   "domain": "www.grillmastersclub.com",
@@ -42801,6 +43871,16 @@
   "tried": [
    "www.grillmastersclub.com 200"
   ]
+ },
+ "gripsholm": {
+  "checked": "2026-12-23T12:02:34Z",
+  "name": "Gripsholm",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gripsholm.com 404"
+  ],
+  "why": "no site found"
  },
  "groceries": {
   "checked": "2026-12-21T03:54:17Z",
@@ -42815,6 +43895,42 @@
   ],
   "why": "no site found"
  },
+ "grokker": {
+  "checked": "2026-12-23T12:02:37Z",
+  "domain": "www.grokker.com",
+  "file": "grokker.svg",
+  "name": "Grokker",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grokker.com 200"
+  ]
+ },
+ "grommet": {
+  "checked": "2026-12-23T12:02:46Z",
+  "name": "Grommet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.grommet.com 0",
+   "grommet.com 0"
+  ],
+  "why": "no site found"
+ },
+ "groundzero": {
+  "checked": "2026-12-23T12:03:05Z",
+  "domain": "www.groundzero.sg",
+  "file": "groundzero.png",
+  "name": "Ground Zero",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.groundzero.com.sg 0",
+   "groundzero.com.sg 0",
+   "www.groundzero.sg 200"
+  ]
+ },
  "groupon": {
   "checked": "2026-12-21T14:16:51Z",
   "name": "Groupon",
@@ -42825,6 +43941,43 @@
   ],
   "why": "store site answered 403"
  },
+ "grouponuk": {
+  "checked": "2026-12-23T12:03:13Z",
+  "domain": "www.grouponuk.com",
+  "name": "Groupon UK",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.grouponuk.co.nz 0",
+   "grouponuk.co.nz 0",
+   "www.grouponuk.com 200"
+  ],
+  "why": "no icon"
+ },
+ "grovecollaborative": {
+  "checked": "2026-12-23T12:03:18Z",
+  "domain": "www.grove.co",
+  "file": "grovecollaborative.png",
+  "name": "Grove Collaborative",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grovecollaborative.com 200"
+  ]
+ },
+ "grover": {
+  "checked": "2026-12-23T12:03:22Z",
+  "domain": "www.grover.com",
+  "file": "grover.png",
+  "name": "Grover",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grover.com 200"
+  ]
+ },
  "growgorgeous": {
   "checked": "2026-12-21T15:56:04Z",
   "name": "Grow Gorgeous",
@@ -42834,6 +43987,52 @@
    "www.growgorgeous.com 200 other",
    "www.grow-gorgeous.com 0",
    "grow-gorgeous.com 0"
+  ],
+  "why": "no site found"
+ },
+ "grtnerharry": {
+  "checked": "2026-12-23T12:03:35Z",
+  "name": "G\u00e4rtner Harry",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.grtnerharry.com 0",
+   "grtnerharry.com 0",
+   "www.g-rtner-harry.com 0",
+   "g-rtner-harry.com 0",
+   "www.grtner.com 0",
+   "grtner.com 0"
+  ],
+  "why": "no site found"
+ },
+ "grumpi": {
+  "checked": "2026-12-23T12:03:40Z",
+  "domain": "grumpi.com.au",
+  "file": "grumpi.png",
+  "name": "Grumpi",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.grumpi.com.au 200"
+  ]
+ },
+ "gsgsshop": {
+  "checked": "2026-12-23T12:03:40Z",
+  "name": "GS\uc0f5 (GS SHOP)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "gsign": {
+  "checked": "2026-12-23T12:04:48Z",
+  "name": "Gsign",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gsign.com 0",
+   "gsign.com 0"
   ],
   "why": "no site found"
  },
@@ -42870,6 +44069,41 @@
   ],
   "why": "no site found"
  },
+ "gthic": {
+  "checked": "2026-12-23T12:04:53Z",
+  "domain": "gthic.com",
+  "file": "gthic.png",
+  "name": "Gthic",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.gthic.com 200"
+  ]
+ },
+ "gtmask": {
+  "checked": "2026-12-23T12:05:02Z",
+  "name": "GT Mask \u51a0\u5ef7\u53e3\u7f69",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gtmask.com 0",
+   "gtmask.com 0",
+   "www.gt-mask.com 0",
+   "gt-mask.com 0"
+  ],
+  "why": "no site found"
+ },
+ "gtracing": {
+  "checked": "2026-12-23T12:05:03Z",
+  "name": "GTRACING",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gtracing.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
  "gu": {
   "checked": "2026-12-21T14:16:51Z",
   "name": "GU",
@@ -42889,6 +44123,17 @@
   "tried": [
    "www.guardian.com.sg 200"
   ]
+ },
+ "gubeiding": {
+  "checked": "2026-12-23T12:05:07Z",
+  "name": "Gubeiding \u53e4\u5317\u753a",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.gubeiding.com 0",
+   "gubeiding.com 0"
+  ],
+  "why": "no site found"
  },
  "guess": {
   "checked": "2026-12-20T18:05:31Z",
