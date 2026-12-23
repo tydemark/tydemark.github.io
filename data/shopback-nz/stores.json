@@ -878,18 +878,26 @@
    "value": 3.5
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
    }
   },
-  "current_since": "2026-12-23T10:09:09Z",
+  "current_since": "2026-12-23T17:22:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:09:09Z",
+  "last_checked": "2026-12-23T17:22:49Z",
   "last_status": "ok",
   "name": "Atura",
   "no_rate_count": 0
@@ -3059,31 +3067,39 @@
   "current_since": "2026-12-20T11:11:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:24:34Z",
+  "last_checked": "2026-12-23T17:29:52Z",
   "last_status": "ok",
   "name": "DoorDash",
   "no_rate_count": 0
  },
  "dr-martens": {
   "best": {
-   "at": "2026-12-19T09:26:21Z",
+   "at": "2026-12-23T17:30:31Z",
    "unit": "%",
    "up_to": false,
-   "value": 7.0
+   "value": 10.0
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 2.5
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-20T11:13:11Z",
+  "current_since": "2026-12-23T17:30:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:25:29Z",
+  "last_checked": "2026-12-23T17:30:31Z",
   "last_status": "ok",
   "name": "Dr Martens",
   "no_rate_count": 0
@@ -3131,7 +3147,7 @@
   "current_since": "2026-12-22T12:02:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:14:36Z",
+  "last_checked": "2026-12-23T17:25:22Z",
   "last_status": "ok",
   "name": "Dyson",
   "no_rate_count": 0
@@ -3916,7 +3932,7 @@
   "current_since": "2026-12-22T12:00:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:13:41Z",
+  "last_checked": "2026-12-23T17:24:44Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -3948,7 +3964,7 @@
   "current_since": "2026-12-23T13:10:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T16:04:07Z",
+  "last_checked": "2026-12-23T17:05:27Z",
   "last_status": "ok",
   "name": "Express VPN",
   "no_rate_count": 0
@@ -5062,7 +5078,7 @@
   "current_since": "2026-12-21T16:06:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:18:14Z",
+  "last_checked": "2026-12-23T17:26:39Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -5342,7 +5358,7 @@
   "current_since": "2026-12-19T11:58:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:04:35Z",
+  "last_checked": "2026-12-23T17:06:06Z",
   "last_status": "ok",
   "name": "Jac + Jack",
   "no_rate_count": 0
@@ -5366,7 +5382,7 @@
   "current_since": "2026-12-19T11:59:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:05:32Z",
+  "last_checked": "2026-12-23T17:06:44Z",
   "last_status": "ok",
   "name": "jAlbum",
   "no_rate_count": 0
@@ -5390,7 +5406,7 @@
   "current_since": "2026-12-19T11:59:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:06:28Z",
+  "last_checked": "2026-12-23T17:07:22Z",
   "last_status": "ok",
   "name": "JBL",
   "no_rate_count": 0
@@ -5446,7 +5462,7 @@
   "current_since": "2026-12-19T12:01:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:08:21Z",
+  "last_checked": "2026-12-23T17:08:01Z",
   "last_status": "ok",
   "name": "Jetpac",
   "no_rate_count": 0
@@ -5477,48 +5493,88 @@
  },
  "jo-mercer": {
   "best": {
-   "at": "2026-12-19T12:54:44Z",
+   "at": "2026-12-23T17:08:40Z",
    "unit": "%",
    "up_to": false,
-   "value": 3.0
+   "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-19T12:54:44Z",
+  "current_since": "2026-12-23T17:08:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:09:18Z",
+  "last_checked": "2026-12-23T17:08:40Z",
   "last_status": "ok",
   "name": "Jo Mercer",
   "no_rate_count": 0
  },
  "johnny-bigg": {
   "best": {
-   "at": "2026-12-19T12:55:15Z",
+   "at": "2026-12-23T17:09:19Z",
    "unit": "%",
-   "up_to": false,
-   "value": 2.5
+   "up_to": true,
+   "value": 7.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.5
+   },
+   "tiers": [
+    {
+     "label": "Full Price Item",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Markdown",
+     "rate": {
+      "unit": "%",
+      "value": 2.8
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-19T12:55:15Z",
+  "current_since": "2026-12-23T17:09:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:10:15Z",
+  "last_checked": "2026-12-23T17:09:19Z",
   "last_status": "ok",
   "name": "Johnny Bigg",
   "no_rate_count": 0
@@ -5542,7 +5598,7 @@
   "current_since": "2026-12-19T12:55:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:11:11Z",
+  "last_checked": "2026-12-23T17:09:57Z",
   "last_status": "ok",
   "name": "JUCY",
   "no_rate_count": 0
@@ -5590,7 +5646,7 @@
   "current_since": "2026-12-19T12:56:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:12:08Z",
+  "last_checked": "2026-12-23T17:10:36Z",
   "last_status": "ok",
   "name": "Kakadu Plum Co.",
   "no_rate_count": 0
@@ -5614,7 +5670,7 @@
   "current_since": "2026-12-19T12:57:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:13:05Z",
+  "last_checked": "2026-12-23T17:11:14Z",
   "last_status": "ok",
   "name": "Kakadu Traders",
   "no_rate_count": 0
@@ -5713,31 +5769,39 @@
   "current_since": "2026-12-19T12:58:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:14:58Z",
+  "last_checked": "2026-12-23T17:11:53Z",
   "last_status": "ok",
   "name": "Keeper Security",
   "no_rate_count": 0
  },
  "kenwood": {
   "best": {
-   "at": "2026-12-19T12:58:52Z",
+   "at": "2026-12-23T17:12:31Z",
    "unit": "%",
    "up_to": false,
-   "value": 10.0
+   "value": 20.0
   },
   "category": "Electronics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 20.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 10.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 20.0
    }
   },
-  "current_since": "2026-12-19T12:58:52Z",
+  "current_since": "2026-12-23T17:12:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:15:54Z",
+  "last_checked": "2026-12-23T17:12:31Z",
   "last_status": "ok",
   "name": "Kenwood",
   "no_rate_count": 0
@@ -5761,7 +5825,7 @@
   "current_since": "2026-12-19T12:59:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:16:51Z",
+  "last_checked": "2026-12-23T17:13:11Z",
   "last_status": "ok",
   "name": "Kimpton Hotels & Restaurants",
   "no_rate_count": 0
@@ -5792,24 +5856,32 @@
  },
  "kitchenaid": {
   "best": {
-   "at": "2026-12-19T13:00:25Z",
+   "at": "2026-12-23T17:13:49Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.5
+   "value": 5.6
   },
   "category": "Furniture & Decor",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
    }
   },
-  "current_since": "2026-12-19T13:00:25Z",
+  "current_since": "2026-12-23T17:13:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:17:47Z",
+  "last_checked": "2026-12-23T17:13:49Z",
   "last_status": "ok",
   "name": "KitchenAid",
   "no_rate_count": 0
@@ -5833,7 +5905,7 @@
   "current_since": "2026-12-19T13:00:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:18:44Z",
+  "last_checked": "2026-12-23T17:14:28Z",
   "last_status": "ok",
   "name": "KKday",
   "no_rate_count": 0
@@ -5852,16 +5924,12 @@
     "unit": "%",
     "up_to": true,
     "value": 20.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 20.0
    }
   },
   "current_since": "2026-12-19T13:01:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:19:41Z",
+  "last_checked": "2026-12-23T17:15:06Z",
   "last_status": "ok",
   "name": "Klook",
   "no_rate_count": 0
@@ -5885,7 +5953,7 @@
   "current_since": "2026-12-19T13:01:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:20:38Z",
+  "last_checked": "2026-12-23T17:15:45Z",
   "last_status": "ok",
   "name": "Kowtow",
   "no_rate_count": 0
@@ -5933,7 +6001,7 @@
   "current_since": "2026-12-19T13:02:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:21:34Z",
+  "last_checked": "2026-12-23T17:16:23Z",
   "last_status": "ok",
   "name": "Ksubi",
   "no_rate_count": 0
@@ -5957,7 +6025,7 @@
   "current_since": "2026-12-19T13:03:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:22:31Z",
+  "last_checked": "2026-12-23T17:17:02Z",
   "last_status": "ok",
   "name": "Kurk",
   "no_rate_count": 0
@@ -6013,7 +6081,7 @@
   "current_since": "2026-12-19T13:46:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:23:28Z",
+  "last_checked": "2026-12-23T17:17:40Z",
   "last_status": "ok",
   "name": "Lane Crawford",
   "no_rate_count": 0
@@ -6037,7 +6105,7 @@
   "current_since": "2026-12-19T13:47:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:24:25Z",
+  "last_checked": "2026-12-23T17:18:18Z",
   "last_status": "ok",
   "name": "Langham (Hong Kong)",
   "no_rate_count": 0
@@ -6061,7 +6129,7 @@
   "current_since": "2026-12-19T13:47:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:25:21Z",
+  "last_checked": "2026-12-23T17:18:57Z",
   "last_status": "ok",
   "name": "Langham (Jakarta)",
   "no_rate_count": 0
@@ -6085,7 +6153,7 @@
   "current_since": "2026-12-19T13:48:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T16:26:18Z",
+  "last_checked": "2026-12-23T17:19:35Z",
   "last_status": "ok",
   "name": "Langham Sydney",
   "no_rate_count": 0
@@ -6139,7 +6207,7 @@
   "current_since": "2026-12-19T13:49:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T17:01:18Z",
+  "last_checked": "2026-12-23T17:20:14Z",
   "last_status": "ok",
   "name": "Laters.com",
   "no_rate_count": 0
@@ -6152,18 +6220,26 @@
    "value": 7.0
   },
   "category": "Marketplace",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-21T16:08:06Z",
+  "current_since": "2026-12-23T17:27:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:19:08Z",
+  "last_checked": "2026-12-23T17:27:18Z",
   "last_status": "ok",
   "name": "Latest Buy",
   "no_rate_count": 0
@@ -6211,7 +6287,7 @@
   "current_since": "2026-12-19T13:51:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T17:01:57Z",
+  "last_checked": "2026-12-23T17:20:53Z",
   "last_status": "ok",
   "name": "Lee Mathews",
   "no_rate_count": 0
@@ -6291,7 +6367,7 @@
   "current_since": "2026-12-19T13:52:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T17:02:35Z",
+  "last_checked": "2026-12-23T17:21:32Z",
   "last_status": "ok",
   "name": "Legoland Discovery Centre Melbourne",
   "no_rate_count": 0
@@ -6315,7 +6391,7 @@
   "current_since": "2026-12-19T13:52:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T17:03:15Z",
+  "last_checked": "2026-12-23T17:22:10Z",
   "last_status": "ok",
   "name": "Lenovo",
   "no_rate_count": 0
@@ -6824,18 +6900,26 @@
    "value": 35.0
   },
   "category": "Tools & Services",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 35.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 15.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 35.0
    }
   },
-  "current_since": "2026-12-21T16:23:06Z",
+  "current_since": "2026-12-23T17:28:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:22:46Z",
+  "last_checked": "2026-12-23T17:28:35Z",
   "last_status": "ok",
   "name": "McAfee",
   "no_rate_count": 0,
@@ -7063,7 +7147,7 @@
   "current_since": "2026-12-21T16:27:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:23:40Z",
+  "last_checked": "2026-12-23T17:29:14Z",
   "last_status": "ok",
   "name": "Muscle Nation",
   "no_rate_count": 0
@@ -7524,18 +7608,26 @@
    "value": 3.5
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.25
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
    }
   },
-  "current_since": "2026-12-22T19:13:55Z",
+  "current_since": "2026-12-23T17:24:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:12:47Z",
+  "last_checked": "2026-12-23T17:24:06Z",
   "last_status": "ok",
   "name": "EVT Stays",
   "no_rate_count": 0
@@ -9084,7 +9176,7 @@
   "current_since": "2026-12-23T03:05:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:20:57Z",
+  "last_checked": "2026-12-23T17:27:56Z",
   "last_status": "ok",
   "name": "Shark Ninja",
   "no_rate_count": 0
@@ -10083,24 +10175,32 @@
  },
  "taking-shape": {
   "best": {
-   "at": "2026-12-19T21:50:07Z",
+   "at": "2026-12-23T17:26:01Z",
    "unit": "%",
    "up_to": false,
-   "value": 8.4
+   "value": 10.5
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 5.5
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-21T23:10:32Z",
+  "current_since": "2026-12-23T17:26:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:17:20Z",
+  "last_checked": "2026-12-23T17:26:01Z",
   "last_status": "ok",
   "name": "Taking Shape",
   "no_rate_count": 0
@@ -11078,18 +11178,26 @@
    "value": 12.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 12.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 6.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 12.0
    }
   },
-  "current_since": "2026-12-23T02:27:15Z",
+  "current_since": "2026-12-23T17:23:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T10:11:52Z",
+  "last_checked": "2026-12-23T17:23:27Z",
   "last_status": "ok",
   "name": "Viator – A Tripadvisor Company",
   "no_rate_count": 0,
