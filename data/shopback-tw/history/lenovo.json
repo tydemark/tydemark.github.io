@@ -31,5 +31,38 @@
    }
   ],
   "to": "2026-12-22T14:33:39Z"
+ },
+ {
+  "from": "2026-12-23T15:25:19Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.5
+  },
+  "tiers": [
+   {
+    "label": "企業採購會員",
+    "rate": {
+     "unit": "%",
+     "value": 8.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   },
+   {
+    "label": "非企業採購會員",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-23T15:25:19Z"
  }
 ]
