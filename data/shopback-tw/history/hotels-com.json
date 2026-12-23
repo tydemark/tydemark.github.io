@@ -7,5 +7,38 @@
    "value": 5.5
   },
   "to": "2026-12-23T05:16:27Z"
+ },
+ {
+  "from": "2026-12-23T17:02:09Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "tiers": [
+   {
+    "label": "全館 (可與 Hotels.com Rewards 併用)",
+    "rate": {
+     "unit": "%",
+     "value": 6.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "租車",
+    "rate": {
+     "unit": "%",
+     "value": 6.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   }
+  ],
+  "to": "2026-12-23T17:02:09Z"
  }
 ]
