@@ -9807,7 +9807,7 @@
   "current_since": "2026-12-21T16:04:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T20:22:34Z",
+  "last_checked": "2026-12-23T03:25:09Z",
   "last_status": "ok",
   "name": "Myprotein",
   "no_rate_count": 0
@@ -12944,7 +12944,7 @@
   "current_since": "2026-12-20T00:00:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:16:12Z",
+  "last_checked": "2026-12-23T03:01:37Z",
   "last_status": "ok",
   "name": "Shure",
   "no_rate_count": 0
@@ -12968,7 +12968,7 @@
   "current_since": "2026-12-20T00:00:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:17:32Z",
+  "last_checked": "2026-12-23T03:03:25Z",
   "last_status": "ok",
   "name": "Sierra Trading Post",
   "no_rate_count": 0
@@ -13006,7 +13006,7 @@
   "current_since": "2026-12-20T00:02:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:18:53Z",
+  "last_checked": "2026-12-23T03:05:14Z",
   "last_status": "ok",
   "name": "Simmons",
   "no_rate_count": 0
@@ -13124,7 +13124,7 @@
   "current_since": "2026-12-20T01:06:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:20:14Z",
+  "last_checked": "2026-12-23T03:07:02Z",
   "last_status": "ok",
   "name": "SK-II",
   "no_rate_count": 0
@@ -13164,47 +13164,12 @@
     "unit": "%",
     "up_to": true,
     "value": 4.2
-   },
-   "tiers": [
-    {
-     "label": "Flights",
-     "rate": {
-      "unit": "$",
-      "value": 5.47
-     },
-     "standard": {
-      "unit": "$",
-      "value": 4.78
-     }
-    },
-    {
-     "label": "Hotels",
-     "rate": {
-      "unit": "%",
-      "value": 4.2
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.2
-     }
-    },
-    {
-     "label": "Car Rental",
-     "rate": {
-      "unit": "%",
-      "value": 3.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 3.5
-     }
-    }
-   ]
+   }
   },
   "current_since": "2026-12-20T01:08:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:21:34Z",
+  "last_checked": "2026-12-23T03:08:51Z",
   "last_status": "ok",
   "name": "Skyscanner",
   "no_rate_count": 0
@@ -13228,7 +13193,7 @@
   "current_since": "2026-12-20T01:09:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:22:54Z",
+  "last_checked": "2026-12-23T03:10:40Z",
   "last_status": "ok",
   "name": "SmartBuyGlasses",
   "no_rate_count": 0
@@ -13259,7 +13224,7 @@
   "current_since": "2026-12-20T01:10:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:24:14Z",
+  "last_checked": "2026-12-23T03:12:28Z",
   "last_status": "ok",
   "name": "Snap Rentals",
   "no_rate_count": 0
@@ -13326,7 +13291,7 @@
   "current_since": "2026-12-20T01:15:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:26:56Z",
+  "last_checked": "2026-12-23T03:14:16Z",
   "last_status": "ok",
   "name": "Solis",
   "no_rate_count": 0
@@ -13364,7 +13329,7 @@
   "current_since": "2026-12-20T01:17:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:28:16Z",
+  "last_checked": "2026-12-23T03:16:05Z",
   "last_status": "ok",
   "name": "Sorella",
   "no_rate_count": 0
@@ -13461,7 +13426,7 @@
   "current_since": "2026-12-20T01:22:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:29:37Z",
+  "last_checked": "2026-12-23T03:17:55Z",
   "last_status": "ok",
   "name": "Stadium Goods",
   "no_rate_count": 0
@@ -13514,7 +13479,7 @@
   "current_since": "2026-12-20T01:26:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:32:18Z",
+  "last_checked": "2026-12-23T03:19:43Z",
   "last_status": "ok",
   "name": "Starr Insurance Companies",
   "no_rate_count": 0
@@ -13574,7 +13539,7 @@
   "current_since": "2026-12-20T01:29:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:34:59Z",
+  "last_checked": "2026-12-23T03:21:32Z",
   "last_status": "ok",
   "name": "Stila Cosmetics",
   "no_rate_count": 0
@@ -13605,7 +13570,7 @@
   "current_since": "2026-12-20T01:31:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-22T02:36:20Z",
+  "last_checked": "2026-12-23T03:23:21Z",
   "last_status": "ok",
   "name": "StockX",
   "no_rate_count": 0
