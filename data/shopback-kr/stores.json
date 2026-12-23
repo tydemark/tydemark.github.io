@@ -127,7 +127,7 @@
    "value": 20.0
   },
   "category": "여행",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
@@ -147,17 +147,6 @@
      }
     },
     {
-     "label": "숙소",
-     "rate": {
-      "unit": "%",
-      "value": 10.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.5
-     }
-    },
-    {
      "label": "즐길 거리 (공항 이동 교통편 포함)",
      "rate": {
       "unit": "%",
@@ -167,13 +156,24 @@
       "unit": "%",
       "value": 3.5
      }
+    },
+    {
+     "label": "숙소",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
     }
    ]
   },
-  "current_since": "2026-12-23T12:12:44Z",
+  "current_since": "2026-12-23T19:10:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T12:12:44Z",
+  "last_checked": "2026-12-23T19:10:51Z",
   "last_status": "ok",
   "name": "아고다 (Agoda)",
   "no_rate_count": 0
@@ -197,7 +197,7 @@
   "current_since": "2026-12-22T17:28:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T12:13:38Z",
+  "last_checked": "2026-12-23T19:14:01Z",
   "last_status": "ok",
   "name": "에어알로(airalo)",
   "no_rate_count": 0
@@ -1488,7 +1488,7 @@
   "current_since": "2026-12-22T06:08:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T12:14:31Z",
+  "last_checked": "2026-12-23T19:17:11Z",
   "last_status": "ok",
   "name": "파페치 (Farfetch)",
   "no_rate_count": 0
@@ -2155,7 +2155,7 @@
   "current_since": "2026-12-22T20:14:15Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T12:15:25Z",
+  "last_checked": "2026-12-23T19:20:20Z",
   "last_status": "ok",
   "name": "호프고 (HopeGoo)",
   "no_rate_count": 0
@@ -2179,7 +2179,7 @@
   "current_since": "2026-12-22T03:08:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T12:11:52Z",
+  "last_checked": "2026-12-23T19:07:42Z",
   "last_status": "ok",
   "name": "호텔스닷컴 (Hotels.com Korea)",
   "no_rate_count": 0
@@ -2234,24 +2234,24 @@
  },
  "ihg": {
   "best": {
-   "at": "2026-12-22T06:26:03Z",
+   "at": "2026-12-23T19:23:30Z",
    "unit": "%",
    "up_to": false,
-   "value": 6.0
+   "value": 7.5
   },
   "category": "여행",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 6.0
+    "value": 7.5
    }
   },
-  "current_since": "2026-12-22T06:26:03Z",
+  "current_since": "2026-12-23T19:23:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T12:16:18Z",
+  "last_checked": "2026-12-23T19:23:30Z",
   "last_status": "ok",
   "name": "인터컨티넨탈 호텔 (IHG)",
   "no_rate_count": 0
@@ -3796,7 +3796,7 @@
   "current_since": "2026-12-22T08:27:42Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T12:19:51Z",
+  "last_checked": "2026-12-23T19:26:40Z",
   "last_status": "ok",
   "name": "카타르 항공 (Qatar Airways)",
   "no_rate_count": 0
@@ -5021,7 +5021,7 @@
   "current_since": "2026-12-22T10:19:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T12:10:58Z",
+  "last_checked": "2026-12-23T19:04:32Z",
   "last_status": "ok",
   "name": "터키항공 (Turkish Airlines)",
   "no_rate_count": 0
