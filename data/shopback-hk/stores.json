@@ -4610,19 +4610,19 @@
    "value": 23.0
   },
   "category": "化妝品",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 23.0
+    "value": 22.0
    },
    "tiers": [
     {
      "label": "特定產品 (請到下方連結查看)",
      "rate": {
       "unit": "%",
-      "value": 23.0
+      "value": 22.0
      },
      "standard": {
       "unit": "%",
@@ -4633,7 +4633,7 @@
      "label": "全部商品",
      "rate": {
       "unit": "%",
-      "value": 13.0
+      "value": 12.0
      },
      "standard": {
       "unit": "%",
@@ -4642,10 +4642,10 @@
     }
    ]
   },
-  "current_since": "2026-12-23T11:00:39Z",
+  "current_since": "2026-12-23T18:02:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T11:00:39Z",
+  "last_checked": "2026-12-23T18:02:27Z",
   "last_status": "ok",
   "name": "Jo Malone London",
   "no_rate_count": 0
@@ -5513,18 +5513,18 @@
    "value": 10.0
   },
   "category": "時尚服飾",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
+    "value": 8.0
    }
   },
-  "current_since": "2026-12-23T11:18:59Z",
+  "current_since": "2026-12-23T18:07:29Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T11:18:59Z",
+  "last_checked": "2026-12-23T18:07:29Z",
   "last_status": "ok",
   "name": "Love Bonito",
   "no_rate_count": 0
