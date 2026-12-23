@@ -1355,7 +1355,7 @@
   "current_since": "2026-12-21T04:41:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:03:59Z",
+  "last_checked": "2026-12-23T08:31:23Z",
   "last_status": "ok",
   "name": "엔드클로딩 (END.)",
   "no_rate_count": 0
@@ -1379,7 +1379,7 @@
   "current_since": "2026-12-21T04:42:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:04:37Z",
+  "last_checked": "2026-12-23T08:32:02Z",
   "last_status": "ok",
   "name": "이심 코리아 (eSIM Korea)",
   "no_rate_count": 0
@@ -1403,7 +1403,7 @@
   "current_since": "2026-12-21T04:42:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:05:16Z",
+  "last_checked": "2026-12-23T08:32:40Z",
   "last_status": "ok",
   "name": "에스티 로더 (Estee Lauder)",
   "no_rate_count": 0
@@ -1427,31 +1427,66 @@
   "current_since": "2026-12-21T04:43:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:05:55Z",
+  "last_checked": "2026-12-23T08:33:21Z",
   "last_status": "ok",
   "name": "전자랜드 (ETland)",
   "no_rate_count": 0
  },
  "expedia": {
   "best": {
-   "at": "2026-12-21T04:44:20Z",
+   "at": "2026-12-23T08:34:00Z",
    "unit": "%",
    "up_to": true,
-   "value": 5.0
+   "value": 12.0
   },
   "category": "여행",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 5.0
-   }
+    "value": 12.0
+   },
+   "tiers": [
+    {
+     "label": "호텔",
+     "rate": {
+      "unit": "%",
+      "value": 12.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "항공",
+     "rate": {
+      "unit": "%",
+      "value": 1.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    },
+    {
+     "label": "패키지",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-21T04:44:20Z",
+  "current_since": "2026-12-23T08:34:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:06:34Z",
+  "last_checked": "2026-12-23T08:34:00Z",
   "last_status": "ok",
   "name": "익스피디아 (Expedia Korea)",
   "no_rate_count": 0
@@ -1475,7 +1510,7 @@
   "current_since": "2026-12-21T04:45:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:07:15Z",
+  "last_checked": "2026-12-23T08:34:40Z",
   "last_status": "ok",
   "name": "익스프레스VPN (ExpressVPN)",
   "no_rate_count": 0
@@ -1499,7 +1534,7 @@
   "current_since": "2026-12-21T04:45:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:07:53Z",
+  "last_checked": "2026-12-23T08:35:20Z",
   "last_status": "ok",
   "name": "이유몰 (Eyoumall)",
   "no_rate_count": 0
@@ -1547,7 +1582,7 @@
   "current_since": "2026-12-21T04:46:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:09:11Z",
+  "last_checked": "2026-12-23T08:35:58Z",
   "last_status": "ok",
   "name": "필웨이 (Feelway)",
   "no_rate_count": 0
@@ -1571,7 +1606,7 @@
   "current_since": "2026-12-21T04:47:36Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:09:49Z",
+  "last_checked": "2026-12-23T08:36:38Z",
   "last_status": "ok",
   "name": "피버 (Fever)",
   "no_rate_count": 0
@@ -1595,7 +1630,7 @@
   "current_since": "2026-12-21T04:48:15Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:10:28Z",
+  "last_checked": "2026-12-23T08:37:17Z",
   "last_status": "ok",
   "name": "피니쉬 라인 (Finish Line)",
   "no_rate_count": 0
@@ -1619,7 +1654,7 @@
   "current_since": "2026-12-21T04:48:55Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:11:08Z",
+  "last_checked": "2026-12-23T08:37:55Z",
   "last_status": "ok",
   "name": "핏플랍 (Fitflop)",
   "no_rate_count": 0
@@ -1643,7 +1678,7 @@
   "current_since": "2026-12-21T05:09:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:11:48Z",
+  "last_checked": "2026-12-23T08:38:35Z",
   "last_status": "ok",
   "name": "포레오 (FOREO)",
   "no_rate_count": 0
@@ -1667,7 +1702,7 @@
   "current_since": "2026-12-21T05:10:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:12:26Z",
+  "last_checked": "2026-12-23T08:39:14Z",
   "last_status": "ok",
   "name": "프랭크브로스 (Frankbros)",
   "no_rate_count": 0
@@ -1691,7 +1726,7 @@
   "current_since": "2026-12-21T05:10:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:13:05Z",
+  "last_checked": "2026-12-23T08:39:54Z",
   "last_status": "ok",
   "name": "프렌치커넥션 (French Connection)",
   "no_rate_count": 0
@@ -1715,7 +1750,7 @@
   "current_since": "2026-12-21T05:11:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:13:43Z",
+  "last_checked": "2026-12-23T08:40:33Z",
   "last_status": "ok",
   "name": "겟유어가이드 (GetYourGuide)",
   "no_rate_count": 0
@@ -1739,7 +1774,7 @@
   "current_since": "2026-12-21T05:12:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:14:22Z",
+  "last_checked": "2026-12-23T08:41:13Z",
   "last_status": "ok",
   "name": "모바일교환권샵 (Giftletter)",
   "no_rate_count": 0
@@ -1763,7 +1798,7 @@
   "current_since": "2026-12-21T05:12:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:15:01Z",
+  "last_checked": "2026-12-23T08:41:52Z",
   "last_status": "ok",
   "name": "질리오 (Giglio)",
   "no_rate_count": 0
@@ -1787,7 +1822,7 @@
   "current_since": "2026-12-21T05:13:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:15:41Z",
+  "last_checked": "2026-12-23T08:42:32Z",
   "last_status": "ok",
   "name": "쥬세페자노티 (Giuseppe Zanotti UK)",
   "no_rate_count": 0
@@ -1835,7 +1870,7 @@
   "current_since": "2026-12-21T05:14:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:16:20Z",
+  "last_checked": "2026-12-23T08:43:11Z",
   "last_status": "ok",
   "name": "고우시티 (Go city)",
   "no_rate_count": 0
@@ -1859,7 +1894,7 @@
   "current_since": "2026-12-21T05:14:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:16:59Z",
+  "last_checked": "2026-12-23T08:43:49Z",
   "last_status": "ok",
   "name": "고대디 (GoDaddy)",
   "no_rate_count": 0
@@ -1883,7 +1918,7 @@
   "current_since": "2026-12-21T05:15:21Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:17:37Z",
+  "last_checked": "2026-12-23T08:44:29Z",
   "last_status": "ok",
   "name": "공영쇼핑 (gongyoungshop)",
   "no_rate_count": 0
@@ -1915,7 +1950,7 @@
   "current_since": "2026-12-21T05:16:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:18:17Z",
+  "last_checked": "2026-12-23T08:45:08Z",
   "last_status": "ok",
   "name": "구글 워크스페이스 (Google Workspace)",
   "no_rate_count": 0
@@ -1939,7 +1974,7 @@
   "current_since": "2026-12-21T05:16:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:18:56Z",
+  "last_checked": "2026-12-23T08:45:47Z",
   "last_status": "ok",
   "name": "GS샵 (GS SHOP)",
   "no_rate_count": 0
@@ -1963,7 +1998,7 @@
   "current_since": "2026-12-21T05:17:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:19:35Z",
+  "last_checked": "2026-12-23T08:46:26Z",
   "last_status": "ok",
   "name": "하프클럽 (Halfclub)",
   "no_rate_count": 0
@@ -1987,7 +2022,7 @@
   "current_since": "2026-12-21T05:17:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:20:14Z",
+  "last_checked": "2026-12-23T08:47:04Z",
   "last_status": "ok",
   "name": "HBX (HBX)",
   "no_rate_count": 0
@@ -2011,7 +2046,7 @@
   "current_since": "2026-12-21T05:18:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:20:53Z",
+  "last_checked": "2026-12-23T08:47:43Z",
   "last_status": "ok",
   "name": "힛앤쿨 (HeatAndCool.com)",
   "no_rate_count": 0
@@ -2035,7 +2070,7 @@
   "current_since": "2026-12-21T05:19:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:21:32Z",
+  "last_checked": "2026-12-23T08:48:22Z",
   "last_status": "ok",
   "name": "헬무트 랭 (Helmut Lang)",
   "no_rate_count": 0
@@ -2059,7 +2094,7 @@
   "current_since": "2026-12-21T05:19:55Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:22:10Z",
+  "last_checked": "2026-12-23T08:49:01Z",
   "last_status": "ok",
   "name": "H패션몰 (hfashionmall)",
   "no_rate_count": 0
@@ -2083,7 +2118,7 @@
   "current_since": "2026-12-21T05:20:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:22:49Z",
+  "last_checked": "2026-12-23T08:49:40Z",
   "last_status": "ok",
   "name": "하이마트쇼핑몰 (Himart)",
   "no_rate_count": 0
@@ -2096,18 +2131,18 @@
    "value": 8.0
   },
   "category": "패션",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.0
+    "value": 0.5
    }
   },
-  "current_since": "2026-12-21T05:21:13Z",
+  "current_since": "2026-12-23T08:50:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:23:28Z",
+  "last_checked": "2026-12-23T08:50:18Z",
   "last_status": "ok",
   "name": "에이치엔엠 (H&M)",
   "no_rate_count": 0
@@ -2131,7 +2166,7 @@
   "current_since": "2026-12-21T05:21:52Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:24:06Z",
+  "last_checked": "2026-12-23T08:50:57Z",
   "last_status": "ok",
   "name": "현대Hmall (Hmall)",
   "no_rate_count": 0
@@ -2238,7 +2273,7 @@
   "current_since": "2026-12-21T05:23:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:25:24Z",
+  "last_checked": "2026-12-23T08:51:36Z",
   "last_status": "ok",
   "name": "호텔스닷컴 US (Hotels.com US)",
   "no_rate_count": 0
@@ -2310,7 +2345,7 @@
   "current_since": "2026-12-21T05:24:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:26:42Z",
+  "last_checked": "2026-12-23T08:52:15Z",
   "last_status": "ok",
   "name": "인스타360 (Insta360)",
   "no_rate_count": 0
@@ -2334,7 +2369,7 @@
   "current_since": "2026-12-21T05:25:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:27:21Z",
+  "last_checked": "2026-12-23T08:52:55Z",
   "last_status": "ok",
   "name": "JD 스포츠 (JD Sports)",
   "no_rate_count": 0
@@ -2358,7 +2393,7 @@
   "current_since": "2026-12-21T05:25:50Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:28:00Z",
+  "last_checked": "2026-12-23T08:53:33Z",
   "last_status": "ok",
   "name": "제주패스 (Jejupass)",
   "no_rate_count": 0
@@ -2382,7 +2417,7 @@
   "current_since": "2026-12-21T05:26:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:28:39Z",
+  "last_checked": "2026-12-23T08:54:13Z",
   "last_status": "ok",
   "name": "조 말론 (Jo Malone)",
   "no_rate_count": 0
@@ -2406,7 +2441,7 @@
   "current_since": "2026-12-21T05:27:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T06:29:18Z",
+  "last_checked": "2026-12-23T08:54:51Z",
   "last_status": "ok",
   "name": "조마샵 (Jomashop)",
   "no_rate_count": 0
@@ -2430,7 +2465,7 @@
   "current_since": "2026-12-21T05:27:50Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T07:18:51Z",
+  "last_checked": "2026-12-23T08:55:31Z",
   "last_status": "ok",
   "name": "조셉 (Joseph)",
   "no_rate_count": 0
@@ -2454,7 +2489,7 @@
   "current_since": "2026-12-21T05:28:29Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T07:19:31Z",
+  "last_checked": "2026-12-23T08:56:10Z",
   "last_status": "ok",
   "name": "주스 스토어 (Juice Store)",
   "no_rate_count": 0
@@ -2478,7 +2513,7 @@
   "current_since": "2026-12-21T05:29:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-22T07:20:10Z",
+  "last_checked": "2026-12-23T08:56:49Z",
   "last_status": "ok",
   "name": "키위닷컴 (kiwi.com)",
   "no_rate_count": 0

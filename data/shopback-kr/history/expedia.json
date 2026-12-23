@@ -7,5 +7,49 @@
    "value": 5.0
   },
   "to": "2026-12-22T06:06:34Z"
+ },
+ {
+  "from": "2026-12-23T08:34:00Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 12.0
+  },
+  "tiers": [
+   {
+    "label": "호텔",
+    "rate": {
+     "unit": "%",
+     "value": 12.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "항공",
+    "rate": {
+     "unit": "%",
+     "value": 1.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   },
+   {
+    "label": "패키지",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-23T08:34:00Z"
  }
 ]
