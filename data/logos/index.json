@@ -56570,6 +56570,16 @@
   ],
   "why": "no site found"
  },
+ "kicks": {
+  "checked": "2026-12-23T22:47:41Z",
+  "name": "KICKS",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kicks.com robots"
+  ],
+  "why": "store site refused"
+ },
  "kickscrew": {
   "checked": "2026-12-21T04:16:15Z",
   "domain": "www.kicks.com.au",
@@ -56588,6 +56598,30 @@
   ],
   "why": "no icon"
  },
+ "kiddykiddo": {
+  "checked": "2026-12-23T22:47:47Z",
+  "domain": "www.kiddykiddo.com",
+  "file": "kiddykiddo.jpg",
+  "name": "Kiddy Kiddo",
+  "px": 134,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kiddykiddo.com 200"
+  ]
+ },
+ "kidpik": {
+  "checked": "2026-12-23T22:47:51Z",
+  "domain": "www.kidpik.com",
+  "file": "kidpik.png",
+  "name": "kidpik",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kidpik.com 200"
+  ]
+ },
  "kidrobot": {
   "checked": "2026-12-21T23:44:04Z",
   "domain": "www.kidrobot.com",
@@ -56599,6 +56633,21 @@
   "tried": [
    "www.kidrobot.com 200"
   ]
+ },
+ "kids": {
+  "checked": "2026-12-23T22:48:39Z",
+  "name": "Kids",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kids.com.sg 0",
+   "kids.com.sg 0",
+   "www.kids.sg 0",
+   "kids.sg 0",
+   "www.kids.com 0",
+   "kids.com 0"
+  ],
+  "why": "no site found"
  },
  "kids21": {
   "checked": "2026-12-21T09:18:02Z",
@@ -56613,6 +56662,39 @@
    "kids21.com.au 0",
    "www.kids21.com 200"
   ]
+ },
+ "kids2shop": {
+  "checked": "2026-12-23T22:48:44Z",
+  "name": "Kids2Shop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kids2shop.com 0",
+   "kids2shop.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kidsconcept": {
+  "checked": "2026-12-23T22:48:49Z",
+  "domain": "kidsconcept.com",
+  "file": "kidsconcept.png",
+  "name": "Kid\u2019s Concept",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kidsconcept.com 200"
+  ]
+ },
+ "kidsdreamstore": {
+  "checked": "2026-12-23T22:48:52Z",
+  "name": "Kidsdreamstore",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kidsdreamstore.com 200 other"
+  ],
+  "why": "no site found"
  },
  "kidsfootlocker": {
   "checked": "2026-12-21T23:44:09Z",
@@ -56631,6 +56713,230 @@
   "name": "Kiehl's",
   "status": "none"
  },
+ "kikarespecialisten": {
+  "checked": "2026-12-23T22:49:04Z",
+  "domain": "www.kikare.com",
+  "file": "kikarespecialisten.png",
+  "name": "Kikare-specialisten",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kikarespecialisten.com 0",
+   "kikarespecialisten.com 0",
+   "www.kikare-specialisten.com 0",
+   "kikare-specialisten.com 0",
+   "www.kikare.com 200"
+  ]
+ },
+ "kiko": {
+  "checked": "2026-12-23T22:49:07Z",
+  "name": "KIKO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kiko.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kikoff": {
+  "checked": "2026-12-23T22:49:08Z",
+  "name": "Kikoff",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kikoff.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "kikstart": {
+  "checked": "2026-12-23T22:49:21Z",
+  "name": "Kikstart",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kikstart.com.sg 0",
+   "kikstart.com.sg 0",
+   "www.kikstart.sg 0",
+   "kikstart.sg 0",
+   "www.kikstart.com 0",
+   "kikstart.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kilian": {
+  "checked": "2026-12-23T22:49:58Z",
+  "name": "Kilian",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kilian.com 0",
+   "kilian.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kimage": {
+  "checked": "2026-12-23T22:50:03Z",
+  "domain": "www.kimage.com.sg",
+  "file": "kimage.ico",
+  "name": "Kimage",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kimage.com.sg 200"
+  ]
+ },
+ "kimikimorganics": {
+  "checked": "2026-12-23T22:50:11Z",
+  "domain": "www.kimikimorganics.sg",
+  "name": "Kimikim Organics",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kimikimorganics.com.sg 0",
+   "kimikimorganics.com.sg 0",
+   "www.kimikimorganics.sg 200"
+  ],
+  "why": "no icon"
+ },
+ "kimkimblehair": {
+  "checked": "2026-12-23T22:50:16Z",
+  "domain": "kimkimblehair.com",
+  "file": "kimkimblehair.png",
+  "name": "Kim Kimble Hair",
+  "px": 98,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kimkimblehair.com 200"
+  ]
+ },
+ "kimpton": {
+  "checked": "2026-12-23T22:50:21Z",
+  "domain": "sketchthat.com",
+  "file": "kimpton.png",
+  "name": "Kimpton",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kimpton.com.au 200"
+  ]
+ },
+ "kimptonhotelsrestaurants": {
+  "checked": "2026-12-23T22:50:59Z",
+  "name": "Kimpton Hotels & Restaurants",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kimptonhotelsandrestaurants.co.nz 0",
+   "kimptonhotelsandrestaurants.co.nz 0",
+   "www.kimptonhotelsandrestaurants.com 0",
+   "kimptonhotelsandrestaurants.com 0",
+   "www.kimptonhotelsandrestaurants.nz 0",
+   "kimptonhotelsandrestaurants.nz 0",
+   "www.kimpton-hotels-and-restaurants.co.nz 0",
+   "kimpton-hotels-and-restaurants.co.nz 0",
+   "www.kimpton-hotels-and-restaurants.com 0",
+   "kimpton-hotels-and-restaurants.com 0",
+   "www.kimpton-hotels-and-restaurants.nz 0",
+   "kimpton-hotels-and-restaurants.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "kimyra": {
+  "checked": "2026-12-23T22:51:03Z",
+  "name": "Kimyra",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kimyra.com 0",
+   "kimyra.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kinaz": {
+  "checked": "2026-12-23T22:51:08Z",
+  "name": "KINAZ",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kinaz.com 0",
+   "kinaz.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kind": {
+  "checked": "2026-12-23T22:51:15Z",
+  "domain": "www.kind.com",
+  "file": "kind.png",
+  "name": "Kind",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kind.com 200"
+  ]
+ },
+ "kindjuice": {
+  "checked": "2026-12-23T22:51:22Z",
+  "domain": "kindjuice.com",
+  "name": "Kind Juice",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kindjuice.com 200"
+  ],
+  "why": "no icon"
+ },
+ "kindra": {
+  "checked": "2026-12-23T22:51:27Z",
+  "domain": "ourkindra.com",
+  "file": "kindra.png",
+  "name": "Kindra",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kindra.com 200"
+  ]
+ },
+ "kindsnacks": {
+  "checked": "2026-12-23T22:51:30Z",
+  "domain": "www.kindsnacks.com",
+  "file": "kindsnacks.svg",
+  "name": "KIND Snacks",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kindsnacks.com 200"
+  ]
+ },
+ "kinggee": {
+  "checked": "2026-12-23T22:51:36Z",
+  "domain": "www.kinggee.com",
+  "file": "kinggee.png",
+  "name": "KingGee",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kinggee.com.au 200"
+  ]
+ },
+ "kingkanine": {
+  "checked": "2026-12-23T22:51:41Z",
+  "domain": "kingkanine.com",
+  "file": "kingkanine.png",
+  "name": "KING Kanine",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kingkanine.com 200"
+  ]
+ },
  "kingkoil": {
   "checked": "2026-12-21T14:26:16Z",
   "domain": "kingkoil.com.sg",
@@ -56642,6 +56948,63 @@
   "tried": [
    "www.kingkoil.com.sg 200"
   ]
+ },
+ "kingo": {
+  "checked": "2026-12-23T22:51:46Z",
+  "name": "KINGO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kingo.com 0",
+   "kingo.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kingsbottle": {
+  "checked": "2026-12-23T22:51:51Z",
+  "domain": "kingsbottle.com",
+  "file": "kingsbottle.png",
+  "name": "KingsBottle",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kingsbottle.com 200"
+  ]
+ },
+ "kingscamo": {
+  "checked": "2026-12-23T22:51:56Z",
+  "domain": "kingscamo.com",
+  "file": "kingscamo.png",
+  "name": "Kings Camo",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kingscamo.com 200"
+  ]
+ },
+ "kingsleypets": {
+  "checked": "2026-12-23T22:52:26Z",
+  "domain": "www.kingsley.com.sg",
+  "name": "Kingsley Pets",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kingsleypets.com.sg 0",
+   "kingsleypets.com.sg 0",
+   "www.kingsleypets.sg 0",
+   "kingsleypets.sg 0",
+   "www.kingsleypets.com 200 other",
+   "www.kingsley-pets.com.sg 0",
+   "kingsley-pets.com.sg 0",
+   "www.kingsley-pets.sg 0",
+   "kingsley-pets.sg 0",
+   "www.kingsley-pets.com 0",
+   "kingsley-pets.com 0",
+   "www.kingsley.com.sg 200"
+  ],
+  "why": "no icon"
  },
  "kinguin": {
   "checked": "2026-12-21T09:18:13Z",
@@ -56657,6 +57020,46 @@
   ],
   "why": "store site refused"
  },
+ "kinjewellery": {
+  "checked": "2026-12-23T22:52:32Z",
+  "name": "KIN Jewellery",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kinjewellery.com 403",
+   "www.kin-jewellery.com 0",
+   "kin-jewellery.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "kinohimitsu": {
+  "checked": "2026-12-23T22:52:47Z",
+  "domain": "kinohimitsu.com",
+  "file": "kinohimitsu.png",
+  "name": "Kinohimitsu",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kinohimitsu.com.sg 0",
+   "kinohimitsu.com.sg 0",
+   "www.kinohimitsu.sg 0",
+   "kinohimitsu.sg 0",
+   "www.kinohimitsu.com 200"
+  ]
+ },
+ "kinokuniya": {
+  "checked": "2026-12-23T22:52:52Z",
+  "domain": "kinokuniya.com.sg",
+  "file": "kinokuniya.png",
+  "name": "Kinokuniya",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kinokuniya.com.sg 200"
+  ]
+ },
  "kipling": {
   "checked": "2026-12-21T23:44:16Z",
   "domain": "us.kipling.com",
@@ -56667,6 +57070,36 @@
   "tried": [
    "www.kipling.com 200"
   ]
+ },
+ "kiss": {
+  "checked": "2026-12-23T22:52:54Z",
+  "name": "KISS",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kiss.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "kissedearth": {
+  "checked": "2026-12-23T22:52:59Z",
+  "domain": "kissedearth.com.au",
+  "file": "kissedearth.png",
+  "name": "Kissed Earth",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kissedearth.com.au 200"
+  ]
+ },
+ "kissme": {
+  "checked": "2026-12-23T22:52:59Z",
+  "name": "\u5947\u58eb\u7f8e (Kissme)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
  },
  "kitbag": {
   "checked": "2026-12-21T14:26:21Z",
@@ -56688,6 +57121,72 @@
   "px": 57,
   "status": "ok"
  },
+ "kitchenaidcountertopappliances": {
+  "checked": "2026-12-23T22:53:44Z",
+  "name": "KitchenAid Countertop Appliances",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kitchenaidcountertopappliances.com 0",
+   "kitchenaidcountertopappliances.com 0",
+   "www.kitchenaid-countertop-appliances.com 0",
+   "kitchenaid-countertop-appliances.com 0",
+   "www.kitchenaidcountertop.com 0",
+   "kitchenaidcountertop.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kitchenaidmajorappliances": {
+  "checked": "2026-12-23T22:53:56Z",
+  "name": "KitchenAid Major Appliances",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kitchenaidmajorappliances.com 0",
+   "kitchenaidmajorappliances.com 0",
+   "www.kitchenaid-major-appliances.com 0",
+   "kitchenaid-major-appliances.com 0",
+   "www.kitchenaidmajor.com 0",
+   "kitchenaidmajor.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kitchenary": {
+  "checked": "2026-12-23T22:54:03Z",
+  "domain": "kitchenary.com.sg",
+  "file": "kitchenary.jpg",
+  "name": "Kitchenary",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kitchenary.com.sg 0",
+   "kitchenary.com.sg 200"
+  ]
+ },
+ "kitchenlivingdining": {
+  "checked": "2026-12-23T22:54:07Z",
+  "domain": "www.kitchenlivingdining.com",
+  "file": "kitchenlivingdining.png",
+  "name": "Kitchenlivingdining",
+  "px": 196,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kitchenlivingdining.com 200"
+  ]
+ },
+ "kitchenshop": {
+  "checked": "2026-12-23T22:54:43Z",
+  "name": "KitchenShop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kitchenshop.com 0",
+   "kitchenshop.com 0"
+  ],
+  "why": "no site found"
+ },
  "kitchenuniverse": {
   "checked": "2026-12-21T15:00:28Z",
   "domain": "www.kitchen-universe.com",
@@ -56699,6 +57198,64 @@
   "tried": [
    "www.kitchenuniverse.com 200 other",
    "www.kitchen-universe.com 200"
+  ]
+ },
+ "kitchenwarehouse": {
+  "checked": "2026-12-23T22:54:46Z",
+  "name": "Kitchen Warehouse",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kitchenwarehouse.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "kitchenz": {
+  "checked": "2026-12-23T22:54:55Z",
+  "domain": "www.kitchenz.de",
+  "file": "kitchenz.png",
+  "name": "KitchenZ",
+  "px": 128,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kitchenz.com 200"
+  ]
+ },
+ "kitkin": {
+  "checked": "2026-12-23T22:55:00Z",
+  "domain": "kitandkin.com",
+  "file": "kitkin.png",
+  "name": "Kit & Kin",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kitandkin.com 200"
+  ]
+ },
+ "kitmens": {
+  "checked": "2026-12-23T22:55:09Z",
+  "domain": "kitmens.com.my",
+  "file": "kitmens.png",
+  "name": "Kitmens",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kitmens.com 200"
+  ]
+ },
+ "kivari": {
+  "checked": "2026-12-23T22:55:13Z",
+  "domain": "www.kivari.com.au",
+  "file": "kivari.png",
+  "name": "Kivari",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kivari.com.au 200"
   ]
  },
  "kiwico": {
@@ -56727,6 +57284,54 @@
    "www.kiwi.com 200"
   ]
  },
+ "kiwicomph": {
+  "checked": "2026-12-23T22:55:27Z",
+  "name": "Kiwi.com PH",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kiwi.com 200 other",
+   "www.kiwicomph.com 0",
+   "kiwicomph.com 0",
+   "www.kiwi-com-ph.com 0",
+   "kiwi-com-ph.com 0",
+   "www.kiwicom.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kixcombatfitness": {
+  "checked": "2026-12-23T22:56:05Z",
+  "name": "KIX Combat Fitness",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kixcombatfitness.com.sg 0",
+   "kixcombatfitness.com.sg 0",
+   "www.kixcombatfitness.sg 0",
+   "kixcombatfitness.sg 0",
+   "www.kixcombatfitness.com 0",
+   "kixcombatfitness.com 0",
+   "www.kix-combat-fitness.com.sg 0",
+   "kix-combat-fitness.com.sg 0",
+   "www.kix-combat-fitness.sg 0",
+   "kix-combat-fitness.sg 0",
+   "www.kix-combat-fitness.com 0",
+   "kix-combat-fitness.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kiyoga": {
+  "checked": "2026-12-23T22:56:08Z",
+  "domain": "www.kiyoga.com.sg",
+  "file": "kiyoga.png",
+  "name": "Ki Yoga",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kiyoga.com.sg 200"
+  ]
+ },
  "kiyokobeauty": {
   "checked": "2026-12-21T23:44:22Z",
   "domain": "kiyoko.com",
@@ -56738,6 +57343,85 @@
   "tried": [
    "www.kiyokobeauty.com 200"
   ]
+ },
+ "kiyonna": {
+  "checked": "2026-12-23T22:56:13Z",
+  "domain": "www.kiyonna.com",
+  "file": "kiyonna.jpg",
+  "name": "Kiyonna",
+  "px": 17,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kiyonna.com 200"
+  ]
+ },
+ "kiyonnaklothing": {
+  "checked": "2026-12-23T22:56:24Z",
+  "domain": "www.kiyonna.com",
+  "file": "kiyonnaklothing.jpg",
+  "name": "Kiyonna Klothing",
+  "px": 17,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kiyonnaklothing.com 0",
+   "kiyonnaklothing.com 0",
+   "www.kiyonna-klothing.com 0",
+   "kiyonna-klothing.com 0",
+   "www.kiyonna.com 200"
+  ]
+ },
+ "kjaerweis": {
+  "checked": "2026-12-23T22:56:29Z",
+  "domain": "kjaerweis.com",
+  "file": "kjaerweis.jpg",
+  "name": "Kjaer Weis",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kjaerweis.com 200"
+  ]
+ },
+ "kjellcompany": {
+  "checked": "2026-12-23T22:57:14Z",
+  "name": "Kjell & Company",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kjellandcompany.com 0",
+   "kjellandcompany.com 0",
+   "www.kjell-and-company.com 0",
+   "kjell-and-company.com 0",
+   "www.kjelland.com 0",
+   "kjelland.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kkbad": {
+  "checked": "2026-12-23T22:57:25Z",
+  "name": "K\u00f6k & Bad",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kkandbad.com 0",
+   "kkandbad.com 0",
+   "www.k-k-and-bad.com 0",
+   "k-k-and-bad.com 0",
+   "www.kkand.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "kkbox": {
+  "checked": "2026-12-23T22:57:26Z",
+  "name": "KKBOX",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kkbox.com robots"
+  ],
+  "why": "store site refused"
  },
  "kkday": {
   "checked": "2026-12-20T22:57:04Z",
@@ -56753,6 +57437,18 @@
   ],
   "why": "store site refused"
  },
+ "klairs": {
+  "checked": "2026-12-23T22:57:31Z",
+  "domain": "www.klairs.com",
+  "file": "klairs.png",
+  "name": "Klairs",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.klairs.com 200"
+  ]
+ },
  "klaiyihair": {
   "checked": "2026-12-21T15:00:37Z",
   "name": "Klaiyi Hair",
@@ -56766,6 +57462,125 @@
   ],
   "why": "store site refused"
  },
+ "klaro": {
+  "checked": "2026-12-23T22:57:37Z",
+  "domain": "www.klaro.com",
+  "file": "klaro.png",
+  "name": "KLARO",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.klaro.com 200"
+  ]
+ },
+ "klasstrjadirekt": {
+  "checked": "2026-12-23T22:57:50Z",
+  "name": "Klasstr\u00f6jadirekt",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.klasstrjadirekt.com 0",
+   "klasstrjadirekt.com 0",
+   "www.klasstr-jadirekt.com 0",
+   "klasstr-jadirekt.com 0",
+   "www.klasstr.com 0",
+   "klasstr.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kleanathlete": {
+  "checked": "2026-12-23T22:58:35Z",
+  "name": "Klean Athlete",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kleanathlete.com robots",
+   "www.klean-athlete.com 0",
+   "klean-athlete.com 0",
+   "www.klean.com 0",
+   "klean.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "klebekerlchennamensetiketten": {
+  "checked": "2026-12-23T22:59:19Z",
+  "name": "Klebekerlchen Namensetiketten",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.klebekerlchennamensetiketten.com 0",
+   "klebekerlchennamensetiketten.com 0",
+   "www.klebekerlchen-namensetiketten.com 0",
+   "klebekerlchen-namensetiketten.com 0",
+   "www.klebekerlchen.com 0",
+   "klebekerlchen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "klevarange": {
+  "checked": "2026-12-23T22:59:25Z",
+  "domain": "klevarange.com.au",
+  "file": "klevarange.jpg",
+  "name": "Kleva Range",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.klevarange.com.au 200"
+  ]
+ },
+ "klickenergie": {
+  "checked": "2026-12-23T22:59:29Z",
+  "name": "KlickEnergie",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.klickenergie.com 0",
+   "klickenergie.com 0"
+  ],
+  "why": "no site found"
+ },
+ "klikhotel": {
+  "checked": "2026-12-23T22:59:40Z",
+  "name": "KlikHotel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.klikhotel.com.sg 0",
+   "klikhotel.com.sg 0",
+   "www.klikhotel.sg 0",
+   "klikhotel.sg 0",
+   "www.klikhotel.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "klimatime": {
+  "checked": "2026-12-23T22:59:46Z",
+  "domain": "klimatime.com",
+  "file": "klimatime.png",
+  "name": "KlimaTime",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.klimatime.com 200"
+  ]
+ },
+ "klippkungense": {
+  "checked": "2026-12-23T22:59:57Z",
+  "name": "Klippkungen.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.klippkungense.com 0",
+   "klippkungense.com 0",
+   "www.klippkungen-se.com 0",
+   "klippkungen-se.com 0",
+   "www.klippkungen.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "klook": {
   "checked": "2026-12-21T04:13:04Z",
   "name": "Klook",
@@ -56775,6 +57590,86 @@
    "www.klook.co.nz 403"
   ],
   "why": "store site answered 403"
+ },
+ "klooksg": {
+  "checked": "2026-12-23T23:00:09Z",
+  "name": "Klook SG",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.klook.com.sg 0",
+   "klook.com.sg 0",
+   "www.klook.sg 0",
+   "klook.sg 0",
+   "www.klook.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "klorane": {
+  "checked": "2026-12-23T23:00:14Z",
+  "domain": "www.klorane.com",
+  "file": "klorane.png",
+  "name": "Klorane",
+  "px": 340,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.klorane.com 200"
+  ]
+ },
+ "klyqa": {
+  "checked": "2026-12-23T23:00:17Z",
+  "domain": "www.klyqa.com",
+  "name": "Klyqa",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.klyqa.com 200"
+  ],
+  "why": "no icon"
+ },
+ "kmong": {
+  "checked": "2026-12-23T23:00:17Z",
+  "name": "\ud06c\ubabd (Kmong)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "knattis": {
+  "checked": "2026-12-23T23:00:23Z",
+  "domain": "knattis.com",
+  "file": "knattis.jpg",
+  "name": "Knattis",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.knattis.com 200"
+  ]
+ },
+ "knauber": {
+  "checked": "2026-12-23T23:00:43Z",
+  "name": "Knauber",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.knauber.com 0",
+   "knauber.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kneadcats": {
+  "checked": "2026-12-23T23:00:48Z",
+  "domain": "kneadcats.com",
+  "file": "kneadcats.png",
+  "name": "Knead Cats",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kneadcats.com 200"
+  ]
  },
  "knetbooks": {
   "checked": "2026-12-22T01:08:06Z",
@@ -56787,6 +57682,84 @@
   "tried": [
    "www.knetbooks.com 200"
   ]
+ },
+ "knivspecialisten": {
+  "checked": "2026-12-23T23:01:00Z",
+  "name": "Kniv-specialisten",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.knivspecialisten.com 0",
+   "knivspecialisten.com 0",
+   "www.kniv-specialisten.com 0",
+   "kniv-specialisten.com 0"
+  ],
+  "why": "no site found"
+ },
+ "knobby": {
+  "checked": "2026-12-23T23:01:06Z",
+  "domain": "knobby.com.au",
+  "file": "knobby.jpg",
+  "name": "Knobby",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.knobby.com.au 200"
+  ]
+ },
+ "knockaround": {
+  "checked": "2026-12-23T23:01:11Z",
+  "domain": "knockaround.com",
+  "file": "knockaround.png",
+  "name": "Knockaround",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.knockaround.com 200"
+  ]
+ },
+ "knose": {
+  "checked": "2026-12-23T23:01:13Z",
+  "name": "Knose",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.knose.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "knownhostcom": {
+  "checked": "2026-12-23T23:01:49Z",
+  "name": "KnownHost.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.knownhost.com 200 other",
+   "www.knownhostcom.co.nz 0",
+   "knownhostcom.co.nz 0",
+   "www.knownhostcom.com 0",
+   "knownhostcom.com 0",
+   "www.knownhostcom.nz 0",
+   "knownhostcom.nz 0",
+   "www.knownhost-com.co.nz 0",
+   "knownhost-com.co.nz 0",
+   "www.knownhost-com.com 0",
+   "knownhost-com.com 0",
+   "www.knownhost-com.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "knuspr": {
+  "checked": "2026-12-23T23:01:51Z",
+  "name": "Knuspr",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.knuspr.com robots"
+  ],
+  "why": "store site refused"
  },
  "koala": {
   "checked": "2026-12-21T15:01:27Z",
@@ -56809,6 +57782,67 @@
   "status": "none",
   "tried": [],
   "why": "short name"
+ },
+ "koboebooks": {
+  "checked": "2026-12-23T23:02:16Z",
+  "name": "Kobo eBooks",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.koboebooks.co.nz 0",
+   "koboebooks.co.nz 0",
+   "www.koboebooks.com 0",
+   "koboebooks.com 0",
+   "www.koboebooks.nz 0",
+   "koboebooks.nz 0",
+   "www.kobo-ebooks.co.nz 0",
+   "kobo-ebooks.co.nz 0",
+   "www.kobo-ebooks.com 0",
+   "kobo-ebooks.com 0",
+   "www.kobo-ebooks.nz 0",
+   "kobo-ebooks.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "kodak": {
+  "checked": "2026-12-23T23:02:32Z",
+  "domain": "www.kodak.com",
+  "file": "kodak.ico",
+  "name": "Kodak",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kodak.com.sg 0",
+   "kodak.com.sg 0",
+   "www.kodak.sg 0",
+   "kodak.sg 0",
+   "www.kodak.com 200"
+  ]
+ },
+ "kodakphotoprinter": {
+  "checked": "2026-12-23T23:02:37Z",
+  "domain": "kodakphotoprinter.com",
+  "file": "kodakphotoprinter.png",
+  "name": "Kodak Photo Printer",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kodakphotoprinter.com 200"
+  ]
+ },
+ "kodiakleather": {
+  "checked": "2026-12-23T23:02:42Z",
+  "domain": "kodiakleather.com",
+  "file": "kodiakleather.png",
+  "name": "Kodiak Leather",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kodiakleather.com 200"
+  ]
  },
  "kohls": {
   "checked": "2026-12-21T09:18:37Z",
