@@ -40,5 +40,38 @@
    "value": 2.5
   },
   "to": "2026-12-23T02:24:11Z"
+ },
+ {
+  "from": "2026-12-23T21:26:56Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.4
+  },
+  "tiers": [
+   {
+    "label": "Orders $150 and above",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Orders below $150",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-23T21:26:56Z"
  }
 ]
