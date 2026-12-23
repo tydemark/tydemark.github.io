@@ -49193,6 +49193,51 @@
   ],
   "why": "no site found"
  },
+ "hsbctravelonecreditcard": {
+  "checked": "2026-12-23T16:57:53Z",
+  "name": "HSBC TravelOne Credit Card",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hsbctravelonecreditcard.com.sg 0",
+   "hsbctravelonecreditcard.com.sg 0",
+   "www.hsbctravelonecreditcard.sg 0",
+   "hsbctravelonecreditcard.sg 0",
+   "www.hsbctravelonecreditcard.com 0",
+   "hsbctravelonecreditcard.com 0",
+   "www.hsbc-travelone-credit-card.com.sg 0",
+   "hsbc-travelone-credit-card.com.sg 0",
+   "www.hsbc-travelone-credit-card.sg 0",
+   "hsbc-travelone-credit-card.sg 0",
+   "www.hsbc-travelone-credit-card.com 0",
+   "hsbc-travelone-credit-card.com 0"
+  ],
+  "why": "no site found"
+ },
+ "hscollectio": {
+  "checked": "2026-12-23T16:57:58Z",
+  "domain": "hscollectio.com",
+  "file": "hscollectio.png",
+  "name": "HS Collectio",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hscollectio.com 200"
+  ]
+ },
+ "hse": {
+  "checked": "2026-12-23T16:58:05Z",
+  "domain": "www.hse.de",
+  "file": "hse.jpg",
+  "name": "HSE",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hse.com 200"
+  ]
+ },
  "hsn": {
   "checked": "2026-12-21T21:49:48Z",
   "domain": "www.hsn.com",
@@ -49203,6 +49248,53 @@
   "status": "ok",
   "tried": [
    "www.hsn.com 200"
+  ]
+ },
+ "htcphone": {
+  "checked": "2026-12-23T16:58:21Z",
+  "name": "HTC Phone",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.htcphone.com 0",
+   "htcphone.com 0",
+   "www.htc-phone.com 0",
+   "htc-phone.com 0"
+  ],
+  "why": "no site found"
+ },
+ "htihome": {
+  "checked": "2026-12-23T16:58:28Z",
+  "name": "H\u00e4ti Home",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.htihome.com 200 other",
+   "www.h-ti-home.com 0",
+   "h-ti-home.com 0"
+  ],
+  "why": "no site found"
+ },
+ "hualuxehotels": {
+  "checked": "2026-12-23T16:59:31Z",
+  "domain": "www.hualuxe.com",
+  "file": "hualuxehotels.png",
+  "name": "HUALUXE Hotels",
+  "px": 160,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hualuxehotels.com.au 0",
+   "hualuxehotels.com.au 0",
+   "www.hualuxehotels.com 0",
+   "hualuxehotels.com 0",
+   "www.hualuxe-hotels.com.au 0",
+   "hualuxe-hotels.com.au 0",
+   "www.hualuxe-hotels.com 0",
+   "hualuxe-hotels.com 0",
+   "www.hualuxe.com.au 0",
+   "hualuxe.com.au 0",
+   "www.hualuxe.com 200"
   ]
  },
  "huawei": {
@@ -49229,6 +49321,73 @@
    "www.hudabeauty.com 200"
   ]
  },
+ "hudoteketse": {
+  "checked": "2026-12-23T16:59:42Z",
+  "name": "Hudoteket.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hudoteketse.com 0",
+   "hudoteketse.com 0",
+   "www.hudoteket-se.com 0",
+   "hudoteket-se.com 0",
+   "www.hudoteket.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "hueb": {
+  "checked": "2026-12-23T16:59:47Z",
+  "name": "Hueb",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hueb.com.au 0",
+   "hueb.com.au 0",
+   "www.hueb.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "huffybikes": {
+  "checked": "2026-12-23T16:59:58Z",
+  "domain": "www.huffy.com",
+  "file": "huffybikes.png",
+  "name": "Huffy Bikes",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.huffybikes.com 200 other",
+   "www.huffy-bikes.com 0",
+   "huffy-bikes.com 0",
+   "www.huffy.com 200"
+  ]
+ },
+ "hugendubel": {
+  "checked": "2026-12-23T17:00:04Z",
+  "domain": "www.hugendubel.com",
+  "file": "hugendubel.ico",
+  "name": "Hugendubel",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hugendubel.com 200"
+  ]
+ },
+ "hugerugby": {
+  "checked": "2026-12-23T17:00:13Z",
+  "domain": "hugerugby.com",
+  "file": "hugerugby.png",
+  "name": "Huge Rugby",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hugerugby.co.nz 0",
+   "hugerugby.co.nz 0",
+   "www.hugerugby.com 200"
+  ]
+ },
  "hugoboss": {
   "checked": "2026-12-21T09:09:02Z",
   "name": "HUGO BOSS",
@@ -49238,6 +49397,211 @@
    "www.hugoboss.com.au robots"
   ],
   "why": "store site closed to robots"
+ },
+ "hugz": {
+  "checked": "2026-12-23T17:00:18Z",
+  "name": "Hugz",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hugz.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "huha": {
+  "checked": "2026-12-23T17:00:26Z",
+  "name": "HUHA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.huha.com 0",
+   "huha.com 0"
+  ],
+  "why": "no site found"
+ },
+ "huion": {
+  "checked": "2026-12-23T17:00:29Z",
+  "domain": "www.huion.com",
+  "file": "huion.ico",
+  "name": "HUION \u7e6a\u738b",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.huion.com 200"
+  ]
+ },
+ "huk": {
+  "checked": "2026-12-23T17:00:35Z",
+  "domain": "huk.com",
+  "file": "huk.png",
+  "name": "Huk",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.huk.com 200"
+  ]
+ },
+ "hukurou": {
+  "checked": "2026-12-23T17:00:41Z",
+  "name": "\u798f\u4f86\u6717 Hukurou",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hukurou.com 0",
+   "hukurou.com 0"
+  ],
+  "why": "no site found"
+ },
+ "hultens": {
+  "checked": "2026-12-23T17:00:44Z",
+  "name": "Hultens",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hultens.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "hultns": {
+  "checked": "2026-12-23T17:00:52Z",
+  "name": "Hult\u00e9ns",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hultns.com 0",
+   "hultns.com 0",
+   "www.hult-ns.com 0",
+   "hult-ns.com 0"
+  ],
+  "why": "no site found"
+ },
+ "hulu": {
+  "checked": "2026-12-23T17:00:54Z",
+  "name": "Hulu",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hulu.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "humblebundle": {
+  "checked": "2026-12-23T17:00:57Z",
+  "domain": "www.humblebundle.com",
+  "file": "humblebundle.png",
+  "name": "Humble Bundle",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.humblebundle.com 200"
+  ]
+ },
+ "humehealth": {
+  "checked": "2026-12-23T17:01:02Z",
+  "domain": "humehealth.com",
+  "file": "humehealth.png",
+  "name": "Hume Health",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.humehealth.com 200"
+  ]
+ },
+ "hummingflowersgifts": {
+  "checked": "2026-12-23T17:01:42Z",
+  "name": "Humming Flowers & Gifts",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hummingflowersandgifts.com.sg 0",
+   "hummingflowersandgifts.com.sg 0",
+   "www.hummingflowersandgifts.sg 0",
+   "hummingflowersandgifts.sg 0",
+   "www.hummingflowersandgifts.com 0",
+   "hummingflowersandgifts.com 0",
+   "www.humming-flowers-and-gifts.com.sg 0",
+   "humming-flowers-and-gifts.com.sg 0",
+   "www.humming-flowers-and-gifts.sg 0",
+   "humming-flowers-and-gifts.sg 0",
+   "www.humming-flowers-and-gifts.com 0",
+   "humming-flowers-and-gifts.com 0"
+  ],
+  "why": "no site found"
+ },
+ "humnutrition": {
+  "checked": "2026-12-23T17:01:45Z",
+  "domain": "www.humnutrition.com",
+  "file": "humnutrition.png",
+  "name": "HUM Nutrition",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.humnutrition.com 200"
+  ]
+ },
+ "hundexperten": {
+  "checked": "2026-12-23T17:01:50Z",
+  "name": "Hundexperten",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hundexperten.com 0",
+   "hundexperten.com 0"
+  ],
+  "why": "no site found"
+ },
+ "hundred": {
+  "checked": "2026-12-23T17:01:54Z",
+  "domain": "www.hundred.com",
+  "name": "Hundred%",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hundred.com 200"
+  ],
+  "why": "no icon"
+ },
+ "hungryhub": {
+  "checked": "2026-12-23T17:02:03Z",
+  "domain": "web.hungryhub.com",
+  "file": "hungryhub.png",
+  "name": "Hungry Hub",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hungryhub.com 200"
+  ]
+ },
+ "hungrypanda": {
+  "checked": "2026-12-23T17:02:20Z",
+  "name": "HungryPanda",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hungrypanda.com.au 0",
+   "hungrypanda.com.au 0",
+   "www.hungrypanda.com 0",
+   "hungrypanda.com 0"
+  ],
+  "why": "no site found"
+ },
+ "hungryroot": {
+  "checked": "2026-12-23T17:02:26Z",
+  "domain": "www.hungryroot.com",
+  "file": "hungryroot.ico",
+  "name": "Hungryroot",
+  "px": 85,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hungryroot.com 200"
+  ]
  },
  "hunkemller": {
   "checked": "2026-12-21T17:54:09Z",
@@ -49253,6 +49617,56 @@
    "hunkem.com 0"
   ],
   "why": "no site found"
+ },
+ "hunkemoller": {
+  "checked": "2026-12-23T17:02:29Z",
+  "name": "Hunkemoller",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hunkemoller.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "hunterbell": {
+  "checked": "2026-12-23T17:02:41Z",
+  "domain": "www.hunter.com",
+  "file": "hunterbell.png",
+  "name": "Hunter Bell",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hunterbell.com 0",
+   "hunterbell.com 0",
+   "www.hunter-bell.com 0",
+   "hunter-bell.com 0",
+   "www.hunter.com 200"
+  ]
+ },
+ "hunterfan": {
+  "checked": "2026-12-23T17:02:45Z",
+  "domain": "www.hunterfan.com",
+  "file": "hunterfan.png",
+  "name": "Hunter Fan",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hunterfan.com 200"
+  ]
+ },
+ "hurley": {
+  "checked": "2026-12-23T17:02:49Z",
+  "domain": "www.hurley.com",
+  "file": "hurley.png",
+  "name": "Hurley",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hurley.com 200"
+  ]
  },
  "hurom": {
   "checked": "2026-12-21T14:22:06Z",
@@ -49270,6 +49684,29 @@
    "www.hurom.com 200"
   ]
  },
+ "husbeslag": {
+  "checked": "2026-12-23T17:02:53Z",
+  "name": "Husbeslag",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.husbeslag.com 0",
+   "husbeslag.com 0"
+  ],
+  "why": "no site found"
+ },
+ "hush": {
+  "checked": "2026-12-23T17:02:59Z",
+  "domain": "secure.hushmail.com",
+  "file": "hush.ico",
+  "name": "hush",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hush.com 200"
+  ]
+ },
  "hushed": {
   "checked": "2026-12-21T21:49:53Z",
   "domain": "hushed.com",
@@ -49280,6 +49717,53 @@
   "status": "ok",
   "tried": [
    "www.hushed.com 200"
+  ]
+ },
+ "hushpuppies": {
+  "checked": "2026-12-23T17:03:04Z",
+  "domain": "www.hushpuppies.com",
+  "file": "hushpuppies.png",
+  "name": "Hush Puppies",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hushpuppies.com 200"
+  ]
+ },
+ "hushpuppiesapparel": {
+  "checked": "2026-12-23T17:03:44Z",
+  "domain": "hushpuppies.sg",
+  "file": "hushpuppiesapparel.png",
+  "name": "Hush Puppies Apparel",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hushpuppiesapparel.com.sg 0",
+   "hushpuppiesapparel.com.sg 0",
+   "www.hushpuppiesapparel.sg 0",
+   "hushpuppiesapparel.sg 0",
+   "www.hushpuppiesapparel.com 0",
+   "hushpuppiesapparel.com 0",
+   "www.hush-puppies-apparel.com.sg 0",
+   "hush-puppies-apparel.com.sg 0",
+   "www.hush-puppies-apparel.sg 0",
+   "hush-puppies-apparel.sg 0",
+   "www.hush-puppies-apparel.com 0",
+   "hush-puppies-apparel.com 0"
+  ]
+ },
+ "hushpuppiesaustralia": {
+  "checked": "2026-12-23T17:03:50Z",
+  "domain": "hushpuppies.com.au",
+  "file": "hushpuppiesaustralia.png",
+  "name": "Hush Puppies Australia",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hushpuppies.com.au 200"
   ]
  },
  "huskyliners": {
@@ -49309,6 +49793,78 @@
    "www.husqvarna.com 200"
   ]
  },
+ "hyattcentricvictoriaharbourhongkong": {
+  "checked": "2026-12-23T17:03:50Z",
+  "name": "\u9999\u6e2f\u7dad\u6e2f\u51f1\u6085\u5c1a\u8403\u9152\u5e97 (Hyatt Centric Victoria Harbour Hong Kong)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "hyattregencyhongkongshatin": {
+  "checked": "2026-12-23T17:03:50Z",
+  "name": "\u9999\u6e2f\u6c99\u7530\u51f1\u6085\u9152\u5e97 (Hyatt Regency Hong Kong Sha Tin)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "hyattregencyhongkongtsimshatsui": {
+  "checked": "2026-12-23T17:03:50Z",
+  "name": "\u9999\u6e2f\u5c16\u6c99\u5480\u51f1\u6085\u9152\u5e97 (Hyatt Regency Hong Kong Tsim Sha Tsui)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "hybefit": {
+  "checked": "2026-12-23T17:04:15Z",
+  "name": "HYBE Fit",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hybefit.com.sg 0",
+   "hybefit.com.sg 0",
+   "www.hybefit.sg 0",
+   "hybefit.sg 0",
+   "www.hybefit.com 200 other",
+   "www.hybe-fit.com.sg 0",
+   "hybe-fit.com.sg 0",
+   "www.hybe-fit.sg 0",
+   "hybe-fit.sg 0",
+   "www.hybe-fit.com 0",
+   "hybe-fit.com 0"
+  ],
+  "why": "no site found"
+ },
+ "hydra": {
+  "checked": "2026-12-23T17:04:34Z",
+  "domain": "www.hydra.com",
+  "name": "Hydra",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hydra.com.sg 200 other",
+   "www.hydra.sg 0",
+   "hydra.sg 0",
+   "www.hydra.com 200"
+  ],
+  "why": "no icon"
+ },
+ "hydragun": {
+  "checked": "2026-12-23T17:04:42Z",
+  "domain": "www.hydragun.sg",
+  "file": "hydragun.png",
+  "name": "HYDRAGUN",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hydragun.com.sg 0",
+   "hydragun.com.sg 0",
+   "www.hydragun.sg 200"
+  ]
+ },
  "hydroflask": {
   "checked": "2026-12-21T14:22:16Z",
   "domain": "www.hydroflask.sg",
@@ -49321,6 +49877,80 @@
    "www.hydroflask.com.sg 0",
    "hydroflask.com.sg 0",
    "www.hydroflask.sg 200"
+  ]
+ },
+ "hydroflux": {
+  "checked": "2026-12-23T17:04:46Z",
+  "domain": "www.hydroflux.com.sg",
+  "file": "hydroflux.png",
+  "name": "Hydroflux",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hydroflux.com.sg 200"
+  ]
+ },
+ "hydropeptide": {
+  "checked": "2026-12-23T17:04:52Z",
+  "domain": "hydropeptide.com",
+  "file": "hydropeptide.jpg",
+  "name": "HydroPeptide",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hydropeptide.com 200"
+  ]
+ },
+ "hydrow": {
+  "checked": "2026-12-23T17:04:53Z",
+  "name": "Hydrow",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hydrow.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "hyggerium": {
+  "checked": "2026-12-23T17:05:07Z",
+  "domain": "hyggerium.com",
+  "file": "hyggerium.jpg",
+  "name": "Hyggerium",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hyggerium.com.sg 0",
+   "hyggerium.com.sg 0",
+   "www.hyggerium.sg 0",
+   "hyggerium.sg 0",
+   "www.hyggerium.com 200"
+  ]
+ },
+ "hypecity": {
+  "checked": "2026-12-23T17:05:09Z",
+  "name": "HYPECITY",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hypecity.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "hyped": {
+  "checked": "2026-12-23T17:05:19Z",
+  "domain": "hyped.sg",
+  "file": "hyped.jpg",
+  "name": "HYPED",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hyped.com.sg 0",
+   "hyped.com.sg 0",
+   "www.hyped.sg 200"
   ]
  },
  "hypedc": {
@@ -49343,6 +49973,28 @@
   ],
   "why": "store site refused"
  },
+ "hyper": {
+  "checked": "2026-12-23T17:05:24Z",
+  "domain": "hyper.com",
+  "file": "hyper.svg",
+  "name": "HYPER",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hyper.com 200"
+  ]
+ },
+ "hyperion": {
+  "checked": "2026-12-23T17:05:30Z",
+  "name": "Hyperion",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.hyperion.com 0",
+   "hyperion.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "hypershell": {
   "checked": "2026-12-21T04:22:27Z",
   "domain": "www.hypershell.com",
@@ -49357,6 +50009,115 @@
    "www.hypershell.com 200"
   ]
  },
+ "hyperx": {
+  "checked": "2026-12-23T17:05:35Z",
+  "domain": "hyperx.com",
+  "file": "hyperx.png",
+  "name": "HyperX",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hyperx.com 200"
+  ]
+ },
+ "hypevault": {
+  "checked": "2026-12-23T17:05:43Z",
+  "domain": "hypevault.co",
+  "file": "hypevault.png",
+  "name": "Hype Vault",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hypevault.com 0",
+   "hypevault.com 200"
+  ]
+ },
+ "hyphy": {
+  "checked": "2026-12-23T17:05:48Z",
+  "domain": "www.hyphy.com",
+  "file": "hyphy.png",
+  "name": "HYPHY",
+  "px": 600,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hyphy.com 200"
+  ]
+ },
+ "hyrem": {
+  "checked": "2026-12-23T17:05:52Z",
+  "domain": "www.hyrem.com",
+  "file": "hyrem.jpg",
+  "name": "Hyrem",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hyrem.com 200"
+  ]
+ },
+ "hytest": {
+  "checked": "2026-12-23T17:05:59Z",
+  "domain": "www.hytest.com",
+  "file": "hytest.png",
+  "name": "HYTEST",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.hytest.com 200"
+  ]
+ },
+ "i3fresh": {
+  "checked": "2026-12-23T17:06:06Z",
+  "domain": "i3fresh.com",
+  "file": "i3fresh.ico",
+  "name": "\u611b\u4e0a\u65b0\u9baei3Fresh",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.i3fresh.com 0",
+   "i3fresh.com 200"
+  ]
+ },
+ "i58": {
+  "checked": "2026-12-23T17:06:10Z",
+  "name": "i58 \u5718\u8cfc\u6279\u767c\u5009\u5eab",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.i58.com 0",
+   "i58.com 0"
+  ],
+  "why": "no site found"
+ },
+ "iamsterdam": {
+  "checked": "2026-12-23T17:06:14Z",
+  "domain": "www.iamsterdam.com",
+  "file": "iamsterdam.png",
+  "name": "I Amsterdam",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.iamsterdam.com 200"
+  ]
+ },
+ "ianshamkl": {
+  "checked": "2026-12-23T17:06:27Z",
+  "domain": "ianshamkl.com",
+  "file": "ianshamkl.png",
+  "name": "Ian Sham KL",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ianshamkl.com 200"
+  ]
+ },
  "iberia": {
   "checked": "2026-12-21T17:54:10Z",
   "name": "Iberia",
@@ -49366,6 +50127,199 @@
    "www.iberia.com robots"
   ],
   "why": "store site refused"
+ },
+ "iberiaairlines": {
+  "checked": "2026-12-23T17:06:45Z",
+  "name": "Iberia Airlines",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.iberiaairlines.com 200 other",
+   "www.iberia-airlines.com 0",
+   "iberia-airlines.com 0",
+   "www.iberia.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "iberiaexpress": {
+  "checked": "2026-12-23T17:06:52Z",
+  "name": "Iberia Express",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.iberiaexpress.com 302",
+   "www.iberia-express.com 200 other",
+   "www.iberia.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "iberostar": {
+  "checked": "2026-12-23T17:06:59Z",
+  "domain": "www.iberostar.com",
+  "file": "iberostar.ico",
+  "name": "Iberostar",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.iberostar.com 200"
+  ]
+ },
+ "iberostarhotelsresorts": {
+  "checked": "2026-12-23T17:07:12Z",
+  "name": "Iberostar Hotels & Resorts",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.iberostarhotelsandresorts.com 0",
+   "iberostarhotelsandresorts.com 0",
+   "www.iberostar-hotels-and-resorts.com 0",
+   "iberostar-hotels-and-resorts.com 0",
+   "www.iberostarhotelsand.com 0",
+   "iberostarhotelsand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ibood": {
+  "checked": "2026-12-23T17:07:14Z",
+  "name": "iBOOD",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ibood.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "icafrskring": {
+  "checked": "2026-12-23T17:07:26Z",
+  "name": "ICA F\u00f6rs\u00e4kring",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.icafrskring.com 0",
+   "icafrskring.com 0",
+   "www.ica-f-rs-kring.com 0",
+   "ica-f-rs-kring.com 0",
+   "www.icafrs.com 0",
+   "icafrs.com 0"
+  ],
+  "why": "no site found"
+ },
+ "icareu": {
+  "checked": "2026-12-23T17:07:29Z",
+  "name": "ICareU \u56b4\u9078",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.icareu.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "icebreaker": {
+  "checked": "2026-12-23T17:07:34Z",
+  "domain": "na.icebreaker.com",
+  "file": "icebreaker.png",
+  "name": "Icebreaker",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.icebreaker.co.nz 200"
+  ]
+ },
+ "icebug": {
+  "checked": "2026-12-23T17:07:36Z",
+  "name": "Icebug",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.icebug.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "icejerseyscom": {
+  "checked": "2026-12-23T17:07:48Z",
+  "name": "IceJerseys.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.icejerseys.com 200 other",
+   "www.icejerseyscom.com 0",
+   "icejerseyscom.com 0",
+   "www.icejerseys-com.com 0",
+   "icejerseys-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "icemulecoolers": {
+  "checked": "2026-12-23T17:08:01Z",
+  "domain": "icemule.com",
+  "file": "icemulecoolers.png",
+  "name": "ICEMULE Coolers",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.icemulecoolers.com 200 other",
+   "www.icemule-coolers.com 0",
+   "icemule-coolers.com 0",
+   "www.icemule.com 200"
+  ]
+ },
+ "icerings": {
+  "checked": "2026-12-23T17:08:08Z",
+  "domain": "icerings.com",
+  "file": "icerings.jpg",
+  "name": "ICE Rings",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.icerings.com 200"
+  ]
+ },
+ "icheckinnhotelsandresorts": {
+  "checked": "2026-12-23T17:08:34Z",
+  "name": "iCheck inn Hotels and Resorts",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.icheckinnhotelsandresorts.com.au 0",
+   "icheckinnhotelsandresorts.com.au 0",
+   "www.icheckinnhotelsandresorts.com 0",
+   "icheckinnhotelsandresorts.com 0",
+   "www.icheck-inn-hotels-and-resorts.com.au 0",
+   "icheck-inn-hotels-and-resorts.com.au 0",
+   "www.icheck-inn-hotels-and-resorts.com 0",
+   "icheck-inn-hotels-and-resorts.com 0",
+   "www.icheckinnhotelsand.com.au 0",
+   "icheckinnhotelsand.com.au 0",
+   "www.icheckinnhotelsand.com 0",
+   "icheckinnhotelsand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "idcom": {
+  "checked": "2026-12-23T17:08:36Z",
+  "name": "IDCOM \u827e\u9054\u5eb7",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.idcom.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "ideal": {
+  "checked": "2026-12-23T17:08:43Z",
+  "name": "i + Deal \u5275\u800c\u6709\u610f",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ideal.com 530",
+   "www.i-deal.com 0",
+   "i-deal.com 0"
+  ],
+  "why": "no site found"
  },
  "idealofsweden": {
   "checked": "2026-12-21T14:22:27Z",
@@ -49379,6 +50333,72 @@
    "www.idealofsweden.com.au 200"
   ]
  },
+ "ideliving": {
+  "checked": "2026-12-23T17:08:51Z",
+  "name": "\u4f0a\u5fb7\u751f\u6d3b Id\u00e9e Living",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ideliving.com 0",
+   "ideliving.com 0",
+   "www.id-e-living.com 0",
+   "id-e-living.com 0"
+  ],
+  "why": "no site found"
+ },
+ "idratherbewithmydog": {
+  "checked": "2026-12-23T17:09:04Z",
+  "name": "I'd Rather Be With My Dog",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.idratherbewithmydog.com 0",
+   "idratherbewithmydog.com 0",
+   "www.i-d-rather-be-with-my-dog.com 0",
+   "i-d-rather-be-with-my-dog.com 0",
+   "www.idratherbewithmy.com 0",
+   "idratherbewithmy.com 0"
+  ],
+  "why": "no site found"
+ },
+ "idshield": {
+  "checked": "2026-12-23T17:09:09Z",
+  "domain": "www.idshield.com",
+  "name": "IDShield",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.idshield.com 200"
+  ],
+  "why": "no icon"
+ },
+ "iflyaustralia": {
+  "checked": "2026-12-23T17:09:18Z",
+  "domain": "ifly.com.au",
+  "file": "iflyaustralia.png",
+  "name": "iFLY Australia",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ifly.com.au 200"
+  ]
+ },
+ "iflyindoorskydiving": {
+  "checked": "2026-12-23T17:09:35Z",
+  "name": "iFLY Indoor Skydiving",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.iflyindoorskydiving.com 0",
+   "iflyindoorskydiving.com 0",
+   "www.ifly-indoor-skydiving.com 0",
+   "ifly-indoor-skydiving.com 0",
+   "www.iflyindoor.com 0",
+   "iflyindoor.com 0"
+  ],
+  "why": "no site found"
+ },
  "igarden": {
   "checked": "2026-12-21T14:22:34Z",
   "name": "iGarden",
@@ -49388,6 +50408,18 @@
    "www.igarden.com.au 404"
   ],
   "why": "store site answered 404"
+ },
+ "igift": {
+  "checked": "2026-12-23T17:09:41Z",
+  "domain": "igift.com",
+  "file": "igift.png",
+  "name": "iGift \u611b\u79ae\u7269",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.igift.com 200"
+  ]
  },
  "igloocoolers": {
   "checked": "2026-12-21T22:48:03Z",
@@ -49403,6 +50435,22 @@
   ],
   "why": "no site found"
  },
+ "ignatiuspress": {
+  "checked": "2026-12-23T17:09:55Z",
+  "domain": "ignatius.com",
+  "file": "ignatiuspress.ico",
+  "name": "Ignatius Press",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ignatiuspress.com 0",
+   "ignatiuspress.com 0",
+   "www.ignatius-press.com 0",
+   "ignatius-press.com 0",
+   "www.ignatius.com 200"
+  ]
+ },
  "iherb": {
   "checked": "2026-12-21T01:35:17Z",
   "name": "iHerb",
@@ -49416,6 +50464,34 @@
    "iherb.nz 0"
   ],
   "why": "store site refused"
+ },
+ "iherbcom": {
+  "checked": "2026-12-23T17:09:55Z",
+  "name": "\uc544\uc774\ud5c8\ube0c (iHerb.com)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "ihergo": {
+  "checked": "2026-12-23T17:09:56Z",
+  "name": "\u611b\u5408\u8cfc ihergo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ihergo.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "ihero": {
+  "checked": "2026-12-23T17:09:59Z",
+  "name": "iHero",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ihero.com 404"
+  ],
+  "why": "no site found"
  },
  "ihg": {
   "checked": "2026-12-21T14:22:34Z",
@@ -49442,6 +50518,93 @@
    "www.ihoverboard.com.au 0",
    "ihoverboard.com.au 0",
    "www.ihoverboard.com 200"
+  ]
+ },
+ "ijmal": {
+  "checked": "2026-12-23T17:10:04Z",
+  "name": "IJMAL",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ijmal.com 0",
+   "ijmal.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ikea": {
+  "checked": "2026-12-23T17:10:06Z",
+  "name": "IKEA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ikea.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "ikonick": {
+  "checked": "2026-12-23T17:10:11Z",
+  "domain": "ikonick.com",
+  "file": "ikonick.png",
+  "name": "IKONICK",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ikonick.com 200"
+  ]
+ },
+ "ilashmalaysia": {
+  "checked": "2026-12-23T17:10:22Z",
+  "name": "ILASH Malaysia",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ilashmalaysia.com 0",
+   "ilashmalaysia.com 0",
+   "www.ilash-malaysia.com 0",
+   "ilash-malaysia.com 0",
+   "www.ilash.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "ilashsingapore": {
+  "checked": "2026-12-23T17:10:32Z",
+  "name": "iLASH Singapore",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ilash.com.sg 0",
+   "ilash.com.sg 0",
+   "www.ilash.sg 0",
+   "ilash.sg 0",
+   "www.ilash.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "illamasqua": {
+  "checked": "2026-12-23T17:10:35Z",
+  "name": "Illamasqua",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.illamasqua.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "illanocte": {
+  "checked": "2026-12-23T17:10:49Z",
+  "domain": "illanocte.com",
+  "file": "illanocte.jpg",
+  "name": "ILLA NOCTE",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.illanocte.com.sg 0",
+   "illanocte.com.sg 0",
+   "www.illanocte.sg 0",
+   "illanocte.sg 0",
+   "www.illanocte.com 200"
   ]
  },
  "illesteva": {
@@ -49487,6 +50650,51 @@
    "www.ilona.com 200"
   ]
  },
+ "ilovedooney": {
+  "checked": "2026-12-23T17:10:53Z",
+  "domain": "www.ilovedooney.com",
+  "file": "ilovedooney.png",
+  "name": "I Love Dooney",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ilovedooney.com 200"
+  ]
+ },
+ "ilovelinen": {
+  "checked": "2026-12-23T17:10:57Z",
+  "domain": "www.ilovelinen.com.au",
+  "file": "ilovelinen.png",
+  "name": "I Love Linen",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ilovelinen.com.au 200"
+  ]
+ },
+ "ilovesciencestorecom": {
+  "checked": "2026-12-23T17:11:32Z",
+  "name": "ILoveScienceStore.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ilovesciencestore.com robots",
+   "www.ilovesciencestorecom.co.nz 0",
+   "ilovesciencestorecom.co.nz 0",
+   "www.ilovesciencestorecom.com 0",
+   "ilovesciencestorecom.com 0",
+   "www.ilovesciencestorecom.nz 0",
+   "ilovesciencestorecom.nz 0",
+   "www.ilovesciencestore-com.co.nz 0",
+   "ilovesciencestore-com.co.nz 0",
+   "www.ilovesciencestore-com.com 0",
+   "ilovesciencestore-com.com 0",
+   "www.ilovesciencestore-com.nz 0"
+  ],
+  "why": "store site refused"
+ },
  "imageskincare": {
   "checked": "2026-12-21T14:22:59Z",
   "domain": "imageskincare.com",
@@ -49498,6 +50706,21 @@
   "tried": [
    "www.imageskincare.com 200"
   ]
+ },
+ "imala": {
+  "checked": "2026-12-23T17:12:17Z",
+  "name": "IMALA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.imala.com.sg 0",
+   "imala.com.sg 0",
+   "www.imala.sg 0",
+   "imala.sg 0",
+   "www.imala.com 0",
+   "imala.com 0"
+  ],
+  "why": "no site found"
  },
  "imbibe": {
   "checked": "2026-12-21T04:24:15Z",
