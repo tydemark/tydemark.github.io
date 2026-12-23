@@ -50737,6 +50737,37 @@
   ],
   "why": "no site found"
  },
+ "imeime": {
+  "checked": "2026-12-23T17:52:19Z",
+  "name": "imeime",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.imeime.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "imhomestylist": {
+  "checked": "2026-12-23T17:52:24Z",
+  "name": "imhomestylist",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.imhomestylist.com 0",
+   "imhomestylist.com 0"
+  ],
+  "why": "no site found"
+ },
+ "imilab": {
+  "checked": "2026-12-23T17:52:28Z",
+  "name": "IMILAB",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.imilab.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "imobie": {
   "checked": "2026-12-21T22:48:29Z",
   "domain": "www.imobie.com",
@@ -50747,6 +50778,174 @@
   "status": "ok",
   "tried": [
    "www.imobie.com 200"
+  ]
+ },
+ "imou": {
+  "checked": "2026-12-23T17:52:34Z",
+  "domain": "www.imou.com",
+  "name": "Imou",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.imou.com 200"
+  ],
+  "why": "no icon"
+ },
+ "impactsupplements": {
+  "checked": "2026-12-23T17:52:45Z",
+  "domain": "impact-supplements.com",
+  "file": "impactsupplements.jpg",
+  "name": "Impact Supplements",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.impactsupplements.com 0",
+   "impactsupplements.com 0",
+   "www.impact-supplements.com 200"
+  ]
+ },
+ "impericon": {
+  "checked": "2026-12-23T17:52:50Z",
+  "domain": "www.impericon.com",
+  "file": "impericon.jpg",
+  "name": "Impericon",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.impericon.com 200"
+  ]
+ },
+ "impi": {
+  "checked": "2026-12-23T17:52:55Z",
+  "name": "IMPI",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.impi.com 0",
+   "impi.com 0"
+  ],
+  "why": "no site found"
+ },
+ "impressivesmile": {
+  "checked": "2026-12-23T17:53:02Z",
+  "domain": "impressivesmile.com",
+  "file": "impressivesmile.jpg",
+  "name": "Impressive Smile",
+  "px": 729,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.impressivesmile.com 200"
+  ]
+ },
+ "impressmanicure": {
+  "checked": "2026-12-23T17:53:12Z",
+  "name": "imPRESS Manicure",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.impressmanicure.com 200 other",
+   "www.impress-manicure.com 0",
+   "impress-manicure.com 0",
+   "www.impress.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "impromptugourmet": {
+  "checked": "2026-12-23T17:53:24Z",
+  "name": "Impromptu Gourmet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.impromptugourmet.com 200 other",
+   "www.impromptu-gourmet.com 0",
+   "impromptu-gourmet.com 0",
+   "www.impromptu.com 0",
+   "impromptu.com 0"
+  ],
+  "why": "no site found"
+ },
+ "imusic": {
+  "checked": "2026-12-23T17:53:29Z",
+  "name": "iMusic",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.imusic.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "imvi": {
+  "checked": "2026-12-23T17:54:06Z",
+  "name": "imvi",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.imvi.com 0",
+   "imvi.com 0"
+  ],
+  "why": "no site found"
+ },
+ "imyfone": {
+  "checked": "2026-12-23T17:54:10Z",
+  "domain": "www.imyfone.com",
+  "file": "imyfone.ico",
+  "name": "iMyFone",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.imyfone.com 200"
+  ]
+ },
+ "inarijewellery": {
+  "checked": "2026-12-23T17:54:14Z",
+  "domain": "www.inarijewellery.com",
+  "file": "inarijewellery.png",
+  "name": "Inari Jewellery",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.inarijewellery.com 200"
+  ]
+ },
+ "inateck": {
+  "checked": "2026-12-23T17:54:20Z",
+  "domain": "inateck.com",
+  "file": "inateck.jpg",
+  "name": "inateck",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.inateck.com 200"
+  ]
+ },
+ "incase": {
+  "checked": "2026-12-23T17:54:23Z",
+  "domain": "www.incase.com",
+  "file": "incase.png",
+  "name": "Incase",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.incase.com 200"
+  ]
+ },
+ "inchbug": {
+  "checked": "2026-12-23T17:54:27Z",
+  "domain": "www.inchbug.com",
+  "file": "inchbug.png",
+  "name": "Inchbug",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.inchbug.com 200"
   ]
  },
  "incipio": {
@@ -50761,6 +50960,51 @@
    "www.incipio.com 200"
   ]
  },
+ "incogni": {
+  "checked": "2026-12-23T17:54:32Z",
+  "domain": "incogni.com",
+  "file": "incogni.ico",
+  "name": "Incogni",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.incogni.com 200"
+  ]
+ },
+ "incomeinsurance": {
+  "checked": "2026-12-23T17:56:12Z",
+  "domain": "www.income.com.sg",
+  "file": "incomeinsurance.webp",
+  "name": "Income Insurance",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.incomeinsurance.com.sg 0",
+   "incomeinsurance.com.sg 0",
+   "www.incomeinsurance.sg 0",
+   "incomeinsurance.sg 0",
+   "www.incomeinsurance.com 200 other",
+   "www.income-insurance.com.sg 0",
+   "income-insurance.com.sg 0",
+   "www.income-insurance.sg 0",
+   "income-insurance.sg 0",
+   "www.income-insurance.com 200 other",
+   "www.income.com.sg 200"
+  ]
+ },
+ "incommonbeauty": {
+  "checked": "2026-12-23T17:56:16Z",
+  "domain": "www.incommonbeauty.com",
+  "file": "incommonbeauty.png",
+  "name": "IN COMMON Beauty",
+  "px": 19,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.incommonbeauty.com 200"
+  ]
+ },
  "indeed": {
   "checked": "2026-12-21T17:54:13Z",
   "name": "Indeed",
@@ -50770,6 +51014,45 @@
    "www.indeed.com.au 403"
   ],
   "why": "store site answered 403"
+ },
+ "indeedforemployers": {
+  "checked": "2026-12-23T17:56:29Z",
+  "name": "indeed for employers",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.indeedforemployers.com 0",
+   "indeedforemployers.com 0",
+   "www.indeed-for-employers.com 0",
+   "indeed-for-employers.com 0",
+   "www.indeedfor.com 0",
+   "indeedfor.com 0"
+  ],
+  "why": "no site found"
+ },
+ "independentreserve": {
+  "checked": "2026-12-23T17:56:38Z",
+  "domain": "www.independentreserve.com:443",
+  "file": "independentreserve.png",
+  "name": "Independent Reserve",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.independentreserve.com.au 200"
+  ]
+ },
+ "indicaid": {
+  "checked": "2026-12-23T17:56:42Z",
+  "domain": "www.indicaid.com",
+  "file": "indicaid.png",
+  "name": "INDICAID\u2122 \u59a5\u6790\u2122",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.indicaid.com 200"
+  ]
  },
  "indochino": {
   "checked": "2026-12-21T22:48:33Z",
@@ -50781,6 +51064,82 @@
   "status": "ok",
   "tried": [
    "www.indochino.com 200"
+  ]
+ },
+ "indoortrend": {
+  "checked": "2026-12-23T17:56:47Z",
+  "domain": "www.indoortrend.com",
+  "file": "indoortrend.png",
+  "name": "Indoortrend",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.indoortrend.com 200"
+  ]
+ },
+ "indosole": {
+  "checked": "2026-12-23T17:56:54Z",
+  "domain": "indosole.com.sg",
+  "file": "indosole.png",
+  "name": "Indosole",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.indosole.com.sg 200"
+  ]
+ },
+ "indotrickscooter": {
+  "checked": "2026-12-23T17:57:05Z",
+  "domain": "indotrickscooter.com",
+  "file": "indotrickscooter.jpg",
+  "name": "INDO Trick Scooter",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.indotrickscooter.co.nz 0",
+   "indotrickscooter.co.nz 0",
+   "www.indotrickscooter.com 200"
+  ]
+ },
+ "inessence": {
+  "checked": "2026-12-23T17:57:10Z",
+  "domain": "www.inessence.com.au",
+  "file": "inessence.png",
+  "name": "In Essence",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.inessence.com.au 200"
+  ]
+ },
+ "inewsuk": {
+  "checked": "2026-12-23T17:57:21Z",
+  "name": "iNews UK",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.inewsuk.com 0",
+   "inewsuk.com 0",
+   "www.inews-uk.com 0",
+   "inews-uk.com 0",
+   "www.inews.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "infantino": {
+  "checked": "2026-12-23T17:57:27Z",
+  "domain": "infantino.com.sg",
+  "file": "infantino.jpg",
+  "name": "Infantino",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.infantino.com.sg 200"
   ]
  },
  "infinitealoe": {
@@ -50795,6 +51154,97 @@
    "www.infinitealoe.com 200"
   ]
  },
+ "infinitylab": {
+  "checked": "2026-12-23T17:57:39Z",
+  "name": "Infinity Lab",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.infinitylab.com 403",
+   "www.infinity-lab.com 0",
+   "infinity-lab.com 0",
+   "www.infinity.com 0",
+   "infinity.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "infitnityfitness": {
+  "checked": "2026-12-23T17:58:09Z",
+  "domain": "infitnity-fitness.com",
+  "file": "infitnityfitness.png",
+  "name": "Infitnity Fitness",
+  "px": 322,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.infitnityfitness.com.sg 0",
+   "infitnityfitness.com.sg 0",
+   "www.infitnityfitness.sg 0",
+   "infitnityfitness.sg 0",
+   "www.infitnityfitness.com 0",
+   "infitnityfitness.com 0",
+   "www.infitnity-fitness.com.sg 0",
+   "infitnity-fitness.com.sg 0",
+   "www.infitnity-fitness.sg 0",
+   "infitnity-fitness.sg 0",
+   "www.infitnity-fitness.com 200"
+  ]
+ },
+ "informaonline": {
+  "checked": "2026-12-23T17:58:10Z",
+  "name": "Informa Online",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.informa.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "informit": {
+  "checked": "2026-12-23T17:58:16Z",
+  "domain": "www.informit.com",
+  "file": "informit.png",
+  "name": "InformIT",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.informit.com 200"
+  ]
+ },
+ "ingeniaholidayparks": {
+  "checked": "2026-12-23T17:58:42Z",
+  "name": "Ingenia Holiday Parks",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ingeniaholidayparks.com.au 0",
+   "ingeniaholidayparks.com.au 0",
+   "www.ingeniaholidayparks.com 0",
+   "ingeniaholidayparks.com 0",
+   "www.ingenia-holiday-parks.com.au 0",
+   "ingenia-holiday-parks.com.au 0",
+   "www.ingenia-holiday-parks.com 0",
+   "ingenia-holiday-parks.com 0",
+   "www.ingeniaholiday.com.au 0",
+   "ingeniaholiday.com.au 0",
+   "www.ingeniaholiday.com 0",
+   "ingeniaholiday.com 0"
+  ],
+  "why": "no site found"
+ },
+ "inhanna": {
+  "checked": "2026-12-23T17:58:49Z",
+  "domain": "inhanna.com.my",
+  "file": "inhanna.jpg",
+  "name": "Inhanna",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.inhanna.com 200"
+  ]
+ },
  "inikaorganic": {
   "checked": "2026-12-21T04:24:20Z",
   "domain": "nz.inikaorganic.com",
@@ -50806,6 +51256,104 @@
   "tried": [
    "www.inikaorganic.co.nz 200"
   ]
+ },
+ "initialfashion": {
+  "checked": "2026-12-23T17:58:59Z",
+  "name": "INITIAL Fashion",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.initialfashion.com 200 other",
+   "www.initial-fashion.com 0",
+   "initial-fashion.com 0",
+   "www.initial.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "ink4less": {
+  "checked": "2026-12-23T17:59:08Z",
+  "domain": "ink4less.com",
+  "file": "ink4less.ico",
+  "name": "Ink4Less",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ink4less.com 200"
+  ]
+ },
+ "inkcartridgescom": {
+  "checked": "2026-12-23T17:59:20Z",
+  "name": "InkCartridges.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.inkcartridges.com 200 other",
+   "www.inkcartridgescom.com 0",
+   "inkcartridgescom.com 0",
+   "www.inkcartridges-com.com 0",
+   "inkcartridges-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "inkclub": {
+  "checked": "2026-12-23T17:59:25Z",
+  "domain": "www.inkclub.com",
+  "file": "inkclub.png",
+  "name": "inkClub",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.inkclub.com 200"
+  ]
+ },
+ "inkesale": {
+  "checked": "2026-12-23T17:59:30Z",
+  "domain": "www.inkesale.com",
+  "file": "inkesale.gif",
+  "name": "InkEsale",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.inkesale.com 200"
+  ]
+ },
+ "inkgarden": {
+  "checked": "2026-12-23T18:00:08Z",
+  "name": "Ink Garden",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.inkgarden.com 0",
+   "inkgarden.com 0",
+   "www.ink-garden.com 404"
+  ],
+  "why": "no site found"
+ },
+ "inkspot": {
+  "checked": "2026-12-23T18:01:40Z",
+  "name": "Inkspot",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.inkspot.com.au 0",
+   "inkspot.com.au 0",
+   "www.inkspot.com 0",
+   "inkspot.com 0"
+  ],
+  "why": "no site found"
+ },
+ "inkstation": {
+  "checked": "2026-12-23T18:01:42Z",
+  "name": "Ink Station",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.inkstation.com.au robots"
+  ],
+  "why": "store site closed to robots"
  },
  "inmo": {
   "checked": "2026-12-21T04:24:28Z",
@@ -50820,6 +51368,52 @@
    "inmo.co.nz 0",
    "www.inmo.com 200"
   ]
+ },
+ "inmotion": {
+  "checked": "2026-12-23T18:01:46Z",
+  "name": "INMOTION",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.inmotion.com 0",
+   "inmotion.com 0"
+  ],
+  "why": "no site found"
+ },
+ "innaico": {
+  "checked": "2026-12-23T18:01:50Z",
+  "domain": "www.innaiandco.com",
+  "file": "innaico.png",
+  "name": "Innai & Co",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.innaiandco.com 200"
+  ]
+ },
+ "innermost": {
+  "checked": "2026-12-23T18:01:57Z",
+  "domain": "innermost.com",
+  "file": "innermost.png",
+  "name": "Innermost",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.innermost.com 200"
+  ]
+ },
+ "innerstatement": {
+  "checked": "2026-12-23T18:02:03Z",
+  "domain": "innerstatement.com.sg",
+  "name": "Inner Statement",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.innerstatement.com.sg 200"
+  ],
+  "why": "no icon"
  },
  "innisfree": {
   "checked": "2026-12-21T14:23:30Z",
@@ -50836,6 +51430,101 @@
    "innisfree.sg 0",
    "www.innisfree.com 200"
   ]
+ },
+ "innovativeeyewear": {
+  "checked": "2026-12-23T18:02:16Z",
+  "domain": "www.innovative-eyewear.de",
+  "file": "innovativeeyewear.png",
+  "name": "Innovative Eyewear",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.innovativeeyewear.com 200 other",
+   "www.innovative-eyewear.com 200"
+  ]
+ },
+ "innovetpetproducts": {
+  "checked": "2026-12-23T18:02:28Z",
+  "domain": "www.innovetpet.com",
+  "file": "innovetpetproducts.png",
+  "name": "Innovet Pet Products",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.innovetpetproducts.com 0",
+   "innovetpetproducts.com 0",
+   "www.innovet-pet-products.com 0",
+   "innovet-pet-products.com 0",
+   "www.innovetpet.com 200"
+  ]
+ },
+ "innovv": {
+  "checked": "2026-12-23T18:02:33Z",
+  "domain": "innovv.com",
+  "file": "innovv.png",
+  "name": "INNOVV",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.innovv.com 200"
+  ]
+ },
+ "innoxa": {
+  "checked": "2026-12-23T18:02:39Z",
+  "domain": "innoxa.com.au",
+  "file": "innoxa.png",
+  "name": "Innoxa",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.innoxa.com.au 200"
+  ]
+ },
+ "inoki": {
+  "checked": "2026-12-23T18:02:42Z",
+  "name": "inoki",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.inoki.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "inovi": {
+  "checked": "2026-12-23T18:02:44Z",
+  "name": "Inovi",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.inovi.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "insangpari": {
+  "checked": "2026-12-23T18:02:48Z",
+  "name": "Insangpari",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.insangpari.com 0",
+   "insangpari.com 0"
+  ],
+  "why": "no site found"
+ },
+ "inshared": {
+  "checked": "2026-12-23T18:02:54Z",
+  "name": "InShared",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.inshared.com 0",
+   "inshared.com 0"
+  ],
+  "why": "no site found"
  },
  "inspiringvacations": {
   "checked": "2026-12-21T04:25:31Z",
@@ -50859,6 +51548,18 @@
   ],
   "why": "no icon"
  },
+ "insplanet": {
+  "checked": "2026-12-23T18:02:58Z",
+  "domain": "www.insplanet.com",
+  "file": "insplanet.png",
+  "name": "Insplanet",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.insplanet.com 200"
+  ]
+ },
  "insta360": {
   "checked": "2026-12-20T22:00:59Z",
   "domain": "www.insta360.com",
@@ -50867,6 +51568,17 @@
   "px": 96,
   "rule": 2,
   "status": "ok"
+ },
+ "instabank": {
+  "checked": "2026-12-23T18:03:03Z",
+  "name": "Instabank",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.instabank.com 0",
+   "instabank.com 0"
+  ],
+  "why": "no site found"
  },
  "instacart": {
   "checked": "2026-12-21T14:23:32Z",
@@ -50877,6 +51589,160 @@
    "www.instacart.com robots"
   ],
   "why": "store site refused"
+ },
+ "instantpot": {
+  "checked": "2026-12-23T18:03:08Z",
+  "domain": "www.instantpot.com.sg",
+  "file": "instantpot.ico",
+  "name": "Instant Pot",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.instantpot.com.sg 200"
+  ]
+ },
+ "instaslim": {
+  "checked": "2026-12-23T18:03:13Z",
+  "domain": "instaslim.com",
+  "file": "instaslim.jpg",
+  "name": "Insta Slim",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.instaslim.com 200"
+  ]
+ },
+ "insteestore": {
+  "checked": "2026-12-23T18:03:16Z",
+  "name": "Instee Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.instee.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "insureandgotravelinsurance": {
+  "checked": "2026-12-23T18:03:42Z",
+  "name": "InsureandGo Travel Insurance",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.insureandgotravelinsurance.com.au 0",
+   "insureandgotravelinsurance.com.au 0",
+   "www.insureandgotravelinsurance.com 0",
+   "insureandgotravelinsurance.com 0",
+   "www.insureandgo-travel-insurance.com.au 0",
+   "insureandgo-travel-insurance.com.au 0",
+   "www.insureandgo-travel-insurance.com 0",
+   "insureandgo-travel-insurance.com 0",
+   "www.insureandgotravel.com.au 0",
+   "insureandgotravel.com.au 0",
+   "www.insureandgotravel.com 0",
+   "insureandgotravel.com 0"
+  ],
+  "why": "no site found"
+ },
+ "insurello": {
+  "checked": "2026-12-23T18:04:03Z",
+  "name": "Insurello",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.insurello.com 0",
+   "insurello.com 0"
+  ],
+  "why": "no site found"
+ },
+ "insuremytrip": {
+  "checked": "2026-12-23T18:04:09Z",
+  "domain": "www.insuremytrip.com",
+  "file": "insuremytrip.png",
+  "name": "InsureMyTrip",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.insuremytrip.com 200"
+  ]
+ },
+ "insurverse": {
+  "checked": "2026-12-23T18:04:12Z",
+  "name": "Insurverse",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.insurverse.com 404"
+  ],
+  "why": "no site found"
+ },
+ "integrityproducts": {
+  "checked": "2026-12-23T18:04:24Z",
+  "domain": "integrity-products.com",
+  "file": "integrityproducts.png",
+  "name": "Integrity Products",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.integrityproducts.com 0",
+   "integrityproducts.com 0",
+   "www.integrity-products.com 200"
+  ]
+ },
+ "intellectiaai": {
+  "checked": "2026-12-23T18:04:39Z",
+  "name": "Intellectia.AI",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.intellectiaai.com 0",
+   "intellectiaai.com robots",
+   "www.intellectia-ai.com 0",
+   "intellectia-ai.com 0",
+   "www.intellectia.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "intercontinentalhotels": {
+  "checked": "2026-12-23T18:06:21Z",
+  "domain": "www.intercontinental.com",
+  "file": "intercontinentalhotels.png",
+  "name": "InterContinental Hotels",
+  "px": 160,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.intercontinentalhotels.co.nz 0",
+   "intercontinentalhotels.co.nz 0",
+   "www.intercontinentalhotels.com 0",
+   "intercontinentalhotels.com 0",
+   "www.intercontinentalhotels.nz 0",
+   "intercontinentalhotels.nz 0",
+   "www.intercontinental-hotels.co.nz 0",
+   "intercontinental-hotels.co.nz 0",
+   "www.intercontinental-hotels.com 0",
+   "intercontinental-hotels.com 0",
+   "www.intercontinental-hotels.nz 0",
+   "intercontinental-hotels.nz 0"
+  ]
+ },
+ "intercontinentalhotelsgroup": {
+  "checked": "2026-12-23T18:07:51Z",
+  "name": "InterContinental Hotels Group",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.intercontinentalhotelsgroup.com 0",
+   "intercontinentalhotelsgroup.com 0",
+   "www.intercontinental-hotels-group.com 0",
+   "intercontinental-hotels-group.com 0",
+   "www.intercontinentalhotels.com 0",
+   "intercontinentalhotels.com 0"
+  ],
+  "why": "no site found"
  },
  "interflora": {
   "checked": "2026-12-20T14:55:05Z",
