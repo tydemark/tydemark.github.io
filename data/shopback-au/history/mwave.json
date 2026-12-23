@@ -7,5 +7,49 @@
    "value": 0.6
   },
   "to": "2026-12-21T23:56:07Z"
+ },
+ {
+  "from": "2026-12-23T02:39:49Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 14.0
+  },
+  "tiers": [
+   {
+    "label": "Selected SKUs (Refer T&Cs)",
+    "rate": {
+     "unit": "%",
+     "value": 14.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Selected SKUs (Refer T&Cs)",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Others",
+    "rate": {
+     "unit": "%",
+     "value": 0.7
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.6
+    }
+   }
+  ],
+  "to": "2026-12-23T02:39:49Z"
  }
 ]
