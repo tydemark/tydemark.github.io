@@ -35039,6 +35039,18 @@
    "www.eye-oo.com 200"
   ]
  },
+ "eyerepublic": {
+  "checked": "2026-12-23T04:58:45Z",
+  "name": "EYE Republic",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.eyerepublic.com 200 other",
+   "www.eye-republic.com 0",
+   "eye-republic.com 0"
+  ],
+  "why": "no site found"
+ },
  "eyewearindex": {
   "checked": "2026-12-21T03:49:10Z",
   "name": "Eyewear Index",
@@ -35060,6 +35072,26 @@
   ],
   "why": "store site closed to robots"
  },
+ "eyoumall": {
+  "checked": "2026-12-23T04:58:45Z",
+  "name": "\uc774\uc720\ubab0 (Eyoumall)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "ezcater": {
+  "checked": "2026-12-23T04:58:50Z",
+  "domain": "www.ezcater.com",
+  "file": "ezcater.ico",
+  "name": "ezCater",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ezcater.com 200"
+  ]
+ },
  "ezcontacts": {
   "checked": "2026-12-21T16:57:29Z",
   "domain": "www.ezcontacts.com",
@@ -35072,6 +35104,27 @@
    "www.ezcontacts.com 200"
   ]
  },
+ "ezpz": {
+  "checked": "2026-12-23T04:59:34Z",
+  "name": "ezpz",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ezpz.com 0",
+   "ezpz.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ezshoot": {
+  "checked": "2026-12-23T04:59:35Z",
+  "name": "EZShoot",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ezshoot.com robots"
+  ],
+  "why": "store site refused"
+ },
  "eztaxreturn": {
   "checked": "2026-12-21T16:57:33Z",
   "domain": "www.eztaxreturn.com",
@@ -35083,6 +35136,26 @@
    "www.eztaxreturn.com 200"
   ]
  },
+ "eztravel": {
+  "checked": "2026-12-23T04:59:35Z",
+  "name": "\u6613\u904a\u7db2 (ezTravel)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "ezup": {
+  "checked": "2026-12-23T04:59:40Z",
+  "domain": "www.ezup.com",
+  "file": "ezup.png",
+  "name": "E-Z UP",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ezup.com 200"
+  ]
+ },
  "f1store": {
   "checked": "2026-12-21T13:20:43Z",
   "name": "F1 Store",
@@ -35090,6 +35163,53 @@
   "status": "none",
   "tried": [],
   "why": "short name"
+ },
+ "faarskinn": {
+  "checked": "2026-12-23T04:59:44Z",
+  "name": "Faarskinn",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.faarskinn.com 0",
+   "faarskinn.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fabcbd": {
+  "checked": "2026-12-23T04:59:49Z",
+  "domain": "fabcbd.com",
+  "file": "fabcbd.png",
+  "name": "FAB CBD",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fabcbd.com 200"
+  ]
+ },
+ "fabfitfun": {
+  "checked": "2026-12-23T04:59:54Z",
+  "domain": "fabfitfun.com",
+  "file": "fabfitfun.ico",
+  "name": "FabFitFun",
+  "px": 128,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fabfitfun.com 200"
+  ]
+ },
+ "fableengland": {
+  "checked": "2026-12-23T04:59:59Z",
+  "domain": "www.fableengland.com",
+  "file": "fableengland.png",
+  "name": "Fable England",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fableengland.com 200"
+  ]
  },
  "fabletics": {
   "checked": "2026-12-21T13:20:45Z",
@@ -35100,6 +35220,34 @@
    "www.fabletics.com 403"
   ],
   "why": "store site refused"
+ },
+ "faboutlet": {
+  "checked": "2026-12-23T05:00:06Z",
+  "name": "FAB OUTLET",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.faboutlet.com 403",
+   "www.fab-outlet.com 0",
+   "fab-outlet.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "fabrikwarisan": {
+  "checked": "2026-12-23T05:00:19Z",
+  "domain": "fabrik.com",
+  "file": "fabrikwarisan.png",
+  "name": "Fabrik Warisan",
+  "px": 300,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fabrikwarisan.com 0",
+   "fabrikwarisan.com 0",
+   "www.fabrik-warisan.com 0",
+   "fabrik-warisan.com 0",
+   "www.fabrik.com 200"
+  ]
  },
  "fabrique": {
   "checked": "2026-12-21T03:49:22Z",
@@ -35148,6 +35296,303 @@
    "www.factor.com 200"
   ]
  },
+ "factorie": {
+  "checked": "2026-12-23T05:00:27Z",
+  "domain": "factorie.com.au",
+  "file": "factorie.ico",
+  "name": "Factorie",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.factorie.com.au 200"
+  ]
+ },
+ "factormeals": {
+  "checked": "2026-12-23T05:01:10Z",
+  "domain": "atmholdings.com",
+  "file": "factormeals.png",
+  "name": "Factor Meals",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.factormeals.com 200 other",
+   "www.factor-meals.com 0",
+   "factor-meals.com 0",
+   "www.factor.com 200"
+  ]
+ },
+ "factorydirectfilters": {
+  "checked": "2026-12-23T05:01:13Z",
+  "domain": "www.factorydirectfilters.com",
+  "file": "factorydirectfilters.png",
+  "name": "Factory Direct Filters",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.factorydirectfilters.com 200"
+  ]
+ },
+ "factoryoutletstorecom": {
+  "checked": "2026-12-23T05:01:58Z",
+  "name": "FactoryOutletStore.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.factoryoutletstore.com 0",
+   "factoryoutletstore.com 0",
+   "www.factoryoutletstorecom.com 0",
+   "factoryoutletstorecom.com 0",
+   "www.factoryoutletstore-com.com 0",
+   "factoryoutletstore-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "faherty": {
+  "checked": "2026-12-23T05:02:04Z",
+  "domain": "fahertybrand.com",
+  "file": "faherty.png",
+  "name": "Faherty",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.faherty.com 200"
+  ]
+ },
+ "fahlo": {
+  "checked": "2026-12-23T05:02:16Z",
+  "name": "Fahlo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fahlo.com 0",
+   "fahlo.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fahrradhelm": {
+  "checked": "2026-12-23T05:02:18Z",
+  "name": "Fahrradhelm",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fahrradhelm.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "fahrradsale": {
+  "checked": "2026-12-23T05:02:26Z",
+  "domain": "www.fahrradsale.com",
+  "file": "fahrradsale.png",
+  "name": "Fahrrad-Sale",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fahrradsale.com 200"
+  ]
+ },
+ "fairebelle": {
+  "checked": "2026-12-23T05:02:42Z",
+  "domain": "www.fairebelle.com",
+  "file": "fairebelle.ico",
+  "name": "Fairebelle",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fairebelle.com.sg 0",
+   "fairebelle.com.sg 0",
+   "www.fairebelle.sg 0",
+   "fairebelle.sg 0",
+   "www.fairebelle.com 200"
+  ]
+ },
+ "fairecollective": {
+  "checked": "2026-12-23T05:02:55Z",
+  "domain": "fairecollective.com",
+  "file": "fairecollective.png",
+  "name": "Faire Collective",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fairecollective.com.sg 0",
+   "fairecollective.com.sg 0",
+   "www.fairecollective.sg 0",
+   "fairecollective.sg 0",
+   "www.fairecollective.com 200"
+  ]
+ },
+ "fairfieldinn": {
+  "checked": "2026-12-23T05:03:38Z",
+  "domain": "www.fairfield.com",
+  "file": "fairfieldinn.ico",
+  "name": "Fairfield Inn",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fairfieldinn.com robots",
+   "www.fairfield-inn.com 0",
+   "fairfield-inn.com 0",
+   "www.fairfield.com 200"
+  ]
+ },
+ "fairharbor": {
+  "checked": "2026-12-23T05:04:17Z",
+  "name": "Fair Harbor",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fairharbor.com 0",
+   "fairharbor.com 0",
+   "www.fair-harbor.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "fairmont": {
+  "checked": "2026-12-23T05:04:20Z",
+  "domain": "www.fairmont.com",
+  "file": "fairmont.png",
+  "name": "Fairmont",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fairmont.com 200"
+  ]
+ },
+ "fairnergy": {
+  "checked": "2026-12-23T05:04:25Z",
+  "name": "Fairnergy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fairnergy.com 0",
+   "fairnergy.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fairpriceonline": {
+  "checked": "2026-12-23T05:04:37Z",
+  "name": "FairPrice Online",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fairprice.com.sg 200 other",
+   "www.fairprice.sg 0",
+   "fairprice.sg 0",
+   "www.fairprice.com 0",
+   "fairprice.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fairwaygolfusa": {
+  "checked": "2026-12-23T05:04:43Z",
+  "domain": "www.fairwaygolfusa.com",
+  "name": "Fairway Golf USA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fairwaygolfusa.com 200"
+  ],
+  "why": "no icon"
+ },
+ "fairyseason": {
+  "checked": "2026-12-23T05:04:51Z",
+  "domain": "www.fairyseason.com",
+  "file": "fairyseason.png",
+  "name": "FairySeason",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fairyseason.co.nz 0",
+   "fairyseason.co.nz 0",
+   "www.fairyseason.com 200"
+  ]
+ },
+ "faithfleur": {
+  "checked": "2026-12-23T05:05:01Z",
+  "domain": "www.faith.com",
+  "name": "Faith Fleur",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.faithfleur.com 200 other",
+   "www.faith-fleur.com 0",
+   "faith-fleur.com 0",
+   "www.faith.com 200"
+  ],
+  "why": "no icon"
+ },
+ "faithfull": {
+  "checked": "2026-12-23T05:05:52Z",
+  "name": "Faithfull",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.faithfull.com.au 0",
+   "faithfull.com.au 0",
+   "www.faithfull.com 0",
+   "faithfull.com 0"
+  ],
+  "why": "no site found"
+ },
+ "faithfullthebrand": {
+  "checked": "2026-12-23T05:06:01Z",
+  "domain": "faithfullthebrand.com",
+  "file": "faithfullthebrand.png",
+  "name": "Faithfull The Brand",
+  "px": 128,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.faithfullthebrand.co.nz 0",
+   "faithfullthebrand.co.nz 0",
+   "www.faithfullthebrand.com 200"
+  ]
+ },
+ "faithheartjewelry": {
+  "checked": "2026-12-23T05:06:11Z",
+  "domain": "faithheart-jewelry.com",
+  "file": "faithheartjewelry.png",
+  "name": "Faithheart Jewelry",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.faithheartjewelry.com 0",
+   "faithheartjewelry.com 0",
+   "www.faithheart-jewelry.com 200"
+  ]
+ },
+ "fajters": {
+  "checked": "2026-12-23T05:06:14Z",
+  "name": "Fajters",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fajters.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "falconeri": {
+  "checked": "2026-12-23T05:06:19Z",
+  "domain": "www.falconeri.com",
+  "file": "falconeri.png",
+  "name": "Falconeri",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.falconeri.com 200"
+  ]
+ },
  "falke": {
   "checked": "2026-12-21T14:14:58Z",
   "domain": "www.falke.com",
@@ -35158,6 +35603,72 @@
   "status": "ok",
   "tried": [
    "www.falke.com 200"
+  ]
+ },
+ "falktravel": {
+  "checked": "2026-12-23T05:06:26Z",
+  "name": "Falk Travel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.falktravel.com 403",
+   "www.falk-travel.com 0",
+   "falk-travel.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "falscara": {
+  "checked": "2026-12-23T05:06:29Z",
+  "domain": "www.falscara.com",
+  "file": "falscara.jpg",
+  "name": "Falscara",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.falscara.com 200"
+  ]
+ },
+ "famousamos": {
+  "checked": "2026-12-23T05:06:44Z",
+  "domain": "www.famous-amos.com.sg",
+  "file": "famousamos.png",
+  "name": "Famous Amos",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.famousamos.com.sg 0",
+   "famousamos.com.sg 0",
+   "www.famousamos.sg 0",
+   "famousamos.sg 0",
+   "www.famousamos.com robots",
+   "www.famous-amos.com.sg 200"
+  ]
+ },
+ "famousfootwear": {
+  "checked": "2026-12-23T05:06:52Z",
+  "name": "Famous Footwear",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.famousfootwear.com 403",
+   "www.famous-footwear.com 0",
+   "famous-footwear.com 0",
+   "www.famous.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "famousnutrition": {
+  "checked": "2026-12-23T05:06:57Z",
+  "domain": "famousnutrition.com",
+  "file": "famousnutrition.png",
+  "name": "Famous Nutrition",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.famousnutrition.com.au 200"
   ]
  },
  "famoussmokeshop": {
@@ -35173,6 +35684,29 @@
   ],
   "why": "store site refused"
  },
+ "famsymall": {
+  "checked": "2026-12-23T05:07:01Z",
+  "domain": "www.famsymall.com",
+  "file": "famsymall.png",
+  "name": "FAMSY MALL",
+  "px": 228,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.famsymall.com 200"
+  ]
+ },
+ "fanacouture": {
+  "checked": "2026-12-23T05:07:07Z",
+  "domain": "www.fanacouture.com",
+  "name": "Fana Couture",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fanacouture.com 200"
+  ],
+  "why": "no icon"
+ },
  "fanatical": {
   "checked": "2026-12-21T11:00:02Z",
   "domain": "www.fanatical.com",
@@ -35187,6 +35721,38 @@
    "www.fanatical.com 200"
   ]
  },
+ "fanaticalgaming": {
+  "checked": "2026-12-23T05:07:20Z",
+  "domain": "www.fanatical.com",
+  "file": "fanaticalgaming.ico",
+  "name": "Fanatical Gaming",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fanaticalgaming.com 0",
+   "fanaticalgaming.com 0",
+   "www.fanatical-gaming.com 0",
+   "fanatical-gaming.com 0",
+   "www.fanatical.com 200"
+  ]
+ },
+ "fanaticalsg": {
+  "checked": "2026-12-23T05:07:32Z",
+  "domain": "www.fanatical.com",
+  "file": "fanaticalsg.ico",
+  "name": "Fanatical SG",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fanatical.com.sg 0",
+   "fanatical.com.sg 0",
+   "www.fanatical.sg 0",
+   "fanatical.sg 0",
+   "www.fanatical.com 200"
+  ]
+ },
  "fanatics": {
   "checked": "2026-12-21T13:20:47Z",
   "name": "Fanatics",
@@ -35196,6 +35762,42 @@
    "www.fanatics.com 403"
   ],
   "why": "store site refused"
+ },
+ "fangzih": {
+  "checked": "2026-12-23T05:07:32Z",
+  "name": "\u82b3\u8332\u751f\u6280(Fang Zih)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "fanka": {
+  "checked": "2026-12-23T05:07:37Z",
+  "domain": "www.fanka.com",
+  "file": "fanka.png",
+  "name": "Fanka",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fanka.com 200"
+  ]
+ },
+ "fankaint": {
+  "checked": "2026-12-23T05:07:48Z",
+  "domain": "www.fanka.com",
+  "file": "fankaint.png",
+  "name": "Fanka INT",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fankaint.com 0",
+   "fankaint.com 0",
+   "www.fanka-int.com 0",
+   "fanka-int.com 0",
+   "www.fanka.com 200"
+  ]
  },
  "fansedge": {
   "checked": "2026-12-21T13:20:50Z",
@@ -35207,6 +35809,101 @@
   ],
   "why": "store site refused"
  },
+ "fansidea": {
+  "checked": "2026-12-23T05:07:56Z",
+  "domain": "www.fansidea.com",
+  "file": "fansidea.png",
+  "name": "fansidea",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fansidea.com.au 0",
+   "fansidea.com.au 0",
+   "www.fansidea.com 200"
+  ]
+ },
+ "fantasticfurniture": {
+  "checked": "2026-12-23T05:08:00Z",
+  "domain": "www.fantasticfurniture.com.au",
+  "file": "fantasticfurniture.ico",
+  "name": "Fantastic Furniture",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fantasticfurniture.com.au 200"
+  ]
+ },
+ "fantic26": {
+  "checked": "2026-12-23T05:08:05Z",
+  "name": "Fantic26",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fantic26.com 0",
+   "fantic26.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fanttik": {
+  "checked": "2026-12-23T05:08:11Z",
+  "domain": "fanttik.com",
+  "file": "fanttik.png",
+  "name": "Fanttik",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fanttik.com 200"
+  ]
+ },
+ "farcent": {
+  "checked": "2026-12-23T05:08:31Z",
+  "name": "Farcent \u82b1\u4ed9\u5b50",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.farcent.com 0",
+   "farcent.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fareastflora": {
+  "checked": "2026-12-23T05:08:35Z",
+  "domain": "www.fareastflora.com",
+  "file": "fareastflora.png",
+  "name": "FarEastFlora",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fareastflora.com 200"
+  ]
+ },
+ "fareastfloraflowersandgifts": {
+  "checked": "2026-12-23T05:08:39Z",
+  "domain": "www.fareastflora.com",
+  "file": "fareastfloraflowersandgifts.png",
+  "name": "Far East Flora: Flowers and Gifts",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fareastflora.com.sg 200"
+  ]
+ },
+ "farfallamode": {
+  "checked": "2026-12-23T05:08:43Z",
+  "name": "FarfallaMode",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.farfallamode.com 0",
+   "farfallamode.com 0"
+  ],
+  "why": "no site found"
+ },
  "farfetch": {
   "checked": "2026-12-20T23:56:57Z",
   "name": "Farfetch",
@@ -35216,6 +35913,113 @@
    "www.farfetch.co.nz robots"
   ],
   "why": "store site closed to robots"
+ },
+ "farfetchph": {
+  "checked": "2026-12-23T05:09:02Z",
+  "name": "Farfetch PH",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.farfetchph.com 0",
+   "farfetchph.com 0",
+   "www.farfetch-ph.com 0",
+   "farfetch-ph.com 0",
+   "www.farfetch.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "fariafarzana": {
+  "checked": "2026-12-23T05:09:15Z",
+  "domain": "fariafarzana.com",
+  "name": "Faria Farzana",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fariafarzana.com.sg 0",
+   "fariafarzana.com.sg 0",
+   "www.fariafarzana.sg 0",
+   "fariafarzana.sg 0",
+   "www.fariafarzana.com 200"
+  ],
+  "why": "no icon"
+ },
+ "farmacybeauty": {
+  "checked": "2026-12-23T05:09:18Z",
+  "domain": "www.farmacybeauty.com",
+  "file": "farmacybeauty.jpg",
+  "name": "Farmacy Beauty",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.farmacybeauty.com 200"
+  ]
+ },
+ "farmflorist": {
+  "checked": "2026-12-23T05:09:40Z",
+  "domain": "farmflorist.com",
+  "file": "farmflorist.png",
+  "name": "Farm Florist",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.farmflorist.com.sg 0",
+   "farmflorist.com.sg 0",
+   "www.farmflorist.sg 0",
+   "farmflorist.sg 0",
+   "www.farmflorist.com 200"
+  ]
+ },
+ "farmfreshtoyou": {
+  "checked": "2026-12-23T05:09:56Z",
+  "domain": "www.farmfreshtoyou.com",
+  "file": "farmfreshtoyou.ico",
+  "name": "Farm Fresh To You",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.farmfreshtoyou.com.sg 0",
+   "farmfreshtoyou.com.sg 0",
+   "www.farmfreshtoyou.sg 0",
+   "farmfreshtoyou.sg 0",
+   "www.farmfreshtoyou.com 200"
+  ]
+ },
+ "farmhounds": {
+  "checked": "2026-12-23T05:10:01Z",
+  "domain": "farmhounds.com",
+  "file": "farmhounds.png",
+  "name": "Farm Hounds",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.farmhounds.com 200"
+  ]
+ },
+ "farmhousefresh": {
+  "checked": "2026-12-23T05:10:05Z",
+  "domain": "www.farmhousefresh.com",
+  "name": "FarmHouse Fresh",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.farmhousefresh.com 200"
+  ],
+  "why": "no icon"
+ },
+ "farmrio": {
+  "checked": "2026-12-23T05:10:09Z",
+  "domain": "farmrio.com",
+  "file": "farmrio.svg",
+  "name": "Farm Rio",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.farmrio.com 200"
+  ]
  },
  "farnell": {
   "checked": "2026-12-21T14:15:36Z",
@@ -35228,6 +36032,33 @@
   ],
   "why": "no site found"
  },
+ "faroshah": {
+  "checked": "2026-12-23T05:10:22Z",
+  "name": "Faroshah",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.faroshah.com.sg 0",
+   "faroshah.com.sg 0",
+   "www.faroshah.sg 0",
+   "faroshah.sg 0",
+   "www.faroshah.com 0",
+   "faroshah.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fashdes": {
+  "checked": "2026-12-23T05:10:27Z",
+  "domain": "fashdes.com",
+  "file": "fashdes.png",
+  "name": "Fashdes",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fashdes.com 200"
+  ]
+ },
  "fashion": {
   "checked": "2026-12-20T18:00:30Z",
   "domain": "www.fashion.com.au",
@@ -35235,6 +36066,89 @@
   "name": "Fashion",
   "px": 180,
   "status": "ok"
+ },
+ "fashioneyewear": {
+  "checked": "2026-12-23T05:10:32Z",
+  "domain": "www.fashioneyewear.com",
+  "file": "fashioneyewear.png",
+  "name": "Fashion Eyewear",
+  "px": 31,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fashioneyewear.com 200"
+  ]
+ },
+ "fashiongo": {
+  "checked": "2026-12-23T05:10:39Z",
+  "domain": "www.fashiongo.net",
+  "name": "FASHIONGO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fashiongo.com 200"
+  ],
+  "why": "no icon"
+ },
+ "fashionmia": {
+  "checked": "2026-12-23T05:10:47Z",
+  "domain": "www.fashionmia.com",
+  "name": "FashionMia",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fashionmia.co.nz 0",
+   "fashionmia.co.nz 0",
+   "www.fashionmia.com 200"
+  ],
+  "why": "no icon"
+ },
+ "fashrevo": {
+  "checked": "2026-12-23T05:10:52Z",
+  "domain": "fashrevo.com",
+  "file": "fashrevo.jpg",
+  "name": "FashRevo",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.fashrevo.com 200"
+  ]
+ },
+ "fastcovertravelinsurance": {
+  "checked": "2026-12-23T05:11:26Z",
+  "name": "Fast Cover Travel Insurance",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fastcovertravelinsurance.com.au 0",
+   "fastcovertravelinsurance.com.au 0",
+   "www.fastcovertravelinsurance.com 0",
+   "fastcovertravelinsurance.com 0",
+   "www.fast-cover-travel-insurance.com.au 0",
+   "fast-cover-travel-insurance.com.au 0",
+   "www.fast-cover-travel-insurance.com 0",
+   "fast-cover-travel-insurance.com 0",
+   "www.fastcovertravel.com.au 0",
+   "fastcovertravel.com.au 0",
+   "www.fastcovertravel.com 0",
+   "fastcovertravel.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fastgoodsgroup": {
+  "checked": "2026-12-23T05:11:35Z",
+  "name": "Fast Goods Group",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fastgoodsgroup.com 0",
+   "fastgoodsgroup.com 0",
+   "www.fast-goods-group.com 0",
+   "fast-goods-group.com 0",
+   "www.fastgoods.com robots"
+  ],
+  "why": "store site refused"
  },
  "fatbraintoys": {
   "checked": "2026-12-21T07:45:58Z",
@@ -35269,6 +36183,89 @@
    "www.fathead.com 200"
   ]
  },
+ "fatinacouture": {
+  "checked": "2026-12-23T05:12:21Z",
+  "name": "Fatina Couture",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fatinacouture.com 0",
+   "fatinacouture.com 0",
+   "www.fatina-couture.com 0",
+   "fatina-couture.com 0",
+   "www.fatina.com 0",
+   "fatina.com 0"
+  ],
+  "why": "no site found"
+ },
+ "fatyra": {
+  "checked": "2026-12-23T05:12:22Z",
+  "name": "Fatyra",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fatyra.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "favful": {
+  "checked": "2026-12-23T05:12:26Z",
+  "name": "Favful",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.favful.com 502"
+  ],
+  "why": "no site found"
+ },
+ "favor": {
+  "checked": "2026-12-23T05:12:31Z",
+  "name": "Favor",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.favor.com 0",
+   "favor.com 0"
+  ],
+  "why": "no site found"
+ },
+ "favorsbyserendipity": {
+  "checked": "2026-12-23T05:12:35Z",
+  "name": "Favors by Serendipity",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.favors.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "faxitfast": {
+  "checked": "2026-12-23T05:12:38Z",
+  "domain": "www.faxitfast.com",
+  "file": "faxitfast.ico",
+  "name": "Fax It Fast",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.faxitfast.com 200"
+  ]
+ },
+ "fcbayernmnchen": {
+  "checked": "2026-12-23T05:12:50Z",
+  "name": "FC Bayern M\u00fcnchen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fcbayernmnchen.com 0",
+   "fcbayernmnchen.com 0",
+   "www.fc-bayern-m-nchen.com 0",
+   "fc-bayern-m-nchen.com 0",
+   "www.fcbayernm.com 0",
+   "fcbayernm.com 0"
+  ],
+  "why": "no site found"
+ },
  "fcmoto": {
   "checked": "2026-12-21T14:15:46Z",
   "domain": "www.fc-moto.com",
@@ -35283,6 +36280,32 @@
    "www.fc-moto.com 200"
   ]
  },
+ "fcschalke04": {
+  "checked": "2026-12-23T05:13:04Z",
+  "name": "FC Schalke 04",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.fcschalke04.com 0",
+   "fcschalke04.com 0",
+   "www.fc-schalke-04.com 0",
+   "fc-schalke-04.com 0",
+   "www.fcschalke.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "featherie": {
+  "checked": "2026-12-23T05:13:08Z",
+  "domain": "www.featherie.com",
+  "file": "featherie.png",
+  "name": "Featherie",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.featherie.com 200"
+  ]
+ },
  "fedexoffice": {
   "checked": "2026-12-21T13:21:02Z",
   "domain": "www.office.fedex.com",
@@ -35295,6 +36318,56 @@
    "www.fedexoffice.com 0",
    "fedexoffice.com 200"
   ]
+ },
+ "feelgoodshop": {
+  "checked": "2026-12-23T05:13:18Z",
+  "domain": "www.feelgood-shop.com",
+  "file": "feelgoodshop.ico",
+  "name": "Feelgood Shop",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.feelgoodshop.com 0",
+   "feelgoodshop.com 0",
+   "www.feelgood-shop.com 200"
+  ]
+ },
+ "feelway": {
+  "checked": "2026-12-23T05:13:18Z",
+  "name": "\ud544\uc6e8\uc774 (Feelway)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "feithlondon": {
+  "checked": "2026-12-23T05:13:34Z",
+  "domain": "lfeithlondon.com",
+  "file": "feithlondon.jpg",
+  "name": "Feith London",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.feithlondon.com.sg 0",
+   "feithlondon.com.sg 0",
+   "www.feithlondon.sg 0",
+   "feithlondon.sg 0",
+   "www.feithlondon.com 0",
+   "feithlondon.com 200"
+  ]
+ },
+ "felancy": {
+  "checked": "2026-12-23T05:13:59Z",
+  "name": "Felancy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.felancy.com 0",
+   "felancy.com 0"
+  ],
+  "why": "no site found"
  },
  "fender": {
   "checked": "2026-12-21T17:49:33Z",
