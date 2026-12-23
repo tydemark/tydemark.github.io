@@ -546,53 +546,18 @@
    "value": 11.0
   },
   "category": "여행",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 11.0
-   },
-   "tiers": [
-    {
-     "label": "숙소",
-     "rate": {
-      "unit": "%",
-      "value": 11.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.5
-     }
-    },
-    {
-     "label": "렌터카",
-     "rate": {
-      "unit": "%",
-      "value": 8.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.0
-     }
-    },
-    {
-     "label": "즐길 거리",
-     "rate": {
-      "unit": "%",
-      "value": 4.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.5
-     }
-    }
-   ]
+    "value": 5.5
+   }
   },
-  "current_since": "2026-12-22T15:21:24Z",
+  "current_since": "2026-12-23T15:22:01Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T12:18:57Z",
+  "last_checked": "2026-12-23T15:22:01Z",
   "last_status": "ok",
   "name": "부킹닷컴 코리아 (Booking.com Korea)",
   "no_rate_count": 0
@@ -1440,53 +1405,18 @@
    "value": 12.0
   },
   "category": "여행",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 12.0
-   },
-   "tiers": [
-    {
-     "label": "호텔",
-     "rate": {
-      "unit": "%",
-      "value": 12.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.0
-     }
-    },
-    {
-     "label": "항공",
-     "rate": {
-      "unit": "%",
-      "value": 1.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 1.5
-     }
-    },
-    {
-     "label": "패키지",
-     "rate": {
-      "unit": "%",
-      "value": 1.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 1.0
-     }
-    }
-   ]
+    "value": 5.0
+   }
   },
-  "current_since": "2026-12-23T08:34:00Z",
+  "current_since": "2026-12-23T15:27:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T08:34:00Z",
+  "last_checked": "2026-12-23T15:27:02Z",
   "last_status": "ok",
   "name": "익스피디아 (Expedia Korea)",
   "no_rate_count": 0
@@ -2142,7 +2072,7 @@
   "current_since": "2026-12-23T08:50:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T08:50:18Z",
+  "last_checked": "2026-12-23T15:32:04Z",
   "last_status": "ok",
   "name": "에이치엔엠 (H&M)",
   "no_rate_count": 0
@@ -2286,18 +2216,18 @@
    "value": 6.0
   },
   "category": "헬스·뷰티",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 6.0
+    "value": 0.5
    }
   },
-  "current_since": "2026-12-22T15:16:21Z",
+  "current_since": "2026-12-23T15:17:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T12:18:04Z",
+  "last_checked": "2026-12-23T15:17:00Z",
   "last_status": "ok",
   "name": "아이허브 (iHerb.com)",
   "no_rate_count": 0
@@ -4901,19 +4831,19 @@
    "value": 18.0
   },
   "category": "여행",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 10.0
+    "value": 12.0
    },
    "tiers": [
     {
      "label": "렌터카",
      "rate": {
       "unit": "%",
-      "value": 10.0
+      "value": 12.0
      },
      "standard": {
       "unit": "%",
@@ -4924,7 +4854,7 @@
      "label": "공항 픽업",
      "rate": {
       "unit": "%",
-      "value": 10.0
+      "value": 6.0
      },
      "standard": {
       "unit": "%",
@@ -4935,7 +4865,7 @@
      "label": "호텔 & 숙소",
      "rate": {
       "unit": "%",
-      "value": 9.0
+      "value": 4.0
      },
      "standard": {
       "unit": "%",
@@ -4944,10 +4874,10 @@
     }
    ]
   },
-  "current_since": "2026-12-22T15:11:20Z",
+  "current_since": "2026-12-23T15:11:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-23T12:17:10Z",
+  "last_checked": "2026-12-23T15:11:59Z",
   "last_status": "ok",
   "name": "트립닷컴 (Trip.com)",
   "no_rate_count": 0
