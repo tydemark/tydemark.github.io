@@ -42,5 +42,49 @@
    }
   ],
   "to": "2026-12-22T11:13:35Z"
+ },
+ {
+  "from": "2026-12-23T12:10:33Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "tiers": [
+   {
+    "label": "全部商品 (部分商品除外)",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "美妝產品",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "首飾、手錶",
+    "rate": {
+     "unit": "%",
+     "value": 0.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-23T12:10:33Z"
  }
 ]
