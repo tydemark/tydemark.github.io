@@ -1050,53 +1050,18 @@
    "value": 10.0
   },
   "category": "旅遊",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 10.0
-   },
-   "tiers": [
-    {
-     "label": "住宿",
-     "rate": {
-      "unit": "%",
-      "value": 10.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.5
-     }
-    },
-    {
-     "label": "租車",
-     "rate": {
-      "unit": "%",
-      "value": 5.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.0
-     }
-    },
-    {
-     "label": "景點/活動",
-     "rate": {
-      "unit": "%",
-      "value": 4.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.5
-     }
-    }
-   ]
+    "value": 5.5
+   }
   },
-  "current_since": "2026-12-22T16:20:30Z",
+  "current_since": "2026-12-23T17:08:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T10:24:37Z",
+  "last_checked": "2026-12-23T17:08:32Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -3033,53 +2998,18 @@
    "value": 10.0
   },
   "category": "旅遊",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 10.0
-   },
-   "tiers": [
-    {
-     "label": "住宿",
-     "rate": {
-      "unit": "%",
-      "value": 10.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.5
-     }
-    },
-    {
-     "label": "機票",
-     "rate": {
-      "unit": "$",
-      "value": 5.0
-     },
-     "standard": {
-      "unit": "$",
-      "value": 5.0
-     }
-    },
-    {
-     "label": "租車",
-     "rate": {
-      "unit": "%",
-      "value": 3.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 3.5
-     }
-    }
-   ]
+    "value": 5.5
+   }
   },
-  "current_since": "2026-12-22T21:12:03Z",
+  "current_since": "2026-12-23T17:14:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T15:28:00Z",
+  "last_checked": "2026-12-23T17:14:51Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -4098,18 +4028,18 @@
    "value": 20.0
   },
   "category": "旅遊",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 20.0
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-21T16:14:08Z",
+  "current_since": "2026-12-23T17:05:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T15:27:18Z",
+  "last_checked": "2026-12-23T17:05:23Z",
   "last_status": "ok",
   "name": "HopeGoo",
   "no_rate_count": 0
@@ -4140,24 +4070,24 @@
  },
  "hotels-com": {
   "best": {
-   "at": "2026-12-21T07:49:42Z",
+   "at": "2026-12-23T17:18:00Z",
    "unit": "%",
-   "up_to": false,
-   "value": 4.0
+   "up_to": true,
+   "value": 8.0
   },
   "category": "旅遊",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 4.0
+    "up_to": true,
+    "value": 8.0
    }
   },
-  "current_since": "2026-12-21T07:49:42Z",
+  "current_since": "2026-12-23T17:18:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T10:14:45Z",
+  "last_checked": "2026-12-23T17:18:00Z",
   "last_status": "ok",
   "name": "Hotels.com",
   "no_rate_count": 0
@@ -6557,24 +6487,24 @@
  },
  "nordvpn": {
   "best": {
-   "at": "2026-12-21T03:55:00Z",
+   "at": "2026-12-23T17:21:09Z",
    "unit": "%",
    "up_to": false,
-   "value": 80.0
+   "value": 100.0
   },
   "category": "其他工具及服務",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 80.0
+    "value": 100.0
    }
   },
-  "current_since": "2026-12-21T03:55:00Z",
+  "current_since": "2026-12-23T17:21:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T05:12:40Z",
+  "last_checked": "2026-12-23T17:21:09Z",
   "last_status": "ok",
   "name": "NordVPN",
   "no_rate_count": 0
@@ -8108,19 +8038,19 @@
    "value": 11.0
   },
   "category": "時尚服飾",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 11.0
+    "value": 10.0
    },
    "tiers": [
     {
      "label": "全部商品 (部分商品除外)",
      "rate": {
       "unit": "%",
-      "value": 11.0
+      "value": 10.0
      },
      "standard": {
       "unit": "%",
@@ -8151,10 +8081,10 @@
     }
    ]
   },
-  "current_since": "2026-12-23T05:13:47Z",
+  "current_since": "2026-12-23T17:24:17Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T15:31:33Z",
+  "last_checked": "2026-12-23T17:24:17Z",
   "last_status": "ok",
   "name": "Selfridges",
   "no_rate_count": 0
@@ -8689,24 +8619,24 @@
  },
  "surfshark": {
   "best": {
-   "at": "2026-12-21T03:49:51Z",
+   "at": "2026-12-23T17:11:41Z",
    "unit": "%",
    "up_to": false,
-   "value": 80.0
+   "value": 100.0
   },
   "category": "其他工具及服務",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 80.0
+    "value": 100.0
    }
   },
-  "current_since": "2026-12-21T03:49:51Z",
+  "current_since": "2026-12-23T17:11:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T05:06:00Z",
+  "last_checked": "2026-12-23T17:11:41Z",
   "last_status": "ok",
   "name": "Surfshark",
   "no_rate_count": 0
@@ -9103,53 +9033,18 @@
    "value": 18.0
   },
   "category": "旅遊",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 16.0
-   },
-   "tiers": [
-    {
-     "label": "機場接送",
-     "rate": {
-      "unit": "%",
-      "value": 16.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 16.0
-     }
-    },
-    {
-     "label": "eSIM",
-     "rate": {
-      "unit": "%",
-      "value": 15.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 15.0
-     }
-    },
-    {
-     "label": "租車",
-     "rate": {
-      "unit": "%",
-      "value": 13.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 13.0
-     }
-    }
-   ]
+    "value": 6.0
+   }
   },
-  "current_since": "2026-12-22T16:10:26Z",
+  "current_since": "2026-12-23T17:02:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T15:32:15Z",
+  "last_checked": "2026-12-23T17:02:14Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
