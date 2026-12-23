@@ -15,5 +15,30 @@
    "unit": "%",
    "value": 7.0
   }
+ },
+ {
+  "from": "2026-12-23T19:30:34Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 4.0
+  },
+  "tiers": [
+   {
+    "label": "New City Chic Customers",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "Existing City Chic Customers",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-23T19:30:34Z"
  }
 ]
