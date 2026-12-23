@@ -984,18 +984,18 @@
  },
  "charlesandkeith": {
   "best": {
-   "at": "2026-12-21T04:21:13Z",
+   "at": "2026-12-23T16:08:13Z",
    "unit": "%",
    "up_to": true,
-   "value": 6.0
+   "value": 7.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 6.0
+    "value": 7.0
    },
    "standard": {
     "unit": "%",
@@ -1006,7 +1006,7 @@
      "label": "All Customers",
      "rate": {
       "unit": "%",
-      "value": 6.0
+      "value": 7.0
      },
      "standard": {
       "unit": "%",
@@ -1027,13 +1027,13 @@
    ],
    "upsized": {
     "unit": "%",
-    "value": 6.0
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-21T04:21:13Z",
+  "current_since": "2026-12-23T16:08:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:33:11Z",
+  "last_checked": "2026-12-23T16:08:13Z",
   "last_status": "ok",
   "name": "Charles & Keith",
   "no_rate_count": 0
@@ -1971,24 +1971,28 @@
  },
  "getyourguide": {
   "best": {
-   "at": "2026-12-21T04:00:43Z",
+   "at": "2026-12-23T16:13:14Z",
    "unit": "%",
    "up_to": false,
-   "value": 4.0
+   "value": 9.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 4.0
+    "value": 9.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
    }
   },
-  "current_since": "2026-12-21T04:00:43Z",
+  "current_since": "2026-12-23T16:13:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T05:32:31Z",
+  "last_checked": "2026-12-23T16:13:14Z",
   "last_status": "ok",
   "name": "GetYourGuide",
   "no_rate_count": 0
@@ -3590,24 +3594,28 @@
  },
  "panpacifichotels": {
   "best": {
-   "at": "2026-12-21T06:31:46Z",
+   "at": "2026-12-23T16:18:16Z",
    "unit": "%",
    "up_to": false,
-   "value": 3.0
+   "value": 6.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 3.0
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-21T06:31:46Z",
+  "current_since": "2026-12-23T16:18:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T11:02:38Z",
+  "last_checked": "2026-12-23T16:18:16Z",
   "last_status": "ok",
   "name": "Pan Pacific Hotels Group",
   "no_rate_count": 0
