@@ -55457,6 +55457,17 @@
   ],
   "why": "no icon"
  },
+ "kailo": {
+  "checked": "2026-12-23T21:47:18Z",
+  "name": "Kailo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kailo.com 0",
+   "kailo.com 0"
+  ],
+  "why": "no site found"
+ },
  "kaiyababy": {
   "checked": "2026-12-21T14:25:57Z",
   "domain": "kaiyababy.com",
@@ -55483,6 +55494,184 @@
    "www.kakaduplumco.com 200"
   ]
  },
+ "kakadutraders": {
+  "checked": "2026-12-23T21:47:56Z",
+  "name": "Kakadu Traders",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kakadutraders.co.nz 0",
+   "kakadutraders.co.nz 0",
+   "www.kakadutraders.com 403",
+   "www.kakadutraders.nz 0",
+   "kakadutraders.nz 0",
+   "www.kakadu-traders.co.nz 0",
+   "kakadu-traders.co.nz 0",
+   "www.kakadu-traders.com 0",
+   "kakadu-traders.com 0",
+   "www.kakadu-traders.nz 0",
+   "kakadu-traders.nz 0",
+   "www.kakadu.co.nz 0"
+  ],
+  "why": "store site refused"
+ },
+ "kaktart": {
+  "checked": "2026-12-23T21:48:19Z",
+  "domain": "kaktart.cococart.co",
+  "file": "kaktart.png",
+  "name": "Kak Tart",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kaktart.com.sg 0",
+   "kaktart.com.sg 0",
+   "www.kaktart.sg 0",
+   "kaktart.sg 0",
+   "www.kaktart.com 0",
+   "kaktart.com 200"
+  ]
+ },
+ "kalaslagret": {
+  "checked": "2026-12-23T21:48:24Z",
+  "name": "Kalaslagret",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kalaslagret.com 0",
+   "kalaslagret.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kalbyj": {
+  "checked": "2026-12-23T21:48:52Z",
+  "domain": "www.kal.com",
+  "file": "kalbyj.png",
+  "name": "Kal by J",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kal.com.sg 0",
+   "kal.com.sg 0",
+   "www.kal.sg 0",
+   "kal.sg 0",
+   "www.kal.com 200"
+  ]
+ },
+ "kaleme": {
+  "checked": "2026-12-23T21:49:01Z",
+  "name": "Kale & Me",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kaleandme.com robots",
+   "www.kale-and-me.com 0",
+   "kale-and-me.com 0",
+   "www.kaleand.com 0",
+   "kaleand.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "kalenderspecialisten": {
+  "checked": "2026-12-23T21:49:39Z",
+  "name": "Kalenderspecialisten",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kalenderspecialisten.com 0",
+   "kalenderspecialisten.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kalso": {
+  "checked": "2026-12-23T21:49:44Z",
+  "name": "Kalso \u79d1\u5fb7\u53f8",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kalso.com 0",
+   "kalso.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kamera": {
+  "checked": "2026-12-23T21:49:53Z",
+  "domain": "www.kameraone.com",
+  "file": "kamera.png",
+  "name": "Kamera \u4f73\u7f8e\u80fd",
+  "px": 72,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kamera.com 200"
+  ]
+ },
+ "kami": {
+  "checked": "2026-12-23T21:49:55Z",
+  "name": "Kami",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kami.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kanebo": {
+  "checked": "2026-12-23T21:49:58Z",
+  "name": "KANEBO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kanebo.com 404"
+  ],
+  "why": "no site found"
+ },
+ "kangol": {
+  "checked": "2026-12-23T21:50:03Z",
+  "domain": "kangol.com",
+  "file": "kangol.png",
+  "name": "Kangol",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kangol.com 200"
+  ]
+ },
+ "kanuk": {
+  "checked": "2026-12-23T21:50:09Z",
+  "domain": "kanuk.com",
+  "file": "kanuk.svg",
+  "name": "Kanuk",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kanuk.com 200"
+  ]
+ },
+ "kapasliving": {
+  "checked": "2026-12-23T21:50:16Z",
+  "domain": "kapasliving.com",
+  "file": "kapasliving.png",
+  "name": "Kapas Living",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kapasliving.com 200"
+  ]
+ },
+ "kaplan": {
+  "checked": "2026-12-23T21:50:18Z",
+  "name": "Kaplan",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kaplan.com 405"
+  ],
+  "why": "no site found"
+ },
  "kapsel": {
   "checked": "2026-12-21T18:56:44Z",
   "name": "Kapsel",
@@ -55490,6 +55679,20 @@
   "status": "none",
   "tried": [
    "www.kapsel.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kaptenbatik": {
+  "checked": "2026-12-23T21:50:29Z",
+  "name": "Kapten Batik",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kaptenbatik.com 200 other",
+   "www.kapten-batik.com 0",
+   "kapten-batik.com 0",
+   "www.kapten.com 0",
+   "kapten.com 0"
   ],
   "why": "no site found"
  },
@@ -55514,6 +55717,114 @@
   ],
   "why": "no site found"
  },
+ "kardiel": {
+  "checked": "2026-12-23T21:50:39Z",
+  "name": "Kardiel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kardiel.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "karenkane": {
+  "checked": "2026-12-23T21:50:43Z",
+  "domain": "www.karenkane.com",
+  "file": "karenkane.png",
+  "name": "Karen Kane",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.karenkane.com 200"
+  ]
+ },
+ "karigran": {
+  "checked": "2026-12-23T21:50:48Z",
+  "domain": "karigran.com",
+  "file": "karigran.png",
+  "name": "Kari Gran",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.karigran.com 200"
+  ]
+ },
+ "karllagerfeldparis": {
+  "checked": "2026-12-23T21:50:53Z",
+  "domain": "www.karllagerfeldparis.com",
+  "file": "karllagerfeldparis.png",
+  "name": "Karl Lagerfeld Paris",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.karllagerfeldparis.com 200"
+  ]
+ },
+ "karmaandluck": {
+  "checked": "2026-12-23T21:50:58Z",
+  "domain": "www.karmaandluck.com",
+  "file": "karmaandluck.png",
+  "name": "Karma and Luck",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.karmaandluck.com 200"
+  ]
+ },
+ "karmaloop": {
+  "checked": "2026-12-23T21:51:00Z",
+  "name": "Karmaloop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.karmaloop.com 202"
+  ],
+  "why": "no site found"
+ },
+ "karva": {
+  "checked": "2026-12-23T21:51:10Z",
+  "domain": "karva.sg",
+  "file": "karva.jpg",
+  "name": "Karva",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.karva.com.sg 0",
+   "karva.com.sg 0",
+   "www.karva.sg 200"
+  ]
+ },
+ "kaselsports": {
+  "checked": "2026-12-23T21:51:23Z",
+  "domain": "kaselsports.com",
+  "file": "kaselsports.png",
+  "name": "Kasel Sports",
+  "px": 176,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kaselsports.com 200"
+  ]
+ },
+ "kasper": {
+  "checked": "2026-12-23T21:51:33Z",
+  "domain": "www.kasper.com",
+  "file": "kasper.png",
+  "name": "Kasper",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kasper.com.au 0",
+   "kasper.com.au 0",
+   "www.kasper.com 200"
+  ]
+ },
  "kaspersky": {
   "checked": "2026-12-20T18:56:04Z",
   "domain": "www.kaspersky.com.au",
@@ -55521,6 +55832,77 @@
   "name": "Kaspersky",
   "px": 16,
   "status": "ok"
+ },
+ "kasperskycom": {
+  "checked": "2026-12-23T21:53:01Z",
+  "name": "Kaspersky.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kaspersky.com 200 other",
+   "www.kasperskycom.co.nz 0",
+   "kasperskycom.co.nz 0",
+   "www.kasperskycom.com 0",
+   "kasperskycom.com 0",
+   "www.kasperskycom.nz 0",
+   "kasperskycom.nz 0",
+   "www.kaspersky-com.co.nz 0",
+   "kaspersky-com.co.nz 0",
+   "www.kaspersky-com.com 0",
+   "kaspersky-com.com 0",
+   "www.kaspersky-com.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "kasperskylab": {
+  "checked": "2026-12-23T21:53:15Z",
+  "domain": "www.kaspersky.com",
+  "file": "kasperskylab.ico",
+  "name": "Kaspersky Lab",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kasperskylab.com 0",
+   "kasperskylab.com 0",
+   "www.kaspersky-lab.com robots",
+   "www.kaspersky.com 200"
+  ]
+ },
+ "kassatex": {
+  "checked": "2026-12-23T21:53:20Z",
+  "domain": "kassatex.com",
+  "file": "kassatex.png",
+  "name": "Kassatex",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kassatex.com 200"
+  ]
+ },
+ "kassyafexclusive": {
+  "checked": "2026-12-23T21:53:27Z",
+  "domain": "www.kassyafexclusive.com",
+  "file": "kassyafexclusive.webp",
+  "name": "Kassyaf Exclusive",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kassyafexclusive.com 200"
+  ]
+ },
+ "katemcleod": {
+  "checked": "2026-12-23T21:53:30Z",
+  "domain": "www.katemcleod.com",
+  "file": "katemcleod.png",
+  "name": "Kate McLeod",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.katemcleod.com 200"
+  ]
  },
  "katespade": {
   "checked": "2026-12-21T14:25:59Z",
@@ -55531,6 +55913,18 @@
    "www.katespade.com.au 403"
   ],
   "why": "store site answered 403"
+ },
+ "katespadeoutlet": {
+  "checked": "2026-12-23T21:53:38Z",
+  "name": "Kate Spade Outlet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.katespadeoutlet.com 403",
+   "www.kate-spade-outlet.com 200 other",
+   "www.katespade.com 403"
+  ],
+  "why": "store site refused"
  },
  "kathmandu": {
   "checked": "2026-12-21T01:37:09Z",
@@ -55544,6 +55938,73 @@
    "www.kathmandu.co.nz 200"
   ]
  },
+ "kathykuohome": {
+  "checked": "2026-12-23T21:53:42Z",
+  "domain": "www.kathykuohome.com",
+  "file": "kathykuohome.ico",
+  "name": "Kathy Kuo Home",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kathykuohome.com 200"
+  ]
+ },
+ "kathyscove": {
+  "checked": "2026-12-23T21:54:19Z",
+  "name": "Kathy's Cove",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kathyscove.com.sg 0",
+   "kathyscove.com.sg 0",
+   "www.kathyscove.sg 0",
+   "kathyscove.sg 0",
+   "www.kathyscove.com 200 other",
+   "www.kathy-s-cove.com.sg 0",
+   "kathy-s-cove.com.sg 0",
+   "www.kathy-s-cove.sg 0",
+   "kathy-s-cove.sg 0",
+   "www.kathy-s-cove.com 0",
+   "kathy-s-cove.com 0",
+   "www.kathys.com.sg 0"
+  ],
+  "why": "no site found"
+ },
+ "katiadesigns": {
+  "checked": "2026-12-23T21:54:24Z",
+  "domain": "katiadesigns.com",
+  "file": "katiadesigns.png",
+  "name": "Katia Designs",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.katiadesigns.com 200"
+  ]
+ },
+ "katies": {
+  "checked": "2026-12-23T21:54:29Z",
+  "domain": "www.katies.com.au",
+  "name": "Katies",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.katies.co.nz 200"
+  ],
+  "why": "no icon"
+ },
+ "katin": {
+  "checked": "2026-12-23T21:54:34Z",
+  "name": "Katin",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.katin.com 0",
+   "katin.com 0"
+  ],
+  "why": "no site found"
+ },
  "katom": {
   "checked": "2026-12-21T23:43:50Z",
   "name": "KaTom",
@@ -55554,6 +56015,176 @@
   ],
   "why": "store site refused"
  },
+ "kattco": {
+  "checked": "2026-12-23T21:55:15Z",
+  "name": "Katt & Co",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kattandco.com.sg 0",
+   "kattandco.com.sg 0",
+   "www.kattandco.sg 0",
+   "kattandco.sg 0",
+   "www.kattandco.com 0",
+   "kattandco.com 0",
+   "www.katt-and-co.com.sg 0",
+   "katt-and-co.com.sg 0",
+   "www.katt-and-co.sg 0",
+   "katt-and-co.sg 0",
+   "www.katt-and-co.com 0",
+   "katt-and-co.com 0"
+  ],
+  "why": "no site found"
+ },
+ "katthelabel": {
+  "checked": "2026-12-23T21:55:20Z",
+  "domain": "www.katthelabel.com",
+  "file": "katthelabel.png",
+  "name": "Kat The Label",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.katthelabel.com.au 200"
+  ]
+ },
+ "kavalio": {
+  "checked": "2026-12-23T21:55:28Z",
+  "domain": "kavalio.de",
+  "file": "kavalio.png",
+  "name": "Kavalio",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kavalio.com 200"
+  ]
+ },
+ "kaviaronlineshop": {
+  "checked": "2026-12-23T21:55:41Z",
+  "name": "Kaviar Online Shop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kaviarshop.com 0",
+   "kaviarshop.com 200 other",
+   "www.kaviar-shop.com 0",
+   "kaviar-shop.com 0",
+   "www.kaviar.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kayakflights": {
+  "checked": "2026-12-23T21:55:52Z",
+  "name": "Kayak Flights",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kayakflights.com robots",
+   "www.kayak-flights.com 0",
+   "kayak-flights.com 0",
+   "www.kayak.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "kayakhotels": {
+  "checked": "2026-12-23T21:56:02Z",
+  "name": "Kayak Hotels",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kayakhotels.com 0",
+   "kayakhotels.com 200 other",
+   "www.kayak-hotels.com 0",
+   "kayak-hotels.com 0",
+   "www.kayak.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kayaktravelplanner": {
+  "checked": "2026-12-23T21:57:51Z",
+  "name": "Kayak Travel Planner",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kayaktravelplanner.com 0",
+   "kayaktravelplanner.com 0",
+   "www.kayak-travel-planner.com 0",
+   "kayak-travel-planner.com 0",
+   "www.kayaktravel.com 0",
+   "kayaktravel.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kayosports": {
+  "checked": "2026-12-23T21:57:53Z",
+  "name": "Kayo Sports",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kayosports.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "kayoutlet": {
+  "checked": "2026-12-23T21:57:57Z",
+  "domain": "www.kayoutlet.com",
+  "file": "kayoutlet.ico",
+  "name": "Kay Outlet",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kayoutlet.com 200"
+  ]
+ },
+ "kazootoys": {
+  "checked": "2026-12-23T21:58:07Z",
+  "name": "Kazoo Toys",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kazootoys.com 200 other",
+   "www.kazoo-toys.com 0",
+   "kazoo-toys.com 0",
+   "www.kazoo.com 0",
+   "kazoo.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kblossom": {
+  "checked": "2026-12-23T21:58:10Z",
+  "name": "KBLOSSOM",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kblossom.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "keds": {
+  "checked": "2026-12-23T21:58:15Z",
+  "domain": "www.keds.com",
+  "file": "keds.png",
+  "name": "Keds",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.keds.com 200"
+  ]
+ },
+ "keeperkeepersecurity": {
+  "checked": "2026-12-23T21:58:19Z",
+  "name": "Keeper (Keeper Security)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.keeper.com 0",
+   "keeper.com 0"
+  ],
+  "why": "no site found"
+ },
  "keepersecurity": {
   "checked": "2026-12-20T22:01:54Z",
   "domain": "www.keepersecurity.com",
@@ -55562,6 +56193,72 @@
   "px": 180,
   "rule": 2,
   "status": "ok"
+ },
+ "keepsakequilting": {
+  "checked": "2026-12-23T21:58:23Z",
+  "domain": "www.keepsakequilting.com",
+  "file": "keepsakequilting.png",
+  "name": "Keepsake Quilting",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.keepsakequilting.com 200"
+  ]
+ },
+ "keetsa": {
+  "checked": "2026-12-23T21:58:26Z",
+  "domain": "www.keetsa.com",
+  "file": "keetsa.png",
+  "name": "Keetsa",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.keetsa.com 200"
+  ]
+ },
+ "kei": {
+  "checked": "2026-12-23T21:58:27Z",
+  "name": "KEI",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kei.com.sg robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "keithkara": {
+  "checked": "2026-12-23T21:59:10Z",
+  "name": "Keith & Kara",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.keithandkara.com.sg 0",
+   "keithandkara.com.sg 0",
+   "www.keithandkara.sg 0",
+   "keithandkara.sg 0",
+   "www.keithandkara.com 403",
+   "www.keith-and-kara.com.sg 0",
+   "keith-and-kara.com.sg 0",
+   "www.keith-and-kara.sg 0",
+   "keith-and-kara.sg 0",
+   "www.keith-and-kara.com 0",
+   "keith-and-kara.com 0",
+   "www.keithand.com.sg 0"
+  ],
+  "why": "store site refused"
+ },
+ "kellfri": {
+  "checked": "2026-12-23T21:59:15Z",
+  "domain": "www.kellfri.com",
+  "name": "Kellfri",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kellfri.com 200"
+  ],
+  "why": "no icon"
  },
  "kemimoto": {
   "checked": "2026-12-21T23:43:54Z",
@@ -55575,6 +56272,32 @@
    "www.kemimoto.com 200"
   ]
  },
+ "kendrascott": {
+  "checked": "2026-12-23T21:59:19Z",
+  "domain": "www.kendrascott.com",
+  "file": "kendrascott.png",
+  "name": "Kendra Scott",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kendrascott.com 200"
+  ]
+ },
+ "kenitkid": {
+  "checked": "2026-12-23T21:59:33Z",
+  "name": "Kenit Kid",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kenitkid.com 200 other",
+   "www.kenit-kid.com 0",
+   "kenit-kid.com 0",
+   "www.kenit.com 0",
+   "kenit.com 0"
+  ],
+  "why": "no site found"
+ },
  "kennethcole": {
   "checked": "2026-12-21T23:43:59Z",
   "domain": "www.kennethcole.com",
@@ -55586,6 +56309,18 @@
   "tried": [
    "www.kennethcole.com 200"
   ]
+ },
+ "kentbike": {
+  "checked": "2026-12-23T21:59:44Z",
+  "name": "Kent Bike",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kentbike.com 200 other",
+   "www.kent-bike.com 0",
+   "kent-bike.com 0"
+  ],
+  "why": "no site found"
  },
  "kentbrushes": {
   "checked": "2026-12-21T14:26:04Z",
@@ -55613,6 +56348,26 @@
   ],
   "why": "store site refused"
  },
+ "kenzzi": {
+  "checked": "2026-12-23T21:59:48Z",
+  "domain": "kenzzi.com",
+  "file": "kenzzi.png",
+  "name": "Kenzzi",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kenzzi.com 200"
+  ]
+ },
+ "keraia": {
+  "checked": "2026-12-23T21:59:49Z",
+  "name": "\u514b\u840a\u4e9e (KERAIA)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
  "kerastase": {
   "checked": "2026-12-21T10:13:53Z",
   "name": "Kerastase",
@@ -55622,6 +56377,31 @@
    "www.kerastase.com.au 403"
   ],
   "why": "store site answered 403"
+ },
+ "kerek": {
+  "checked": "2026-12-23T21:59:53Z",
+  "name": "KEREK",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kerek.com 0",
+   "kerek.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ketaraapparel": {
+  "checked": "2026-12-23T22:00:05Z",
+  "name": "Ketara Apparel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ketaraapparel.com 0",
+   "ketaraapparel.com 0",
+   "www.ketara-apparel.com 0",
+   "ketara-apparel.com 0",
+   "www.ketara.com robots"
+  ],
+  "why": "store site refused"
  },
  "keurig": {
   "checked": "2026-12-21T14:26:09Z",
@@ -55635,6 +56415,66 @@
    "www.keurig.com 200"
   ]
  },
+ "keurigcommercial": {
+  "checked": "2026-12-23T22:00:19Z",
+  "domain": "www.keurig.com",
+  "file": "keurigcommercial.jpg",
+  "name": "Keurig Commercial",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.keurigcommercial.com 0",
+   "keurigcommercial.com 0",
+   "www.keurig-commercial.com 0",
+   "keurig-commercial.com 0",
+   "www.keurig.com 200"
+  ]
+ },
+ "key4games": {
+  "checked": "2026-12-23T22:00:20Z",
+  "name": "Key4Games",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.key4games.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "keynaturals": {
+  "checked": "2026-12-23T22:00:23Z",
+  "name": "KeyNaturals",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.keynaturals.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "keytive": {
+  "checked": "2026-12-23T22:00:33Z",
+  "domain": "keytive.com",
+  "file": "keytive.png",
+  "name": "Keytive",
+  "px": 300,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.keytive.com 200"
+  ]
+ },
+ "keyto": {
+  "checked": "2026-12-23T22:00:39Z",
+  "domain": "www.keyto.com",
+  "file": "keyto.ico",
+  "name": "KEYTO",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.keyto.com 200"
+  ]
+ },
  "kfc": {
   "checked": "2026-12-21T14:26:09Z",
   "name": "\u80af\u5fb7\u57fa (KFC)",
@@ -55642,6 +56482,93 @@
   "status": "none",
   "tried": [],
   "why": "short name"
+ },
+ "kfconcept": {
+  "checked": "2026-12-23T22:00:49Z",
+  "name": "K&F Concept",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kandfconcept.com 200 other",
+   "www.k-and-f-concept.com 0",
+   "k-and-f-concept.com 0",
+   "www.kandf.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kfzteile24": {
+  "checked": "2026-12-23T22:00:59Z",
+  "domain": "www.kfzteile24.de:443",
+  "file": "kfzteile24.png",
+  "name": "KFZteile24",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kfzteile24.com 0",
+   "kfzteile24.com 200"
+  ]
+ },
+ "kgorge": {
+  "checked": "2026-12-23T22:01:03Z",
+  "domain": "www.kgorge.com",
+  "file": "kgorge.png",
+  "name": "KGorge",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kgorge.com 200"
+  ]
+ },
+ "khatam": {
+  "checked": "2026-12-23T22:01:41Z",
+  "name": "KHATAM",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.khatam.com 0",
+   "khatam.com 0"
+  ],
+  "why": "no site found"
+ },
+ "khind": {
+  "checked": "2026-12-23T22:01:47Z",
+  "name": "Khind",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.khind.com 0",
+   "khind.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kibbles": {
+  "checked": "2026-12-23T22:02:04Z",
+  "name": "Kibbles",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kibbles.com.sg 0",
+   "kibbles.com.sg 0",
+   "www.kibbles.sg 0",
+   "kibbles.sg 0",
+   "www.kibbles.com 0",
+   "kibbles.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kic": {
+  "checked": "2026-12-23T22:02:21Z",
+  "name": "KIC",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kic.com.au 0",
+   "kic.com.au 0",
+   "www.kic.com 200 other"
+  ],
+  "why": "no site found"
  },
  "kickscrew": {
   "checked": "2026-12-21T04:16:15Z",
