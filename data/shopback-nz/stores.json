@@ -268,18 +268,50 @@
    "value": 28.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 28.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 20.0
+   },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 28.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 20.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 14.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 10.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 28.0
    }
   },
-  "current_since": "2026-12-23T08:36:33Z",
+  "current_since": "2026-12-23T15:21:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:36:33Z",
+  "last_checked": "2026-12-23T15:21:08Z",
   "last_status": "ok",
   "name": "Airalo",
   "no_rate_count": 0
@@ -1345,7 +1377,7 @@
   "current_since": "2026-12-22T10:18:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:44:53Z",
+  "last_checked": "2026-12-23T15:21:50Z",
   "last_status": "ok",
   "name": "Bissell",
   "no_rate_count": 0
@@ -1502,18 +1534,50 @@
    "value": 9.0
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 6.0
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 4.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
    }
   },
-  "current_since": "2026-12-22T10:23:11Z",
+  "current_since": "2026-12-23T15:22:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:45:31Z",
+  "last_checked": "2026-12-23T15:22:32Z",
   "last_status": "ok",
   "name": "Boody",
   "no_rate_count": 0
@@ -1561,7 +1625,7 @@
   "current_since": "2026-12-20T09:08:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:51:17Z",
+  "last_checked": "2026-12-23T15:28:05Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -2132,18 +2196,50 @@
    "value": 10.0
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 4.0
+   },
+   "tiers": [
+    {
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
+    },
+    {
+     "label": "Contact Lenses",
+     "rate": {
+      "unit": "%",
+      "value": 4.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-22T11:08:53Z",
+  "current_since": "2026-12-23T15:29:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:53:13Z",
+  "last_checked": "2026-12-23T15:29:29Z",
   "last_status": "ok",
   "name": "Clearly",
   "no_rate_count": 0
@@ -2180,18 +2276,26 @@
    "value": 10.5
   },
   "category": "Cosmetics",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
+    "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-22T11:10:32Z",
+  "current_since": "2026-12-23T15:30:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:53:52Z",
+  "last_checked": "2026-12-23T15:30:11Z",
   "last_status": "ok",
   "name": "Clinique",
   "no_rate_count": 0
@@ -3329,7 +3433,7 @@
   "current_since": "2026-12-21T13:19:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:49:21Z",
+  "last_checked": "2026-12-23T15:26:00Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -3353,7 +3457,7 @@
   "current_since": "2026-12-19T09:57:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:16:58Z",
+  "last_checked": "2026-12-23T15:07:55Z",
   "last_status": "ok",
   "name": "END. Clothing",
   "no_rate_count": 0
@@ -3377,7 +3481,7 @@
   "current_since": "2026-12-19T09:58:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:17:50Z",
+  "last_checked": "2026-12-23T15:08:37Z",
   "last_status": "ok",
   "name": "Envato Market",
   "no_rate_count": 0
@@ -3401,7 +3505,7 @@
   "current_since": "2026-12-19T09:58:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:18:41Z",
+  "last_checked": "2026-12-23T15:09:19Z",
   "last_status": "ok",
   "name": "Eraldo",
   "no_rate_count": 0
@@ -3425,7 +3529,7 @@
   "current_since": "2026-12-19T09:59:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:19:31Z",
+  "last_checked": "2026-12-23T15:10:01Z",
   "last_status": "ok",
   "name": "ergoPouch",
   "no_rate_count": 0
@@ -3449,7 +3553,7 @@
   "current_since": "2026-12-19T09:59:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:20:22Z",
+  "last_checked": "2026-12-23T15:10:42Z",
   "last_status": "ok",
   "name": "eSIMX",
   "no_rate_count": 0
@@ -3473,7 +3577,7 @@
   "current_since": "2026-12-19T10:00:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:21:13Z",
+  "last_checked": "2026-12-23T15:11:24Z",
   "last_status": "ok",
   "name": "EssayDone",
   "no_rate_count": 0
@@ -3497,7 +3601,7 @@
   "current_since": "2026-12-19T10:00:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:22:04Z",
+  "last_checked": "2026-12-23T15:12:06Z",
   "last_status": "ok",
   "name": "Estee Lauder",
   "no_rate_count": 0
@@ -3521,7 +3625,7 @@
   "current_since": "2026-12-19T10:01:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:22:55Z",
+  "last_checked": "2026-12-23T15:12:48Z",
   "last_status": "ok",
   "name": "Etihad Airways",
   "no_rate_count": 0
@@ -3545,7 +3649,7 @@
   "current_since": "2026-12-19T10:01:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:23:45Z",
+  "last_checked": "2026-12-23T15:13:29Z",
   "last_status": "ok",
   "name": "ETravelSim",
   "no_rate_count": 0
@@ -3569,7 +3673,7 @@
   "current_since": "2026-12-19T10:02:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:24:37Z",
+  "last_checked": "2026-12-23T15:14:11Z",
   "last_status": "ok",
   "name": "Etsy",
   "no_rate_count": 0
@@ -3593,7 +3697,7 @@
   "current_since": "2026-12-19T10:03:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:25:28Z",
+  "last_checked": "2026-12-23T15:14:53Z",
   "last_status": "ok",
   "name": "Ettitude",
   "no_rate_count": 0
@@ -3684,7 +3788,7 @@
   "current_since": "2026-12-19T10:04:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:27:10Z",
+  "last_checked": "2026-12-23T15:15:35Z",
   "last_status": "ok",
   "name": "Eva",
   "no_rate_count": 0
@@ -3697,18 +3801,26 @@
    "value": 10.5
   },
   "category": "Health",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 8.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-21T13:33:11Z",
+  "current_since": "2026-12-23T15:26:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:50:00Z",
+  "last_checked": "2026-12-23T15:26:42Z",
   "last_status": "ok",
   "name": "Everform",
   "no_rate_count": 0
@@ -3732,7 +3844,7 @@
   "current_since": "2026-12-19T10:41:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:28:01Z",
+  "last_checked": "2026-12-23T15:16:17Z",
   "last_status": "ok",
   "name": "Everlast",
   "no_rate_count": 0
@@ -3756,7 +3868,7 @@
   "current_since": "2026-12-22T17:25:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:50:39Z",
+  "last_checked": "2026-12-23T15:27:24Z",
   "last_status": "ok",
   "name": "Everything New Zealand",
   "no_rate_count": 0
@@ -3780,7 +3892,7 @@
   "current_since": "2026-12-19T10:42:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:28:52Z",
+  "last_checked": "2026-12-23T15:16:58Z",
   "last_status": "ok",
   "name": "Evolve Skateboards",
   "no_rate_count": 0
@@ -3836,7 +3948,7 @@
   "current_since": "2026-12-23T13:10:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T13:10:23Z",
+  "last_checked": "2026-12-23T15:07:13Z",
   "last_status": "ok",
   "name": "Express VPN",
   "no_rate_count": 0
@@ -3860,7 +3972,7 @@
   "current_since": "2026-12-19T10:43:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:30:34Z",
+  "last_checked": "2026-12-23T15:17:40Z",
   "last_status": "ok",
   "name": "Eyewear Index",
   "no_rate_count": 0
@@ -3884,7 +3996,7 @@
   "current_since": "2026-12-19T10:44:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:31:25Z",
+  "last_checked": "2026-12-23T15:18:22Z",
   "last_status": "ok",
   "name": "Faithfull The Brand",
   "no_rate_count": 0
@@ -3908,7 +4020,7 @@
   "current_since": "2026-12-19T10:45:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:32:16Z",
+  "last_checked": "2026-12-23T15:19:03Z",
   "last_status": "ok",
   "name": "Fever",
   "no_rate_count": 0
@@ -3932,7 +4044,7 @@
   "current_since": "2026-12-19T10:45:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:33:07Z",
+  "last_checked": "2026-12-23T15:19:45Z",
   "last_status": "ok",
   "name": "File Viewer Plus",
   "no_rate_count": 0
@@ -3956,7 +4068,7 @@
   "current_since": "2026-12-19T10:46:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:33:59Z",
+  "last_checked": "2026-12-23T15:20:26Z",
   "last_status": "ok",
   "name": "Fleur Collective",
   "no_rate_count": 0
@@ -4233,21 +4345,47 @@
    "value": 18.0
   },
   "category": "Cosmetics",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 18.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.5
+   },
+   "tiers": [
+    {
+     "cap": "Capped at $50 per order",
+     "cap_amount": 50.0,
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 18.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 18.0
    }
   },
-  "current_since": "2026-12-21T14:21:09Z",
+  "current_since": "2026-12-23T15:28:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:51:56Z",
+  "last_checked": "2026-12-23T15:28:48Z",
   "last_status": "ok",
   "name": "GHD Hair",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $50 per order"
+  ]
  },
  "ginger-me": {
   "best": {
@@ -4929,18 +5067,26 @@
    "value": 15.0
   },
   "category": "Lifestyle",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 15.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 10.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 15.0
    }
   },
-  "current_since": "2026-12-21T14:35:20Z",
+  "current_since": "2026-12-23T15:30:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:54:31Z",
+  "last_checked": "2026-12-23T15:30:53Z",
   "last_status": "ok",
   "name": "In Time Incense",
   "no_rate_count": 0
@@ -5036,7 +5182,7 @@
   "current_since": "2026-12-22T18:20:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:55:09Z",
+  "last_checked": "2026-12-23T15:31:34Z",
   "last_status": "ok",
   "name": "Inspiring Vacations",
   "no_rate_count": 0
@@ -6225,7 +6371,7 @@
   "current_since": "2026-12-20T15:12:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:46:09Z",
+  "last_checked": "2026-12-23T15:23:13Z",
   "last_status": "ok",
   "name": "L'Occitane",
   "no_rate_count": 0
@@ -7986,18 +8132,26 @@
    "value": 10.5
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-21T20:06:50Z",
+  "current_since": "2026-12-23T15:23:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:46:48Z",
+  "last_checked": "2026-12-23T15:23:56Z",
   "last_status": "ok",
   "name": "Proviz",
   "no_rate_count": 0
@@ -8101,7 +8255,7 @@
   "current_since": "2026-12-22T17:22:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:48:05Z",
+  "last_checked": "2026-12-23T15:24:37Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
@@ -8384,7 +8538,7 @@
   "current_since": "2026-12-21T20:18:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:48:43Z",
+  "last_checked": "2026-12-23T15:25:19Z",
   "last_status": "ok",
   "name": "RedBalloon",
   "no_rate_count": 0
@@ -10417,7 +10571,7 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
@@ -10441,17 +10595,6 @@
      }
     },
     {
-     "label": "Hotels & Homes",
-     "rate": {
-      "unit": "%",
-      "value": 10.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.5
-     }
-    },
-    {
      "label": "Transportation, Travel Services, Leisure, Food and Beverages, Outdoor Activities and Wi-Fi",
      "rate": {
       "unit": "%",
@@ -10461,6 +10604,17 @@
       "unit": "%",
       "value": 2.5
      }
+    },
+    {
+     "label": "Car Rentals",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
     }
    ],
    "upsized": {
@@ -10468,10 +10622,10 @@
     "value": 15.0
    }
   },
-  "current_since": "2026-12-22T11:57:02Z",
+  "current_since": "2026-12-23T15:32:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T08:56:27Z",
+  "last_checked": "2026-12-23T15:32:16Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0

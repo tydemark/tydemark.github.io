@@ -48,5 +48,46 @@
    "value": 4.0
   },
   "to": "2026-12-23T08:53:13Z"
+ },
+ {
+  "from": "2026-12-23T15:29:29Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 4.0
+  },
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "Contact Lenses",
+    "rate": {
+     "unit": "%",
+     "value": 4.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-23T15:29:29Z",
+  "upsized": {
+   "unit": "%",
+   "value": 10.0
+  }
  }
 ]
