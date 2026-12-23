@@ -7,5 +7,46 @@
    "value": 3.0
   },
   "to": "2026-12-22T11:06:23Z"
+ },
+ {
+  "from": "2026-12-23T12:03:22Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 0.0
+  },
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Sale Items & Use of Coupon Codes",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-23T12:03:22Z",
+  "upsized": {
+   "unit": "%",
+   "value": 10.0
+  }
  }
 ]

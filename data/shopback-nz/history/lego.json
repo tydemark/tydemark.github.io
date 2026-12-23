@@ -48,5 +48,46 @@
    "value": 1.5
   },
   "to": "2026-12-23T10:20:02Z"
+ },
+ {
+  "from": "2026-12-23T12:00:09Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 1.5
+  },
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   },
+   {
+    "label": "Exclusives",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-23T12:00:09Z",
+  "upsized": {
+   "unit": "%",
+   "value": 5.0
+  }
  }
 ]

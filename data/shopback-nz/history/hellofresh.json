@@ -52,5 +52,50 @@
    "value": 15.0
   },
   "to": "2026-12-23T10:16:25Z"
+ },
+ {
+  "from": "2026-12-23T11:59:30Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 100.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 15.0
+  },
+  "tiers": [
+   {
+    "cap": "Capped at $40 per item",
+    "cap_amount": 40.0,
+    "label": "New HelloFresh Customers",
+    "rate": {
+     "unit": "%",
+     "value": 100.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 15.0
+    }
+   },
+   {
+    "cap": "Capped at $20 per item",
+    "cap_amount": 20.0,
+    "label": "Existing HelloFresh Customers",
+    "rate": {
+     "unit": "%",
+     "value": 25.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   }
+  ],
+  "to": "2026-12-23T11:59:30Z",
+  "upsized": {
+   "unit": "%",
+   "value": 100.0
+  }
  }
 ]
