@@ -54146,6 +54146,20 @@
   ],
   "why": "store site refused"
  },
+ "johnsonjohnson": {
+  "checked": "2026-12-23T20:50:21Z",
+  "name": "Johnson & Johnson",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.johnsonandjohnson.com 0",
+   "johnsonandjohnson.com 0",
+   "www.johnson-and-johnson.com 0",
+   "johnson-and-johnson.com 0",
+   "www.johnsonand.com 403"
+  ],
+  "why": "store site refused"
+ },
  "johnstonmurphy": {
   "checked": "2026-12-21T14:24:45Z",
   "name": "Johnston & Murphy",
@@ -54158,6 +54172,67 @@
    "johnston-and-murphy.com 0",
    "www.johnstonand.com 0",
    "johnstonand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "johnvictorin": {
+  "checked": "2026-12-23T20:50:29Z",
+  "domain": "johnvictorin.com",
+  "file": "johnvictorin.png",
+  "name": "John Victorin",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.johnvictorin.com 200"
+  ]
+ },
+ "joie": {
+  "checked": "2026-12-23T20:50:35Z",
+  "domain": "joie.com",
+  "name": "Joie",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.joie.com 200"
+  ],
+  "why": "no icon"
+ },
+ "joinnow": {
+  "checked": "2026-12-23T20:50:45Z",
+  "domain": "joinnow.com",
+  "name": "Join Now",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.joinnow.co.nz 0",
+   "joinnow.co.nz 0",
+   "www.joinnow.com 0",
+   "joinnow.com 200"
+  ],
+  "why": "no icon"
+ },
+ "jokers": {
+  "checked": "2026-12-23T20:50:47Z",
+  "name": "Jokers",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jokers.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "jomaequeen": {
+  "checked": "2026-12-23T20:50:58Z",
+  "name": "Jomae Queen \u9020\u7f8e\u6de8\u754c",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jomaequeen.com 0",
+   "jomaequeen.com 0",
+   "www.jomae-queen.com 0",
+   "jomae-queen.com 0",
+   "www.jomae.com 200 other"
   ],
   "why": "no site found"
  },
@@ -54226,6 +54301,121 @@
   ],
   "why": "no site found"
  },
+ "jonathanadler": {
+  "checked": "2026-12-23T20:51:03Z",
+  "domain": "jonathanadler.com",
+  "file": "jonathanadler.png",
+  "name": "Jonathan Adler",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jonathanadler.com 200"
+  ]
+ },
+ "jonesnewyork": {
+  "checked": "2026-12-23T20:51:46Z",
+  "domain": "www.jones-new-york.com",
+  "file": "jonesnewyork.png",
+  "name": "Jones New York",
+  "px": 200,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jonesnewyork.com 0",
+   "jonesnewyork.com 0",
+   "www.jones-new-york.com 200"
+  ]
+ },
+ "joola": {
+  "checked": "2026-12-23T20:51:51Z",
+  "domain": "joola.com",
+  "file": "joola.png",
+  "name": "JOOLA",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.joola.com 200"
+  ]
+ },
+ "joom": {
+  "checked": "2026-12-23T20:51:53Z",
+  "name": "Joom",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.joom.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "joomnordics": {
+  "checked": "2026-12-23T20:52:01Z",
+  "name": "Joom Nordics",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.joomnordics.com 0",
+   "joomnordics.com 0",
+   "www.joom-nordics.com 0",
+   "joom-nordics.com 0"
+  ],
+  "why": "no site found"
+ },
+ "joonya": {
+  "checked": "2026-12-23T20:52:08Z",
+  "domain": "au.joonya.com",
+  "file": "joonya.png",
+  "name": "Joonya",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.joonya.com.au 200"
+  ]
+ },
+ "joox": {
+  "checked": "2026-12-23T20:52:11Z",
+  "name": "JOOX",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.joox.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "jordglob": {
+  "checked": "2026-12-23T20:52:20Z",
+  "domain": "jordglob.se",
+  "file": "jordglob.png",
+  "name": "Jordglob",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jordglob.com 200"
+  ]
+ },
+ "joryhenley": {
+  "checked": "2026-12-23T20:52:47Z",
+  "name": "Jory Henley",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.joryhenley.co.nz 200 other",
+   "www.joryhenley.com 0",
+   "joryhenley.com 0",
+   "www.joryhenley.nz 0",
+   "joryhenley.nz 0",
+   "www.jory-henley.co.nz 0",
+   "jory-henley.co.nz 0",
+   "www.jory-henley.com 0",
+   "jory-henley.com 0",
+   "www.jory-henley.nz 0",
+   "jory-henley.nz 0"
+  ],
+  "why": "no site found"
+ },
  "josabank": {
   "checked": "2026-12-21T14:25:30Z",
   "name": "Jos. A Bank",
@@ -54239,6 +54429,14 @@
   ],
   "why": "no site found"
  },
+ "joseph": {
+  "checked": "2026-12-23T20:52:47Z",
+  "name": "\uc870\uc149 (Joseph)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
  "josephjoseph": {
   "checked": "2026-12-21T14:25:37Z",
   "domain": "josephjoseph.com.au",
@@ -54250,6 +54448,61 @@
   "tried": [
    "www.josephjoseph.com.au 200"
   ]
+ },
+ "josera": {
+  "checked": "2026-12-23T20:52:55Z",
+  "domain": "josera.com",
+  "file": "josera.png",
+  "name": "Josera",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.josera.com 200"
+  ]
+ },
+ "jotex": {
+  "checked": "2026-12-23T20:52:59Z",
+  "domain": "www.jotex.com",
+  "file": "jotex.png",
+  "name": "Jotex",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jotex.com 200"
+  ]
+ },
+ "joujou": {
+  "checked": "2026-12-23T20:53:03Z",
+  "domain": "www.joujou.com.au",
+  "file": "joujou.png",
+  "name": "JOUJOU",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.joujou.com.au 200"
+  ]
+ },
+ "jourdeness": {
+  "checked": "2026-12-23T20:53:03Z",
+  "name": "\u4f50\u767b\u59ae\u7d72 (Jourdeness)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "journeylife": {
+  "checked": "2026-12-23T20:53:10Z",
+  "name": "Journeylife",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.journeylife.com 0",
+   "journeylife.com 0"
+  ],
+  "why": "no site found"
  },
  "journeys": {
   "checked": "2026-12-21T14:25:40Z",
@@ -54263,6 +54516,164 @@
    "www.journeys.com 200"
   ]
  },
+ "journeyskidz": {
+  "checked": "2026-12-23T20:53:34Z",
+  "domain": "www.journeys.com",
+  "file": "journeyskidz.png",
+  "name": "Journeys Kidz",
+  "px": 120,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.journeyskidz.com 0",
+   "journeyskidz.com 0",
+   "www.journeys-kidz.com 0",
+   "journeys-kidz.com 0",
+   "www.journeys.com 200"
+  ]
+ },
+ "jovialcrystals": {
+  "checked": "2026-12-23T20:54:14Z",
+  "domain": "jovial.com",
+  "file": "jovialcrystals.ico",
+  "name": "Jovial Crystals",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jovialcrystals.com.sg 0",
+   "jovialcrystals.com.sg 0",
+   "www.jovialcrystals.sg 0",
+   "jovialcrystals.sg 0",
+   "www.jovialcrystals.com 0",
+   "jovialcrystals.com 0",
+   "www.jovial-crystals.com.sg 0",
+   "jovial-crystals.com.sg 0",
+   "www.jovial-crystals.sg 0",
+   "jovial-crystals.sg 0",
+   "www.jovial-crystals.com 0",
+   "jovial-crystals.com 0"
+  ]
+ },
+ "joybuy": {
+  "checked": "2026-12-23T20:54:20Z",
+  "domain": "www.joybuy.com",
+  "file": "joybuy.ico",
+  "name": "Joybuy",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.joybuy.com 200"
+  ]
+ },
+ "joydionbeauty": {
+  "checked": "2026-12-23T20:54:33Z",
+  "name": "JoyDion Beauty",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.joydionbeauty.com 0",
+   "joydionbeauty.com 0",
+   "www.joydion-beauty.com 0",
+   "joydion-beauty.com 0",
+   "www.joydion.com 0",
+   "joydion.com 0"
+  ],
+  "why": "no site found"
+ },
+ "joyme": {
+  "checked": "2026-12-23T20:54:36Z",
+  "name": "Joyme",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.joyme.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "joyorganics": {
+  "checked": "2026-12-23T20:54:41Z",
+  "domain": "joyorganics.com",
+  "file": "joyorganics.png",
+  "name": "Joy Organics",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.joyorganics.com 200"
+  ]
+ },
+ "jpcycles": {
+  "checked": "2026-12-23T20:55:33Z",
+  "domain": "jandp.com",
+  "file": "jpcycles.png",
+  "name": "J&P Cycles",
+  "px": 113,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jandpcycles.com 0",
+   "jandpcycles.com 0",
+   "www.j-and-p-cycles.com 0",
+   "j-and-p-cycles.com 0",
+   "www.jandp.com 200"
+  ]
+ },
+ "jplatform": {
+  "checked": "2026-12-23T20:55:46Z",
+  "domain": "jplatform.sg",
+  "file": "jplatform.png",
+  "name": "J PLATFORM",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jplatform.com.sg 0",
+   "jplatform.com.sg 0",
+   "www.jplatform.sg 200"
+  ]
+ },
+ "jrcigars": {
+  "checked": "2026-12-23T20:55:49Z",
+  "domain": "www.jrcigars.com",
+  "file": "jrcigars.ico",
+  "name": "JR Cigars",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jrcigars.com 200"
+  ]
+ },
+ "jrdunnjewelers": {
+  "checked": "2026-12-23T20:56:35Z",
+  "domain": "jrdunn.com",
+  "file": "jrdunnjewelers.png",
+  "name": "JR Dunn Jewelers",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jrdunnjewelers.com 0",
+   "jrdunnjewelers.com 0",
+   "www.jr-dunn-jewelers.com 0",
+   "jr-dunn-jewelers.com 0",
+   "www.jrdunn.com 200"
+  ]
+ },
+ "jrenee": {
+  "checked": "2026-12-23T20:56:39Z",
+  "domain": "www.jrenee.com",
+  "file": "jrenee.ico",
+  "name": "J Renee",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jrenee.com 200"
+  ]
+ },
  "jshealthvitamins": {
   "checked": "2026-12-21T09:17:52Z",
   "name": "JSHealth Vitamins",
@@ -54273,6 +54684,81 @@
   ],
   "why": "store site answered 403"
  },
+ "jstech": {
+  "checked": "2026-12-23T20:57:20Z",
+  "name": "JS Tech",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jstech.com 0",
+   "jstech.com 0",
+   "www.js-tech.com 0",
+   "js-tech.com 0"
+  ],
+  "why": "no site found"
+ },
+ "jtdirektbank": {
+  "checked": "2026-12-23T20:57:31Z",
+  "name": "J&T Direktbank",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jandtdirektbank.com 0",
+   "jandtdirektbank.com 0",
+   "www.j-and-t-direktbank.com 0",
+   "j-and-t-direktbank.com 0",
+   "www.jandt.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "jtlegend": {
+  "checked": "2026-12-23T20:57:36Z",
+  "name": "JTLegend",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jtlegend.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "jtv": {
+  "checked": "2026-12-23T20:57:43Z",
+  "domain": "www.jtv.com",
+  "file": "jtv.png",
+  "name": "JTV",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jtv.com 200"
+  ]
+ },
+ "jtvjewelrytelevision": {
+  "checked": "2026-12-23T20:57:54Z",
+  "name": "JTV Jewelry Television",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jtvjewelrytelevision.com 0",
+   "jtvjewelrytelevision.com 0",
+   "www.jtv-jewelry-television.com 0",
+   "jtv-jewelry-television.com 0",
+   "www.jtvjewelry.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "juaraskincare": {
+  "checked": "2026-12-23T20:57:57Z",
+  "domain": "www.juaraskincare.com",
+  "file": "juaraskincare.png",
+  "name": "JUARA Skincare",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.juaraskincare.com 200"
+  ]
+ },
  "jucy": {
   "checked": "2026-12-20T22:01:48Z",
   "domain": "www.jucy.com",
@@ -54281,6 +54767,45 @@
   "px": 180,
   "rule": 2,
   "status": "ok"
+ },
+ "judithwilliamscosmetics": {
+  "checked": "2026-12-23T20:58:10Z",
+  "domain": "www.judithwilliams.com",
+  "file": "judithwilliamscosmetics.png",
+  "name": "Judith Williams Cosmetics",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.judithwilliamscosmetics.com 0",
+   "judithwilliamscosmetics.com 0",
+   "www.judith-williams-cosmetics.com 0",
+   "judith-williams-cosmetics.com 0",
+   "www.judithwilliams.com 200"
+  ]
+ },
+ "jugbow": {
+  "checked": "2026-12-23T20:58:16Z",
+  "domain": "jugbow.com",
+  "file": "jugbow.png",
+  "name": "Jugbow",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jugbow.com 200"
+  ]
+ },
+ "jugglebrain": {
+  "checked": "2026-12-23T20:58:20Z",
+  "name": "Jugglebrain",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jugglebrain.com 0",
+   "jugglebrain.com 0"
+  ],
+  "why": "no site found"
  },
  "juicestore": {
   "checked": "2026-12-21T14:12:01Z",
@@ -54294,6 +54819,30 @@
    "www.juice.com.au 0",
    "juice.com.au 0",
    "www.juice.com 200"
+  ]
+ },
+ "juicycouture": {
+  "checked": "2026-12-23T20:58:26Z",
+  "domain": "juicycouture.com",
+  "file": "juicycouture.png",
+  "name": "Juicy Couture",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.juicycouture.com 200"
+  ]
+ },
+ "jujube": {
+  "checked": "2026-12-23T20:58:31Z",
+  "domain": "jujube.com",
+  "file": "jujube.png",
+  "name": "JuJuBe",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jujube.com 200"
   ]
  },
  "julep": {
@@ -54310,6 +54859,36 @@
    "www.julep.com 200"
   ]
  },
+ "julgiganten": {
+  "checked": "2026-12-23T20:58:40Z",
+  "domain": "julgiganten.se",
+  "file": "julgiganten.png",
+  "name": "Julgiganten",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.julgiganten.com 200"
+  ]
+ },
+ "juliahair": {
+  "checked": "2026-12-23T20:58:59Z",
+  "name": "Julia Hair",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.juliahair.com.au 0",
+   "juliahair.com.au 0",
+   "www.juliahair.com robots",
+   "www.julia-hair.com.au 0",
+   "julia-hair.com.au 0",
+   "www.julia-hair.com 0",
+   "julia-hair.com 0",
+   "www.julia.com.au 200 other",
+   "www.julia.com robots"
+  ],
+  "why": "store site refused"
+ },
  "julianfashion": {
   "checked": "2026-12-21T23:43:37Z",
   "domain": "www.julian-fashion.com",
@@ -54321,6 +54900,139 @@
   "tried": [
    "www.julianfashion.com 200"
   ]
+ },
+ "juliannarae": {
+  "checked": "2026-12-23T20:59:04Z",
+  "domain": "www.juliannarae.com",
+  "file": "juliannarae.ico",
+  "name": "Julianna Rae",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.juliannarae.com 200"
+  ]
+ },
+ "juliusmarlow": {
+  "checked": "2026-12-23T20:59:11Z",
+  "domain": "juliusmarlow.com.au",
+  "file": "juliusmarlow.png",
+  "name": "Julius Marlow",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.juliusmarlow.com.au 200"
+  ]
+ },
+ "julshoppen": {
+  "checked": "2026-12-23T20:59:15Z",
+  "name": "Julshoppen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.julshoppen.com 0",
+   "julshoppen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "julyfashion": {
+  "checked": "2026-12-23T20:59:24Z",
+  "domain": "julyfashion.my",
+  "file": "julyfashion.jpg",
+  "name": "July Fashion",
+  "px": 36,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.julyfashion.com 200 other",
+   "www.july-fashion.com 200"
+  ]
+ },
+ "jumpervitality": {
+  "checked": "2026-12-23T20:59:30Z",
+  "domain": "jumpervitality.com",
+  "file": "jumpervitality.png",
+  "name": "Jumper Vitality",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jumpervitality.com 200"
+  ]
+ },
+ "jumpsport": {
+  "checked": "2026-12-23T20:59:34Z",
+  "domain": "www.jumpsport.com",
+  "file": "jumpsport.png",
+  "name": "JumpSport",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jumpsport.com 200"
+  ]
+ },
+ "junejacobs": {
+  "checked": "2026-12-23T20:59:39Z",
+  "domain": "www.junejacobs.com",
+  "file": "junejacobs.jpg",
+  "name": "June Jacobs",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.junejacobs.com 200"
+  ]
+ },
+ "jungborn": {
+  "checked": "2026-12-23T20:59:50Z",
+  "domain": "www.jungborn.de",
+  "file": "jungborn.png",
+  "name": "Jungborn",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jungborn.com 200"
+  ]
+ },
+ "jungheinrichprofishop": {
+  "checked": "2026-12-23T20:59:58Z",
+  "domain": "www.jh-profishop.de",
+  "file": "jungheinrichprofishop.png",
+  "name": "Jungheinrich PROFISHOP",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jungheinrichprofishop.com 200"
+  ]
+ },
+ "jungsaemmool": {
+  "checked": "2026-12-23T21:00:17Z",
+  "name": "JUNGSAEMMOOL",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jungsaemmool.com.sg 0",
+   "jungsaemmool.com.sg 0",
+   "www.jungsaemmool.sg 0",
+   "jungsaemmool.sg 0",
+   "www.jungsaemmool.com 0",
+   "jungsaemmool.com 0"
+  ],
+  "why": "no site found"
+ },
+ "juniper": {
+  "checked": "2026-12-23T21:00:21Z",
+  "name": "Juniper",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.juniper.com 200 other"
+  ],
+  "why": "no site found"
  },
  "junkfoodclothing": {
   "checked": "2026-12-21T14:25:52Z",
@@ -54334,6 +55046,68 @@
    "www.junkfoodclothing.com 200"
   ]
  },
+ "junkyard": {
+  "checked": "2026-12-23T21:00:22Z",
+  "name": "Junkyard",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.junkyard.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "junoactive": {
+  "checked": "2026-12-23T21:00:28Z",
+  "domain": "junoactive.com",
+  "file": "junoactive.png",
+  "name": "Juno Active",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.junoactive.com 200"
+  ]
+ },
+ "junome": {
+  "checked": "2026-12-23T21:00:41Z",
+  "name": "Juno&Me",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.junoandme.com 0",
+   "junoandme.com 0",
+   "www.juno-and-me.com 0",
+   "juno-and-me.com 0",
+   "www.junoand.com 0",
+   "junoand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "jura": {
+  "checked": "2026-12-23T21:00:49Z",
+  "name": "JURA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jura.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "juridiskadokumentnu": {
+  "checked": "2026-12-23T21:01:01Z",
+  "name": "JuridiskaDokument.nu",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.juridiskadokumentnu.com 0",
+   "juridiskadokumentnu.com 0",
+   "www.juridiskadokument-nu.com 0",
+   "juridiskadokument-nu.com 0",
+   "www.juridiskadokument.com 0",
+   "juridiskadokument.com 0"
+  ],
+  "why": "no site found"
+ },
  "jurlique": {
   "checked": "2026-12-20T18:55:50Z",
   "domain": "jurlique.co.nz",
@@ -54341,6 +55115,74 @@
   "name": "Jurlique",
   "px": 32,
   "status": "ok"
+ },
+ "jurliquemy": {
+  "checked": "2026-12-23T21:01:16Z",
+  "domain": "jurlique.com",
+  "file": "jurliquemy.png",
+  "name": "Jurlique MY",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.jurliquemy.com 0",
+   "jurliquemy.com 0",
+   "www.jurlique-my.com 0",
+   "jurlique-my.com 0",
+   "www.jurlique.com 200"
+  ]
+ },
+ "juskys": {
+  "checked": "2026-12-23T21:01:22Z",
+  "domain": "juskys.de",
+  "file": "juskys.png",
+  "name": "Juskys",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.juskys.com 200"
+  ]
+ },
+ "justanswer": {
+  "checked": "2026-12-23T21:01:29Z",
+  "name": "JustAnswer",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.justanswer.com.au 0",
+   "justanswer.com.au 0",
+   "www.justanswer.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "justanthony": {
+  "checked": "2026-12-23T21:01:42Z",
+  "domain": "www.justanthony.com",
+  "file": "justanthony.png",
+  "name": "Just Anthony",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.justanthony.com.sg 0",
+   "justanthony.com.sg 0",
+   "www.justanthony.sg 0",
+   "justanthony.sg 0",
+   "www.justanthony.com 200"
+  ]
+ },
+ "justblinds": {
+  "checked": "2026-12-23T21:01:47Z",
+  "domain": "www.justblinds.com",
+  "file": "justblinds.png",
+  "name": "Just Blinds",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.justblinds.com 200"
+  ]
  },
  "justfashionnow": {
   "checked": "2026-12-21T23:43:38Z",
@@ -54364,6 +55206,16 @@
    "www.justflowers.com 200"
   ]
  },
+ "justfly": {
+  "checked": "2026-12-23T21:01:50Z",
+  "name": "Justfly",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.justfly.com 403"
+  ],
+  "why": "store site refused"
+ },
  "justfoodfordogs": {
   "checked": "2026-12-21T23:43:48Z",
   "domain": "justfoodfordogs.com",
@@ -54375,6 +55227,235 @@
   "tried": [
    "www.justfoodfordogs.com 200"
   ]
+ },
+ "justice": {
+  "checked": "2026-12-23T21:01:52Z",
+  "name": "Justice",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.justice.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "justincase": {
+  "checked": "2026-12-23T21:02:01Z",
+  "domain": "justincase.com",
+  "file": "justincase.svg",
+  "name": "JustInCase",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.justincase.com 0",
+   "justincase.com 200"
+  ]
+ },
+ "justrussel": {
+  "checked": "2026-12-23T21:02:11Z",
+  "domain": "justrussel.com",
+  "file": "justrussel.png",
+  "name": "Just Russel",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.justrussel.com 200"
+  ]
+ },
+ "justyou": {
+  "checked": "2026-12-23T21:02:17Z",
+  "domain": "www.justyou.com",
+  "file": "justyou.png",
+  "name": "Just You",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.justyou.com 200"
+  ]
+ },
+ "jutevital": {
+  "checked": "2026-12-23T21:02:22Z",
+  "name": "Jutevital",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jutevital.com 0",
+   "jutevital.com 0"
+  ],
+  "why": "no site found"
+ },
+ "juvenon": {
+  "checked": "2026-12-23T21:02:27Z",
+  "domain": "juvenon.com",
+  "file": "juvenon.png",
+  "name": "Juvenon",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.juvenon.com 200"
+  ]
+ },
+ "jwcomputers": {
+  "checked": "2026-12-23T21:02:29Z",
+  "name": "JW Computers",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jwcomputers.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "jyxshop": {
+  "checked": "2026-12-23T21:02:52Z",
+  "name": "JYX Shop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.jyxshop.com.sg 0",
+   "jyxshop.com.sg 0",
+   "www.jyxshop.sg 0",
+   "jyxshop.sg 0",
+   "www.jyxshop.com robots",
+   "www.jyx-shop.com.sg 0",
+   "jyx-shop.com.sg 0",
+   "www.jyx-shop.sg 0",
+   "jyx-shop.sg 0",
+   "www.jyx-shop.com 0",
+   "jyx-shop.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "k18hair": {
+  "checked": "2026-12-23T21:02:56Z",
+  "domain": "www.k18hair.com",
+  "file": "k18hair.png",
+  "name": "K18 Hair",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.k18hair.com 200"
+  ]
+ },
+ "kaadas": {
+  "checked": "2026-12-23T21:03:06Z",
+  "domain": "kaadassg.com",
+  "file": "kaadas.webp",
+  "name": "Kaadas",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kaadas.com.sg 0",
+   "kaadas.com.sg 0",
+   "www.kaadas.sg 200"
+  ]
+ },
+ "kafen": {
+  "checked": "2026-12-23T21:03:48Z",
+  "name": "KA'FEN \u5361\u6c1b",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kafen.com 0",
+   "kafen.com 0",
+   "www.ka-fen.com 0",
+   "ka-fen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kaffebrus": {
+  "checked": "2026-12-23T21:04:01Z",
+  "domain": "kaffebrus.com",
+  "file": "kaffebrus.png",
+  "name": "Kaffebrus",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kaffebrus.com 200"
+  ]
+ },
+ "kaffemissionren": {
+  "checked": "2026-12-23T21:04:14Z",
+  "name": "Kaffemission\u00e4ren",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kaffemissionren.com 0",
+   "kaffemissionren.com 0",
+   "www.kaffemission-ren.com 0",
+   "kaffemission-ren.com 0",
+   "www.kaffemission.com 0",
+   "kaffemission.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kaffepro": {
+  "checked": "2026-12-23T21:04:20Z",
+  "name": "Kaffepro",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kaffepro.com 0",
+   "kaffepro.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kaftancloset": {
+  "checked": "2026-12-23T21:04:59Z",
+  "name": "KAFTAN CLOSET",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kaftancloset.com.sg 0",
+   "kaftancloset.com.sg 0",
+   "www.kaftancloset.sg 0",
+   "kaftancloset.sg 0",
+   "www.kaftancloset.com 0",
+   "kaftancloset.com 0",
+   "www.kaftan-closet.com.sg 0",
+   "kaftan-closet.com.sg 0",
+   "www.kaftan-closet.sg 0",
+   "kaftan-closet.sg 0",
+   "www.kaftan-closet.com 0",
+   "kaftan-closet.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kaged": {
+  "checked": "2026-12-23T21:05:01Z",
+  "name": "Kaged",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kaged.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "kai": {
+  "checked": "2026-12-23T21:05:06Z",
+  "domain": "www.kaiacademy.com.sg",
+  "file": "kai.png",
+  "name": "kai",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kai.com.sg 200"
+  ]
+ },
+ "kaiipaii": {
+  "checked": "2026-12-23T21:05:12Z",
+  "domain": "kaiipaii.com",
+  "name": "Kaii Paii",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kaiipaii.com 200"
+  ],
+  "why": "no icon"
  },
  "kaiyababy": {
   "checked": "2026-12-21T14:25:57Z",
