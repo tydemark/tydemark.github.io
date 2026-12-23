@@ -48,5 +48,46 @@
    "value": 15.0
   },
   "to": "2026-12-23T01:46:57Z"
+ },
+ {
+  "from": "2026-12-23T20:29:35Z",
+  "headline": {
+   "unit": "$",
+   "up_to": true,
+   "value": 35.0
+  },
+  "standard": {
+   "unit": "$",
+   "value": 15.0
+  },
+  "tiers": [
+   {
+    "label": "Internet Plan",
+    "rate": {
+     "unit": "$",
+     "value": 35.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 15.0
+    }
+   },
+   {
+    "label": "Mobile Plan",
+    "rate": {
+     "unit": "$",
+     "value": 17.5
+    },
+    "standard": {
+     "unit": "$",
+     "value": 9.0
+    }
+   }
+  ],
+  "to": "2026-12-23T20:29:35Z",
+  "upsized": {
+   "unit": "$",
+   "value": 35.0
+  }
  }
 ]
