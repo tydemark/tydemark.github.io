@@ -1,20 +1,20 @@
 {
  "collecting_since": "2026-12-21T03:39:43Z",
  "history_version": 2,
- "hold_until": "2026-12-23T05:04:10Z",
- "last_ok": "2026-12-23T03:03:16Z",
+ "last_ok": "2026-12-23T05:55:47Z",
  "last_run": {
-  "changed": 0,
-  "checked": 0,
-  "detail": "403 on https://www.shopback.com/robots.txt",
+  "changed": 1,
+  "checked": 45,
   "errors": 0,
-  "finished": "2026-12-23T04:04:10Z",
+  "finished": "2026-12-23T06:22:43Z",
+  "listed": 40,
+  "listed_moved": 0,
   "new_stores": 0,
-  "no_rate": 0,
-  "requests": 1,
-  "result": "blocked",
-  "started": "2026-12-23T04:04:10Z"
+  "no_rate": 3,
+  "requests": 48,
+  "result": "ok",
+  "started": "2026-12-23T05:55:47Z"
  },
- "refusals_in_a_row": 1,
+ "refusals_in_a_row": 0,
  "sitemap_fetched": "2026-12-21T03:39:43Z"
 }
