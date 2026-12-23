@@ -937,17 +937,19 @@
  },
  "aneka-home": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:01:57Z",
+  "last_checked": "2026-12-23T12:00:15Z",
   "last_status": "no_rate",
   "name": "Aneka Home",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:00:15Z"
  },
  "anies-iman": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:02:36Z",
+  "last_checked": "2026-12-23T12:00:54Z",
   "last_status": "no_rate",
   "name": "ANIES IMAN",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:00:54Z"
  },
  "anta": {
   "best": {
@@ -972,17 +974,18 @@
   "current_since": "2026-12-21T07:54:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:03:16Z",
+  "last_checked": "2026-12-23T12:01:33Z",
   "last_status": "ok",
   "name": "ANTA",
   "no_rate_count": 0
  },
  "anumi": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:03:55Z",
+  "last_checked": "2026-12-23T12:02:12Z",
   "last_status": "no_rate",
   "name": "Anumi",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:02:12Z"
  },
  "apple-music": {
   "best": {
@@ -1046,85 +1049,99 @@
     "unit": "%",
     "up_to": false,
     "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.0
    }
   },
   "current_since": "2026-12-21T07:55:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:04:34Z",
+  "last_checked": "2026-12-23T12:02:51Z",
   "last_status": "ok",
   "name": "Arabian Adventures",
   "no_rate_count": 0
  },
  "arcana-exotic-leathers": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:05:13Z",
+  "last_checked": "2026-12-23T12:03:29Z",
   "last_status": "no_rate",
   "name": "Arcana Exotic Leathers",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:03:29Z"
  },
  "ardora-natural": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:05:52Z",
+  "last_checked": "2026-12-23T12:04:11Z",
   "last_status": "no_rate",
   "name": "Ardora Natural",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:04:11Z"
  },
  "arley": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:06:30Z",
+  "last_checked": "2026-12-23T12:04:51Z",
   "last_status": "no_rate",
   "name": "Arley",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:04:51Z"
  },
  "armorig": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:07:09Z",
+  "last_checked": "2026-12-23T12:05:29Z",
   "last_status": "no_rate",
   "name": "ARMORIG",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:05:29Z"
  },
  "arora-skincare": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:07:48Z",
+  "last_checked": "2026-12-23T12:06:09Z",
   "last_status": "no_rate",
   "name": "Arora Skincare",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:06:09Z"
  },
  "artilife": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:08:26Z",
+  "last_checked": "2026-12-23T12:06:48Z",
   "last_status": "no_rate",
   "name": "Artilife",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:06:48Z"
  },
  "arturo": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:09:05Z",
+  "last_checked": "2026-12-23T12:07:27Z",
   "last_status": "no_rate",
   "name": "Arturo",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:07:27Z"
  },
  "arumn-official": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:09:43Z",
+  "last_checked": "2026-12-23T12:08:06Z",
   "last_status": "no_rate",
   "name": "ARUMN OFFICIAL",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:08:06Z"
  },
  "as-galleria": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:10:22Z",
+  "last_checked": "2026-12-23T12:08:44Z",
   "last_status": "no_rate",
   "name": "AS Galleria",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:08:44Z"
  },
  "asian-integrated-medical-sdn-bhd": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:11:01Z",
+  "last_checked": "2026-12-23T12:09:24Z",
   "last_status": "no_rate",
   "name": "Asian Integrated Medical Sdn Bhd",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:09:24Z"
  },
  "asiayo": {
   "best": {
@@ -1145,31 +1162,34 @@
   "current_since": "2026-12-21T08:02:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:11:41Z",
-  "last_status": "ok",
-  "name": "AsiaYo",
-  "no_rate_count": 0
+  "last_checked": "2026-12-23T12:10:03Z",
+  "last_status": "no_rate",
+  "name": "Stores Malaysia - Online Shopping Discounts & Vouchers",
+  "no_rate_count": 1
  },
  "ast-music": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:12:20Z",
+  "last_checked": "2026-12-23T12:10:42Z",
   "last_status": "no_rate",
   "name": "AST Music",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:10:42Z"
  },
  "atheena": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:12:59Z",
+  "last_checked": "2026-12-23T12:11:20Z",
   "last_status": "no_rate",
   "name": "Atheena",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:11:20Z"
  },
  "attention-design": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:13:38Z",
+  "last_checked": "2026-12-23T12:11:59Z",
   "last_status": "no_rate",
   "name": "Attention Design",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:11:59Z"
  },
  "atura-hotels-my": {
   "best": {
@@ -1190,24 +1210,26 @@
   "current_since": "2026-12-21T08:04:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:14:17Z",
+  "last_checked": "2026-12-23T12:12:39Z",
   "last_status": "ok",
   "name": "Atura Hotels",
   "no_rate_count": 0
  },
  "aulia-sofea": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:14:55Z",
+  "last_checked": "2026-12-23T12:13:17Z",
   "last_status": "no_rate",
   "name": "Aulia Sofea",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:13:17Z"
  },
  "auri": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:15:35Z",
+  "last_checked": "2026-12-23T12:13:56Z",
   "last_status": "no_rate",
   "name": "Auri",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:13:56Z"
  },
  "auto-europe": {
   "best": {
@@ -1228,7 +1250,7 @@
   "current_since": "2026-12-21T09:16:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:16:14Z",
+  "last_checked": "2026-12-23T12:14:35Z",
   "last_status": "ok",
   "name": "Auto Europe",
   "no_rate_count": 0
@@ -1252,122 +1274,138 @@
   "current_since": "2026-12-21T09:17:35Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:16:53Z",
+  "last_checked": "2026-12-23T12:15:14Z",
   "last_status": "ok",
   "name": "Autodesk",
   "no_rate_count": 0
  },
  "avast-my": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:17:32Z",
+  "last_checked": "2026-12-23T12:15:53Z",
   "last_status": "no_rate",
   "name": "Avast",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:15:53Z"
  },
  "avg-technologies": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:18:11Z",
+  "last_checked": "2026-12-23T12:16:31Z",
   "last_status": "no_rate",
   "name": "AVG Technologies",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:16:31Z"
  },
  "avino-atelier": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:18:49Z",
+  "last_checked": "2026-12-23T12:17:10Z",
   "last_status": "no_rate",
   "name": "Avino Atelier",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:17:10Z"
  },
  "ay-tactical-empire": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:19:29Z",
+  "last_checked": "2026-12-23T12:17:49Z",
   "last_status": "no_rate",
   "name": "AY TACTICAL EMPIRE",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:17:49Z"
  },
  "ayshazandra": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:20:07Z",
+  "last_checked": "2026-12-23T12:18:28Z",
   "last_status": "no_rate",
   "name": "AYSHAZANDRA",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:18:28Z"
  },
  "ayuyahya": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:20:46Z",
+  "last_checked": "2026-12-23T12:19:07Z",
   "last_status": "no_rate",
   "name": "Ayuyahya",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:19:07Z"
  },
  "azomis": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:21:25Z",
+  "last_checked": "2026-12-23T12:19:47Z",
   "last_status": "no_rate",
   "name": "Azomis",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:19:47Z"
  },
  "azza-optometry": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:22:03Z",
+  "last_checked": "2026-12-23T12:20:25Z",
   "last_status": "no_rate",
   "name": "Azza Optometry",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:20:25Z"
  },
  "b-b-labs": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:22:42Z",
+  "last_checked": "2026-12-23T12:21:05Z",
   "last_status": "no_rate",
   "name": "B&B Labs",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:21:05Z"
  },
  "baby-beauty-natural": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:23:20Z",
+  "last_checked": "2026-12-23T12:21:43Z",
   "last_status": "no_rate",
   "name": "Baby Beauty Natural",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:21:43Z"
  },
  "baby-needs-store": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:23:59Z",
+  "last_checked": "2026-12-23T12:22:23Z",
   "last_status": "no_rate",
   "name": "Baby Needs Store",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:22:23Z"
  },
  "baby-snowdrop": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:24:37Z",
+  "last_checked": "2026-12-23T12:23:01Z",
   "last_status": "no_rate",
   "name": "Baby Snowdrop",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:23:01Z"
  },
  "babylove-malaysia": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:25:17Z",
+  "last_checked": "2026-12-23T12:23:40Z",
   "last_status": "no_rate",
   "name": "Babylove Malaysia",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:23:40Z"
  },
  "bag-habits": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:25:55Z",
+  "last_checked": "2026-12-23T12:24:19Z",
   "last_status": "no_rate",
   "name": "Bag Habits",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:24:19Z"
  },
  "banana-fighter": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:26:34Z",
+  "last_checked": "2026-12-23T12:24:57Z",
   "last_status": "no_rate",
   "name": "Banana Fighter",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:24:57Z"
  },
  "banditgoods": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T11:27:12Z",
+  "last_checked": "2026-12-23T12:25:36Z",
   "last_status": "no_rate",
   "name": "Banditgoods",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T12:25:36Z"
  },
  "banggood": {
   "best": {
