@@ -443,7 +443,7 @@
   "current_since": "2026-12-21T11:11:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T05:29:51Z",
+  "last_checked": "2026-12-23T13:26:18Z",
   "last_status": "ok",
   "name": "Amazon",
   "no_rate_count": 0
@@ -2463,7 +2463,7 @@
   "current_since": "2026-12-19T08:55:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T12:04:48Z",
+  "last_checked": "2026-12-23T13:11:58Z",
   "last_status": "ok",
   "name": "Cotton On Body",
   "no_rate_count": 0
@@ -2487,7 +2487,7 @@
   "current_since": "2026-12-19T08:55:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T12:06:44Z",
+  "last_checked": "2026-12-23T13:13:34Z",
   "last_status": "ok",
   "name": "Cotton On KIDS",
   "no_rate_count": 0
@@ -2511,7 +2511,7 @@
   "current_since": "2026-12-19T08:56:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T12:08:40Z",
+  "last_checked": "2026-12-23T13:15:09Z",
   "last_status": "ok",
   "name": "Coursera",
   "no_rate_count": 0
@@ -2524,18 +2524,26 @@
    "value": 12.0
   },
   "category": "Travel",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 12.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 12.0
    }
   },
-  "current_since": "2026-12-22T15:30:47Z",
+  "current_since": "2026-12-23T13:24:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T05:26:42Z",
+  "last_checked": "2026-12-23T13:24:42Z",
   "last_status": "ok",
   "name": "Cover-More Travel Insurance",
   "no_rate_count": 0
@@ -2559,7 +2567,7 @@
   "current_since": "2026-12-19T08:57:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T12:10:37Z",
+  "last_checked": "2026-12-23T13:16:45Z",
   "last_status": "ok",
   "name": "Cracked Soda",
   "no_rate_count": 0
@@ -2583,7 +2591,7 @@
   "current_since": "2026-12-19T08:57:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T12:12:33Z",
+  "last_checked": "2026-12-23T13:18:20Z",
   "last_status": "ok",
   "name": "Crowne Plaza Hotels & Resorts",
   "no_rate_count": 0
@@ -2663,7 +2671,7 @@
   "current_since": "2026-12-19T09:20:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T12:14:30Z",
+  "last_checked": "2026-12-23T13:19:55Z",
   "last_status": "ok",
   "name": "Dangerfield",
   "no_rate_count": 0
@@ -2687,10 +2695,11 @@
   "current_since": "2026-12-19T09:21:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T12:16:27Z",
+  "last_checked": "2026-12-23T13:21:31Z",
   "last_status": "no_rate",
   "name": "Fashion",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-22T13:21:31Z"
  },
  "deadly-ponies": {
   "best": {
@@ -3794,18 +3803,18 @@
  },
  "express-vpn": {
   "best": {
-   "at": "2026-12-19T10:43:28Z",
+   "at": "2026-12-23T13:10:23Z",
    "unit": "%",
    "up_to": false,
-   "value": 100.0
+   "value": 110.0
   },
   "category": "Tools & Services",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 100.0
+    "value": 110.0
    },
    "standard": {
     "unit": "%",
@@ -3813,13 +3822,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 100.0
+    "value": 110.0
    }
   },
-  "current_since": "2026-12-19T10:43:28Z",
+  "current_since": "2026-12-23T13:10:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-22T14:29:43Z",
+  "last_checked": "2026-12-23T13:10:23Z",
   "last_status": "ok",
   "name": "Express VPN",
   "no_rate_count": 0
@@ -6373,18 +6382,26 @@
    "value": 3.5
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
    }
   },
-  "current_since": "2026-12-22T17:07:44Z",
+  "current_since": "2026-12-23T13:32:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T06:23:22Z",
+  "last_checked": "2026-12-23T13:32:40Z",
   "last_status": "ok",
   "name": "Lylo",
   "no_rate_count": 0
@@ -6480,7 +6497,7 @@
   "current_since": "2026-12-22T17:09:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T06:26:31Z",
+  "last_checked": "2026-12-23T13:34:16Z",
   "last_status": "ok",
   "name": "Malaysia Airlines",
   "no_rate_count": 0
@@ -7689,18 +7706,26 @@
    "value": 10.5
   },
   "category": "Electronics",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-21T18:16:02Z",
+  "current_since": "2026-12-23T13:23:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T05:23:32Z",
+  "last_checked": "2026-12-23T13:23:07Z",
   "last_status": "ok",
   "name": "Philips Hue",
   "no_rate_count": 0
@@ -9230,18 +9255,26 @@
    "value": 6.3
   },
   "category": "Transport",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 6.3
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.75
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.3
    }
   },
-  "current_since": "2026-12-22T23:10:34Z",
+  "current_since": "2026-12-23T13:27:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T06:10:49Z",
+  "last_checked": "2026-12-23T13:27:53Z",
   "last_status": "ok",
   "name": "Snap Rentals",
   "no_rate_count": 0
@@ -9289,7 +9322,7 @@
   "current_since": "2026-12-21T05:34:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T06:17:05Z",
+  "last_checked": "2026-12-23T13:29:29Z",
   "last_status": "ok",
   "name": "Sony",
   "no_rate_count": 0
@@ -11076,18 +11109,26 @@
    "value": 8.4
   },
   "category": "Marketplace",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
     "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
    }
   },
-  "current_since": "2026-12-22T02:19:18Z",
+  "current_since": "2026-12-23T13:31:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T04:48:08Z",
-  "last_checked": "2026-12-23T06:20:14Z",
+  "last_checked": "2026-12-23T13:31:04Z",
   "last_status": "ok",
   "name": "Waterdrop",
   "no_rate_count": 0
