@@ -18,7 +18,7 @@
   "current_since": "2026-12-21T04:01:21Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:24:04Z",
+  "last_checked": "2026-12-24T08:26:43Z",
   "last_status": "ok",
   "name": "4S eSim",
   "no_rate_count": 0
@@ -42,7 +42,7 @@
   "current_since": "2026-12-21T04:02:01Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:24:43Z",
+  "last_checked": "2026-12-24T08:27:22Z",
   "last_status": "ok",
   "name": "Accor Live Limitless",
   "no_rate_count": 0,
@@ -85,42 +85,18 @@
    "value": 70.0
   },
   "category": "Tools & Services",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 70.0
-   },
-   "tiers": [
-    {
-     "label": "Stock Mini Sub",
-     "rate": {
-      "unit": "%",
-      "value": 70.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 30.0
-     }
-    },
-    {
-     "label": "Creative Cloud Monthly",
-     "rate": {
-      "unit": "%",
-      "value": 70.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 30.0
-     }
-    }
-   ]
+    "value": 30.0
+   }
   },
-  "current_since": "2026-12-21T04:21:52Z",
+  "current_since": "2026-12-24T08:35:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:33:50Z",
+  "last_checked": "2026-12-24T08:35:10Z",
   "last_status": "ok",
   "name": "Adobe",
   "no_rate_count": 0
@@ -235,7 +211,7 @@
   "current_since": "2026-12-21T04:02:40Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:25:22Z",
+  "last_checked": "2026-12-24T08:28:01Z",
   "last_status": "ok",
   "name": "Airpaz",
   "no_rate_count": 0
@@ -293,7 +269,7 @@
   "current_since": "2026-12-21T04:03:19Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:26:01Z",
+  "last_checked": "2026-12-24T08:28:40Z",
   "last_status": "ok",
   "name": "Alternative Airlines",
   "no_rate_count": 0
@@ -317,10 +293,10 @@
   "current_since": "2026-12-21T04:03:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:26:42Z",
+  "last_checked": "2026-12-24T08:29:20Z",
   "last_status": "no_rate",
   "name": "Stores Philippines - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "amoremall": {
   "best": {
@@ -341,7 +317,7 @@
   "current_since": "2026-12-21T04:04:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:27:21Z",
+  "last_checked": "2026-12-24T08:29:59Z",
   "last_status": "ok",
   "name": "Amore Mall",
   "no_rate_count": 0
@@ -373,7 +349,7 @@
   "current_since": "2026-12-21T04:05:55Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:28:39Z",
+  "last_checked": "2026-12-24T08:30:38Z",
   "last_status": "ok",
   "name": "Anantara Hotels & Resorts",
   "no_rate_count": 0
@@ -397,7 +373,7 @@
   "current_since": "2026-12-21T04:06:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:29:18Z",
+  "last_checked": "2026-12-24T08:31:17Z",
   "last_status": "ok",
   "name": "Ann Taylor",
   "no_rate_count": 0
@@ -425,7 +401,7 @@
   "current_since": "2026-12-21T04:22:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:34:29Z",
+  "last_checked": "2026-12-24T08:35:50Z",
   "last_status": "ok",
   "name": "ANTA",
   "no_rate_count": 0
@@ -449,7 +425,7 @@
   "current_since": "2026-12-21T04:07:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:29:57Z",
+  "last_checked": "2026-12-24T08:31:56Z",
   "last_status": "ok",
   "name": "Apple Store Online",
   "no_rate_count": 0
@@ -473,7 +449,7 @@
   "current_since": "2026-12-21T04:18:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:30:36Z",
+  "last_checked": "2026-12-24T08:32:34Z",
   "last_status": "ok",
   "name": "Apple Music",
   "no_rate_count": 0
@@ -497,7 +473,7 @@
   "current_since": "2026-12-21T04:28:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:40:21Z",
+  "last_checked": "2026-12-24T08:41:42Z",
   "last_status": "ok",
   "name": "Arabian Adventures",
   "no_rate_count": 0
@@ -521,7 +497,7 @@
   "current_since": "2026-12-21T04:28:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:40:59Z",
+  "last_checked": "2026-12-24T08:42:21Z",
   "last_status": "ok",
   "name": "Autodesk",
   "no_rate_count": 0
@@ -545,7 +521,7 @@
   "current_since": "2026-12-21T04:29:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:41:39Z",
+  "last_checked": "2026-12-24T08:43:00Z",
   "last_status": "ok",
   "name": "Babbel",
   "no_rate_count": 0
@@ -569,10 +545,10 @@
   "current_since": "2026-12-21T04:30:15Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:42:19Z",
+  "last_checked": "2026-12-24T08:43:40Z",
   "last_status": "no_rate",
   "name": "Stores Philippines - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "banggood": {
   "best": {
@@ -593,7 +569,7 @@
   "current_since": "2026-12-21T04:30:54Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:42:59Z",
+  "last_checked": "2026-12-24T08:44:19Z",
   "last_status": "ok",
   "name": "Banggood",
   "no_rate_count": 0
@@ -617,7 +593,7 @@
   "current_since": "2026-12-21T04:31:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:43:38Z",
+  "last_checked": "2026-12-24T08:44:58Z",
   "last_status": "ok",
   "name": "Banyan Tree Bintan",
   "no_rate_count": 0
@@ -641,10 +617,10 @@
   "current_since": "2026-12-21T04:32:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:44:18Z",
+  "last_checked": "2026-12-24T08:45:38Z",
   "last_status": "no_rate",
   "name": "Stores Philippines - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "belmont-hotel": {
   "best": {
@@ -665,10 +641,10 @@
   "current_since": "2026-12-21T04:32:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:44:57Z",
+  "last_checked": "2026-12-24T08:46:18Z",
   "last_status": "no_rate",
   "name": "Stores Philippines - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "berjaya-hotels-and-resorts": {
   "best": {
@@ -689,7 +665,7 @@
   "current_since": "2026-12-21T04:33:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:45:36Z",
+  "last_checked": "2026-12-24T08:46:56Z",
   "last_status": "ok",
   "name": "Berjaya Hotels and Resorts",
   "no_rate_count": 0
@@ -713,7 +689,7 @@
   "current_since": "2026-12-21T04:34:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:46:15Z",
+  "last_checked": "2026-12-24T08:47:36Z",
   "last_status": "ok",
   "name": "Berrylook",
   "no_rate_count": 0
@@ -737,7 +713,7 @@
   "current_since": "2026-12-21T04:34:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:46:54Z",
+  "last_checked": "2026-12-24T08:48:14Z",
   "last_status": "ok",
   "name": "Best Vet Care",
   "no_rate_count": 0
@@ -761,7 +737,7 @@
   "current_since": "2026-12-21T04:35:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:47:33Z",
+  "last_checked": "2026-12-24T08:48:53Z",
   "last_status": "ok",
   "name": "Bloomingdale's",
   "no_rate_count": 0
@@ -785,10 +761,10 @@
   "current_since": "2026-12-21T04:36:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:48:13Z",
+  "last_checked": "2026-12-24T08:49:33Z",
   "last_status": "no_rate",
   "name": "Compare prices, earn Cashback, book the best deal",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "booking-com": {
   "best": {
@@ -833,10 +809,10 @@
   "current_since": "2026-12-21T04:36:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:48:53Z",
+  "last_checked": "2026-12-24T08:50:13Z",
   "last_status": "no_rate",
   "name": "Stores Philippines - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "boscovs": {
   "best": {
@@ -857,7 +833,7 @@
   "current_since": "2026-12-21T04:37:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:49:32Z",
+  "last_checked": "2026-12-24T08:50:52Z",
   "last_status": "ok",
   "name": "Boscov's Department Store",
   "no_rate_count": 0
@@ -881,7 +857,7 @@
   "current_since": "2026-12-21T04:38:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T08:24:13Z",
+  "last_checked": "2026-12-24T08:51:31Z",
   "last_status": "ok",
   "name": "BSTN",
   "no_rate_count": 0
@@ -905,7 +881,7 @@
   "current_since": "2026-12-21T04:38:44Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T08:24:51Z",
+  "last_checked": "2026-12-24T08:52:09Z",
   "last_status": "ok",
   "name": "Budget Pet Care",
   "no_rate_count": 0
@@ -1250,7 +1226,7 @@
   "current_since": "2026-12-21T04:25:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:37:45Z",
+  "last_checked": "2026-12-24T08:39:06Z",
   "last_status": "ok",
   "name": "Cyberghost VPN",
   "no_rate_count": 0
@@ -1628,7 +1604,7 @@
   "current_since": "2026-12-21T04:19:17Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:31:14Z",
+  "last_checked": "2026-12-24T08:33:13Z",
   "last_status": "ok",
   "name": "Enjoy Travel",
   "no_rate_count": 0
@@ -1716,7 +1692,7 @@
   "current_since": "2026-12-21T04:23:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:35:48Z",
+  "last_checked": "2026-12-24T08:37:09Z",
   "last_status": "ok",
   "name": "ExpressVPN",
   "no_rate_count": 0
@@ -2105,18 +2081,18 @@
    "value": 1225.0
   },
   "category": "Tools & Services",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": true,
-    "value": 1225.0
+    "value": 600.0
    }
   },
-  "current_since": "2026-12-21T04:23:10Z",
+  "current_since": "2026-12-24T08:36:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:35:09Z",
+  "last_checked": "2026-12-24T08:36:30Z",
   "last_status": "ok",
   "name": "Google Workspace",
   "no_rate_count": 0
@@ -2404,7 +2380,7 @@
   "current_since": "2026-12-21T04:26:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:38:25Z",
+  "last_checked": "2026-12-24T08:39:44Z",
   "last_status": "ok",
   "name": "Keeper Security",
   "no_rate_count": 0,
@@ -2605,7 +2581,7 @@
   "current_since": "2026-12-21T04:27:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:39:04Z",
+  "last_checked": "2026-12-24T08:40:23Z",
   "last_status": "ok",
   "name": "Lane Crawford",
   "no_rate_count": 0
@@ -2681,7 +2657,7 @@
   "current_since": "2026-12-21T04:27:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:39:43Z",
+  "last_checked": "2026-12-24T08:41:03Z",
   "last_status": "ok",
   "name": "Lazada",
   "no_rate_count": 0,
@@ -2887,7 +2863,7 @@
   "current_since": "2026-12-21T04:19:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:31:53Z",
+  "last_checked": "2026-12-24T08:33:52Z",
   "last_status": "ok",
   "name": "lululemon",
   "no_rate_count": 0
@@ -3966,7 +3942,7 @@
   "current_since": "2026-12-21T04:24:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:36:27Z",
+  "last_checked": "2026-12-24T08:37:48Z",
   "last_status": "ok",
   "name": "Private Internet Access",
   "no_rate_count": 0
@@ -4185,7 +4161,7 @@
   "current_since": "2026-12-21T04:25:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:37:06Z",
+  "last_checked": "2026-12-24T08:38:27Z",
   "last_status": "ok",
   "name": "Rakuten Travel",
   "no_rate_count": 0
@@ -4516,7 +4492,7 @@
   "current_since": "2026-12-21T04:20:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-23T07:32:32Z",
+  "last_checked": "2026-12-24T08:34:31Z",
   "last_status": "ok",
   "name": "Shopee",
   "no_rate_count": 0
