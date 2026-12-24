@@ -57844,6 +57844,85 @@
    "www.kodiakleather.com 200"
   ]
  },
+ "kofferde": {
+  "checked": "2026-12-23T23:45:23Z",
+  "domain": "www.koffer.com",
+  "file": "kofferde.png",
+  "name": "Koffer.de",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kofferde.com 0",
+   "kofferde.com 0",
+   "www.koffer-de.com 0",
+   "koffer-de.com 0",
+   "www.koffer.com 200"
+  ]
+ },
+ "kofferkopf": {
+  "checked": "2026-12-23T23:45:36Z",
+  "domain": "www.koffer.com",
+  "file": "kofferkopf.png",
+  "name": "Koffer-Kopf",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kofferkopf.com 0",
+   "kofferkopf.com 0",
+   "www.koffer-kopf.com 0",
+   "koffer-kopf.com 0",
+   "www.koffer.com 200"
+  ]
+ },
+ "kogan": {
+  "checked": "2026-12-23T23:45:38Z",
+  "name": "Kogan",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kogan.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "koh": {
+  "checked": "2026-12-23T23:45:51Z",
+  "domain": "koh.com",
+  "file": "koh.png",
+  "name": "KOH",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.koh.com.au 0",
+   "koh.com.au 0",
+   "www.koh.com 200"
+  ]
+ },
+ "kohepets": {
+  "checked": "2026-12-23T23:45:55Z",
+  "domain": "www.kohepets.com.sg",
+  "file": "kohepets.png",
+  "name": "Kohepets",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kohepets.com.sg 200"
+  ]
+ },
+ "kohler": {
+  "checked": "2026-12-23T23:46:31Z",
+  "name": "Kohler",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kohler.com 0",
+   "kohler.com 0"
+  ],
+  "why": "no site found"
+ },
  "kohls": {
   "checked": "2026-12-21T09:18:37Z",
   "name": "Kohl's",
@@ -57864,6 +57943,236 @@
   ],
   "why": "store site refused"
  },
+ "koleimports": {
+  "checked": "2026-12-23T23:46:39Z",
+  "name": "Kole Imports",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.koleimports.com 200 other",
+   "www.kole-imports.com 0",
+   "kole-imports.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kollyy": {
+  "checked": "2026-12-23T23:46:43Z",
+  "name": "Kollyy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kollyy.com 0",
+   "kollyy.com 0"
+  ],
+  "why": "no site found"
+ },
+ "komfortkissen": {
+  "checked": "2026-12-23T23:46:49Z",
+  "domain": "www.komfortkissen.de",
+  "file": "komfortkissen.png",
+  "name": "Komfortkissen",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.komfortkissen.com 200"
+  ]
+ },
+ "komme": {
+  "checked": "2026-12-23T23:47:03Z",
+  "domain": "komme.com",
+  "file": "komme.jpg",
+  "name": "KOMME",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.komme.com.sg 0",
+   "komme.com.sg 0",
+   "www.komme.sg 0",
+   "komme.sg 0",
+   "www.komme.com 200"
+  ]
+ },
+ "komplett": {
+  "checked": "2026-12-23T23:47:11Z",
+  "domain": "www.komplettgroup.com",
+  "file": "komplett.png",
+  "name": "Komplett",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.komplett.com 200"
+  ]
+ },
+ "konsimo": {
+  "checked": "2026-12-23T23:47:14Z",
+  "name": "KONSIMO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.konsimo.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "konstlagret": {
+  "checked": "2026-12-23T23:47:21Z",
+  "domain": "konstlagret.se",
+  "file": "konstlagret.png",
+  "name": "Konstlagret",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.konstlagret.com 200"
+  ]
+ },
+ "kontorab": {
+  "checked": "2026-12-23T23:47:59Z",
+  "name": "Kontorab",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kontorab.com 0",
+   "kontorab.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kontorsgiganten": {
+  "checked": "2026-12-23T23:48:01Z",
+  "name": "Kontorsgiganten",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kontorsgiganten.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kontorsjtten": {
+  "checked": "2026-12-23T23:48:14Z",
+  "name": "Kontorsj\u00e4tten",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kontorsjtten.com 0",
+   "kontorsjtten.com 0",
+   "www.kontorsj-tten.com 0",
+   "kontorsj-tten.com 0",
+   "www.kontorsj.com 0",
+   "kontorsj.com 0"
+  ],
+  "why": "no site found"
+ },
+ "koo": {
+  "checked": "2026-12-23T23:48:21Z",
+  "name": "KOO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.koo.com.au 0",
+   "koo.com.au 0",
+   "www.koo.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "koolay": {
+  "checked": "2026-12-23T23:48:25Z",
+  "domain": "www.koolay.com",
+  "file": "koolay.png",
+  "name": "Koolay",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.koolay.com 200"
+  ]
+ },
+ "koolit": {
+  "checked": "2026-12-23T23:48:27Z",
+  "name": "Koolit",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.koolit.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kopagolf": {
+  "checked": "2026-12-23T23:48:32Z",
+  "domain": "kopagolf.com",
+  "file": "kopagolf.png",
+  "name": "Kopa Golf",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kopagolf.com 200"
+  ]
+ },
+ "kopskoppel": {
+  "checked": "2026-12-23T23:48:41Z",
+  "name": "Kops Koppel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kopskoppel.com 0",
+   "kopskoppel.com 0",
+   "www.kops-koppel.com 0",
+   "kops-koppel.com 0"
+  ],
+  "why": "no site found"
+ },
+ "koraorganics": {
+  "checked": "2026-12-23T23:49:28Z",
+  "domain": "koraorganics.com",
+  "file": "koraorganics.png",
+  "name": "KORA Organics",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.koraorganics.com.au 0",
+   "koraorganics.com.au 0",
+   "www.koraorganics.com 200"
+  ]
+ },
+ "korres": {
+  "checked": "2026-12-23T23:49:32Z",
+  "domain": "www.korres.com",
+  "file": "korres.png",
+  "name": "Korres",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.korres.com 200"
+  ]
+ },
+ "koss": {
+  "checked": "2026-12-23T23:49:37Z",
+  "domain": "koss.com",
+  "file": "koss.png",
+  "name": "Koss",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.koss.com 200"
+  ]
+ },
+ "kosterina": {
+  "checked": "2026-12-23T23:49:41Z",
+  "domain": "www.kosterina.com",
+  "file": "kosterina.png",
+  "name": "Kosterina",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kosterina.com 200"
+  ]
+ },
  "kowtow": {
   "checked": "2026-12-21T05:06:32Z",
   "name": "Kowtow",
@@ -57875,6 +58184,157 @@
    "www.kowtow.com 200 other",
    "www.kowtow.nz 0",
    "kowtow.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "koze": {
+  "checked": "2026-12-23T23:49:55Z",
+  "domain": "www.koze.com",
+  "file": "koze.png",
+  "name": "Koze",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.koze.com.sg 0",
+   "koze.com.sg 0",
+   "www.koze.sg 0",
+   "koze.sg 0",
+   "www.koze.com 200"
+  ]
+ },
+ "krasanctuary": {
+  "checked": "2026-12-23T23:50:09Z",
+  "domain": "krasanctuary.com",
+  "file": "krasanctuary.png",
+  "name": "KRA Sanctuary",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.krasanctuary.com.sg 0",
+   "krasanctuary.com.sg 0",
+   "www.krasanctuary.sg 0",
+   "krasanctuary.sg 0",
+   "www.krasanctuary.com 200"
+  ]
+ },
+ "kravebeauty": {
+  "checked": "2026-12-23T23:50:15Z",
+  "domain": "kravebeauty.com",
+  "file": "kravebeauty.png",
+  "name": "Krave Beauty",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kravebeauty.com 200"
+  ]
+ },
+ "kristorget": {
+  "checked": "2026-12-23T23:50:19Z",
+  "name": "Kristorget",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kristorget.com 0",
+   "kristorget.com 0"
+  ],
+  "why": "no site found"
+ },
+ "krkortsfotocom": {
+  "checked": "2026-12-23T23:50:32Z",
+  "name": "K\u00f6rkortsfoto.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.krkortsfotocom.com 0",
+   "krkortsfotocom.com 0",
+   "www.k-rkortsfoto-com.com 0",
+   "k-rkortsfoto-com.com 0",
+   "www.krkortsfoto.com 0",
+   "krkortsfoto.com 0"
+  ],
+  "why": "no site found"
+ },
+ "krnfullenergi": {
+  "checked": "2026-12-23T23:50:44Z",
+  "name": "K\u00e4rnfull Energi",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.krnfullenergi.com 0",
+   "krnfullenergi.com 0",
+   "www.k-rnfull-energi.com 0",
+   "k-rnfull-energi.com 0",
+   "www.krnfull.com 0",
+   "krnfull.com 0"
+  ],
+  "why": "no site found"
+ },
+ "krogerwireless": {
+  "checked": "2026-12-23T23:50:52Z",
+  "name": "Kroger Wireless",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.krogerwireless.com 202",
+   "www.kroger-wireless.com 0",
+   "kroger-wireless.com 0",
+   "www.kroger.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "kronura": {
+  "checked": "2026-12-23T23:50:57Z",
+  "domain": "kronura.com",
+  "file": "kronura.jpg",
+  "name": "Kronura",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kronura.com 200"
+  ]
+ },
+ "krookzkl": {
+  "checked": "2026-12-23T23:51:40Z",
+  "name": "Krookz KL",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.krookzkl.com robots",
+   "www.krookz-kl.com 0",
+   "krookz-kl.com 0",
+   "www.krookz.com 0",
+   "krookz.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "krupsonlinestore": {
+  "checked": "2026-12-23T23:51:45Z",
+  "domain": "www.krupsusa.com",
+  "file": "krupsonlinestore.ico",
+  "name": "Krups Online Store",
+  "px": 128,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.krups.com 200"
+  ]
+ },
+ "ksauxiliarechtsschutz": {
+  "checked": "2026-12-23T23:51:58Z",
+  "name": "KS/AUXILIA Rechtsschutz",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ksauxiliarechtsschutz.com 0",
+   "ksauxiliarechtsschutz.com 0",
+   "www.ks-auxilia-rechtsschutz.com 0",
+   "ks-auxilia-rechtsschutz.com 0",
+   "www.ksauxilia.com 0",
+   "ksauxilia.com 0"
   ],
   "why": "no site found"
  },
@@ -57893,6 +58353,18 @@
   ],
   "why": "no site found"
  },
+ "kspperformance": {
+  "checked": "2026-12-23T23:52:03Z",
+  "domain": "www.kspmotor.com",
+  "file": "kspperformance.png",
+  "name": "KSP Performance",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kspperformance.com 200"
+  ]
+ },
  "ksubi": {
   "checked": "2026-12-20T18:59:04Z",
   "domain": "ksubi.co.nz",
@@ -57900,6 +58372,80 @@
   "name": "Ksubi",
   "px": 32,
   "status": "ok"
+ },
+ "kswiss": {
+  "checked": "2026-12-23T23:52:08Z",
+  "domain": "kswiss.com",
+  "file": "kswiss.png",
+  "name": "K-Swiss",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kswiss.com 200"
+  ]
+ },
+ "kthewohlfahrt": {
+  "checked": "2026-12-23T23:52:16Z",
+  "name": "K\u00e4the Wohlfahrt",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kthewohlfahrt.com 0",
+   "kthewohlfahrt.com 0",
+   "www.k-the-wohlfahrt.com 0",
+   "k-the-wohlfahrt.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kuben": {
+  "checked": "2026-12-23T23:52:19Z",
+  "name": "Kuben",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kuben.com 404"
+  ],
+  "why": "no site found"
+ },
+ "kulfi": {
+  "checked": "2026-12-23T23:52:23Z",
+  "name": "Kulfi",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kulfi.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kulitploles": {
+  "checked": "2026-12-23T23:52:34Z",
+  "name": "Kulit Ploles",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kulitploles.com 0",
+   "kulitploles.com 0",
+   "www.kulit-ploles.com 0",
+   "kulit-ploles.com 0",
+   "www.kulit.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kungsngen": {
+  "checked": "2026-12-23T23:52:52Z",
+  "name": "KungS\u00e4ngen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kungsngen.com 0",
+   "kungsngen.com 0",
+   "www.kungs-ngen.com 0",
+   "kungs-ngen.com 0",
+   "www.kungs.com 0",
+   "kungs.com 0"
+  ],
+  "why": "no site found"
  },
  "kurgo": {
   "checked": "2026-12-21T15:01:32Z",
@@ -57912,6 +58458,21 @@
   "tried": [
    "www.kurgo.com.au 200"
   ]
+ },
+ "kurininternationalplt": {
+  "checked": "2026-12-23T23:53:04Z",
+  "name": "KURIN INTERNATIONAL PLT",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kurininternationalplt.com 0",
+   "kurininternationalplt.com 0",
+   "www.kurin-international-plt.com 0",
+   "kurin-international-plt.com 0",
+   "www.kurininternational.com 0",
+   "kurininternational.com 0"
+  ],
+  "why": "no site found"
  },
  "kurk": {
   "checked": "2026-12-21T05:06:55Z",
@@ -57927,6 +58488,309 @@
    "www.kurk.com 200"
   ]
  },
+ "kurungfactory": {
+  "checked": "2026-12-23T23:53:15Z",
+  "name": "Kurung Factory",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kurungfactory.com 0",
+   "kurungfactory.com 0",
+   "www.kurung-factory.com 0",
+   "kurung-factory.com 0",
+   "www.kurung.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "kurungtokma": {
+  "checked": "2026-12-23T23:53:19Z",
+  "domain": "www.kurungtokma.com",
+  "file": "kurungtokma.png",
+  "name": "Kurung Tokma",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kurungtokma.com 200"
+  ]
+ },
+ "kushqueen": {
+  "checked": "2026-12-23T23:53:27Z",
+  "domain": "kushqueen.com",
+  "file": "kushqueen.jpg",
+  "name": "Kush Queen",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kushqueen.com 200"
+  ]
+ },
+ "kutfromthekloth": {
+  "checked": "2026-12-23T23:53:38Z",
+  "name": "KUT from the Kloth",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kutfromthekloth.com 403",
+   "www.kut-from-the-kloth.com 0",
+   "kut-from-the-kloth.com 0",
+   "www.kutfromthe.com 0",
+   "kutfromthe.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "kutts": {
+  "checked": "2026-12-23T23:53:42Z",
+  "name": "Kutts",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kutts.com 0",
+   "kutts.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kuvings": {
+  "checked": "2026-12-23T23:53:48Z",
+  "domain": "kuvings.com",
+  "file": "kuvings.png",
+  "name": "Kuvings",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kuvings.com 200"
+  ]
+ },
+ "kvdbil": {
+  "checked": "2026-12-23T23:53:53Z",
+  "name": "Kvdbil",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kvdbil.com 0",
+   "kvdbil.com 0"
+  ],
+  "why": "no site found"
+ },
+ "kwiat": {
+  "checked": "2026-12-23T23:53:54Z",
+  "name": "Kwiat",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.kwiat.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "kyliecosmetics": {
+  "checked": "2026-12-23T23:53:59Z",
+  "domain": "kyliecosmetics.com",
+  "file": "kyliecosmetics.png",
+  "name": "Kylie Cosmetics",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.kyliecosmetics.com 200"
+  ]
+ },
+ "kyobobook": {
+  "checked": "2026-12-23T23:53:59Z",
+  "name": "\uc778\ud130\ub137 \uad50\ubcf4\ubb38\uace0 (Kyobo Book)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "l1vin": {
+  "checked": "2026-12-23T23:54:14Z",
+  "domain": "l1vin.com",
+  "file": "l1vin.jpg",
+  "name": "l1vin",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.l1vin.com.sg 0",
+   "l1vin.com.sg 0",
+   "www.l1vin.sg 0",
+   "l1vin.sg 0",
+   "www.l1vin.com 200"
+  ]
+ },
+ "labellastella": {
+  "checked": "2026-12-23T23:54:28Z",
+  "domain": "www.labella.com",
+  "file": "labellastella.png",
+  "name": "La Bella Stella",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.labellastella.com 0",
+   "labellastella.com 404",
+   "www.la-bella-stella.com 0",
+   "la-bella-stella.com 0",
+   "www.labella.com 200"
+  ]
+ },
+ "lablue": {
+  "checked": "2026-12-23T23:54:31Z",
+  "name": "lablue",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lablue.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "labseriesskincareformen": {
+  "checked": "2026-12-23T23:54:44Z",
+  "name": "Lab Series Skincare for Men",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.labseriesskincareformen.com 0",
+   "labseriesskincareformen.com 0",
+   "www.lab-series-skincare-for-men.com 0",
+   "lab-series-skincare-for-men.com 0",
+   "www.labseriesskincarefor.com 0",
+   "labseriesskincarefor.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lac": {
+  "checked": "2026-12-23T23:54:53Z",
+  "domain": "www.lac.sg",
+  "file": "lac.ico",
+  "name": "LAC",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lac.com.sg 0",
+   "lac.com.sg 0",
+   "www.lac.sg 200"
+  ]
+ },
+ "lacmalaysia": {
+  "checked": "2026-12-23T23:55:01Z",
+  "name": "LAC Malaysia",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lacmalaysia.com 0",
+   "lacmalaysia.com 0",
+   "www.lac-malaysia.com 0",
+   "lac-malaysia.com 0"
+  ],
+  "why": "no site found"
+ },
+ "laco": {
+  "checked": "2026-12-23T23:55:04Z",
+  "name": "Laco",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.laco.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lacolline": {
+  "checked": "2026-12-23T23:55:09Z",
+  "name": "La Colline",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lacolline.com 200 other",
+   "www.la-colline.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lacoste": {
+  "checked": "2026-12-23T23:55:37Z",
+  "name": "Lacoste",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lacoste.co.nz 0",
+   "lacoste.co.nz 0",
+   "www.lacoste.com robots",
+   "www.lacoste.nz 0",
+   "lacoste.nz 0"
+  ],
+  "why": "store site refused"
+ },
+ "lacrossemonkey": {
+  "checked": "2026-12-23T23:55:46Z",
+  "name": "Lacrosse Monkey",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lacrossemonkey.com 200 other",
+   "www.lacrosse-monkey.com 0",
+   "lacrosse-monkey.com 0",
+   "www.lacrosse.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "ladders": {
+  "checked": "2026-12-23T23:56:09Z",
+  "domain": "www.littlegiantladders.com",
+  "file": "ladders.png",
+  "name": "Ladders",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ladders.com 0",
+   "ladders.com 200"
+  ]
+ },
+ "ladoore": {
+  "checked": "2026-12-23T23:56:09Z",
+  "name": "\u857e\u6735\u5152\u5167\u8863(L'adoore)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "ladyvogueshopper": {
+  "checked": "2026-12-23T23:56:32Z",
+  "domain": "ladyvogueshopper.com",
+  "file": "ladyvogueshopper.png",
+  "name": "Lady Vogue Shopper",
+  "px": 298,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ladyvogueshopper.com 200"
+  ]
+ },
+ "ladywell": {
+  "checked": "2026-12-23T23:56:35Z",
+  "name": "Ladywell",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ladywell.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lagarconne": {
+  "checked": "2026-12-23T23:56:42Z",
+  "name": "La Garconne",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lagarconne.com 200 other",
+   "www.la-garconne.com 0",
+   "la-garconne.com 0"
+  ],
+  "why": "no site found"
+ },
  "lagence": {
   "checked": "2026-12-22T01:08:11Z",
   "domain": "lagence.com",
@@ -57937,6 +58801,130 @@
   "tried": [
    "www.lagence.com 200"
   ]
+ },
+ "lahomedecor": {
+  "checked": "2026-12-23T23:56:55Z",
+  "name": "Lahome Decor",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lahomedecor.com 200 other",
+   "www.lahome-decor.com 0",
+   "lahome-decor.com 0",
+   "www.lahome.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "laifen": {
+  "checked": "2026-12-23T23:57:02Z",
+  "name": "Laifen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.laifen.com 0",
+   "laifen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lairdsuperfood": {
+  "checked": "2026-12-23T23:57:08Z",
+  "domain": "lairdsuperfood.com",
+  "file": "lairdsuperfood.png",
+  "name": "Laird Superfood",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lairdsuperfood.com 200"
+  ]
+ },
+ "laithwaites": {
+  "checked": "2026-12-23T23:57:11Z",
+  "domain": "www.laithwaites.co.nz",
+  "file": "laithwaites.ico",
+  "name": "Laithwaites",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.laithwaites.co.nz 200"
+  ]
+ },
+ "laithwaiteswine": {
+  "checked": "2026-12-23T23:57:48Z",
+  "domain": "www.laithwaites.com.au",
+  "file": "laithwaiteswine.ico",
+  "name": "Laithwaites Wine",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.laithwaiteswine.com.au 0",
+   "laithwaiteswine.com.au 0",
+   "www.laithwaiteswine.com 200 other",
+   "www.laithwaites-wine.com.au 0",
+   "laithwaites-wine.com.au 0",
+   "www.laithwaites-wine.com 0",
+   "laithwaites-wine.com 0",
+   "www.laithwaites.com.au 200"
+  ]
+ },
+ "lalalai": {
+  "checked": "2026-12-23T23:58:37Z",
+  "domain": "lalal-ai.com",
+  "file": "lalalai.svg",
+  "name": "Lalal.ai",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lalalai.com 0",
+   "lalalai.com 0",
+   "www.lalal-ai.com 200"
+  ]
+ },
+ "lalalocker": {
+  "checked": "2026-12-23T23:59:11Z",
+  "domain": "www.lalalocker.com",
+  "name": "Lalalocker",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lalalocker.com 200"
+  ],
+  "why": "no icon"
+ },
+ "lalo": {
+  "checked": "2026-12-23T23:59:16Z",
+  "domain": "lalo.com",
+  "file": "lalo.png",
+  "name": "Lalo",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lalo.com 200"
+  ]
+ },
+ "lamboplace": {
+  "checked": "2026-12-23T23:59:22Z",
+  "domain": "www.lamboplace.com",
+  "file": "lamboplace.webp",
+  "name": "LamboPlace",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lamboplace.com 200"
+  ]
+ },
+ "lamelle": {
+  "checked": "2026-12-23T23:59:25Z",
+  "name": "Lamelle",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lamelle.com 200 other"
+  ],
+  "why": "no site found"
  },
  "lamer": {
   "checked": "2026-12-21T09:18:41Z",
@@ -57949,6 +58937,84 @@
   "tried": [
    "www.lamer.co.nz 200"
   ]
+ },
+ "lamourdespieds": {
+  "checked": "2026-12-23T23:59:28Z",
+  "domain": "www.lamourdespieds.com",
+  "file": "lamourdespieds.ico",
+  "name": "L'amour Des Pieds",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lamourdespieds.com 200"
+  ]
+ },
+ "lamp24se": {
+  "checked": "2026-12-23T23:59:41Z",
+  "name": "Lamp24.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lamp24se.com 0",
+   "lamp24se.com 0",
+   "www.lamp24-se.com 0",
+   "lamp24-se.com 0",
+   "www.lamp24.com 0",
+   "lamp24.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lampanse": {
+  "checked": "2026-12-23T23:59:52Z",
+  "name": "Lampan.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lampanse.com 0",
+   "lampanse.com 0",
+   "www.lampan-se.com 0",
+   "lampan-se.com 0",
+   "www.lampan.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lampemesteren": {
+  "checked": "2026-12-23T23:59:57Z",
+  "domain": "www.lampemesteren.com",
+  "file": "lampemesteren.png",
+  "name": "Lampemesteren",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lampemesteren.com 200"
+  ]
+ },
+ "lampenmeister": {
+  "checked": "2026-12-24T00:00:01Z",
+  "name": "Lampenmeister",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lampenmeister.com 0",
+   "lampenmeister.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lampenundleuchtende": {
+  "checked": "2026-12-24T00:00:12Z",
+  "name": "Lampenundleuchten.de",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lampenundleuchtende.com 0",
+   "lampenundleuchtende.com 0",
+   "www.lampenundleuchten-de.com 0",
+   "lampenundleuchten-de.com 0",
+   "www.lampenundleuchten.com 200 other"
+  ],
+  "why": "no site found"
  },
  "lancme": {
   "checked": "2026-12-21T10:14:17Z",
