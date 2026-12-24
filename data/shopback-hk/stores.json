@@ -3009,7 +3009,7 @@
   "current_since": "2026-12-23T17:14:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-24T12:24:31Z",
+  "last_checked": "2026-12-24T19:07:21Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -4077,18 +4077,18 @@
    "value": 8.0
   },
   "category": "旅遊",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 8.0
+    "up_to": false,
+    "value": 4.0
    }
   },
-  "current_since": "2026-12-23T17:18:00Z",
+  "current_since": "2026-12-24T19:12:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-24T12:25:09Z",
+  "last_checked": "2026-12-24T19:12:23Z",
   "last_status": "ok",
   "name": "Hotels.com",
   "no_rate_count": 0
@@ -8602,7 +8602,7 @@
   "current_since": "2026-12-23T17:11:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-24T12:23:52Z",
+  "last_checked": "2026-12-24T19:02:18Z",
   "last_status": "ok",
   "name": "Surfshark",
   "no_rate_count": 0
