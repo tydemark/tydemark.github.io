@@ -7,5 +7,46 @@
    "value": 3.0
   },
   "to": "2026-12-23T12:02:54Z"
+ },
+ {
+  "from": "2026-12-24T13:15:39Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.4
+  },
+  "standard": {
+   "unit": "%",
+   "value": 0.0
+  },
+  "tiers": [
+   {
+    "label": "New Customers",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Existing Customers",
+    "rate": {
+     "unit": "%",
+     "value": 5.6
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-24T13:15:39Z",
+  "upsized": {
+   "unit": "%",
+   "value": 8.4
+  }
  }
 ]

@@ -1254,7 +1254,7 @@
   "current_since": "2026-12-23T16:09:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T16:09:30Z",
+  "last_checked": "2026-12-24T13:36:48Z",
   "last_status": "ok",
   "name": "Alive Body",
   "no_rate_count": 0
@@ -2232,7 +2232,7 @@
   "current_since": "2026-12-23T16:26:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T16:26:17Z",
+  "last_checked": "2026-12-24T13:37:18Z",
   "last_status": "ok",
   "name": "Aspinal of London",
   "no_rate_count": 0
@@ -2832,7 +2832,7 @@
   "current_since": "2026-12-23T17:01:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T17:01:46Z",
+  "last_checked": "2026-12-24T13:39:23Z",
   "last_status": "ok",
   "name": "Aveda",
   "no_rate_count": 0
@@ -6236,7 +6236,7 @@
   "current_since": "2026-12-23T16:36:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T16:36:17Z",
+  "last_checked": "2026-12-24T13:37:49Z",
   "last_status": "ok",
   "name": "Camplify",
   "no_rate_count": 0
@@ -6292,7 +6292,7 @@
   "current_since": "2026-12-22T18:06:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T16:36:48Z",
+  "last_checked": "2026-12-24T13:38:20Z",
   "last_status": "ok",
   "name": "Canningvale",
   "no_rate_count": 0
@@ -6779,7 +6779,7 @@
   "current_since": "2026-12-23T16:37:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T16:37:19Z",
+  "last_checked": "2026-12-24T13:38:51Z",
   "last_status": "ok",
   "name": "Champion",
   "no_rate_count": 0
@@ -7176,18 +7176,42 @@
    "value": 7.5
   },
   "category": "Health & Beauty",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 0.7
-   }
+    "up_to": true,
+    "value": 5.0
+   },
+   "tiers": [
+    {
+     "label": "Orders $100 and above",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.7
+     }
+    },
+    {
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.7
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-22T13:17:38Z",
+  "current_since": "2026-12-24T13:10:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T08:56:38Z",
+  "last_checked": "2026-12-24T13:10:31Z",
   "last_status": "ok",
   "name": "Chemist Warehouse",
   "no_rate_count": 0
@@ -9079,18 +9103,18 @@
    "value": 20.0
   },
   "category": "Fashion",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 10.0
+    "up_to": false,
+    "value": 1.35
    }
   },
-  "current_since": "2026-12-22T13:12:26Z",
+  "current_since": "2026-12-24T13:11:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T07:48:39Z",
+  "last_checked": "2026-12-24T13:11:01Z",
   "last_status": "ok",
   "name": "David Jones",
   "no_rate_count": 0
@@ -17734,18 +17758,18 @@
    "value": 17.0
   },
   "category": "Fashion",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 12.0
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-24T07:19:38Z",
+  "current_since": "2026-12-24T13:09:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T07:19:38Z",
+  "last_checked": "2026-12-24T13:09:29Z",
   "last_status": "ok",
   "name": "JD Sports",
   "no_rate_count": 0,
@@ -24531,27 +24555,30 @@
  },
  "new-balance": {
   "best": {
-   "at": "2026-12-19T21:41:25Z",
+   "at": "2026-12-24T13:10:00Z",
    "unit": "%",
-   "up_to": false,
-   "value": 3.5
+   "up_to": true,
+   "value": 15.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 3.5
+    "value": 15.0
    }
   },
-  "current_since": "2026-12-19T21:41:25Z",
+  "current_since": "2026-12-24T13:10:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T12:04:35Z",
+  "last_checked": "2026-12-24T13:10:00Z",
   "last_status": "ok",
   "name": "New Balance",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $33.33 per order"
+  ]
  },
  "new-era-cap": {
   "best": {
@@ -31258,7 +31285,7 @@
   "current_since": "2026-12-20T02:00:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T11:59:15Z",
+  "last_checked": "2026-12-24T13:12:03Z",
   "last_status": "ok",
   "name": "SIN Eyewear",
   "no_rate_count": 0
@@ -31880,7 +31907,7 @@
   "current_since": "2026-12-20T02:12:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T11:59:47Z",
+  "last_checked": "2026-12-24T13:12:34Z",
   "last_status": "ok",
   "name": "Sonos",
   "no_rate_count": 0
@@ -31928,7 +31955,7 @@
   "current_since": "2026-12-20T02:13:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:00:18Z",
+  "last_checked": "2026-12-24T13:13:05Z",
   "last_status": "ok",
   "name": "Soulight",
   "no_rate_count": 0
@@ -31952,7 +31979,7 @@
   "current_since": "2026-12-20T02:14:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:00:49Z",
+  "last_checked": "2026-12-24T13:13:36Z",
   "last_status": "ok",
   "name": "Southern Cross Travel Insurance",
   "no_rate_count": 0
@@ -32230,7 +32257,7 @@
   "current_since": "2026-12-20T02:18:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:01:20Z",
+  "last_checked": "2026-12-24T13:14:07Z",
   "last_status": "ok",
   "name": "SSENSE",
   "no_rate_count": 0
@@ -32430,7 +32457,7 @@
   "current_since": "2026-12-20T02:23:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:01:51Z",
+  "last_checked": "2026-12-24T13:14:38Z",
   "last_status": "ok",
   "name": "Strand",
   "no_rate_count": 0
@@ -32541,24 +32568,32 @@
  },
  "styletread": {
   "best": {
-   "at": "2026-12-20T02:25:09Z",
+   "at": "2026-12-24T13:15:09Z",
    "unit": "%",
    "up_to": false,
-   "value": 2.4
+   "value": 7.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-20T02:25:09Z",
+  "current_since": "2026-12-24T13:15:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:02:23Z",
+  "last_checked": "2026-12-24T13:15:09Z",
   "last_status": "ok",
   "name": "Styletread",
   "no_rate_count": 0
@@ -32828,24 +32863,56 @@
  },
  "super-sleeper-pro": {
   "best": {
-   "at": "2026-12-20T03:00:37Z",
+   "at": "2026-12-24T13:15:39Z",
    "unit": "%",
-   "up_to": false,
-   "value": 3.0
+   "up_to": true,
+   "value": 8.4
   },
   "category": "Home & Living",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 3.0
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "tiers": [
+    {
+     "label": "New Customers",
+     "rate": {
+      "unit": "%",
+      "value": 8.4
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Existing Customers",
+     "rate": {
+      "unit": "%",
+      "value": 5.6
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
    }
   },
-  "current_since": "2026-12-20T03:00:37Z",
+  "current_since": "2026-12-24T13:15:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:02:54Z",
+  "last_checked": "2026-12-24T13:15:39Z",
   "last_status": "ok",
   "name": "Super Sleeper Pro",
   "no_rate_count": 0
@@ -33093,7 +33160,7 @@
   "current_since": "2026-12-20T03:05:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:03:25Z",
+  "last_checked": "2026-12-24T13:16:11Z",
   "last_status": "ok",
   "name": "Surfshark VPN",
   "no_rate_count": 0
@@ -33348,40 +33415,32 @@
  },
  "t2-tea": {
   "best": {
-   "at": "2026-12-20T03:11:57Z",
+   "at": "2026-12-24T13:16:41Z",
    "unit": "%",
    "up_to": false,
-   "value": 2.5
+   "value": 8.4
   },
   "category": "Grocery",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
+    "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.5
    },
-   "tiers": [
-    {
-     "label": "New Customers",
-     "rate": {
-      "unit": "%",
-      "value": 2.5
-     }
-    },
-    {
-     "label": "Existing Customers",
-     "rate": {
-      "unit": "%",
-      "value": 1.5
-     }
-    }
-   ]
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
+   }
   },
-  "current_since": "2026-12-20T03:11:57Z",
+  "current_since": "2026-12-24T13:16:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:03:56Z",
+  "last_checked": "2026-12-24T13:16:41Z",
   "last_status": "ok",
   "name": "T2 Tea",
   "no_rate_count": 0
@@ -33541,7 +33600,7 @@
   "current_since": "2026-12-20T03:14:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:04:27Z",
+  "last_checked": "2026-12-24T13:17:12Z",
   "last_status": "ok",
   "name": "Taobao",
   "no_rate_count": 0
@@ -33565,7 +33624,7 @@
   "current_since": "2026-12-20T03:15:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:04:58Z",
+  "last_checked": "2026-12-24T13:17:43Z",
   "last_status": "ok",
   "name": "Target",
   "no_rate_count": 0
@@ -33613,7 +33672,7 @@
   "current_since": "2026-12-20T03:16:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:05:30Z",
+  "last_checked": "2026-12-24T13:18:14Z",
   "last_status": "ok",
   "name": "Taylor & Hart",
   "no_rate_count": 0,
@@ -33739,7 +33798,7 @@
   "current_since": "2026-12-20T03:18:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:06:01Z",
+  "last_checked": "2026-12-24T13:18:45Z",
   "last_status": "ok",
   "name": "Temple & Webster",
   "no_rate_count": 0
@@ -33973,7 +34032,7 @@
   "current_since": "2026-12-20T03:22:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:06:32Z",
+  "last_checked": "2026-12-24T13:19:16Z",
   "last_status": "ok",
   "name": "The Australian Wine",
   "no_rate_count": 0
@@ -33997,7 +34056,7 @@
   "current_since": "2026-12-20T03:22:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:07:05Z",
+  "last_checked": "2026-12-24T13:19:48Z",
   "last_status": "ok",
   "name": "The Beauty Chef",
   "no_rate_count": 0
@@ -34021,7 +34080,7 @@
   "current_since": "2026-12-20T03:23:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:07:36Z",
+  "last_checked": "2026-12-24T13:20:19Z",
   "last_status": "ok",
   "name": "The Body Shop",
   "no_rate_count": 0
@@ -34308,7 +34367,7 @@
   "current_since": "2026-12-20T06:11:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:08:08Z",
+  "last_checked": "2026-12-24T13:20:50Z",
   "last_status": "ok",
   "name": "The Healthy Mummy",
   "no_rate_count": 0
@@ -34332,7 +34391,7 @@
   "current_since": "2026-12-20T06:11:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:08:39Z",
+  "last_checked": "2026-12-24T13:21:20Z",
   "last_status": "ok",
   "name": "THE ICONIC",
   "no_rate_count": 0
@@ -34356,7 +34415,7 @@
   "current_since": "2026-12-20T06:12:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:09:11Z",
+  "last_checked": "2026-12-24T13:21:51Z",
   "last_status": "ok",
   "name": "The INKEY List",
   "no_rate_count": 0
@@ -34380,39 +34439,63 @@
   "current_since": "2026-12-20T06:13:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:09:43Z",
+  "last_checked": "2026-12-24T13:22:22Z",
   "last_status": "ok",
   "name": "The Jacket Maker",
   "no_rate_count": 0
  },
  "the-lady-shake": {
   "best": {
-   "at": "2026-12-20T06:13:33Z",
+   "at": "2026-12-24T13:22:53Z",
    "unit": "%",
-   "up_to": false,
-   "value": 8.4
+   "up_to": true,
+   "value": 10.5
   },
   "category": "Health & Beauty",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 8.4
+    "up_to": true,
+    "value": 10.5
    },
    "standard": {
     "unit": "%",
     "value": 3.5
    },
+   "tiers": [
+    {
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 10.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 8.4
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    }
+   ],
    "upsized": {
     "unit": "%",
-    "value": 8.4
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-20T06:13:33Z",
+  "current_since": "2026-12-24T13:22:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:10:14Z",
+  "last_checked": "2026-12-24T13:22:53Z",
   "last_status": "ok",
   "name": "The Lady Shake",
   "no_rate_count": 0
@@ -34436,7 +34519,7 @@
   "current_since": "2026-12-20T06:14:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:10:46Z",
+  "last_checked": "2026-12-24T13:23:24Z",
   "last_status": "ok",
   "name": "The Langham Hotels & Resorts (Pacific)",
   "no_rate_count": 0
@@ -34460,7 +34543,7 @@
   "current_since": "2026-12-20T06:14:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:11:17Z",
+  "last_checked": "2026-12-24T13:23:55Z",
   "last_status": "ok",
   "name": "London Pass",
   "no_rate_count": 0
@@ -34484,25 +34567,25 @@
   "current_since": "2026-12-20T06:15:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:11:49Z",
+  "last_checked": "2026-12-24T13:24:26Z",
   "last_status": "ok",
   "name": "The Magani Hotel and Spa",
   "no_rate_count": 0
  },
  "the-man-shake": {
   "best": {
-   "at": "2026-12-20T06:15:40Z",
+   "at": "2026-12-24T13:24:56Z",
    "unit": "%",
    "up_to": false,
-   "value": 8.4
+   "value": 10.5
   },
   "category": "Health & Beauty",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.4
+    "value": 10.5
    },
    "standard": {
     "unit": "%",
@@ -34510,13 +34593,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 8.4
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-20T06:15:40Z",
+  "current_since": "2026-12-24T13:24:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:12:21Z",
+  "last_checked": "2026-12-24T13:24:56Z",
   "last_status": "ok",
   "name": "The Man Shake",
   "no_rate_count": 0
@@ -34540,7 +34623,7 @@
   "current_since": "2026-12-20T06:16:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:12:52Z",
+  "last_checked": "2026-12-24T13:25:28Z",
   "last_status": "ok",
   "name": "The Memo",
   "no_rate_count": 0
@@ -34564,7 +34647,7 @@
   "current_since": "2026-12-20T06:16:43Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:13:23Z",
+  "last_checked": "2026-12-24T13:25:58Z",
   "last_status": "ok",
   "name": "The Nile",
   "no_rate_count": 0
@@ -34636,7 +34719,7 @@
   "current_since": "2026-12-20T06:18:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:14:26Z",
+  "last_checked": "2026-12-24T13:26:30Z",
   "last_status": "ok",
   "name": "The Organic Skin Co.",
   "no_rate_count": 0
@@ -34660,7 +34743,7 @@
   "current_since": "2026-12-20T06:18:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:14:57Z",
+  "last_checked": "2026-12-24T13:27:01Z",
   "last_status": "ok",
   "name": "The Phoenix",
   "no_rate_count": 0
@@ -34684,7 +34767,7 @@
   "current_since": "2026-12-20T06:19:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:15:29Z",
+  "last_checked": "2026-12-24T13:27:32Z",
   "last_status": "ok",
   "name": "The Somewhere Co.",
   "no_rate_count": 0
@@ -34708,31 +34791,63 @@
   "current_since": "2026-12-20T07:05:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:15:59Z",
+  "last_checked": "2026-12-24T13:28:03Z",
   "last_status": "ok",
   "name": "Ticket Merchant",
   "no_rate_count": 0
  },
  "the-trybe": {
   "best": {
-   "at": "2026-12-20T07:06:04Z",
+   "at": "2026-12-24T13:28:33Z",
    "unit": "%",
-   "up_to": false,
-   "value": 1.8
+   "up_to": true,
+   "value": 5.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 5.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.8
+   },
+   "tiers": [
+    {
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.8
+     }
+    },
+    {
+     "label": "Coupon Code Usage",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 5.0
    }
   },
-  "current_since": "2026-12-20T07:06:04Z",
+  "current_since": "2026-12-24T13:28:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:16:32Z",
+  "last_checked": "2026-12-24T13:28:33Z",
   "last_status": "ok",
   "name": "The Trybe",
   "no_rate_count": 0
@@ -34756,7 +34871,7 @@
   "current_since": "2026-12-20T07:06:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:17:04Z",
+  "last_checked": "2026-12-24T13:29:05Z",
   "last_status": "ok",
   "name": "The UGG Shop",
   "no_rate_count": 0
@@ -34780,7 +34895,7 @@
   "current_since": "2026-12-20T07:07:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:17:36Z",
+  "last_checked": "2026-12-24T13:29:36Z",
   "last_status": "ok",
   "name": "The Webster",
   "no_rate_count": 0
@@ -34804,7 +34919,7 @@
   "current_since": "2026-12-20T07:07:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:18:07Z",
+  "last_checked": "2026-12-24T13:30:06Z",
   "last_status": "ok",
   "name": "The Well Store",
   "no_rate_count": 0
@@ -34836,7 +34951,7 @@
   "current_since": "2026-12-20T07:08:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:18:39Z",
+  "last_checked": "2026-12-24T13:30:37Z",
   "last_status": "ok",
   "name": "The Wine Collective",
   "no_rate_count": 0
@@ -34860,7 +34975,7 @@
   "current_since": "2026-12-20T07:09:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:19:10Z",
+  "last_checked": "2026-12-24T13:31:08Z",
   "last_status": "ok",
   "name": "Theatre Tickets Direct",
   "no_rate_count": 0
@@ -34884,7 +34999,7 @@
   "current_since": "2026-12-20T07:09:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:19:40Z",
+  "last_checked": "2026-12-24T13:31:39Z",
   "last_status": "ok",
   "name": "The New Trend",
   "no_rate_count": 0
@@ -34908,7 +35023,7 @@
   "current_since": "2026-12-20T07:10:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:20:12Z",
+  "last_checked": "2026-12-24T13:32:10Z",
   "last_status": "ok",
   "name": "Therabody",
   "no_rate_count": 0
@@ -34932,7 +35047,7 @@
   "current_since": "2026-12-20T07:10:43Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:20:43Z",
+  "last_checked": "2026-12-24T13:32:41Z",
   "last_status": "ok",
   "name": "ThinkGeek",
   "no_rate_count": 0
@@ -34956,7 +35071,7 @@
   "current_since": "2026-12-20T07:11:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:21:14Z",
+  "last_checked": "2026-12-24T13:33:12Z",
   "last_status": "ok",
   "name": "Thomas Sabo",
   "no_rate_count": 0
@@ -34980,31 +35095,39 @@
   "current_since": "2026-12-20T07:11:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:21:46Z",
+  "last_checked": "2026-12-24T13:33:43Z",
   "last_status": "ok",
   "name": "Thrill Experiences",
   "no_rate_count": 0
  },
  "tick-travel-insurance": {
   "best": {
-   "at": "2026-12-20T07:12:16Z",
+   "at": "2026-12-24T13:34:14Z",
    "unit": "%",
    "up_to": false,
-   "value": 4.8
+   "value": 10.5
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 4.8
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-20T07:12:16Z",
+  "current_since": "2026-12-24T13:34:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:22:17Z",
+  "last_checked": "2026-12-24T13:34:14Z",
   "last_status": "ok",
   "name": "Tick Travel Insurance",
   "no_rate_count": 0
@@ -35028,7 +35151,7 @@
   "current_since": "2026-12-20T07:12:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:22:49Z",
+  "last_checked": "2026-12-24T13:34:45Z",
   "last_status": "ok",
   "name": "Ticketek",
   "no_rate_count": 0
@@ -35052,7 +35175,7 @@
   "current_since": "2026-12-20T07:13:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:23:20Z",
+  "last_checked": "2026-12-24T13:35:15Z",
   "last_status": "ok",
   "name": "Ticombo",
   "no_rate_count": 0
@@ -35076,7 +35199,7 @@
   "current_since": "2026-12-20T07:13:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:23:52Z",
+  "last_checked": "2026-12-24T13:35:46Z",
   "last_status": "ok",
   "name": "Tiger Brokers",
   "no_rate_count": 0,
@@ -35106,7 +35229,7 @@
   "current_since": "2026-12-20T07:14:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T12:24:23Z",
+  "last_checked": "2026-12-24T13:36:17Z",
   "last_status": "ok",
   "name": "Timberland",
   "no_rate_count": 0
@@ -35571,22 +35694,18 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 15.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 15.0
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-22T13:12:57Z",
+  "current_since": "2026-12-24T13:11:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T07:49:10Z",
+  "last_checked": "2026-12-24T13:11:32Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -35933,34 +36052,22 @@
    "value": 25.0
   },
   "category": "Food Delivery",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": true,
-    "value": 5.0
+    "value": 25.0
    },
-   "tiers": [
-    {
-     "label": "New Uber Eats Customers",
-     "rate": {
-      "unit": "$",
-      "value": 5.0
-     }
-    },
-    {
-     "label": "Existing Uber Eats Customers",
-     "rate": {
-      "unit": "$",
-      "value": 0.08
-     }
-    }
-   ]
+   "upsized": {
+    "unit": "$",
+    "value": 25.0
+   }
   },
-  "current_since": "2026-12-20T14:04:11Z",
+  "current_since": "2026-12-24T13:08:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T04:37:37Z",
+  "last_checked": "2026-12-24T13:08:58Z",
   "last_status": "ok",
   "name": "Uber Eats",
   "no_rate_count": 0
