@@ -139,5 +139,49 @@
    "value": 6.0
   },
   "to": "2026-12-24T06:21:44Z"
+ },
+ {
+  "from": "2026-12-24T16:22:38Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 16.0
+  },
+  "tiers": [
+   {
+    "label": "機場接送",
+    "rate": {
+     "unit": "%",
+     "value": 16.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 16.0
+    }
+   },
+   {
+    "label": "租車",
+    "rate": {
+     "unit": "%",
+     "value": 13.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 13.0
+    }
+   },
+   {
+    "label": "飯店與民宿",
+    "rate": {
+     "unit": "%",
+     "value": 10.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 10.0
+    }
+   }
+  ],
+  "to": "2026-12-24T16:22:38Z"
  }
 ]
