@@ -40,5 +40,38 @@
    "value": 2.0
   },
   "to": "2026-12-23T08:51:58Z"
+ },
+ {
+  "from": "2026-12-24T07:43:26Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "tiers": [
+   {
+    "label": "New Customers & Orders Over $180",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Others",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-24T07:43:26Z"
  }
 ]
