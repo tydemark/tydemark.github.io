@@ -221,7 +221,7 @@
   "current_since": "2026-12-21T03:44:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T05:01:33Z",
+  "last_checked": "2026-12-24T05:12:11Z",
   "last_status": "ok",
   "name": "Agoda",
   "no_rate_count": 0
@@ -2145,7 +2145,7 @@
   "current_since": "2026-12-23T22:12:17Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T22:12:17Z",
+  "last_checked": "2026-12-24T05:31:41Z",
   "last_status": "ok",
   "name": "COS",
   "no_rate_count": 0
@@ -2625,7 +2625,7 @@
   "current_since": "2026-12-23T22:14:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T22:14:14Z",
+  "last_checked": "2026-12-24T05:33:38Z",
   "last_status": "ok",
   "name": "Dyson",
   "no_rate_count": 0
@@ -4423,7 +4423,7 @@
   "current_since": "2026-12-22T16:15:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T22:10:19Z",
+  "last_checked": "2026-12-24T05:29:45Z",
   "last_status": "ok",
   "name": "iHerb",
   "no_rate_count": 0
@@ -4447,7 +4447,7 @@
   "current_since": "2026-12-23T22:06:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T22:06:24Z",
+  "last_checked": "2026-12-24T05:25:50Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -4957,7 +4957,7 @@
   "current_since": "2026-12-21T03:46:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T05:03:47Z",
+  "last_checked": "2026-12-24T05:16:05Z",
   "last_status": "ok",
   "name": "KKday",
   "no_rate_count": 0
@@ -5000,47 +5000,12 @@
     "unit": "%",
     "up_to": true,
     "value": 25.0
-   },
-   "tiers": [
-    {
-     "label": "Klook旅遊保險",
-     "rate": {
-      "unit": "%",
-      "value": 25.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 25.0
-     }
-    },
-    {
-     "label": "限定Klook eSIM(詳見條款)",
-     "rate": {
-      "unit": "%",
-      "value": 20.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 20.0
-     }
-    },
-    {
-     "label": "酒店住宿",
-     "rate": {
-      "unit": "%",
-      "value": 8.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 7.0
-     }
-    }
-   ]
+   }
   },
   "current_since": "2026-12-21T03:43:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T04:12:16Z",
+  "last_checked": "2026-12-24T05:10:14Z",
   "last_status": "ok",
   "name": "Klook",
   "no_rate_count": 0
@@ -7894,7 +7859,7 @@
   "current_since": "2026-12-23T22:08:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T22:08:22Z",
+  "last_checked": "2026-12-24T05:27:47Z",
   "last_status": "ok",
   "name": "Sasa (莎莎)",
   "no_rate_count": 0
@@ -9129,7 +9094,7 @@
   "current_since": "2026-12-22T14:15:38Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T22:00:34Z",
+  "last_checked": "2026-12-24T05:19:58Z",
   "last_status": "ok",
   "name": "Turkish Airlines",
   "no_rate_count": 0
@@ -9273,7 +9238,7 @@
   "current_since": "2026-12-21T03:45:19Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T05:02:40Z",
+  "last_checked": "2026-12-24T05:14:08Z",
   "last_status": "ok",
   "name": "Uniqlo",
   "no_rate_count": 0
@@ -9353,7 +9318,7 @@
   "current_since": "2026-12-21T03:51:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T05:07:08Z",
+  "last_checked": "2026-12-24T05:18:01Z",
   "last_status": "ok",
   "name": "Watsons (屈臣氏)",
   "no_rate_count": 0
@@ -9484,7 +9449,7 @@
   "current_since": "2026-12-23T22:04:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T22:04:27Z",
+  "last_checked": "2026-12-24T05:23:53Z",
   "last_status": "ok",
   "name": "Wing On Travel (永安旅遊)",
   "no_rate_count": 0
@@ -9711,7 +9676,7 @@
   "current_since": "2026-12-21T16:24:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-23T22:02:31Z",
+  "last_checked": "2026-12-24T05:21:56Z",
   "last_status": "ok",
   "name": "Zalora",
   "no_rate_count": 0
