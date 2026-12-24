@@ -57,5 +57,46 @@
    "value": 3.0
   },
   "to": "2026-12-23T06:27:36Z"
+ },
+ {
+  "from": "2026-12-24T05:16:41Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 9.1
+  },
+  "standard": {
+   "unit": "%",
+   "value": 3.0
+  },
+  "tiers": [
+   {
+    "label": "New Culture Kings Customers",
+    "rate": {
+     "unit": "%",
+     "value": 9.1
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "Existing Culture Kings Customers",
+    "rate": {
+     "unit": "%",
+     "value": 7.7
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.2
+    }
+   }
+  ],
+  "to": "2026-12-24T05:16:41Z",
+  "upsized": {
+   "unit": "%",
+   "value": 9.1
+  }
  }
 ]

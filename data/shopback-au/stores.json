@@ -8839,18 +8839,50 @@
    "value": 9.1
   },
   "category": "Fashion",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 9.1
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.0
+   },
+   "tiers": [
+    {
+     "label": "New Culture Kings Customers",
+     "rate": {
+      "unit": "%",
+      "value": 9.1
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
+     }
+    },
+    {
+     "label": "Existing Culture Kings Customers",
+     "rate": {
+      "unit": "%",
+      "value": 7.7
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.2
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 9.1
    }
   },
-  "current_since": "2026-12-22T07:42:30Z",
+  "current_since": "2026-12-24T05:16:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T06:27:36Z",
+  "last_checked": "2026-12-24T05:16:41Z",
   "last_status": "ok",
   "name": "Culture Kings",
   "no_rate_count": 0
@@ -9469,7 +9501,7 @@
   "current_since": "2026-12-23T06:28:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T06:28:08Z",
+  "last_checked": "2026-12-24T05:17:13Z",
   "last_status": "ok",
   "name": "digiDirect",
   "no_rate_count": 0
@@ -11016,7 +11048,7 @@
   "current_since": "2026-12-20T15:59:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T06:28:40Z",
+  "last_checked": "2026-12-24T05:17:44Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -11239,7 +11271,7 @@
   "current_since": "2026-12-22T08:27:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T07:51:43Z",
+  "last_checked": "2026-12-24T05:23:24Z",
   "last_status": "ok",
   "name": "EnergyAustralia (Econnex)",
   "no_rate_count": 0,
@@ -11312,7 +11344,7 @@
   "current_since": "2026-12-22T08:28:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:37:18Z",
+  "last_checked": "2026-12-24T05:23:54Z",
   "last_status": "ok",
   "name": "ENGIE (Econnex)",
   "no_rate_count": 0
@@ -11768,18 +11800,18 @@
    "value": 112.0
   },
   "category": "Investment",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
-    "value": 60.0
+    "value": 112.0
    }
   },
-  "current_since": "2026-12-22T08:30:04Z",
+  "current_since": "2026-12-24T05:24:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:37:49Z",
+  "last_checked": "2026-12-24T05:24:26Z",
   "last_status": "ok",
   "name": "eToro",
   "no_rate_count": 0,
@@ -11885,7 +11917,7 @@
   "current_since": "2026-12-20T16:11:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T06:29:41Z",
+  "last_checked": "2026-12-24T05:18:14Z",
   "last_status": "ok",
   "name": "Eu Yan Sang",
   "no_rate_count": 0
@@ -12541,24 +12573,24 @@
  },
  "fantasticfurniture": {
   "best": {
-   "at": "2026-12-22T08:31:37Z",
+   "at": "2026-12-24T05:24:56Z",
    "unit": "%",
    "up_to": false,
-   "value": 2.5
+   "value": 7.0
   },
   "category": "Home & Living",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 2.5
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-22T08:31:37Z",
+  "current_since": "2026-12-24T05:24:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:38:21Z",
+  "last_checked": "2026-12-24T05:24:56Z",
   "last_status": "ok",
   "name": "Fantastic Furniture",
   "no_rate_count": 0
@@ -13362,18 +13394,18 @@
    "value": 10.0
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 2.0
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-20T17:20:46Z",
+  "current_since": "2026-12-24T05:20:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T07:48:03Z",
+  "last_checked": "2026-12-24T05:20:49Z",
   "last_status": "ok",
   "name": "Forever New",
   "no_rate_count": 0
@@ -14145,18 +14177,22 @@
    "value": 18.0
   },
   "category": "Cosmetics",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 3.0
+    "value": 18.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 18.0
    }
   },
-  "current_since": "2026-12-22T08:35:45Z",
+  "current_since": "2026-12-24T05:25:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:38:53Z",
+  "last_checked": "2026-12-24T05:25:27Z",
   "last_status": "ok",
   "name": "ghd",
   "no_rate_count": 0
@@ -14225,47 +14261,21 @@
    "value": 18.0
   },
   "category": "Cosmetics",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 16.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 5.0
-   },
-   "tiers": [
-    {
-     "cap": "Capped at $30 per order",
-     "cap_amount": 30.0,
-     "label": "Standard Cashback",
-     "rate": {
-      "unit": "%",
-      "value": 16.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.0
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 16.0
    }
   },
-  "current_since": "2026-12-22T08:36:48Z",
+  "current_since": "2026-12-24T05:25:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:39:24Z",
+  "last_checked": "2026-12-24T05:25:59Z",
   "last_status": "ok",
   "name": "Giorgio Armani Beauty",
-  "no_rate_count": 0,
-  "terms": [
-   "Capped at $30 per order"
-  ]
+  "no_rate_count": 0
  },
  "glasshouse-fragrances": {
   "best": {
@@ -14889,18 +14899,53 @@
    "value": 10.5
   },
   "category": "Activities",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 3.5
-   }
+    "value": 10.5
+   },
+   "tiers": [
+    {
+     "label": "Local & Travel (Existing Customers)",
+     "rate": {
+      "unit": "%",
+      "value": 10.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Local & Travel (Existing Customers)",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    },
+    {
+     "label": "Goods (New Customers)",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-23T08:39:55Z",
+  "current_since": "2026-12-24T05:26:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:39:55Z",
+  "last_checked": "2026-12-24T05:26:29Z",
   "last_status": "ok",
   "name": "Groupon",
   "no_rate_count": 0
@@ -15129,18 +15174,50 @@
    "value": 5.6
   },
   "category": "Cosmetics",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.5
+   },
+   "tiers": [
+    {
+     "label": "New Customers Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 5.6
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Returning Customers Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
    }
   },
-  "current_since": "2026-12-22T08:37:50Z",
+  "current_since": "2026-12-24T05:27:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:40:27Z",
+  "last_checked": "2026-12-24T05:27:00Z",
   "last_status": "ok",
   "name": "Hairhouse",
   "no_rate_count": 0
@@ -15779,7 +15856,7 @@
   "current_since": "2026-12-22T08:40:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:40:58Z",
+  "last_checked": "2026-12-24T05:27:31Z",
   "last_status": "ok",
   "name": "HelloFresh",
   "no_rate_count": 0,
@@ -19341,7 +19418,7 @@
   "current_since": "2026-12-21T05:36:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:42:01Z",
+  "last_checked": "2026-12-24T05:28:02Z",
   "last_status": "ok",
   "name": "La Roche-Posay",
   "no_rate_count": 0
@@ -20389,7 +20466,7 @@
   "current_since": "2026-12-20T21:14:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T07:49:06Z",
+  "last_checked": "2026-12-24T05:21:19Z",
   "last_status": "ok",
   "name": "L'occitane",
   "no_rate_count": 0
@@ -20657,21 +20734,47 @@
    "value": 13.0
   },
   "category": "Health & Beauty",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 7.5
+    "up_to": false,
+    "value": 13.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "tiers": [
+    {
+     "cap": "Capped at $200 per order",
+     "cap_amount": 200.0,
+     "label": "tandard cashback",
+     "rate": {
+      "unit": "%",
+      "value": 13.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 13.0
    }
   },
-  "current_since": "2026-12-22T08:52:25Z",
+  "current_since": "2026-12-24T05:28:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:42:33Z",
+  "last_checked": "2026-12-24T05:28:33Z",
   "last_status": "ok",
   "name": "Lovehoney",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $200 per order"
+  ]
  },
  "loving-tan": {
   "best": {
@@ -20919,7 +21022,7 @@
   "current_since": "2026-12-22T08:23:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T07:49:37Z",
+  "last_checked": "2026-12-24T05:21:50Z",
   "last_status": "ok",
   "name": "Lumo Energy (Econnex)",
   "no_rate_count": 0
@@ -22057,18 +22160,26 @@
    "value": 8.4
   },
   "category": "Cosmetics",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
    }
   },
-  "current_since": "2026-12-20T22:08:48Z",
+  "current_since": "2026-12-24T05:22:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T07:50:40Z",
+  "last_checked": "2026-12-24T05:22:22Z",
   "last_status": "ok",
   "name": "Merit Beauty",
   "no_rate_count": 0
@@ -22089,18 +22200,50 @@
    "value": 7.0
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.8
+   },
+   "tiers": [
+    {
+     "label": "Full Priced Items",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.8
+     }
+    },
+    {
+     "label": "Sale Items",
+     "rate": {
+      "unit": "%",
+      "value": 4.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.6
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-20T22:09:51Z",
+  "current_since": "2026-12-24T05:22:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T07:51:12Z",
+  "last_checked": "2026-12-24T05:22:52Z",
   "last_status": "ok",
   "name": "Merrell",
   "no_rate_count": 0
@@ -23725,18 +23868,26 @@
    "value": 16.0
   },
   "category": "Health & Beauty",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 7.5
+    "up_to": false,
+    "value": 16.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 16.0
    }
   },
-  "current_since": "2026-12-22T10:10:27Z",
+  "current_since": "2026-12-24T05:29:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:43:04Z",
+  "last_checked": "2026-12-24T05:29:04Z",
   "last_status": "ok",
   "name": "Myprotein",
   "no_rate_count": 0
@@ -24099,7 +24250,7 @@
   "current_since": "2026-12-21T06:20:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:43:35Z",
+  "last_checked": "2026-12-24T05:29:35Z",
   "last_status": "ok",
   "name": "Natio",
   "no_rate_count": 0
@@ -24274,24 +24425,28 @@
  },
  "net-a-porter": {
   "best": {
-   "at": "2026-12-19T21:14:41Z",
+   "at": "2026-12-24T05:30:06Z",
    "unit": "%",
-   "up_to": false,
-   "value": 9.8
+   "up_to": true,
+   "value": 12.6
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 2.1
+    "value": 12.6
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 12.6
    }
   },
-  "current_since": "2026-12-22T10:13:04Z",
+  "current_since": "2026-12-24T05:30:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:44:06Z",
+  "last_checked": "2026-12-24T05:30:06Z",
   "last_status": "ok",
   "name": "NET-A-PORTER",
   "no_rate_count": 0
@@ -24768,24 +24923,32 @@
  },
  "nordvpn": {
   "best": {
-   "at": "2026-12-19T21:50:52Z",
+   "at": "2026-12-24T05:30:36Z",
    "unit": "%",
    "up_to": false,
-   "value": 98.0
+   "value": 100.0
   },
   "category": "Survey & Services",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 100.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 10.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 100.0
    }
   },
-  "current_since": "2026-12-22T10:15:39Z",
+  "current_since": "2026-12-24T05:30:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:44:37Z",
+  "last_checked": "2026-12-24T05:30:36Z",
   "last_status": "ok",
   "name": "NordVPN",
   "no_rate_count": 0
@@ -25399,18 +25562,26 @@
    "value": 4.2
   },
   "category": "Telco",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 4.2
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.2
    }
   },
-  "current_since": "2026-12-22T10:17:12Z",
+  "current_since": "2026-12-24T05:31:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:45:08Z",
+  "last_checked": "2026-12-24T05:31:08Z",
   "last_status": "ok",
   "name": "OnePass Mobile",
   "no_rate_count": 0
@@ -25916,7 +26087,7 @@
   "current_since": "2026-12-22T10:18:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:45:39Z",
+  "last_checked": "2026-12-24T05:31:39Z",
   "last_status": "ok",
   "name": "OVO Energy (Econnex)",
   "no_rate_count": 0
@@ -26056,7 +26227,7 @@
   "current_since": "2026-12-19T22:17:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:07:59Z",
+  "last_checked": "2026-12-24T05:03:47Z",
   "last_status": "ok",
   "name": "OzDingo",
   "no_rate_count": 0
@@ -26080,7 +26251,7 @@
   "current_since": "2026-12-19T22:18:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:08:30Z",
+  "last_checked": "2026-12-24T05:04:18Z",
   "last_status": "ok",
   "name": "Ozmosis",
   "no_rate_count": 0
@@ -26128,7 +26299,7 @@
   "current_since": "2026-12-19T22:19:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:09:03Z",
+  "last_checked": "2026-12-24T05:04:48Z",
   "last_status": "ok",
   "name": "Pace Athletic",
   "no_rate_count": 0
@@ -26176,31 +26347,39 @@
   "current_since": "2026-12-19T22:20:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:09:35Z",
+  "last_checked": "2026-12-24T05:05:19Z",
   "last_status": "ok",
   "name": "Palazzo Versace Dubai",
   "no_rate_count": 0
  },
  "pan-pacific-hotels": {
   "best": {
-   "at": "2026-12-19T22:21:04Z",
+   "at": "2026-12-24T05:05:51Z",
    "unit": "%",
    "up_to": false,
-   "value": 3.0
+   "value": 6.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 6.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-19T22:21:04Z",
+  "current_since": "2026-12-24T05:05:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:10:07Z",
+  "last_checked": "2026-12-24T05:05:51Z",
   "last_status": "ok",
   "name": "Pan Pacific Hotels Group",
   "no_rate_count": 0
@@ -26224,7 +26403,7 @@
   "current_since": "2026-12-19T22:21:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:10:38Z",
+  "last_checked": "2026-12-24T05:06:21Z",
   "last_status": "ok",
   "name": "PandaHall",
   "no_rate_count": 0
@@ -26248,7 +26427,7 @@
   "current_since": "2026-12-19T22:22:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:11:10Z",
+  "last_checked": "2026-12-24T05:06:52Z",
   "last_status": "ok",
   "name": "Pandora",
   "no_rate_count": 0
@@ -26272,7 +26451,7 @@
   "current_since": "2026-12-19T22:22:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:11:41Z",
+  "last_checked": "2026-12-24T05:07:23Z",
   "last_status": "ok",
   "name": "Parallels",
   "no_rate_count": 0
@@ -26296,7 +26475,7 @@
   "current_since": "2026-12-19T22:23:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:12:12Z",
+  "last_checked": "2026-12-24T05:07:54Z",
   "last_status": "ok",
   "name": "Paris Pass",
   "no_rate_count": 0
@@ -26320,7 +26499,7 @@
   "current_since": "2026-12-19T22:23:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:12:45Z",
+  "last_checked": "2026-12-24T05:08:25Z",
   "last_status": "ok",
   "name": "ParkBooker",
   "no_rate_count": 0
@@ -26344,7 +26523,7 @@
   "current_since": "2026-12-19T22:24:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:13:16Z",
+  "last_checked": "2026-12-24T05:08:56Z",
   "last_status": "ok",
   "name": "Park Hotel Group",
   "no_rate_count": 0
@@ -26368,7 +26547,7 @@
   "current_since": "2026-12-19T22:24:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:13:48Z",
+  "last_checked": "2026-12-24T05:09:27Z",
   "last_status": "ok",
   "name": "Parzin Eyewear",
   "no_rate_count": 0
@@ -26392,7 +26571,7 @@
   "current_since": "2026-12-19T22:25:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:14:20Z",
+  "last_checked": "2026-12-24T05:09:58Z",
   "last_status": "ok",
   "name": "Patpat",
   "no_rate_count": 0
@@ -26416,7 +26595,7 @@
   "current_since": "2026-12-19T22:25:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:14:51Z",
+  "last_checked": "2026-12-24T05:10:29Z",
   "last_status": "ok",
   "name": "Patrick Ta Beauty",
   "no_rate_count": 0
@@ -26461,18 +26640,26 @@
    "value": 9.0
   },
   "category": "Cosmetics",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
    }
   },
-  "current_since": "2026-12-22T10:20:18Z",
+  "current_since": "2026-12-24T05:32:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:46:11Z",
+  "last_checked": "2026-12-24T05:32:10Z",
   "last_status": "ok",
   "name": "Paula's Choice",
   "no_rate_count": 0
@@ -26496,7 +26683,7 @@
   "current_since": "2026-12-19T22:27:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:15:55Z",
+  "last_checked": "2026-12-24T05:11:00Z",
   "last_status": "ok",
   "name": "pay.com.au",
   "no_rate_count": 0,
@@ -26582,7 +26769,7 @@
   "current_since": "2026-12-19T22:28:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:16:26Z",
+  "last_checked": "2026-12-24T05:11:31Z",
   "last_status": "ok",
   "name": "pdfFiller",
   "no_rate_count": 0
@@ -26660,7 +26847,7 @@
   "current_since": "2026-12-19T22:29:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:16:59Z",
+  "last_checked": "2026-12-24T05:12:02Z",
   "last_status": "ok",
   "name": "Pedro",
   "no_rate_count": 0
@@ -26684,7 +26871,7 @@
   "current_since": "2026-12-19T22:30:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:17:30Z",
+  "last_checked": "2026-12-24T05:12:33Z",
   "last_status": "ok",
   "name": "Pelago by Singapore Airlines",
   "no_rate_count": 0
@@ -26766,7 +26953,7 @@
   "current_since": "2026-12-19T22:31:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:18:03Z",
+  "last_checked": "2026-12-24T05:13:04Z",
   "last_status": "ok",
   "name": "Percival",
   "no_rate_count": 0
@@ -26790,7 +26977,7 @@
   "current_since": "2026-12-19T22:32:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:18:34Z",
+  "last_checked": "2026-12-24T05:13:35Z",
   "last_status": "ok",
   "name": "Perfect Moment",
   "no_rate_count": 0
@@ -26901,24 +27088,32 @@
  },
  "petal-pup": {
   "best": {
-   "at": "2026-12-19T22:35:33Z",
+   "at": "2026-12-24T05:14:06Z",
    "unit": "%",
    "up_to": false,
-   "value": 4.25
+   "value": 10.5
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 4.25
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-19T22:35:33Z",
+  "current_since": "2026-12-24T05:14:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:19:05Z",
+  "last_checked": "2026-12-24T05:14:06Z",
   "last_status": "ok",
   "name": "Petal & Pup",
   "no_rate_count": 0
@@ -26942,7 +27137,7 @@
   "current_since": "2026-12-19T22:36:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:19:37Z",
+  "last_checked": "2026-12-24T05:14:38Z",
   "last_status": "ok",
   "name": "Petals",
   "no_rate_count": 0
@@ -27013,7 +27208,7 @@
   "current_since": "2026-12-19T22:37:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:20:09Z",
+  "last_checked": "2026-12-24T05:15:09Z",
   "last_status": "ok",
   "name": "Peter Jackson",
   "no_rate_count": 0
@@ -27061,7 +27256,7 @@
   "current_since": "2026-12-19T22:38:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:20:41Z",
+  "last_checked": "2026-12-24T05:15:40Z",
   "last_status": "ok",
   "name": "PetSafe",
   "no_rate_count": 0
@@ -27085,7 +27280,7 @@
   "current_since": "2026-12-19T22:38:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:21:12Z",
+  "last_checked": "2026-12-24T05:16:11Z",
   "last_status": "ok",
   "name": "PetsOnMe Pet Insurance",
   "no_rate_count": 0
@@ -27125,7 +27320,7 @@
   "current_since": "2026-12-21T06:35:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:46:42Z",
+  "last_checked": "2026-12-24T05:32:41Z",
   "last_status": "ok",
   "name": "Petstock",
   "no_rate_count": 0
@@ -27242,18 +27437,26 @@
    "value": 5.6
   },
   "category": "Home & Living",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 5.6
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 5.6
    }
   },
-  "current_since": "2026-12-22T10:26:30Z",
+  "current_since": "2026-12-24T05:33:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:47:13Z",
+  "last_checked": "2026-12-24T05:33:12Z",
   "last_status": "ok",
   "name": "Pillow Talk",
   "no_rate_count": 0
@@ -27742,18 +27945,26 @@
    "value": 12.0
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 12.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 12.0
    }
   },
-  "current_since": "2026-12-22T10:29:06Z",
+  "current_since": "2026-12-24T05:33:43Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:47:45Z",
+  "last_checked": "2026-12-24T05:33:43Z",
   "last_status": "ok",
   "name": "Princess Polly",
   "no_rate_count": 0
@@ -27943,24 +28154,32 @@
  },
  "puma": {
   "best": {
-   "at": "2026-12-19T23:53:41Z",
+   "at": "2026-12-24T05:34:14Z",
    "unit": "%",
    "up_to": false,
-   "value": 9.0
+   "value": 12.0
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 12.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 5.7
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 12.0
    }
   },
-  "current_since": "2026-12-22T10:30:39Z",
+  "current_since": "2026-12-24T05:34:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T08:48:16Z",
+  "last_checked": "2026-12-24T05:34:14Z",
   "last_status": "ok",
   "name": "Puma",
   "no_rate_count": 0
@@ -30469,7 +30688,7 @@
   "current_since": "2026-12-20T17:04:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T06:30:12Z",
+  "last_checked": "2026-12-24T05:18:45Z",
   "last_status": "ok",
   "name": "SHEIN",
   "no_rate_count": 0
@@ -31278,18 +31497,26 @@
    "value": 8.4
   },
   "category": "Transport",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
    }
   },
-  "current_since": "2026-12-23T07:25:32Z",
+  "current_since": "2026-12-24T05:19:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T07:25:32Z",
+  "last_checked": "2026-12-24T05:19:16Z",
   "last_status": "ok",
   "name": "Snap Rentals",
   "no_rate_count": 0
@@ -31641,7 +31868,7 @@
   "current_since": "2026-12-23T07:30:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T07:30:14Z",
+  "last_checked": "2026-12-24T05:19:47Z",
   "last_status": "ok",
   "name": "Speedo",
   "no_rate_count": 0
@@ -31935,7 +32162,7 @@
   "current_since": "2026-12-23T07:34:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T07:34:26Z",
+  "last_checked": "2026-12-24T05:20:18Z",
   "last_status": "ok",
   "name": "Stayz",
   "no_rate_count": 0
