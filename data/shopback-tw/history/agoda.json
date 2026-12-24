@@ -42,5 +42,49 @@
    }
   ],
   "to": "2026-12-23T05:04:41Z"
+ },
+ {
+  "from": "2026-12-24T05:14:26Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "tiers": [
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 20.0
+    }
+   },
+   {
+    "label": "訂房",
+    "rate": {
+     "unit": "%",
+     "value": 8.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 8.0
+    }
+   },
+   {
+    "label": "活動（含機場接送）",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 8.0
+    }
+   }
+  ],
+  "to": "2026-12-24T05:14:26Z"
  }
 ]
