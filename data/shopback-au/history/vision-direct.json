@@ -51,5 +51,49 @@
    "value": 6.0
   },
   "to": "2026-12-23T10:34:23Z"
+ },
+ {
+  "from": "2026-12-24T08:58:42Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 10.5
+  },
+  "tiers": [
+   {
+    "label": "Homebrands (LMNT, Oh My Woodness, SmartBuy Collection, Arise Collective)",
+    "rate": {
+     "unit": "%",
+     "value": 10.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Eye glasses (designer brands)",
+    "rate": {
+     "unit": "%",
+     "value": 5.6
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Contact lenses",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-24T08:58:42Z"
  }
 ]

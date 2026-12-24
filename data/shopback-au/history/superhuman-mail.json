@@ -7,5 +7,46 @@
    "value": 21.0
   },
   "to": "2026-12-23T07:39:10Z"
+ },
+ {
+  "from": "2026-12-24T08:45:08Z",
+  "headline": {
+   "unit": "$",
+   "up_to": true,
+   "value": 37.61
+  },
+  "standard": {
+   "unit": "$",
+   "value": 21.0
+  },
+  "tiers": [
+   {
+    "label": "Paid Subscription",
+    "rate": {
+     "unit": "$",
+     "value": 37.61
+    },
+    "standard": {
+     "unit": "$",
+     "value": 21.0
+    }
+   },
+   {
+    "label": "Sign Up",
+    "rate": {
+     "unit": "$",
+     "value": 32.24
+    },
+    "standard": {
+     "unit": "$",
+     "value": 21.0
+    }
+   }
+  ],
+  "to": "2026-12-24T08:45:08Z",
+  "upsized": {
+   "unit": "$",
+   "value": 37.61
+  }
  }
 ]
