@@ -23,5 +23,46 @@
    }
   ],
   "to": "2026-12-23T16:23:07Z"
+ },
+ {
+  "from": "2026-12-24T17:13:56Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 224.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 90.0
+  },
+  "tiers": [
+   {
+    "label": "Apple Music membership",
+    "rate": {
+     "unit": "%",
+     "value": 224.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 90.0
+    }
+   },
+   {
+    "label": "Music",
+    "rate": {
+     "unit": "%",
+     "value": 1.75
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.25
+    }
+   }
+  ],
+  "to": "2026-12-24T17:13:56Z",
+  "upsized": {
+   "unit": "%",
+   "value": 224.0
+  }
  }
 ]
