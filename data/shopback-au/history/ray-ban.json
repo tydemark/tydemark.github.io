@@ -74,5 +74,46 @@
    "value": 5.6
   },
   "to": "2026-12-23T04:23:49Z"
+ },
+ {
+  "from": "2026-12-24T00:17:43Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 9.8
+  },
+  "standard": {
+   "unit": "%",
+   "value": 5.6
+  },
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 9.8
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.6
+    }
+   },
+   {
+    "label": "Meta Products",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.2
+    }
+   }
+  ],
+  "to": "2026-12-24T00:17:43Z",
+  "upsized": {
+   "unit": "%",
+   "value": 9.8
+  }
  }
 ]
