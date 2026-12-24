@@ -308,7 +308,7 @@
    "value": 20.0
   },
   "category": "Travel",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
@@ -332,17 +332,6 @@
      }
     },
     {
-     "label": "Hotels",
-     "rate": {
-      "unit": "%",
-      "value": 11.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.0
-     }
-    },
-    {
      "label": "Activities (Including Airport Transfer)",
      "rate": {
       "unit": "%",
@@ -352,6 +341,17 @@
       "unit": "%",
       "value": 3.5
      }
+    },
+    {
+     "label": "Hotels",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
     }
    ],
    "upsized": {
@@ -359,10 +359,10 @@
     "value": 20.0
    }
   },
-  "current_since": "2026-12-24T07:42:37Z",
+  "current_since": "2026-12-24T21:20:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T14:33:37Z",
+  "last_checked": "2026-12-24T21:20:08Z",
   "last_status": "ok",
   "name": "Agoda",
   "no_rate_count": 0
@@ -5657,10 +5657,10 @@
   "current_since": "2026-12-21T18:00:40Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T20:06:08Z",
+  "last_checked": "2026-12-24T20:56:54Z",
   "last_status": "no_rate",
   "name": "Stores Malaysia - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "joydion-beauty": {
   "first_seen": "2026-12-21T03:39:43Z",
@@ -5705,7 +5705,7 @@
   "current_since": "2026-12-21T18:03:15Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T20:08:43Z",
+  "last_checked": "2026-12-24T20:59:01Z",
   "last_status": "ok",
   "name": "Juice Store",
   "no_rate_count": 0
@@ -5793,7 +5793,7 @@
   "current_since": "2026-12-21T18:09:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T20:14:32Z",
+  "last_checked": "2026-12-24T21:01:07Z",
   "last_status": "ok",
   "name": "Kaspersky",
   "no_rate_count": 0
@@ -5825,7 +5825,7 @@
   "current_since": "2026-12-21T18:10:21Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T20:15:49Z",
+  "last_checked": "2026-12-24T21:03:14Z",
   "last_status": "ok",
   "name": "Kayak Flights",
   "no_rate_count": 0
@@ -5849,7 +5849,7 @@
   "current_since": "2026-12-21T18:10:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T20:16:28Z",
+  "last_checked": "2026-12-24T21:05:20Z",
   "last_status": "ok",
   "name": "Kayak Hotels",
   "no_rate_count": 0
@@ -5889,7 +5889,7 @@
   "current_since": "2026-12-21T18:12:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T20:17:45Z",
+  "last_checked": "2026-12-24T21:07:27Z",
   "last_status": "ok",
   "name": "Keeper Security",
   "no_rate_count": 0,
@@ -5924,10 +5924,10 @@
   "current_since": "2026-12-21T18:13:33Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T20:19:04Z",
+  "last_checked": "2026-12-24T21:09:34Z",
   "last_status": "no_rate",
   "name": "Stores Malaysia - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "kerek": {
   "first_seen": "2026-12-21T03:39:43Z",
@@ -5972,7 +5972,7 @@
   "current_since": "2026-12-21T18:16:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T20:21:39Z",
+  "last_checked": "2026-12-24T21:11:41Z",
   "last_status": "ok",
   "name": "Khind",
   "no_rate_count": 0
@@ -5996,10 +5996,10 @@
   "current_since": "2026-12-21T18:16:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T20:22:20Z",
+  "last_checked": "2026-12-24T21:13:48Z",
   "last_status": "no_rate",
   "name": "Stores Malaysia - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "kiehls": {
   "best": {
@@ -6088,7 +6088,7 @@
   "current_since": "2026-12-21T18:19:21Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T20:24:55Z",
+  "last_checked": "2026-12-24T21:15:55Z",
   "last_status": "ok",
   "name": "Kiwi.com",
   "no_rate_count": 0
@@ -9594,7 +9594,7 @@
   "current_since": "2026-12-21T17:07:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T14:30:02Z",
+  "last_checked": "2026-12-24T21:18:01Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
