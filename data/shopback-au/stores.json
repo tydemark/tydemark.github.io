@@ -19874,7 +19874,7 @@
   "current_since": "2026-12-19T19:00:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:17:13Z",
+  "last_checked": "2026-12-24T02:14:50Z",
   "last_status": "ok",
   "name": "LEGOLAND Discovery Centre Hong Kong",
   "no_rate_count": 0
@@ -19898,7 +19898,7 @@
   "current_since": "2026-12-19T19:00:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:17:44Z",
+  "last_checked": "2026-12-24T02:15:21Z",
   "last_status": "ok",
   "name": "LEGOLAND Discovery Centre Melbourne",
   "no_rate_count": 0
@@ -19922,10 +19922,10 @@
   "current_since": "2026-12-19T19:01:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:18:16Z",
+  "last_checked": "2026-12-24T02:15:53Z",
   "last_status": "no_rate",
   "name": "Sales in Australia - Online Stores, Discounts, Vouchers & Promo Codes",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "lekker-bikes": {
   "best": {
@@ -19946,7 +19946,7 @@
   "current_since": "2026-12-19T19:01:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:18:47Z",
+  "last_checked": "2026-12-24T02:16:25Z",
   "last_status": "ok",
   "name": "Lekker Bikes",
   "no_rate_count": 0
@@ -19970,7 +19970,7 @@
   "current_since": "2026-12-19T19:02:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:19:19Z",
+  "last_checked": "2026-12-24T02:16:56Z",
   "last_status": "ok",
   "name": "LendUs",
   "no_rate_count": 0
@@ -20022,31 +20022,39 @@
   "current_since": "2026-12-19T19:03:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:19:49Z",
+  "last_checked": "2026-12-24T02:17:27Z",
   "last_status": "ok",
   "name": "Leon Cycle",
   "no_rate_count": 0
  },
  "levis": {
   "best": {
-   "at": "2026-12-19T19:03:53Z",
+   "at": "2026-12-24T02:17:58Z",
    "unit": "%",
    "up_to": false,
-   "value": 2.4
+   "value": 8.4
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
    }
   },
-  "current_since": "2026-12-19T19:03:53Z",
+  "current_since": "2026-12-24T02:17:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:20:21Z",
+  "last_checked": "2026-12-24T02:17:58Z",
   "last_status": "ok",
   "name": "Levi's",
   "no_rate_count": 0
@@ -20070,7 +20078,7 @@
   "current_since": "2026-12-19T19:04:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:20:53Z",
+  "last_checked": "2026-12-24T02:18:29Z",
   "last_status": "ok",
   "name": "LG AU",
   "no_rate_count": 0
@@ -20094,7 +20102,7 @@
   "current_since": "2026-12-19T19:04:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:21:24Z",
+  "last_checked": "2026-12-24T02:19:00Z",
   "last_status": "ok",
   "name": "Liforme",
   "no_rate_count": 0
@@ -20118,7 +20126,7 @@
   "current_since": "2026-12-19T19:05:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:21:55Z",
+  "last_checked": "2026-12-24T02:19:31Z",
   "last_status": "ok",
   "name": "Linen House",
   "no_rate_count": 0
@@ -20161,12 +20169,16 @@
     "unit": "%",
     "up_to": false,
     "value": 7.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
   "current_since": "2026-12-19T19:06:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:22:58Z",
+  "last_checked": "2026-12-24T02:20:03Z",
   "last_status": "ok",
   "name": "LIT Active",
   "no_rate_count": 0
@@ -20190,7 +20202,7 @@
   "current_since": "2026-12-19T19:07:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:23:28Z",
+  "last_checked": "2026-12-24T02:20:34Z",
   "last_status": "ok",
   "name": "Little Lifely",
   "no_rate_count": 0
@@ -20214,7 +20226,7 @@
   "current_since": "2026-12-19T19:07:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:24:00Z",
+  "last_checked": "2026-12-24T02:21:05Z",
   "last_status": "ok",
   "name": "Little Urchin",
   "no_rate_count": 0
@@ -20238,7 +20250,7 @@
   "current_since": "2026-12-19T19:08:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:24:31Z",
+  "last_checked": "2026-12-24T02:21:37Z",
   "last_status": "ok",
   "name": "Living By Design",
   "no_rate_count": 0
@@ -20262,7 +20274,7 @@
   "current_since": "2026-12-19T19:08:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:25:03Z",
+  "last_checked": "2026-12-24T02:22:08Z",
   "last_status": "ok",
   "name": "LivingStyles",
   "no_rate_count": 0
@@ -20310,7 +20322,7 @@
   "current_since": "2026-12-19T19:09:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:25:34Z",
+  "last_checked": "2026-12-24T02:22:38Z",
   "last_status": "ok",
   "name": "Logitech",
   "no_rate_count": 0
@@ -20334,7 +20346,7 @@
   "current_since": "2026-12-19T19:10:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:26:05Z",
+  "last_checked": "2026-12-24T02:23:10Z",
   "last_status": "ok",
   "name": "Logitech G",
   "no_rate_count": 0
@@ -20358,7 +20370,7 @@
   "current_since": "2026-12-19T19:10:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:26:37Z",
+  "last_checked": "2026-12-24T02:23:41Z",
   "last_status": "ok",
   "name": "Lopesan",
   "no_rate_count": 0
@@ -20382,7 +20394,7 @@
   "current_since": "2026-12-19T19:11:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:27:08Z",
+  "last_checked": "2026-12-24T02:24:12Z",
   "last_status": "ok",
   "name": "Loragal",
   "no_rate_count": 0
@@ -20405,7 +20417,7 @@
   "current_since": "2026-12-19T19:11:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:27:39Z",
+  "last_checked": "2026-12-24T02:24:43Z",
   "last_status": "ok",
   "name": "Lordhair",
   "no_rate_count": 0
@@ -20541,7 +20553,7 @@
   "current_since": "2026-12-19T19:13:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:29:13Z",
+  "last_checked": "2026-12-24T02:25:14Z",
   "last_status": "ok",
   "name": "Love to Dream",
   "no_rate_count": 0
@@ -20589,31 +20601,39 @@
   "current_since": "2026-12-19T19:14:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:29:44Z",
+  "last_checked": "2026-12-24T02:25:44Z",
   "last_status": "ok",
   "name": "Loving Tan",
   "no_rate_count": 0
  },
  "lovisa": {
   "best": {
-   "at": "2026-12-19T19:15:20Z",
+   "at": "2026-12-24T02:26:16Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.5
+   "value": 11.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 11.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 11.0
    }
   },
-  "current_since": "2026-12-19T19:15:20Z",
+  "current_since": "2026-12-24T02:26:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:30:16Z",
+  "last_checked": "2026-12-24T02:26:16Z",
   "last_status": "ok",
   "name": "LOVISA",
   "no_rate_count": 0
@@ -20661,7 +20681,7 @@
   "current_since": "2026-12-19T19:16:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:31:18Z",
+  "last_checked": "2026-12-24T02:26:47Z",
   "last_status": "ok",
   "name": "Lsaiun Fashion",
   "no_rate_count": 0
@@ -20685,7 +20705,7 @@
   "current_since": "2026-12-19T19:16:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:31:50Z",
+  "last_checked": "2026-12-24T02:27:18Z",
   "last_status": "ok",
   "name": "LSKD",
   "no_rate_count": 0
@@ -20741,7 +20761,7 @@
   "current_since": "2026-12-19T19:18:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:32:21Z",
+  "last_checked": "2026-12-24T02:27:49Z",
   "last_status": "ok",
   "name": "LUMIN",
   "no_rate_count": 0
@@ -20832,7 +20852,7 @@
   "current_since": "2026-12-19T19:19:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:32:52Z",
+  "last_checked": "2026-12-24T02:28:21Z",
   "last_status": "ok",
   "name": "Luonkos",
   "no_rate_count": 0
@@ -20880,7 +20900,7 @@
   "current_since": "2026-12-19T19:43:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:33:24Z",
+  "last_checked": "2026-12-24T02:28:52Z",
   "last_status": "ok",
   "name": "Lux Grip Socks",
   "no_rate_count": 0
@@ -20904,7 +20924,7 @@
   "current_since": "2026-12-19T19:43:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:33:55Z",
+  "last_checked": "2026-12-24T02:29:22Z",
   "last_status": "ok",
   "name": "Luxo Living",
   "no_rate_count": 0
@@ -20952,7 +20972,7 @@
   "current_since": "2026-12-19T19:45:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:34:26Z",
+  "last_checked": "2026-12-24T02:29:54Z",
   "last_status": "ok",
   "name": "LVLY",
   "no_rate_count": 0
@@ -21100,7 +21120,7 @@
   "current_since": "2026-12-19T19:47:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:35:29Z",
+  "last_checked": "2026-12-24T02:30:25Z",
   "last_status": "ok",
   "name": "MacPaw",
   "no_rate_count": 0
@@ -21148,7 +21168,7 @@
   "current_since": "2026-12-19T19:48:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:36:00Z",
+  "last_checked": "2026-12-24T02:30:56Z",
   "last_status": "ok",
   "name": "Madame Tussauds Bangkok",
   "no_rate_count": 0
@@ -21172,7 +21192,7 @@
   "current_since": "2026-12-19T19:49:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:36:31Z",
+  "last_checked": "2026-12-24T02:31:28Z",
   "last_status": "ok",
   "name": "Madame Tussauds Hong Kong",
   "no_rate_count": 0
@@ -21196,7 +21216,7 @@
   "current_since": "2026-12-19T19:49:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:37:03Z",
+  "last_checked": "2026-12-24T02:31:59Z",
   "last_status": "ok",
   "name": "Madame Tussauds Singapore",
   "no_rate_count": 0
@@ -21220,7 +21240,7 @@
   "current_since": "2026-12-19T19:50:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:37:34Z",
+  "last_checked": "2026-12-24T02:32:30Z",
   "last_status": "ok",
   "name": "Madame Tussauds Sydney",
   "no_rate_count": 0
@@ -21244,7 +21264,7 @@
   "current_since": "2026-12-19T19:50:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:38:05Z",
+  "last_checked": "2026-12-24T02:33:01Z",
   "last_status": "ok",
   "name": "Madame Tussauds Tokyo",
   "no_rate_count": 0
@@ -21268,7 +21288,7 @@
   "current_since": "2026-12-19T19:51:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:38:37Z",
+  "last_checked": "2026-12-24T02:33:32Z",
   "last_status": "ok",
   "name": "Magshop",
   "no_rate_count": 0
@@ -21292,7 +21312,7 @@
   "current_since": "2026-12-19T19:51:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:39:07Z",
+  "last_checked": "2026-12-24T02:34:03Z",
   "last_status": "ok",
   "name": "Maison Balzac",
   "no_rate_count": 0
@@ -21316,7 +21336,7 @@
   "current_since": "2026-12-19T19:52:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:39:39Z",
+  "last_checked": "2026-12-24T02:34:34Z",
   "last_status": "ok",
   "name": "Makari De Suisse",
   "no_rate_count": 0
@@ -21364,7 +21384,7 @@
   "current_since": "2026-12-19T19:53:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:40:42Z",
+  "last_checked": "2026-12-24T02:35:05Z",
   "last_status": "ok",
   "name": "Mammotion",
   "no_rate_count": 0
@@ -21388,7 +21408,7 @@
   "current_since": "2026-12-19T19:53:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:41:13Z",
+  "last_checked": "2026-12-24T02:35:36Z",
   "last_status": "ok",
   "name": "Manchester United AU",
   "no_rate_count": 0
@@ -21412,7 +21432,7 @@
   "current_since": "2026-12-19T19:54:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:41:44Z",
+  "last_checked": "2026-12-24T02:36:07Z",
   "last_status": "ok",
   "name": "Mandai Wildlife Reserve",
   "no_rate_count": 0
@@ -21460,7 +21480,7 @@
   "current_since": "2026-12-19T19:55:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:42:16Z",
+  "last_checked": "2026-12-24T02:36:38Z",
   "last_status": "ok",
   "name": "Maqo Hotels",
   "no_rate_count": 0
@@ -21492,7 +21512,7 @@
   "current_since": "2026-12-19T19:56:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:42:47Z",
+  "last_checked": "2026-12-24T02:37:10Z",
   "last_status": "ok",
   "name": "Marco Polo",
   "no_rate_count": 0
@@ -21516,31 +21536,39 @@
   "current_since": "2026-12-19T19:56:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:43:18Z",
+  "last_checked": "2026-12-24T02:37:41Z",
   "last_status": "ok",
   "name": "Marco Polo Hotels",
   "no_rate_count": 0
  },
  "marcs": {
   "best": {
-   "at": "2026-12-19T19:57:28Z",
+   "at": "2026-12-24T02:38:12Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.5
+   "value": 7.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-19T19:57:28Z",
+  "current_since": "2026-12-24T02:38:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:43:49Z",
+  "last_checked": "2026-12-24T02:38:12Z",
   "last_status": "ok",
   "name": "Marcs",
   "no_rate_count": 0
@@ -21564,7 +21592,7 @@
   "current_since": "2026-12-19T19:57:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:44:20Z",
+  "last_checked": "2026-12-24T02:38:43Z",
   "last_status": "ok",
   "name": "marhaba Services",
   "no_rate_count": 0
@@ -21588,7 +21616,7 @@
   "current_since": "2026-12-19T19:58:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:44:51Z",
+  "last_checked": "2026-12-24T02:39:14Z",
   "last_status": "ok",
   "name": "Marimekko",
   "no_rate_count": 0
@@ -21628,10 +21656,11 @@
   "current_since": "2026-12-19T19:59:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:45:24Z",
+  "last_checked": "2026-12-24T02:39:46Z",
   "last_status": "no_rate",
-  "name": "Fashion",
-  "no_rate_count": 2
+  "name": "Sales in Australia - Online Stores, Discounts, Vouchers & Promo Codes",
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T02:39:46Z"
  },
  "marley-spoon": {
   "best": {
@@ -21652,7 +21681,7 @@
   "current_since": "2026-12-19T20:00:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:45:55Z",
+  "last_checked": "2026-12-24T02:40:16Z",
   "last_status": "ok",
   "name": "Marley Spoon",
   "no_rate_count": 0
@@ -21676,7 +21705,7 @@
   "current_since": "2026-12-19T20:00:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:46:26Z",
+  "last_checked": "2026-12-24T02:40:47Z",
   "last_status": "ok",
   "name": "Matchbox",
   "no_rate_count": 0
@@ -21756,7 +21785,7 @@
   "current_since": "2026-12-19T20:01:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T01:47:29Z",
+  "last_checked": "2026-12-24T02:41:18Z",
   "last_status": "ok",
   "name": "Mathers",
   "no_rate_count": 0
@@ -32118,18 +32147,42 @@
    "value": 14.0
   },
   "category": "Home & Living",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 10.0
-   }
+    "value": 14.0
+   },
+   "tiers": [
+    {
+     "label": "Orders over $150",
+     "rate": {
+      "unit": "%",
+      "value": 14.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 10.0
+     }
+    },
+    {
+     "label": "Orders under $150",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-22T06:22:31Z",
+  "current_since": "2026-12-24T02:41:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:33:47Z",
+  "last_checked": "2026-12-24T02:41:49Z",
   "last_status": "ok",
   "name": "SUNNYLiFE",
   "no_rate_count": 0
@@ -32222,18 +32275,26 @@
    "value": 10.5
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.4
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-22T06:24:36Z",
+  "current_since": "2026-12-24T02:42:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:34:18Z",
+  "last_checked": "2026-12-24T02:42:20Z",
   "last_status": "ok",
   "name": "Superdry",
   "no_rate_count": 0
@@ -32510,18 +32571,18 @@
    "value": 7.0
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 2.0
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-22T06:30:48Z",
+  "current_since": "2026-12-24T02:42:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:34:49Z",
+  "last_checked": "2026-12-24T02:42:51Z",
   "last_status": "ok",
   "name": "Swarovski",
   "no_rate_count": 0
@@ -32672,24 +32733,32 @@
  },
  "tableworx": {
   "best": {
-   "at": "2026-12-20T03:12:28Z",
+   "at": "2026-12-24T02:43:22Z",
    "unit": "%",
    "up_to": false,
-   "value": 8.4
+   "value": 10.5
   },
   "category": "Home & Living",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-22T07:17:09Z",
+  "current_since": "2026-12-24T02:43:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:35:20Z",
+  "last_checked": "2026-12-24T02:43:22Z",
   "last_status": "ok",
   "name": "Tableworx",
   "no_rate_count": 0
@@ -33094,17 +33163,25 @@
    "value": 4.9
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 4.9
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.0
    },
    "tiers": [
     {
      "label": "Full Priced Items",
      "rate": {
+      "unit": "%",
+      "value": 4.9
+     },
+     "standard": {
       "unit": "%",
       "value": 2.0
      }
@@ -33113,15 +33190,23 @@
      "label": "Sales Items",
      "rate": {
       "unit": "%",
+      "value": 2.8
+     },
+     "standard": {
+      "unit": "%",
       "value": 1.5
      }
     }
-   ]
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 4.9
+   }
   },
-  "current_since": "2026-12-21T04:09:14Z",
+  "current_since": "2026-12-24T02:43:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:35:52Z",
+  "last_checked": "2026-12-24T02:43:53Z",
   "last_status": "ok",
   "name": "The Athlete's Foot",
   "no_rate_count": 0
@@ -33134,18 +33219,26 @@
    "value": 10.5
   },
   "category": "Beauty Services",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 5.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-22T07:22:52Z",
+  "current_since": "2026-12-24T02:44:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:36:23Z",
+  "last_checked": "2026-12-24T02:44:24Z",
   "last_status": "ok",
   "name": "The Aussie Man",
   "no_rate_count": 0
@@ -33318,18 +33411,26 @@
    "value": 7.0
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.8
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-22T07:24:57Z",
+  "current_since": "2026-12-24T02:44:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:36:54Z",
+  "last_checked": "2026-12-24T02:44:55Z",
   "last_status": "ok",
   "name": "The DOM",
   "no_rate_count": 0
@@ -33424,7 +33525,7 @@
   "current_since": "2026-12-21T04:16:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:37:25Z",
+  "last_checked": "2026-12-24T02:45:26Z",
   "last_status": "ok",
   "name": "The Good Guys",
   "no_rate_count": 0
