@@ -3038,31 +3038,63 @@
   "current_since": "2026-12-19T08:55:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:02:41Z",
+  "last_checked": "2026-12-24T17:56:05Z",
   "last_status": "ok",
   "name": "Coohom",
   "no_rate_count": 0
  },
  "cos-sg": {
   "best": {
-   "at": "2026-12-19T08:56:07Z",
+   "at": "2026-12-24T17:57:18Z",
    "unit": "%",
-   "up_to": false,
-   "value": 2.3
+   "up_to": true,
+   "value": 9.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 2.3
+   },
+   "tiers": [
+    {
+     "label": "All Customers",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.3
+     }
+    },
+    {
+     "label": "Sale Items",
+     "rate": {
+      "unit": "%",
+      "value": 4.15
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.3
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
    }
   },
-  "current_since": "2026-12-19T08:56:07Z",
+  "current_since": "2026-12-24T17:57:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:03:54Z",
+  "last_checked": "2026-12-24T17:57:18Z",
   "last_status": "ok",
   "name": "COS",
   "no_rate_count": 0
@@ -3143,7 +3175,7 @@
   "current_since": "2026-12-19T08:58:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:05:06Z",
+  "last_checked": "2026-12-24T17:58:30Z",
   "last_status": "ok",
   "name": "Coursera",
   "no_rate_count": 0
@@ -3227,7 +3259,7 @@
   "current_since": "2026-12-19T09:01:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:06:19Z",
+  "last_checked": "2026-12-24T17:59:43Z",
   "last_status": "ok",
   "name": "Cruise Direct",
   "no_rate_count": 0
@@ -3251,7 +3283,7 @@
   "current_since": "2026-12-19T09:02:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:07:32Z",
+  "last_checked": "2026-12-24T18:00:55Z",
   "last_status": "ok",
   "name": "Cult Beauty",
   "no_rate_count": 0
@@ -3275,7 +3307,7 @@
   "current_since": "2026-12-19T09:02:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:08:45Z",
+  "last_checked": "2026-12-24T18:02:08Z",
   "last_status": "ok",
   "name": "Culture Kings",
   "no_rate_count": 0
@@ -3337,7 +3369,7 @@
   "current_since": "2026-12-19T09:04:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:09:58Z",
+  "last_checked": "2026-12-24T18:03:20Z",
   "last_status": "ok",
   "name": "Cyberghost VPN",
   "no_rate_count": 0
@@ -3361,7 +3393,7 @@
   "current_since": "2026-12-19T09:04:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:11:11Z",
+  "last_checked": "2026-12-24T18:04:32Z",
   "last_status": "ok",
   "name": "CyberLink",
   "no_rate_count": 0
@@ -3413,7 +3445,7 @@
   "current_since": "2026-12-19T09:07:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:12:24Z",
+  "last_checked": "2026-12-24T18:05:45Z",
   "last_status": "ok",
   "name": "DBS Altitude Visa Signature Card",
   "no_rate_count": 0
@@ -3437,7 +3469,7 @@
   "current_since": "2026-12-19T09:08:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:13:36Z",
+  "last_checked": "2026-12-24T18:06:58Z",
   "last_status": "ok",
   "name": "DBS yuu Visa Card",
   "no_rate_count": 0
@@ -3497,7 +3529,7 @@
   "current_since": "2026-12-19T09:56:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:14:49Z",
+  "last_checked": "2026-12-24T18:08:10Z",
   "last_status": "ok",
   "name": "De'Longhi",
   "no_rate_count": 0
@@ -3550,7 +3582,7 @@
   "current_since": "2026-12-19T09:59:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:16:01Z",
+  "last_checked": "2026-12-24T18:09:22Z",
   "last_status": "ok",
   "name": "DirectAsia Insurance",
   "no_rate_count": 0
@@ -3574,7 +3606,7 @@
   "current_since": "2026-12-19T09:59:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:17:14Z",
+  "last_checked": "2026-12-24T18:10:35Z",
   "last_status": "ok",
   "name": "Direct Ferries",
   "no_rate_count": 0
@@ -3598,7 +3630,7 @@
   "current_since": "2026-12-19T10:00:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:18:27Z",
+  "last_checked": "2026-12-24T18:11:48Z",
   "last_status": "ok",
   "name": "Discover Cars",
   "no_rate_count": 0
@@ -3622,7 +3654,7 @@
   "current_since": "2026-12-19T10:00:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:19:39Z",
+  "last_checked": "2026-12-24T18:13:00Z",
   "last_status": "ok",
   "name": "Disney+",
   "no_rate_count": 0
@@ -3646,7 +3678,7 @@
   "current_since": "2026-12-19T10:01:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:20:52Z",
+  "last_checked": "2026-12-24T18:14:12Z",
   "last_status": "ok",
   "name": "Disney Store",
   "no_rate_count": 0
@@ -3685,7 +3717,7 @@
   "current_since": "2026-12-19T10:03:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:22:05Z",
+  "last_checked": "2026-12-24T18:15:25Z",
   "last_status": "ok",
   "name": "DJI",
   "no_rate_count": 0
@@ -3709,7 +3741,7 @@
   "current_since": "2026-12-19T10:03:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:23:18Z",
+  "last_checked": "2026-12-24T18:16:38Z",
   "last_status": "ok",
   "name": "DKNY",
   "no_rate_count": 0
@@ -3740,7 +3772,7 @@
   "current_since": "2026-12-19T10:04:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-23T17:24:31Z",
+  "last_checked": "2026-12-24T18:17:50Z",
   "last_status": "ok",
   "name": "DOKODEMO",
   "no_rate_count": 0
@@ -5283,7 +5315,7 @@
   "current_since": "2026-12-22T17:03:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T11:31:55Z",
+  "last_checked": "2026-12-24T18:19:03Z",
   "last_status": "ok",
   "name": "foodpanda",
   "no_rate_count": 0,
@@ -8935,7 +8967,7 @@
   "current_since": "2026-12-23T00:01:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T11:33:36Z",
+  "last_checked": "2026-12-24T18:20:16Z",
   "last_status": "ok",
   "name": "Luxury Escapes",
   "no_rate_count": 0
