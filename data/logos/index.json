@@ -84023,6 +84023,35 @@
    "www.preetyhair.com 200"
   ]
  },
+ "preisvergleichde": {
+  "checked": "2026-12-24T21:46:05Z",
+  "domain": "preisvergleich.com",
+  "file": "preisvergleichde.svg",
+  "name": "Preisvergleich.de",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.preisvergleichde.com 0",
+   "preisvergleichde.com 0",
+   "www.preisvergleich-de.com 0",
+   "preisvergleich-de.com 0",
+   "www.preisvergleich.com 200"
+  ]
+ },
+ "premiumbandai": {
+  "checked": "2026-12-24T21:46:16Z",
+  "name": "PREMIUM BANDAI",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.premiumbandai.com 0",
+   "premiumbandai.com 0",
+   "www.premium-bandai.com 0",
+   "premium-bandai.com 0",
+   "www.premium.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "preplylearners": {
   "checked": "2026-12-21T01:42:14Z",
   "domain": "preply.com",
@@ -84046,6 +84075,52 @@
    "preply-learners.nz 0"
   ]
  },
+ "prepphjlpen": {
+  "checked": "2026-12-24T21:46:28Z",
+  "name": "Prepphj\u00e4lpen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prepphjlpen.com 0",
+   "prepphjlpen.com 0",
+   "www.prepphj-lpen.com 0",
+   "prepphj-lpen.com 0",
+   "www.prepphj.com 0",
+   "prepphj.com 0"
+  ],
+  "why": "no site found"
+ },
+ "presonus": {
+  "checked": "2026-12-24T21:46:32Z",
+  "domain": "www.presonus.com",
+  "file": "presonus.png",
+  "name": "PreSonus",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.presonus.com 200"
+  ]
+ },
+ "presto": {
+  "checked": "2026-12-24T21:46:32Z",
+  "name": "\u53ef\u6613\u5bb6\u96fb (Presto)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "pretties": {
+  "checked": "2026-12-24T21:46:36Z",
+  "name": "Pretties",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pretties.com 0",
+   "pretties.com 0"
+  ],
+  "why": "no site found"
+ },
  "prettyballerinas": {
   "checked": "2026-12-21T23:45:23Z",
   "name": "Pretty Ballerinas",
@@ -84055,6 +84130,19 @@
    "www.prettyballerinas.com.sg robots"
   ],
   "why": "store site closed to robots"
+ },
+ "prettygreen": {
+  "checked": "2026-12-24T21:46:44Z",
+  "domain": "www.prettygreen.com",
+  "file": "prettygreen.svg",
+  "name": "Pretty Green",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.prettygreen.co.nz 0",
+   "prettygreen.co.nz 0",
+   "www.prettygreen.com 200"
+  ]
  },
  "prettylittlething": {
   "checked": "2026-12-21T04:14:23Z",
@@ -84070,6 +84158,53 @@
   ],
   "why": "store site closed to robots"
  },
+ "prettyme": {
+  "checked": "2026-12-24T21:46:46Z",
+  "name": "Prettyme",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prettyme.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "prettypegs": {
+  "checked": "2026-12-24T21:46:51Z",
+  "domain": "www.prettypegs.com",
+  "file": "prettypegs.png",
+  "name": "Prettypegs",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.prettypegs.com 200"
+  ]
+ },
+ "prfosports": {
+  "checked": "2026-12-24T21:46:59Z",
+  "name": "PRFO Sports",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prfosports.com 0",
+   "prfosports.com 0",
+   "www.prfo-sports.com 0",
+   "prfo-sports.com 0"
+  ],
+  "why": "no site found"
+ },
+ "priceattack": {
+  "checked": "2026-12-24T21:47:03Z",
+  "domain": "www.priceattack.com.au",
+  "file": "priceattack.png",
+  "name": "Price Attack",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.priceattack.com.au 200"
+  ]
+ },
  "priceline": {
   "checked": "2026-12-21T16:04:01Z",
   "name": "Priceline",
@@ -84081,6 +84216,150 @@
    "www.priceline.sg 0",
    "priceline.sg 0",
    "www.priceline.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "pricelinecom": {
+  "checked": "2026-12-24T21:47:25Z",
+  "name": "Priceline.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.priceline.com 403",
+   "www.pricelinecom.com.au 0",
+   "pricelinecom.com.au 0",
+   "www.pricelinecom.com 0",
+   "pricelinecom.com 0",
+   "www.priceline-com.com.au 0",
+   "priceline-com.com.au 0",
+   "www.priceline-com.com 0",
+   "priceline-com.com 0",
+   "www.priceline.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "pricelinepharmacy": {
+  "checked": "2026-12-24T21:47:43Z",
+  "name": "Priceline Pharmacy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pricelinepharmacy.com.au 0",
+   "pricelinepharmacy.com.au 0",
+   "www.pricelinepharmacy.com 0",
+   "pricelinepharmacy.com 0",
+   "www.priceline-pharmacy.com.au 200 other",
+   "www.priceline-pharmacy.com 0",
+   "priceline-pharmacy.com 0",
+   "www.priceline.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "pricerite": {
+  "checked": "2026-12-24T21:47:50Z",
+  "domain": "pricerite.com",
+  "file": "pricerite.png",
+  "name": "Pricerite \u5be6\u60e0",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pricerite.com 200"
+  ]
+ },
+ "primallypure": {
+  "checked": "2026-12-24T21:47:55Z",
+  "domain": "primallypure.com",
+  "file": "primallypure.png",
+  "name": "Primally Pure",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.primallypure.com 200"
+  ]
+ },
+ "primalwear": {
+  "checked": "2026-12-24T21:47:58Z",
+  "domain": "www.primalwear.com",
+  "file": "primalwear.jpg",
+  "name": "Primal Wear",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.primalwear.com 200"
+  ]
+ },
+ "primaniaga": {
+  "checked": "2026-12-24T21:48:03Z",
+  "name": "Primaniaga",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.primaniaga.com 0",
+   "primaniaga.com 0"
+  ],
+  "why": "no site found"
+ },
+ "primebeds": {
+  "checked": "2026-12-24T21:48:46Z",
+  "name": "Prime Beds",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.primebeds.com 403",
+   "www.prime-beds.com 0",
+   "prime-beds.com 0",
+   "www.prime.com 0",
+   "prime.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "primedecorfurnishing": {
+  "checked": "2026-12-24T21:48:57Z",
+  "domain": "www.primedecorfurnishing.com",
+  "file": "primedecorfurnishing.svg",
+  "name": "Prime Decor Furnishing",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.primedecorfurnishing.com.sg 0",
+   "primedecorfurnishing.com.sg 0",
+   "www.primedecorfurnishing.sg 0",
+   "primedecorfurnishing.sg 0",
+   "www.primedecorfurnishing.com 200"
+  ]
+ },
+ "primmeshiper": {
+  "checked": "2026-12-24T21:49:02Z",
+  "domain": "primmeshiper.com",
+  "file": "primmeshiper.png",
+  "name": "Primmeshiper",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.primmeshiper.com 200"
+  ]
+ },
+ "princesscruiseline": {
+  "checked": "2026-12-24T21:49:39Z",
+  "name": "Princess Cruise Line",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.princesscruiseline.com.au 0",
+   "princesscruiseline.com.au 0",
+   "www.princesscruiseline.com robots",
+   "www.princess-cruise-line.com.au 0",
+   "princess-cruise-line.com.au 0",
+   "www.princess-cruise-line.com 0",
+   "princess-cruise-line.com 0",
+   "www.princesscruise.com.au 0",
+   "princesscruise.com.au 0",
+   "www.princesscruise.com 0",
+   "princesscruise.com 0"
   ],
   "why": "store site refused"
  },
@@ -84099,6 +84378,22 @@
   ],
   "why": "no site found"
  },
+ "princessgem": {
+  "checked": "2026-12-24T21:49:52Z",
+  "domain": "princessgem.com",
+  "file": "princessgem.png",
+  "name": "Princess Gem",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.princessgem.com.sg 0",
+   "princessgem.com.sg 0",
+   "www.princessgem.sg 0",
+   "princessgem.sg 0",
+   "www.princessgem.com 200"
+  ]
+ },
  "princesshighway": {
   "checked": "2026-12-20T19:50:17Z",
   "domain": "princesshighway.com.au",
@@ -84116,6 +84411,27 @@
   "rule": 2,
   "status": "ok"
  },
+ "printerpix": {
+  "checked": "2026-12-24T21:49:56Z",
+  "domain": "www.printerpix.com",
+  "file": "printerpix.webp",
+  "name": "PrinterPix",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.printerpix.com 200"
+  ]
+ },
+ "printerval": {
+  "checked": "2026-12-24T21:49:58Z",
+  "name": "Printerval",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.printerval.com 403"
+  ],
+  "why": "store site refused"
+ },
  "printfresh": {
   "checked": "2026-12-22T07:14:28Z",
   "domain": "printfresh.com",
@@ -84128,6 +84444,49 @@
    "www.printfresh.com 200"
   ]
  },
+ "printrendy": {
+  "checked": "2026-12-24T21:50:02Z",
+  "name": "Printrendy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.printrendy.com 0",
+   "printrendy.com 0"
+  ],
+  "why": "no site found"
+ },
+ "printus": {
+  "checked": "2026-12-24T21:50:06Z",
+  "name": "Printus",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.printus.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "printworks": {
+  "checked": "2026-12-24T21:50:08Z",
+  "name": "PRINTWORKS",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.printworks.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "prioriskincare": {
+  "checked": "2026-12-24T21:50:11Z",
+  "domain": "www.prioriskincare.com",
+  "file": "prioriskincare.png",
+  "name": "Priori Skincare",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.prioriskincare.com 200"
+  ]
+ },
  "prioritypass": {
   "checked": "2026-12-22T07:14:32Z",
   "domain": "www.prioritypass.com",
@@ -84138,6 +84497,20 @@
   "status": "ok",
   "tried": [
    "www.prioritypass.com 200"
+  ]
+ },
+ "prioritytire": {
+  "checked": "2026-12-24T21:50:19Z",
+  "domain": "www.priority.com",
+  "file": "prioritytire.ico",
+  "name": "Priority Tire",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.prioritytire.com 200 other",
+   "www.priority-tire.com 200 other",
+   "www.priority.com 200"
   ]
  },
  "pristinearoma": {
@@ -84212,6 +84585,31 @@
   ],
   "why": "no site found"
  },
+ "prodigygame": {
+  "checked": "2026-12-24T21:50:30Z",
+  "domain": "www.prodigygame.com",
+  "name": "Prodigy Game",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prodigygame.com 200 other",
+   "www.prodigy-game.com 0",
+   "prodigy-game.com 0",
+   "www.prodigy.com 200"
+  ],
+  "why": "no icon"
+ },
+ "prof": {
+  "checked": "2026-12-24T21:50:34Z",
+  "domain": "www.prof.com",
+  "name": "PROF",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prof.com 200"
+  ],
+  "why": "no icon"
+ },
  "proflowers": {
   "checked": "2026-12-21T17:54:46Z",
   "domain": "www.proflowers.com",
@@ -84222,6 +84620,64 @@
   "status": "ok",
   "tried": [
    "www.proflowers.com 200"
+  ]
+ },
+ "progradedigital": {
+  "checked": "2026-12-24T21:50:38Z",
+  "domain": "progradedigital.com",
+  "file": "progradedigital.png",
+  "name": "ProGrade Digital",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.progradedigital.com 200"
+  ]
+ },
+ "prolonfmd": {
+  "checked": "2026-12-24T21:50:58Z",
+  "domain": "prolon.com.au",
+  "name": "Prolon FMD",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prolonfmd.com.au 0",
+   "prolonfmd.com.au 0",
+   "www.prolonfmd.com 200 other",
+   "www.prolon-fmd.com.au 0",
+   "prolon-fmd.com.au 0",
+   "www.prolon-fmd.com 0",
+   "prolon-fmd.com 0",
+   "www.prolon.com.au 200"
+  ],
+  "why": "no icon"
+ },
+ "promisebatek": {
+  "checked": "2026-12-24T21:51:11Z",
+  "domain": "www.promise.com",
+  "file": "promisebatek.ico",
+  "name": "Promise Batek",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.promisebatek.com 0",
+   "promisebatek.com 0",
+   "www.promise-batek.com 0",
+   "promise-batek.com 0",
+   "www.promise.com 200"
+  ]
+ },
+ "promodirect": {
+  "checked": "2026-12-24T21:51:15Z",
+  "domain": "www.promodirect.com",
+  "file": "promodirect.ico",
+  "name": "Promo Direct",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.promodirect.com 200"
   ]
  },
  "proozy": {
@@ -84236,10 +84692,144 @@
   ],
   "why": "no site found"
  },
+ "prophete": {
+  "checked": "2026-12-24T21:51:21Z",
+  "name": "Prophete",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prophete.com 0",
+   "prophete.com 0"
+  ],
+  "why": "no site found"
+ },
+ "propstation": {
+  "checked": "2026-12-24T21:51:32Z",
+  "name": "Propstation",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.propstation.com.sg 0",
+   "propstation.com.sg 0",
+   "www.propstation.sg 0",
+   "propstation.sg 0",
+   "www.propstation.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "propupstore": {
+  "checked": "2026-12-24T21:51:42Z",
+  "name": "PropUp Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.propup.com.sg 0",
+   "propup.com.sg 0",
+   "www.propup.sg 0",
+   "propup.sg 0",
+   "www.propup.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "prose": {
+  "checked": "2026-12-24T21:51:47Z",
+  "domain": "prose.com",
+  "file": "prose.png",
+  "name": "Prose",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.prose.com 200"
+  ]
+ },
+ "proshop": {
+  "checked": "2026-12-24T21:51:48Z",
+  "name": "Proshop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.proshop.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "proskit": {
+  "checked": "2026-12-24T21:51:56Z",
+  "domain": "www.proskit.com",
+  "file": "proskit.ico",
+  "name": "Pro's Kit \u5bf6\u5de5\u5c08\u696d\u5de5\u5177",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.proskit.com 200"
+  ]
+ },
+ "prosoria": {
+  "checked": "2026-12-24T21:52:00Z",
+  "domain": "www.prosoria.com",
+  "file": "prosoria.jpg",
+  "name": "Prosoria",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.prosoria.com 200"
+  ]
+ },
+ "prosourcefitness": {
+  "checked": "2026-12-24T21:52:04Z",
+  "domain": "www.prosourcefitness.com",
+  "file": "prosourcefitness.jpg",
+  "name": "Pro Source Fitness",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.prosourcefitness.com 200"
+  ]
+ },
+ "prostoconcept": {
+  "checked": "2026-12-24T21:52:08Z",
+  "name": "ProstoConcept",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prostoconcept.com 0",
+   "prostoconcept.com 0"
+  ],
+  "why": "no site found"
+ },
  "proton": {
   "checked": "2026-12-20T19:50:57Z",
   "name": "Proton",
   "status": "none"
+ },
+ "protonvpn": {
+  "checked": "2026-12-24T21:52:19Z",
+  "name": "Proton VPN",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.protonvpn.com 200 other",
+   "www.proton-vpn.com robots",
+   "www.proton.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "protradersnetwork": {
+  "checked": "2026-12-24T21:52:34Z",
+  "name": "ProTradersNetwork",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.protradersnetwork.com.sg 0",
+   "protradersnetwork.com.sg 0",
+   "www.protradersnetwork.sg 0",
+   "protradersnetwork.sg 0",
+   "www.protradersnetwork.com 200 other"
+  ],
+  "why": "no site found"
  },
  "proviz": {
   "checked": "2026-12-20T22:04:52Z",
@@ -84249,6 +84839,166 @@
   "px": 32,
   "rule": 2,
   "status": "ok"
+ },
+ "prowritingaid": {
+  "checked": "2026-12-24T21:52:41Z",
+  "domain": "prowritingaid.com",
+  "file": "prowritingaid.png",
+  "name": "ProWritingAid",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.prowritingaid.com 200"
+  ]
+ },
+ "prozis": {
+  "checked": "2026-12-24T21:52:42Z",
+  "name": "Prozis",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prozis.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "prydligtse": {
+  "checked": "2026-12-24T21:52:54Z",
+  "name": "Prydligt.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prydligtse.com 0",
+   "prydligtse.com 0",
+   "www.prydligt-se.com 0",
+   "prydligt-se.com 0",
+   "www.prydligt.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "prylify": {
+  "checked": "2026-12-24T21:53:00Z",
+  "name": "Prylify",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prylify.com 0",
+   "prylify.com 0"
+  ],
+  "why": "no site found"
+ },
+ "prylpelle": {
+  "checked": "2026-12-24T21:53:04Z",
+  "name": "Prylpelle",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prylpelle.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "prylstaden": {
+  "checked": "2026-12-24T21:53:07Z",
+  "name": "Prylstaden",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.prylstaden.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "prynwan": {
+  "checked": "2026-12-24T21:53:23Z",
+  "domain": "prynwan.sg",
+  "file": "prynwan.png",
+  "name": "Prynwan",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.prynwan.com.sg 0",
+   "prynwan.com.sg 0",
+   "www.prynwan.sg 200"
+  ]
+ },
+ "psaoutdoors": {
+  "checked": "2026-12-24T21:53:27Z",
+  "domain": "www.psaoutdoors.com",
+  "name": "PSA Outdoors",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.psaoutdoors.com 200"
+  ],
+  "why": "no icon"
+ },
+ "psd": {
+  "checked": "2026-12-24T21:53:31Z",
+  "domain": "www.psd.com",
+  "file": "psd.png",
+  "name": "PSD",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.psd.com 200"
+  ]
+ },
+ "psychedelicstore": {
+  "checked": "2026-12-24T21:53:35Z",
+  "name": "Psychedelicstore",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.psychedelicstore.com 0",
+   "psychedelicstore.com 0"
+  ],
+  "why": "no site found"
+ },
+ "psychobunny": {
+  "checked": "2026-12-24T21:53:40Z",
+  "domain": "www.psychobunny.com",
+  "file": "psychobunny.png",
+  "name": "Psycho Bunny",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.psychobunny.com 200"
+  ]
+ },
+ "ptcphonetechcomm": {
+  "checked": "2026-12-24T21:54:05Z",
+  "name": "PTC Phone Tech & Comm",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ptcphonetechandcomm.com.au 0",
+   "ptcphonetechandcomm.com.au 0",
+   "www.ptcphonetechandcomm.com 0",
+   "ptcphonetechandcomm.com 0",
+   "www.ptc-phone-tech-and-comm.com.au 0",
+   "ptc-phone-tech-and-comm.com.au 0",
+   "www.ptc-phone-tech-and-comm.com 0",
+   "ptc-phone-tech-and-comm.com 0",
+   "www.ptcphonetechand.com.au 0",
+   "ptcphonetechand.com.au 0",
+   "www.ptcphonetechand.com 0",
+   "ptcphonetechand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "publicdesire": {
+  "checked": "2026-12-24T21:54:08Z",
+  "domain": "www.publicdesire.com",
+  "file": "publicdesire.png",
+  "name": "Public Desire",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.publicdesire.com 200"
+  ]
  },
  "publicgoods": {
   "checked": "2026-12-22T08:18:44Z",
@@ -84262,6 +85012,97 @@
    "www.publicgoods.com 200"
   ]
  },
+ "publicwatch": {
+  "checked": "2026-12-24T21:54:13Z",
+  "domain": "publicwatch.com",
+  "file": "publicwatch.png",
+  "name": "Public Watch",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.publicwatch.com 200"
+  ]
+ },
+ "puella": {
+  "checked": "2026-12-24T21:54:18Z",
+  "name": "Puella",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.puella.com 0",
+   "puella.com 0"
+  ],
+  "why": "no site found"
+ },
+ "puffy": {
+  "checked": "2026-12-24T21:54:22Z",
+  "domain": "puffy.com",
+  "file": "puffy.png",
+  "name": "Puffy",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.puffy.com 200"
+  ]
+ },
+ "puffymattress": {
+  "checked": "2026-12-24T21:54:27Z",
+  "domain": "checkout.puffy.com",
+  "file": "puffymattress.png",
+  "name": "Puffy Mattress",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.puffymattress.com 200"
+  ]
+ },
+ "pullbear": {
+  "checked": "2026-12-24T21:54:37Z",
+  "name": "Pull&Bear",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pullandbear.com robots",
+   "www.pull-and-bear.com 0",
+   "pull-and-bear.com 0",
+   "www.pulland.com 0",
+   "pulland.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "pulmuone": {
+  "checked": "2026-12-24T21:54:37Z",
+  "name": "\uc0f5 \ud480\ubb34\uc6d0 (Pulmuone)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "pulsecharge": {
+  "checked": "2026-12-24T21:54:42Z",
+  "domain": "www.pulsecharge.com.au",
+  "file": "pulsecharge.png",
+  "name": "Pulse Charge",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pulsecharge.com.au 200"
+  ]
+ },
+ "pulsetv": {
+  "checked": "2026-12-24T21:54:43Z",
+  "name": "PulseTV",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pulsetv.com robots"
+  ],
+  "why": "store site refused"
+ },
  "puma": {
   "checked": "2026-12-20T22:04:58Z",
   "domain": "nz.puma.com",
@@ -84270,6 +85111,56 @@
   "px": 152,
   "rule": 2,
   "status": "ok"
+ },
+ "pumagolf": {
+  "checked": "2026-12-24T21:54:46Z",
+  "domain": "www.pumagolf.com",
+  "file": "pumagolf.png",
+  "name": "Puma Golf",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pumagolf.com 200"
+  ]
+ },
+ "pumamy": {
+  "checked": "2026-12-24T21:54:53Z",
+  "name": "Puma MY",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pumamy.com 200 other",
+   "www.puma-my.com 0",
+   "puma-my.com 0"
+  ],
+  "why": "no site found"
+ },
+ "pumasg": {
+  "checked": "2026-12-24T21:55:05Z",
+  "domain": "us.puma.com",
+  "file": "pumasg.png",
+  "name": "Puma SG",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.puma.com.sg 0",
+   "puma.com.sg 0",
+   "www.puma.sg 0",
+   "puma.sg 0",
+   "www.puma.com 200"
+  ]
+ },
+ "puppington": {
+  "checked": "2026-12-24T21:55:07Z",
+  "name": "Puppington",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.puppington.com robots"
+  ],
+  "why": "store site refused"
  },
  "pur": {
   "checked": "2026-12-22T08:18:47Z",
@@ -84295,6 +85186,110 @@
    "www.pura.com 200"
   ]
  },
+ "puracy": {
+  "checked": "2026-12-24T21:55:12Z",
+  "domain": "puracy.com",
+  "file": "puracy.png",
+  "name": "Puracy",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.puracy.com 200"
+  ]
+ },
+ "purcosmetics": {
+  "checked": "2026-12-24T21:55:18Z",
+  "name": "PUR Cosmetics",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.purcosmetics.com 200 other",
+   "www.pur-cosmetics.com 0",
+   "pur-cosmetics.com 0"
+  ],
+  "why": "no site found"
+ },
+ "purebaby": {
+  "checked": "2026-12-24T21:55:23Z",
+  "domain": "purebaby.com.au",
+  "file": "purebaby.jpg",
+  "name": "Purebaby",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.purebaby.com.au 200"
+  ]
+ },
+ "pureenrichment": {
+  "checked": "2026-12-24T21:55:28Z",
+  "domain": "pureenrichment.com",
+  "file": "pureenrichment.png",
+  "name": "Pure Enrichment",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pureenrichment.com 200"
+  ]
+ },
+ "pureest": {
+  "checked": "2026-12-24T21:55:33Z",
+  "domain": "pureest.se",
+  "file": "pureest.png",
+  "name": "pureest",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pureest.com 200"
+  ]
+ },
+ "puregear": {
+  "checked": "2026-12-24T21:55:33Z",
+  "name": "\u666e\u683c\u723e (PureGear)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "puregeniusprotein": {
+  "checked": "2026-12-24T21:55:38Z",
+  "domain": "puregeniusprotein.com",
+  "file": "puregeniusprotein.png",
+  "name": "Pure Genius Protein",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.puregeniusprotein.com 200"
+  ]
+ },
+ "purehockey": {
+  "checked": "2026-12-24T21:55:45Z",
+  "name": "Pure Hockey",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.purehockey.com 403",
+   "www.pure-hockey.com 0",
+   "pure-hockey.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "purelyb": {
+  "checked": "2026-12-24T21:55:50Z",
+  "domain": "purelyb.com",
+  "file": "purelyb.png",
+  "name": "Purely B",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.purelyb.com 200"
+  ]
+ },
  "puremilford": {
   "checked": "2026-12-21T01:42:22Z",
   "domain": "puremilford.co.nz",
@@ -84307,6 +85302,88 @@
    "www.puremilford.co.nz 200"
   ]
  },
+ "pureness": {
+  "checked": "2026-12-24T21:55:55Z",
+  "domain": "www.pureness.se",
+  "file": "pureness.jpg",
+  "name": "Pureness",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pureness.com 200"
+  ]
+ },
+ "pureology": {
+  "checked": "2026-12-24T21:55:57Z",
+  "name": "Pureology",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pureology.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "purestnest": {
+  "checked": "2026-12-24T21:56:36Z",
+  "domain": "purest.com",
+  "file": "purestnest.jpg",
+  "name": "Purest Nest",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.purestnest.com.sg 0",
+   "purestnest.com.sg 0",
+   "www.purestnest.sg 0",
+   "purestnest.sg 0",
+   "www.purestnest.com 200 other",
+   "www.purest-nest.com.sg 0",
+   "purest-nest.com.sg 0",
+   "www.purest-nest.sg 0",
+   "purest-nest.sg 0",
+   "www.purest-nest.com 0",
+   "purest-nest.com 0",
+   "www.purest.com.sg 0"
+  ]
+ },
+ "purethera": {
+  "checked": "2026-12-24T21:56:41Z",
+  "domain": "purethera.com",
+  "file": "purethera.png",
+  "name": "PureThera",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.purethera.com 200"
+  ]
+ },
+ "puretherapro": {
+  "checked": "2026-12-24T21:56:47Z",
+  "name": "Pure TheraPro",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.puretherapro.com 200 other",
+   "www.pure-therapro.com 0",
+   "pure-therapro.com 0"
+  ],
+  "why": "no site found"
+ },
+ "puretheraprorx": {
+  "checked": "2026-12-24T21:56:56Z",
+  "name": "Pure TheraPro Rx",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.puretheraprorx.com 200 other",
+   "www.pure-therapro-rx.com 0",
+   "pure-therapro-rx.com 0",
+   "www.puretherapro.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "purevpn": {
   "checked": "2026-12-20T21:55:03Z",
   "domain": "www.purevpn.com",
@@ -84315,6 +85392,106 @@
   "px": 180,
   "rule": 2,
   "status": "ok"
+ },
+ "puriginallife": {
+  "checked": "2026-12-24T21:57:13Z",
+  "name": "Puriginal Life \u6602\u8403",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.puriginallife.com 200 other",
+   "www.puriginal-life.com 200 other",
+   "www.puriginal.com 0",
+   "puriginal.com 0"
+  ],
+  "why": "no site found"
+ },
+ "purish": {
+  "checked": "2026-12-24T21:57:18Z",
+  "domain": "purish.com",
+  "file": "purish.ico",
+  "name": "Purish",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.purish.com 200"
+  ]
+ },
+ "puritimanuka": {
+  "checked": "2026-12-24T21:57:30Z",
+  "domain": "www.puriti.com",
+  "file": "puritimanuka.png",
+  "name": "PURITI Manuka",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.puritimanuka.com 0",
+   "puritimanuka.com 0",
+   "www.puriti-manuka.com 0",
+   "puriti-manuka.com 0",
+   "www.puriti.com 200"
+  ]
+ },
+ "purlisse": {
+  "checked": "2026-12-24T21:57:35Z",
+  "domain": "purlisse.com",
+  "file": "purlisse.png",
+  "name": "Purlisse",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.purlisse.com 200"
+  ]
+ },
+ "puroair": {
+  "checked": "2026-12-24T21:57:40Z",
+  "domain": "getpuroair.com",
+  "file": "puroair.png",
+  "name": "PuroAir",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.puroair.com 200"
+  ]
+ },
+ "purovitalis": {
+  "checked": "2026-12-24T21:57:45Z",
+  "domain": "purovitalis.com",
+  "file": "purovitalis.png",
+  "name": "Purovitalis",
+  "px": 300,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.purovitalis.com 200"
+  ]
+ },
+ "purple": {
+  "checked": "2026-12-24T21:57:49Z",
+  "domain": "purple.com",
+  "file": "purple.ico",
+  "name": "Purple",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.purple.com 200"
+  ]
+ },
+ "purplecarrot": {
+  "checked": "2026-12-24T21:57:52Z",
+  "domain": "www.purplecarrot.com",
+  "file": "purplecarrot.svg",
+  "name": "Purple Carrot",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.purplecarrot.com 200"
+  ]
  },
  "purpleleaf": {
   "checked": "2026-12-21T16:04:46Z",
@@ -84332,6 +85509,159 @@
    "www.purple.com.au 200"
   ],
   "why": "no icon"
+ },
+ "purpurpurpurbgpteltd": {
+  "checked": "2026-12-24T21:58:31Z",
+  "name": "Purpur (Purpur (BG) Pte Ltd)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.purpurpteltd.com.sg 0",
+   "purpurpteltd.com.sg 0",
+   "www.purpurpteltd.sg 0",
+   "purpurpteltd.sg 0",
+   "www.purpurpteltd.com 0",
+   "purpurpteltd.com 0",
+   "www.purpur-pte-ltd.com.sg 0",
+   "purpur-pte-ltd.com.sg 0",
+   "www.purpur-pte-ltd.sg 0",
+   "purpur-pte-ltd.sg 0",
+   "www.purpur-pte-ltd.com 0",
+   "purpur-pte-ltd.com 0"
+  ],
+  "why": "no site found"
+ },
+ "pushpullgive": {
+  "checked": "2026-12-24T21:58:45Z",
+  "domain": "www.pushpullgive.com",
+  "file": "pushpullgive.jpg",
+  "name": "Push Pull Give",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pushpullgive.com.sg 0",
+   "pushpullgive.com.sg 0",
+   "www.pushpullgive.sg 0",
+   "pushpullgive.sg 0",
+   "www.pushpullgive.com 200"
+  ]
+ },
+ "pusselavenyn": {
+  "checked": "2026-12-24T21:58:51Z",
+  "name": "Pusselavenyn",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pusselavenyn.com 0",
+   "pusselavenyn.com 0"
+  ],
+  "why": "no site found"
+ },
+ "puttotsingapore": {
+  "checked": "2026-12-24T21:59:00Z",
+  "domain": "www.puttot.com",
+  "file": "puttotsingapore.png",
+  "name": "Puttot Singapore",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.puttot.com.sg 0",
+   "puttot.com.sg 0",
+   "www.puttot.sg 200"
+  ]
+ },
+ "puzzlede": {
+  "checked": "2026-12-24T21:59:28Z",
+  "name": "Puzzle.de",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.puzzlede.com 0",
+   "puzzlede.com 0",
+   "www.puzzle-de.com 0",
+   "puzzle-de.com 0",
+   "www.puzzle.com 0",
+   "puzzle.com 0"
+  ],
+  "why": "no site found"
+ },
+ "pxggolf": {
+  "checked": "2026-12-24T21:59:34Z",
+  "name": "PXG Golf",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pxggolf.com 200 other",
+   "www.pxg-golf.com 0",
+   "pxg-golf.com 0"
+  ],
+  "why": "no site found"
+ },
+ "pxmart": {
+  "checked": "2026-12-24T21:59:37Z",
+  "name": "\u5168\u96fb\u5546 PXMart",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pxmart.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "pyramidcollection": {
+  "checked": "2026-12-24T21:59:43Z",
+  "domain": "www.pyramidcollection.com",
+  "file": "pyramidcollection.gif",
+  "name": "Pyramid Collection",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pyramidcollection.com 200"
+  ]
+ },
+ "pyramydair": {
+  "checked": "2026-12-24T21:59:46Z",
+  "domain": "www.pyramydair.com",
+  "file": "pyramydair.png",
+  "name": "Pyramyd Air",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pyramydair.com 200"
+  ]
+ },
+ "pyretsnckan": {
+  "checked": "2026-12-24T21:59:58Z",
+  "name": "Pyret & Sn\u00e4ckan",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pyretandsnckan.com 0",
+   "pyretandsnckan.com 0",
+   "www.pyret-and-sn-ckan.com 0",
+   "pyret-and-sn-ckan.com 0",
+   "www.pyretandsn.com 0",
+   "pyretandsn.com 0"
+  ],
+  "why": "no site found"
+ },
+ "qairahijab": {
+  "checked": "2026-12-24T22:00:44Z",
+  "name": "Qaira Hijab",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.qairahijab.com 0",
+   "qairahijab.com 0",
+   "www.qaira-hijab.com 0",
+   "qaira-hijab.com 0",
+   "www.qaira.com 0",
+   "qaira.com 0"
+  ],
+  "why": "no site found"
  },
  "qatarairways": {
   "checked": "2026-12-20T22:59:02Z",
