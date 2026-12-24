@@ -7,5 +7,38 @@
    "value": 5.5
   },
   "to": "2026-12-24T08:56:05Z"
+ },
+ {
+  "from": "2026-12-24T17:25:12Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "tiers": [
+   {
+    "label": "จองโรงแรม",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   },
+   {
+    "label": "กิจกรรม",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-24T17:25:12Z"
  }
 ]

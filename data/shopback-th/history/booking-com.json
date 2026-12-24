@@ -7,5 +7,49 @@
    "value": 5.5
   },
   "to": "2026-12-24T07:25:10Z"
+ },
+ {
+  "from": "2026-12-24T17:11:08Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 11.0
+  },
+  "tiers": [
+   {
+    "label": "ที่พัก",
+    "rate": {
+     "unit": "%",
+     "value": 11.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   },
+   {
+    "label": "เช่ารถ",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "สถานที่ท่องเที่ยว",
+    "rate": {
+     "unit": "%",
+     "value": 4.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.5
+    }
+   }
+  ],
+  "to": "2026-12-24T17:11:08Z"
  }
 ]
