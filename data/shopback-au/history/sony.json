@@ -24,5 +24,63 @@
    "value": 2.0
   },
   "to": "2026-12-24T01:45:01Z"
+ },
+ {
+  "from": "2026-12-24T21:25:52Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 12.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 0.0
+  },
+  "tiers": [
+   {
+    "cap": "Capped at $300.02 per order",
+    "cap_amount": 300.02,
+    "label": "TVs",
+    "rate": {
+     "unit": "%",
+     "value": 12.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "cap": "Capped at $300.02 per order",
+    "cap_amount": 300.02,
+    "label": "Audio",
+    "rate": {
+     "unit": "%",
+     "value": 10.29
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "cap": "Capped at $300.02 per order",
+    "cap_amount": 300.02,
+    "label": "Cameras",
+    "rate": {
+     "unit": "%",
+     "value": 5.14
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-24T21:25:52Z",
+  "upsized": {
+   "unit": "%",
+   "value": 12.0
+  }
  }
 ]
