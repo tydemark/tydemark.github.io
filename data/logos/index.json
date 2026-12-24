@@ -60375,6 +60375,184 @@
    "www.legoland.com 200"
   ]
  },
+ "legology": {
+  "checked": "2026-12-24T02:10:07Z",
+  "name": "Legology",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.legology.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "leicacamera": {
+  "checked": "2026-12-24T02:10:33Z",
+  "domain": "leica-camera.com",
+  "file": "leicacamera.ico",
+  "name": "Leica Camera",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.leicacamera.com 0",
+   "leicacamera.com 0",
+   "www.leica-camera.com 200"
+  ]
+ },
+ "leifheit": {
+  "checked": "2026-12-24T02:10:45Z",
+  "domain": "leifheit.sg",
+  "file": "leifheit.jpg",
+  "name": "Leifheit",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.leifheit.com.sg 0",
+   "leifheit.com.sg 0",
+   "www.leifheit.sg 200"
+  ]
+ },
+ "lekkerbikes": {
+  "checked": "2026-12-24T02:10:50Z",
+  "domain": "lekkerbikes.com.au",
+  "file": "lekkerbikes.png",
+  "name": "Lekker Bikes",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lekkerbikes.com.au 200"
+  ]
+ },
+ "lekmer": {
+  "checked": "2026-12-24T02:10:54Z",
+  "domain": "www.lekmer.com",
+  "file": "lekmer.png",
+  "name": "Lekmer",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lekmer.com 200"
+  ]
+ },
+ "lekosmek": {
+  "checked": "2026-12-24T02:10:59Z",
+  "name": "Lekosmek",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lekosmek.com 0",
+   "lekosmek.com 0"
+  ],
+  "why": "no site found"
+ },
+ "leksaksaffrencom": {
+  "checked": "2026-12-24T02:11:11Z",
+  "name": "Leksaksaff\u00e4ren.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.leksaksaffrencom.com 0",
+   "leksaksaffrencom.com 0",
+   "www.leksaksaff-ren-com.com 0",
+   "leksaksaff-ren-com.com 0",
+   "www.leksaksaffren.com 0",
+   "leksaksaffren.com 0"
+  ],
+  "why": "no site found"
+ },
+ "leksaksbilarse": {
+  "checked": "2026-12-24T02:11:31Z",
+  "domain": "leksaksbilar.se",
+  "file": "leksaksbilarse.png",
+  "name": "Leksaksbilar.se",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.leksaksbilarse.com 0",
+   "leksaksbilarse.com 0",
+   "www.leksaksbilar-se.com 0",
+   "leksaksbilar-se.com 0",
+   "www.leksaksbilar.com 200"
+  ]
+ },
+ "lemlem": {
+  "checked": "2026-12-24T02:11:35Z",
+  "domain": "www.lemlem.com",
+  "file": "lemlem.png",
+  "name": "lemlem",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lemlem.com 200"
+  ]
+ },
+ "lemonswan": {
+  "checked": "2026-12-24T02:11:41Z",
+  "domain": "www.lemonswan.com",
+  "file": "lemonswan.png",
+  "name": "LemonSwan",
+  "px": 200,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lemonswan.com 200"
+  ]
+ },
+ "len": {
+  "checked": "2026-12-24T02:12:02Z",
+  "name": "\u5d50 LEN",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.len.com 0",
+   "len.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lenay": {
+  "checked": "2026-12-24T02:12:15Z",
+  "domain": "www.lenay.com",
+  "name": "Le Nay",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lenay.com.sg 0",
+   "lenay.com.sg 0",
+   "www.lenay.sg 0",
+   "lenay.sg 0",
+   "www.lenay.com 200"
+  ],
+  "why": "no icon"
+ },
+ "lendela": {
+  "checked": "2026-12-24T02:12:25Z",
+  "domain": "sg.lendela.com",
+  "file": "lendela.png",
+  "name": "Lendela",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lendela.com.sg 200"
+  ]
+ },
+ "lendus": {
+  "checked": "2026-12-24T02:12:29Z",
+  "domain": "www.lendus.com.au",
+  "file": "lendus.png",
+  "name": "LendUs",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lendus.com.au 200"
+  ]
+ },
  "lenovo": {
   "checked": "2026-12-20T21:54:08Z",
   "domain": "www.lenovo.com",
@@ -60383,6 +60561,73 @@
   "px": 32,
   "rule": 2,
   "status": "ok"
+ },
+ "lenovokorea": {
+  "checked": "2026-12-24T02:12:29Z",
+  "name": "\ub808\ub178\ubc84 \ucf54\ub9ac\uc544 (Lenovo Korea)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "lenovoth": {
+  "checked": "2026-12-24T02:12:42Z",
+  "domain": "www.lenovo.com",
+  "file": "lenovoth.gif",
+  "name": "Lenovo TH",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lenovoth.com 0",
+   "lenovoth.com 0",
+   "www.lenovo-th.com 0",
+   "lenovo-th.com 0",
+   "www.lenovo.com 200"
+  ]
+ },
+ "lenox": {
+  "checked": "2026-12-24T02:12:45Z",
+  "domain": "www.lenox.com",
+  "file": "lenox.png",
+  "name": "Lenox",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lenox.com 200"
+  ]
+ },
+ "lensabl": {
+  "checked": "2026-12-24T02:12:49Z",
+  "domain": "www.lensabl.com",
+  "file": "lensabl.png",
+  "name": "Lensabl",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lensabl.com 200"
+  ]
+ },
+ "lensbank": {
+  "checked": "2026-12-24T02:12:49Z",
+  "name": "\ub80c\uc988\ubc45\ud06c (Lensbank)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "lensbest": {
+  "checked": "2026-12-24T02:12:54Z",
+  "name": "Lensbest",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lensbest.com 0",
+   "lensbest.com 0"
+  ],
+  "why": "no site found"
  },
  "lenscrafters": {
   "checked": "2026-12-21T15:02:35Z",
@@ -60406,6 +60651,78 @@
    "www.lensesforless.com 200"
   ]
  },
+ "lenskart": {
+  "checked": "2026-12-24T02:13:06Z",
+  "domain": "www.lenskart.sg",
+  "file": "lenskart.png",
+  "name": "Lenskart",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lenskart.com.sg 0",
+   "lenskart.com.sg 0",
+   "www.lenskart.sg 200"
+  ]
+ },
+ "lensmart": {
+  "checked": "2026-12-24T02:13:07Z",
+  "name": "Lensmart",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lensmart.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "lenson": {
+  "checked": "2026-12-24T02:13:12Z",
+  "domain": "www.lenson.com",
+  "file": "lenson.png",
+  "name": "Lenson",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lenson.com 200"
+  ]
+ },
+ "lenspure": {
+  "checked": "2026-12-24T02:13:17Z",
+  "domain": "www.lenspure.com",
+  "file": "lenspure.png",
+  "name": "LensPure",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lenspure.com 200"
+  ]
+ },
+ "lenstore": {
+  "checked": "2026-12-24T02:13:24Z",
+  "domain": "www.lenstore.co.uk",
+  "file": "lenstore.png",
+  "name": "Lenstore",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lenstore.com 200"
+  ]
+ },
+ "lensway": {
+  "checked": "2026-12-24T02:13:30Z",
+  "domain": "www.lensway.se",
+  "file": "lensway.png",
+  "name": "Lensway",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lensway.com 200"
+  ]
+ },
  "lentiamo": {
   "checked": "2026-12-21T19:55:08Z",
   "domain": "www.lentiamo.com",
@@ -60417,6 +60734,97 @@
   "tried": [
    "www.lentiamo.com 200"
   ]
+ },
+ "leoexpress": {
+  "checked": "2026-12-24T02:13:37Z",
+  "domain": "www.leoexpress.com",
+  "file": "leoexpress.png",
+  "name": "Leo Express",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.leoexpress.com 200"
+  ]
+ },
+ "leonardohotels": {
+  "checked": "2026-12-24T02:13:43Z",
+  "domain": "www.leonardo-hotels.com",
+  "file": "leonardohotels.png",
+  "name": "Leonardo Hotels",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.leonardohotels.com 200"
+  ]
+ },
+ "leoncycle": {
+  "checked": "2026-12-24T02:13:49Z",
+  "domain": "www.leoncycle.com.au",
+  "file": "leoncycle.png",
+  "name": "Leon Cycle",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.leoncycle.com.au 200"
+  ]
+ },
+ "lepetitpumpkin": {
+  "checked": "2026-12-24T02:15:01Z",
+  "name": "Le Petit Pumpkin",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lepetitpumpkin.com.sg 0",
+   "lepetitpumpkin.com.sg 0",
+   "www.lepetitpumpkin.sg 0",
+   "lepetitpumpkin.sg 0",
+   "www.lepetitpumpkin.com 0",
+   "lepetitpumpkin.com 0",
+   "www.le-petit-pumpkin.com.sg 0",
+   "le-petit-pumpkin.com.sg 0",
+   "www.le-petit-pumpkin.sg 0",
+   "le-petit-pumpkin.sg 0",
+   "www.le-petit-pumpkin.com 0",
+   "le-petit-pumpkin.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lepigen": {
+  "checked": "2026-12-24T02:15:21Z",
+  "name": "Lepigen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lepigen.com 0",
+   "lepigen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "leset": {
+  "checked": "2026-12-24T02:15:26Z",
+  "domain": "leset.com",
+  "file": "leset.png",
+  "name": "LESET",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.leset.com 200"
+  ]
+ },
+ "lesmills": {
+  "checked": "2026-12-24T02:15:31Z",
+  "domain": "www.lesmills.com",
+  "name": "Les Mills",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lesmills.com 200"
+  ],
+  "why": "no icon"
  },
  "lespecs": {
   "checked": "2026-12-21T05:10:00Z",
@@ -60432,6 +60840,116 @@
    "www.lespecs.com 200"
   ]
  },
+ "lesportsac": {
+  "checked": "2026-12-24T02:15:36Z",
+  "domain": "lesportsac.sg",
+  "file": "lesportsac.png",
+  "name": "LeSportsac",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lesportsac.com.sg 200"
+  ]
+ },
+ "letgreen": {
+  "checked": "2026-12-24T02:15:43Z",
+  "name": "\u7acb\u5f97\u6e05 Let-green",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.letgreen.com 403",
+   "www.let-green.com 0",
+   "let-green.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "letheaco": {
+  "checked": "2026-12-24T02:15:58Z",
+  "name": "Lethea.co",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lethea.co 0",
+   "lethea.co 0",
+   "www.letheaco.com 0",
+   "letheaco.com 0",
+   "www.lethea-co.com 0",
+   "lethea-co.com 0",
+   "www.lethea.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "letourdefrance": {
+  "checked": "2026-12-24T02:16:23Z",
+  "name": "Le Tour de France",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.letourdefrance.com.au 0",
+   "letourdefrance.com.au 0",
+   "www.letourdefrance.com 200 other",
+   "www.le-tour-de-france.com.au 0",
+   "le-tour-de-france.com.au 0",
+   "www.le-tour-de-france.com 0",
+   "le-tour-de-france.com 0",
+   "www.letourde.com.au 0",
+   "letourde.com.au 0",
+   "www.letourde.com 0",
+   "letourde.com 0"
+  ],
+  "why": "no site found"
+ },
+ "letsaqiqah": {
+  "checked": "2026-12-24T02:16:31Z",
+  "name": "LET'S AQIQAH",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.letsaqiqah.com 0",
+   "letsaqiqah.com 0",
+   "www.let-s-aqiqah.com 0",
+   "let-s-aqiqah.com 0"
+  ],
+  "why": "no site found"
+ },
+ "letterland": {
+  "checked": "2026-12-24T02:16:41Z",
+  "domain": "letterland.com.sg",
+  "file": "letterland.png",
+  "name": "Letterland",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.letterland.com.sg 0",
+   "letterland.com.sg 200"
+  ]
+ },
+ "levelselectcbd": {
+  "checked": "2026-12-24T02:16:46Z",
+  "domain": "levelselectcbd.com",
+  "file": "levelselectcbd.png",
+  "name": "Level Select CBD",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.levelselectcbd.com 200"
+  ]
+ },
+ "levenger": {
+  "checked": "2026-12-24T02:16:50Z",
+  "domain": "www.levenger.com",
+  "file": "levenger.png",
+  "name": "Levenger",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.levenger.com 200"
+  ]
+ },
  "levis": {
   "checked": "2026-12-21T10:14:22Z",
   "domain": "levis.com.au",
@@ -60442,6 +60960,18 @@
   "status": "ok",
   "tried": [
    "www.levis.com.au 200"
+  ]
+ },
+ "levo": {
+  "checked": "2026-12-24T02:16:56Z",
+  "domain": "levo.com",
+  "file": "levo.png",
+  "name": "Levo",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.levo.com 200"
   ]
  },
  "levoit": {
@@ -60456,9 +60986,100 @@
    "www.levoit.com 200"
   ]
  },
+ "lew": {
+  "checked": "2026-12-24T02:17:49Z",
+  "name": "LEW",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lew.com 0",
+   "lew.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lexington": {
+  "checked": "2026-12-24T02:17:54Z",
+  "domain": "www.lexington.com",
+  "file": "lexington.ico",
+  "name": "LEXINGTON",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lexington.com 200"
+  ]
+ },
+ "lexly": {
+  "checked": "2026-12-24T02:18:02Z",
+  "domain": "lexly.se",
+  "file": "lexly.png",
+  "name": "Lexly",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lexly.com 200"
+  ]
+ },
+ "lfcacademy": {
+  "checked": "2026-12-24T02:18:26Z",
+  "name": "LFC Academy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lfcacademy.com.sg 0",
+   "lfcacademy.com.sg 0",
+   "www.lfcacademy.sg 0",
+   "lfcacademy.sg 0",
+   "www.lfcacademy.com 403",
+   "www.lfc-academy.com.sg 0",
+   "lfc-academy.com.sg 0",
+   "www.lfc-academy.sg 0",
+   "lfc-academy.sg 0",
+   "www.lfc-academy.com 0",
+   "lfc-academy.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "lfhcs": {
+  "checked": "2026-12-24T02:18:33Z",
+  "domain": "lfhcs.com",
+  "file": "lfhcs.jpg",
+  "name": "LFHCS",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lfhcs.com 200"
+  ]
+ },
+ "lflfmall": {
+  "checked": "2026-12-24T02:18:33Z",
+  "name": "LF\ubab0 (LFMall)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
  "lg": {
   "checked": "2026-12-21T14:12:10Z",
   "name": "LG",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "lgau": {
+  "checked": "2026-12-24T02:18:33Z",
+  "name": "LG AU",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "lgecom": {
+  "checked": "2026-12-24T02:18:33Z",
+  "name": "\uc5d8\uc9c0\uc774\ub2f7\ucef4 (LGE.com)",
   "rule": 3,
   "status": "none",
   "tried": [],
@@ -60485,6 +61106,40 @@
   ],
   "why": "no site found"
  },
+ "lgthailand": {
+  "checked": "2026-12-24T02:18:39Z",
+  "name": "LG Thailand",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lgthailand.com 200 other",
+   "www.lg-thailand.com 0",
+   "lg-thailand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lhcosmetics": {
+  "checked": "2026-12-24T02:18:46Z",
+  "domain": "lhcosmetics.com",
+  "file": "lhcosmetics.png",
+  "name": "LH Cosmetics",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lhcosmetics.com 200"
+  ]
+ },
+ "lhids": {
+  "checked": "2026-12-24T02:18:48Z",
+  "name": "LHiDS",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lhids.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "libernovo": {
   "checked": "2026-12-22T01:08:28Z",
   "domain": "libernovo.com",
@@ -60496,6 +61151,35 @@
   "tried": [
    "www.libernovo.com 200"
   ]
+ },
+ "libertyactive": {
+  "checked": "2026-12-24T02:19:19Z",
+  "name": "Liberty Active",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.libertyactive.com 0",
+   "libertyactive.com 0",
+   "www.liberty-active.com 0",
+   "liberty-active.com 0",
+   "www.liberty.com 0",
+   "liberty.com 0"
+  ],
+  "why": "no site found"
+ },
+ "libertylondon": {
+  "checked": "2026-12-24T02:20:40Z",
+  "name": "Liberty London",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.libertylondon.com 200 other",
+   "www.liberty-london.com 0",
+   "liberty-london.com 0",
+   "www.liberty.com 0",
+   "liberty.com 0"
+  ],
+  "why": "no site found"
  },
  "libertytax": {
   "checked": "2026-12-21T15:03:47Z",
@@ -60509,6 +61193,188 @@
    "www.libertytax.com 200"
   ]
  },
+ "libertywoman": {
+  "checked": "2026-12-24T02:20:49Z",
+  "domain": "www.liberty-woman.com",
+  "file": "libertywoman.ico",
+  "name": "liberty-woman",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.libertywoman.com 200 other",
+   "www.liberty-woman.com 200"
+  ]
+ },
+ "libidex": {
+  "checked": "2026-12-24T02:20:55Z",
+  "domain": "libidex.com",
+  "file": "libidex.png",
+  "name": "Libidex",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.libidex.com 200"
+  ]
+ },
+ "libresse": {
+  "checked": "2026-12-24T02:21:01Z",
+  "domain": "www.libresse.com",
+  "file": "libresse.png",
+  "name": "Libresse",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.libresse.com 200"
+  ]
+ },
+ "lichtblick": {
+  "checked": "2026-12-24T02:21:07Z",
+  "domain": "www.lichtblick.de",
+  "file": "lichtblick.png",
+  "name": "LichtBlick",
+  "px": 240,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lichtblick.com 200"
+  ]
+ },
+ "lidl": {
+  "checked": "2026-12-24T02:21:12Z",
+  "domain": "www.lidl.com",
+  "file": "lidl.png",
+  "name": "Lidl",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lidl.com 200"
+  ]
+ },
+ "lidlreisen": {
+  "checked": "2026-12-24T02:21:22Z",
+  "name": "Lidl Reisen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lidlreisen.com 0",
+   "lidlreisen.com 0",
+   "www.lidl-reisen.com 0",
+   "lidl-reisen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lids": {
+  "checked": "2026-12-24T02:21:25Z",
+  "name": "Lids",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lids.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "lidscom": {
+  "checked": "2026-12-24T02:21:35Z",
+  "name": "Lids.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lids.com 403",
+   "www.lidscom.com 0",
+   "lidscom.com 0",
+   "www.lids-com.com 0",
+   "lids-com.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "liebesguttiernahrung": {
+  "checked": "2026-12-24T02:21:49Z",
+  "name": "Liebesgut Tiernahrung",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.liebesguttiernahrung.com 0",
+   "liebesguttiernahrung.com 0",
+   "www.liebesgut-tiernahrung.com 0",
+   "liebesgut-tiernahrung.com 0",
+   "www.liebesgut.com 0",
+   "liebesgut.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lieferando": {
+  "checked": "2026-12-24T02:21:54Z",
+  "name": "Lieferando",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lieferando.com 0",
+   "lieferando.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lifeandliquor": {
+  "checked": "2026-12-24T02:22:40Z",
+  "name": "Life and Liquor",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lifeandliquor.com.sg 0",
+   "lifeandliquor.com.sg 0",
+   "www.lifeandliquor.sg 0",
+   "lifeandliquor.sg 0",
+   "www.lifeandliquor.com 0",
+   "lifeandliquor.com 0",
+   "www.life-and-liquor.com.sg 0",
+   "life-and-liquor.com.sg 0",
+   "www.life-and-liquor.sg 0",
+   "life-and-liquor.sg 0",
+   "www.life-and-liquor.com 0",
+   "life-and-liquor.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lifeclub": {
+  "checked": "2026-12-24T02:22:51Z",
+  "name": "Life Club",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lifeclub.com 0",
+   "lifeclub.com 0",
+   "www.life-club.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lifecykel": {
+  "checked": "2026-12-24T02:23:39Z",
+  "domain": "lifecykel.com",
+  "file": "lifecykel.png",
+  "name": "Life Cykel",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lifecykel.co.nz 0",
+   "lifecykel.co.nz 0",
+   "www.lifecykel.com 200"
+  ]
+ },
+ "lifeextension": {
+  "checked": "2026-12-24T02:23:43Z",
+  "name": "Life Extension",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lifeextension.com robots",
+   "www.life-extension.com 200 other"
+  ],
+  "why": "store site refused"
+ },
  "lifeisgood": {
   "checked": "2026-12-22T01:08:33Z",
   "domain": "lifeisgood.com",
@@ -60521,6 +61387,30 @@
    "www.lifeisgood.com 200"
   ]
  },
+ "lifelineskincare": {
+  "checked": "2026-12-24T02:23:48Z",
+  "domain": "lifelineskincare.com",
+  "file": "lifelineskincare.png",
+  "name": "Lifeline Skin Care",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lifelineskincare.com 200"
+  ]
+ },
+ "lifelockbynorton": {
+  "checked": "2026-12-24T02:23:53Z",
+  "domain": "lifelock.norton.com",
+  "file": "lifelockbynorton.jpg",
+  "name": "LifeLock by Norton",
+  "px": 360,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lifelock.com 200"
+  ]
+ },
  "lifepharmacy": {
   "checked": "2026-12-20T19:03:22Z",
   "domain": "www.lifepharmacy.co.nz",
@@ -60528,6 +61418,63 @@
   "name": "Life Pharmacy",
   "px": 32,
   "status": "ok"
+ },
+ "lifepro": {
+  "checked": "2026-12-24T02:23:57Z",
+  "name": "Lifepro",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lifepro.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lifeseeds": {
+  "checked": "2026-12-24T02:24:03Z",
+  "domain": "lifeseeds.com",
+  "file": "lifeseeds.png",
+  "name": "Lifeseeds",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lifeseeds.com 200"
+  ]
+ },
+ "lifestride": {
+  "checked": "2026-12-24T02:24:05Z",
+  "name": "Lifestride",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lifestride.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "lifestridecom": {
+  "checked": "2026-12-24T02:24:15Z",
+  "name": "LifeStride.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lifestride.com 403",
+   "www.lifestridecom.com 0",
+   "lifestridecom.com 0",
+   "www.lifestride-com.com 0",
+   "lifestride-com.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "lifestyle": {
+  "checked": "2026-12-24T02:24:23Z",
+  "domain": "lifestyle.com",
+  "name": "Lifestyle",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lifestyle.com 200"
+  ],
+  "why": "no icon"
  },
  "liffner": {
   "checked": "2026-12-22T01:08:36Z",
@@ -60548,6 +61495,21 @@
   "px": 32,
   "rule": 2,
   "status": "ok"
+ },
+ "light11de": {
+  "checked": "2026-12-24T02:25:08Z",
+  "name": "light11.de",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.light11de.com 0",
+   "light11de.com 0",
+   "www.light11-de.com 0",
+   "light11-de.com 0",
+   "www.light11.com 0",
+   "light11.com 0"
+  ],
+  "why": "no site found"
  },
  "lightinthebox": {
   "checked": "2026-12-21T07:38:57Z",
