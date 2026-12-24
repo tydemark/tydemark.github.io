@@ -11245,7 +11245,7 @@
   "current_since": "2026-12-21T15:05:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:14:08Z",
+  "last_checked": "2026-12-24T02:19:25Z",
   "last_status": "ok",
   "name": "gameserver",
   "no_rate_count": 0
@@ -11269,7 +11269,7 @@
   "current_since": "2026-12-21T15:05:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:14:44Z",
+  "last_checked": "2026-12-24T02:20:00Z",
   "last_status": "ok",
   "name": "Gardena",
   "no_rate_count": 0
@@ -11293,7 +11293,7 @@
   "current_since": "2026-12-21T15:06:33Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:15:20Z",
+  "last_checked": "2026-12-24T02:20:35Z",
   "last_status": "ok",
   "name": "GartenHit24",
   "no_rate_count": 0
@@ -11317,17 +11317,18 @@
   "current_since": "2026-12-21T15:07:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:15:55Z",
+  "last_checked": "2026-12-24T02:21:10Z",
   "last_status": "ok",
   "name": "Gartenkamin",
   "no_rate_count": 0
  },
  "gartenzaun24": {
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:16:31Z",
+  "last_checked": "2026-12-24T02:21:45Z",
   "last_status": "no_rate",
-  "name": "Zuhause",
-  "no_rate_count": 2
+  "name": "Alle Onlineshops",
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T02:21:45Z"
  },
  "gartner-harry": {
   "best": {
@@ -11348,7 +11349,7 @@
   "current_since": "2026-12-21T15:08:19Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:17:06Z",
+  "last_checked": "2026-12-24T02:22:20Z",
   "last_status": "ok",
   "name": "Gärtner Harry",
   "no_rate_count": 0
@@ -11372,7 +11373,7 @@
   "current_since": "2026-12-21T15:08:54Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:17:40Z",
+  "last_checked": "2026-12-24T02:22:54Z",
   "last_status": "ok",
   "name": "garwoh",
   "no_rate_count": 0
@@ -11396,7 +11397,7 @@
   "current_since": "2026-12-21T15:09:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:18:14Z",
+  "last_checked": "2026-12-24T02:23:31Z",
   "last_status": "ok",
   "name": "GASAG",
   "no_rate_count": 0
@@ -11420,7 +11421,7 @@
   "current_since": "2026-12-21T15:10:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:18:49Z",
+  "last_checked": "2026-12-24T02:24:05Z",
   "last_status": "ok",
   "name": "Gebnegozionline",
   "no_rate_count": 0
@@ -11444,7 +11445,7 @@
   "current_since": "2026-12-21T15:10:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:19:24Z",
+  "last_checked": "2026-12-24T02:24:41Z",
   "last_status": "ok",
   "name": "GeekBuying",
   "no_rate_count": 0
@@ -11468,7 +11469,7 @@
   "current_since": "2026-12-21T15:11:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:19:58Z",
+  "last_checked": "2026-12-24T02:25:15Z",
   "last_status": "ok",
   "name": "GEFRO",
   "no_rate_count": 0
@@ -11492,7 +11493,7 @@
   "current_since": "2026-12-21T15:11:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:20:33Z",
+  "last_checked": "2026-12-24T02:25:50Z",
   "last_status": "ok",
   "name": "Geile Weine",
   "no_rate_count": 0
@@ -11516,7 +11517,7 @@
   "current_since": "2026-12-21T15:12:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:21:09Z",
+  "last_checked": "2026-12-24T02:26:25Z",
   "last_status": "ok",
   "name": "Geld für eAuto",
   "no_rate_count": 0
@@ -11540,7 +11541,7 @@
   "current_since": "2026-12-21T15:12:57Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:21:44Z",
+  "last_checked": "2026-12-24T02:27:01Z",
   "last_status": "ok",
   "name": "Geliebtes Zuhause",
   "no_rate_count": 0
@@ -11564,7 +11565,7 @@
   "current_since": "2026-12-21T15:13:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:22:20Z",
+  "last_checked": "2026-12-24T02:27:36Z",
   "last_status": "ok",
   "name": "Geske",
   "no_rate_count": 0
@@ -11588,17 +11589,18 @@
   "current_since": "2026-12-21T15:14:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:22:55Z",
+  "last_checked": "2026-12-24T02:28:11Z",
   "last_status": "ok",
   "name": "getDigital",
   "no_rate_count": 0
  },
  "getsafe": {
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:23:31Z",
+  "last_checked": "2026-12-24T02:28:46Z",
   "last_status": "no_rate",
   "name": "Getsafe",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T02:28:46Z"
  },
  "getyourguide": {
   "best": {
@@ -11643,7 +11645,7 @@
   "current_since": "2026-12-21T15:15:19Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:24:06Z",
+  "last_checked": "2026-12-24T02:29:21Z",
   "last_status": "ok",
   "name": "Gianna Bellucci",
   "no_rate_count": 0
@@ -11667,7 +11669,7 @@
   "current_since": "2026-12-21T15:15:53Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:24:40Z",
+  "last_checked": "2026-12-24T02:29:56Z",
   "last_status": "ok",
   "name": "Giga Tyres",
   "no_rate_count": 0
@@ -11691,17 +11693,18 @@
   "current_since": "2026-12-21T15:16:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:25:16Z",
+  "last_checked": "2026-12-24T02:30:31Z",
   "last_status": "ok",
   "name": "Giglio.com",
   "no_rate_count": 0
  },
  "gina-tricot": {
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:25:50Z",
+  "last_checked": "2026-12-24T02:31:06Z",
   "last_status": "no_rate",
-  "name": "Mode",
-  "no_rate_count": 2
+  "name": "Alle Onlineshops",
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T02:31:06Z"
  },
  "glow25": {
   "best": {
@@ -11722,7 +11725,7 @@
   "current_since": "2026-12-21T15:17:38Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T20:26:25Z",
+  "last_checked": "2026-12-24T02:31:40Z",
   "last_status": "ok",
   "name": "Glow25",
   "no_rate_count": 0
@@ -11746,7 +11749,7 @@
   "current_since": "2026-12-21T15:18:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:01:37Z",
+  "last_checked": "2026-12-24T02:32:14Z",
   "last_status": "ok",
   "name": "GNOCE",
   "no_rate_count": 0
@@ -11770,7 +11773,7 @@
   "current_since": "2026-12-21T15:18:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:02:12Z",
+  "last_checked": "2026-12-24T02:32:50Z",
   "last_status": "ok",
   "name": "Go City",
   "no_rate_count": 0
@@ -11794,7 +11797,7 @@
   "current_since": "2026-12-21T15:19:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:02:48Z",
+  "last_checked": "2026-12-24T02:33:25Z",
   "last_status": "ok",
   "name": "GOBI Cashmere",
   "no_rate_count": 0
@@ -11818,7 +11821,7 @@
   "current_since": "2026-12-21T15:19:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:03:23Z",
+  "last_checked": "2026-12-24T02:33:59Z",
   "last_status": "ok",
   "name": "GoDaddy",
   "no_rate_count": 0
@@ -11842,7 +11845,7 @@
   "current_since": "2026-12-21T15:20:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:03:58Z",
+  "last_checked": "2026-12-24T02:34:34Z",
   "last_status": "ok",
   "name": "goehring",
   "no_rate_count": 0
@@ -11866,7 +11869,7 @@
   "current_since": "2026-12-21T15:21:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:04:34Z",
+  "last_checked": "2026-12-24T02:35:09Z",
   "last_status": "ok",
   "name": "Goettgen",
   "no_rate_count": 0
@@ -11890,7 +11893,7 @@
   "current_since": "2026-12-21T15:21:45Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:05:09Z",
+  "last_checked": "2026-12-24T02:35:44Z",
   "last_status": "ok",
   "name": "GOG.COM",
   "no_rate_count": 0
@@ -11914,7 +11917,7 @@
   "current_since": "2026-12-21T15:22:19Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:05:43Z",
+  "last_checked": "2026-12-24T02:36:18Z",
   "last_status": "ok",
   "name": "Gohub",
   "no_rate_count": 0
@@ -11938,7 +11941,7 @@
   "current_since": "2026-12-21T15:22:55Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:06:19Z",
+  "last_checked": "2026-12-24T02:36:54Z",
   "last_status": "ok",
   "name": "Goldcar",
   "no_rate_count": 0
@@ -11962,7 +11965,7 @@
   "current_since": "2026-12-21T15:23:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:06:53Z",
+  "last_checked": "2026-12-24T02:37:28Z",
   "last_status": "ok",
   "name": "Golden Tree",
   "no_rate_count": 0
@@ -11986,7 +11989,7 @@
   "current_since": "2026-12-21T15:24:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:07:27Z",
+  "last_checked": "2026-12-24T02:38:02Z",
   "last_status": "ok",
   "name": "Goldgas",
   "no_rate_count": 0
@@ -12010,7 +12013,7 @@
   "current_since": "2026-12-21T15:24:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:08:03Z",
+  "last_checked": "2026-12-24T02:38:37Z",
   "last_status": "ok",
   "name": "Goldmaid",
   "no_rate_count": 0
@@ -12034,7 +12037,7 @@
   "current_since": "2026-12-21T15:25:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:08:38Z",
+  "last_checked": "2026-12-24T02:39:11Z",
   "last_status": "ok",
   "name": "Golf Apparel Shop",
   "no_rate_count": 0
@@ -12058,7 +12061,7 @@
   "current_since": "2026-12-21T15:25:50Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:09:13Z",
+  "last_checked": "2026-12-24T02:39:46Z",
   "last_status": "ok",
   "name": "Google Store",
   "no_rate_count": 0
@@ -12082,31 +12085,31 @@
   "current_since": "2026-12-21T15:26:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:09:49Z",
+  "last_checked": "2026-12-24T02:40:21Z",
   "last_status": "ok",
   "name": "goop",
   "no_rate_count": 0
  },
  "grammarly": {
   "best": {
-   "at": "2026-12-21T15:27:01Z",
+   "at": "2026-12-24T02:40:56Z",
    "unit": "$",
    "up_to": false,
-   "value": 10.0
+   "value": 30.0
   },
   "category": "Werkzeuge und Dienstleistungen",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
-    "value": 10.0
+    "value": 30.0
    }
   },
-  "current_since": "2026-12-21T15:27:01Z",
+  "current_since": "2026-12-24T02:40:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:10:25Z",
+  "last_checked": "2026-12-24T02:40:56Z",
   "last_status": "ok",
   "name": "Grammarly",
   "no_rate_count": 0
@@ -12130,7 +12133,7 @@
   "current_since": "2026-12-21T15:27:36Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:10:59Z",
+  "last_checked": "2026-12-24T02:41:31Z",
   "last_status": "ok",
   "name": "Groupon",
   "no_rate_count": 0
@@ -12154,7 +12157,7 @@
   "current_since": "2026-12-21T15:28:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:11:35Z",
+  "last_checked": "2026-12-24T02:42:06Z",
   "last_status": "ok",
   "name": "Grover",
   "no_rate_count": 0
@@ -12178,7 +12181,7 @@
   "current_since": "2026-12-21T15:28:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:12:09Z",
+  "last_checked": "2026-12-24T02:42:40Z",
   "last_status": "ok",
   "name": "Grow Gorgeous",
   "no_rate_count": 0
@@ -12202,7 +12205,7 @@
   "current_since": "2026-12-21T15:29:21Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:12:43Z",
+  "last_checked": "2026-12-24T02:43:14Z",
   "last_status": "ok",
   "name": "guiders",
   "no_rate_count": 0
@@ -12226,7 +12229,7 @@
   "current_since": "2026-12-21T15:29:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:13:18Z",
+  "last_checked": "2026-12-24T02:43:48Z",
   "last_status": "ok",
   "name": "Guild Wars 2",
   "no_rate_count": 0
@@ -12250,7 +12253,7 @@
   "current_since": "2026-12-21T16:01:52Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:13:52Z",
+  "last_checked": "2026-12-24T02:44:22Z",
   "last_status": "ok",
   "name": "GVV Direkt",
   "no_rate_count": 0
@@ -12274,7 +12277,7 @@
   "current_since": "2026-12-21T16:02:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:40:02Z",
-  "last_checked": "2026-12-22T21:14:27Z",
+  "last_checked": "2026-12-24T02:44:56Z",
   "last_status": "ok",
   "name": "Gymondo",
   "no_rate_count": 0
