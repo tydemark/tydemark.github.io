@@ -3208,7 +3208,7 @@
   "current_since": "2026-12-20T11:09:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T06:23:26Z",
+  "last_checked": "2026-12-24T03:31:37Z",
   "last_status": "ok",
   "name": "Balsam Hill",
   "no_rate_count": 0
@@ -8751,18 +8751,18 @@
    "value": 64.0
   },
   "category": "Investment",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": false,
-    "value": 22.0
+    "value": 64.0
    }
   },
-  "current_since": "2026-12-22T07:31:10Z",
+  "current_since": "2026-12-24T03:27:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:38:27Z",
+  "last_checked": "2026-12-24T03:27:27Z",
   "last_status": "ok",
   "name": "Crypto.com",
   "no_rate_count": 0
@@ -8927,18 +8927,26 @@
    "value": 10.5
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 4.2
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-22T07:32:11Z",
+  "current_since": "2026-12-24T03:27:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T04:38:58Z",
+  "last_checked": "2026-12-24T03:27:58Z",
   "last_status": "ok",
   "name": "Dangerfield",
   "no_rate_count": 0
@@ -9031,12 +9039,12 @@
    "value": 12.0
   },
   "category": "Cosmetics",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 12.0
+    "value": 10.5
    },
    "standard": {
     "unit": "%",
@@ -9044,13 +9052,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 12.0
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-21T04:22:36Z",
+  "current_since": "2026-12-24T03:29:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T06:21:22Z",
+  "last_checked": "2026-12-24T03:29:32Z",
   "last_status": "ok",
   "name": "DB Designer Brands",
   "no_rate_count": 0
@@ -9250,7 +9258,7 @@
   "current_since": "2026-12-22T07:33:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T06:21:53Z",
+  "last_checked": "2026-12-24T03:30:03Z",
   "last_status": "ok",
   "name": "Depop",
   "no_rate_count": 0
@@ -9490,18 +9498,61 @@
    "value": 30.0
   },
   "category": "Survey & Services",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": true,
+    "value": 30.0
+   },
+   "standard": {
+    "unit": "$",
     "value": 15.0
+   },
+   "tiers": [
+    {
+     "label": "Annual Disney Premium Subscription",
+     "rate": {
+      "unit": "$",
+      "value": 30.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 15.0
+     }
+    },
+    {
+     "label": "Annual Disney Standard Subscription",
+     "rate": {
+      "unit": "$",
+      "value": 25.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 12.0
+     }
+    },
+    {
+     "label": "Monthly Disney Premium Subscription",
+     "rate": {
+      "unit": "$",
+      "value": 3.2
+     },
+     "standard": {
+      "unit": "$",
+      "value": 1.5
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "$",
+    "value": 30.0
    }
   },
-  "current_since": "2026-12-22T07:33:45Z",
+  "current_since": "2026-12-24T03:30:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T06:22:24Z",
+  "last_checked": "2026-12-24T03:30:34Z",
   "last_status": "ok",
   "name": "Disney+",
   "no_rate_count": 0
@@ -9672,7 +9723,7 @@
   "current_since": "2026-12-22T07:34:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T06:22:55Z",
+  "last_checked": "2026-12-24T03:31:06Z",
   "last_status": "ok",
   "name": "Dodo Power & Gas (Econnex)",
   "no_rate_count": 0
@@ -21841,31 +21892,39 @@
   "current_since": "2026-12-19T20:02:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:19:29Z",
+  "last_checked": "2026-12-24T03:00:50Z",
   "last_status": "ok",
   "name": "Mattress Crafters",
   "no_rate_count": 0
  },
  "mazzucchellis": {
   "best": {
-   "at": "2026-12-19T20:03:10Z",
+   "at": "2026-12-24T03:01:20Z",
    "unit": "%",
    "up_to": false,
-   "value": 3.0
+   "value": 7.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-19T20:03:10Z",
+  "current_since": "2026-12-24T03:01:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:20:00Z",
+  "last_checked": "2026-12-24T03:01:20Z",
   "last_status": "ok",
   "name": "Mazzucchelli's",
   "no_rate_count": 0
@@ -21945,7 +22004,7 @@
   "current_since": "2026-12-19T20:04:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:21:33Z",
+  "last_checked": "2026-12-24T03:01:52Z",
   "last_status": "ok",
   "name": "Merach",
   "no_rate_count": 0
@@ -22025,7 +22084,7 @@
   "current_since": "2026-12-19T20:06:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:22:06Z",
+  "last_checked": "2026-12-24T03:02:23Z",
   "last_status": "ok",
   "name": "Merry People",
   "no_rate_count": 0
@@ -22081,7 +22140,7 @@
   "current_since": "2026-12-19T20:07:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:22:37Z",
+  "last_checked": "2026-12-24T03:02:54Z",
   "last_status": "ok",
   "name": "Meta",
   "no_rate_count": 0
@@ -22105,31 +22164,63 @@
   "current_since": "2026-12-19T20:08:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:23:08Z",
+  "last_checked": "2026-12-24T03:03:25Z",
   "last_status": "ok",
   "name": "Mica Lighting",
   "no_rate_count": 0
  },
  "midas": {
   "best": {
-   "at": "2026-12-19T20:08:49Z",
+   "at": "2026-12-24T03:03:56Z",
    "unit": "%",
-   "up_to": false,
-   "value": 4.0
+   "up_to": true,
+   "value": 7.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 4.0
+   },
+   "tiers": [
+    {
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
+    },
+    {
+     "label": "Coupon Code",
+     "rate": {
+      "unit": "%",
+      "value": 1.7
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.7
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-19T20:08:49Z",
+  "current_since": "2026-12-24T03:03:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:23:40Z",
+  "last_checked": "2026-12-24T03:03:56Z",
   "last_status": "ok",
   "name": "MIDAS",
   "no_rate_count": 0
@@ -22201,7 +22292,7 @@
   "current_since": "2026-12-19T20:09:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:24:42Z",
+  "last_checked": "2026-12-24T03:04:27Z",
   "last_status": "ok",
   "name": "MindValley",
   "no_rate_count": 0
@@ -22225,7 +22316,7 @@
   "current_since": "2026-12-19T20:10:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:25:13Z",
+  "last_checked": "2026-12-24T03:04:58Z",
   "last_status": "ok",
   "name": "Minimax",
   "no_rate_count": 0
@@ -22257,7 +22348,7 @@
   "current_since": "2026-12-19T20:11:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:25:45Z",
+  "last_checked": "2026-12-24T03:05:29Z",
   "last_status": "ok",
   "name": "Mix & Match AU",
   "no_rate_count": 0
@@ -22281,7 +22372,7 @@
   "current_since": "2026-12-19T20:11:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:26:16Z",
+  "last_checked": "2026-12-24T03:06:00Z",
   "last_status": "ok",
   "name": "Mizuno",
   "no_rate_count": 0
@@ -22337,7 +22428,7 @@
   "current_since": "2026-12-19T20:12:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:27:19Z",
+  "last_checked": "2026-12-24T03:06:31Z",
   "last_status": "ok",
   "name": "MLB Shop",
   "no_rate_count": 0
@@ -22361,7 +22452,7 @@
   "current_since": "2026-12-19T20:13:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:27:50Z",
+  "last_checked": "2026-12-24T03:07:03Z",
   "last_status": "ok",
   "name": "MNG",
   "no_rate_count": 0
@@ -22385,7 +22476,7 @@
   "current_since": "2026-12-19T20:14:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:28:21Z",
+  "last_checked": "2026-12-24T03:07:34Z",
   "last_status": "ok",
   "name": "Mobile Tyre Shop",
   "no_rate_count": 0
@@ -22409,7 +22500,7 @@
   "current_since": "2026-12-19T20:43:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:28:52Z",
+  "last_checked": "2026-12-24T03:08:06Z",
   "last_status": "ok",
   "name": "Mobileciti",
   "no_rate_count": 0
@@ -22457,7 +22548,7 @@
   "current_since": "2026-12-19T20:44:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:29:24Z",
+  "last_checked": "2026-12-24T03:08:37Z",
   "last_status": "ok",
   "name": "Moda Operandi",
   "no_rate_count": 0
@@ -22505,7 +22596,7 @@
   "current_since": "2026-12-19T20:45:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:29:54Z",
+  "last_checked": "2026-12-24T03:09:09Z",
   "last_status": "ok",
   "name": "Momcozy",
   "no_rate_count": 0
@@ -22529,7 +22620,7 @@
   "current_since": "2026-12-19T20:46:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:30:25Z",
+  "last_checked": "2026-12-24T03:09:40Z",
   "last_status": "ok",
   "name": "Momentous Living",
   "no_rate_count": 0
@@ -22596,7 +22687,7 @@
   "current_since": "2026-12-19T20:46:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:30:56Z",
+  "last_checked": "2026-12-24T03:10:11Z",
   "last_status": "ok",
   "name": "Momentum Energy (Econnex)",
   "no_rate_count": 0
@@ -22644,7 +22735,7 @@
   "current_since": "2026-12-19T20:47:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:31:27Z",
+  "last_checked": "2026-12-24T03:10:43Z",
   "last_status": "ok",
   "name": "Montblanc",
   "no_rate_count": 0
@@ -22668,7 +22759,7 @@
   "current_since": "2026-12-19T20:48:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:31:59Z",
+  "last_checked": "2026-12-24T03:11:14Z",
   "last_status": "ok",
   "name": "Moo AU",
   "no_rate_count": 0
@@ -22738,7 +22829,7 @@
   "current_since": "2026-12-19T20:49:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:32:30Z",
+  "last_checked": "2026-12-24T03:11:46Z",
   "last_status": "ok",
   "name": "Moonpig",
   "no_rate_count": 0
@@ -22762,7 +22853,7 @@
   "current_since": "2026-12-19T20:50:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:33:01Z",
+  "last_checked": "2026-12-24T03:12:18Z",
   "last_status": "ok",
   "name": "More Telecom",
   "no_rate_count": 0
@@ -22786,7 +22877,7 @@
   "current_since": "2026-12-19T20:50:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:33:33Z",
+  "last_checked": "2026-12-24T03:12:49Z",
   "last_status": "ok",
   "name": "Morlife",
   "no_rate_count": 0
@@ -22810,7 +22901,7 @@
   "current_since": "2026-12-19T20:51:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:34:04Z",
+  "last_checked": "2026-12-24T03:13:20Z",
   "last_status": "ok",
   "name": "Morris Whisky",
   "no_rate_count": 0
@@ -22834,7 +22925,7 @@
   "current_since": "2026-12-19T20:51:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:34:35Z",
+  "last_checked": "2026-12-24T03:13:52Z",
   "last_status": "ok",
   "name": "Mossman",
   "no_rate_count": 0
@@ -22858,7 +22949,7 @@
   "current_since": "2026-12-19T20:52:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:35:06Z",
+  "last_checked": "2026-12-24T03:14:23Z",
   "last_status": "ok",
   "name": "Mosthelabel",
   "no_rate_count": 0
@@ -22882,7 +22973,7 @@
   "current_since": "2026-12-19T20:52:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:35:38Z",
+  "last_checked": "2026-12-24T03:14:55Z",
   "last_status": "ok",
   "name": "MotoGP Store",
   "no_rate_count": 0
@@ -22906,31 +22997,63 @@
   "current_since": "2026-12-19T20:53:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:36:10Z",
+  "last_checked": "2026-12-24T03:15:27Z",
   "last_status": "ok",
   "name": "Mountain Warehouse",
   "no_rate_count": 0
  },
  "mountfords": {
   "best": {
-   "at": "2026-12-19T20:53:47Z",
+   "at": "2026-12-24T03:15:58Z",
    "unit": "%",
-   "up_to": false,
-   "value": 4.0
+   "up_to": true,
+   "value": 7.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 7.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 4.0
+   },
+   "tiers": [
+    {
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 7.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
+    },
+    {
+     "label": "Coupon Code",
+     "rate": {
+      "unit": "%",
+      "value": 1.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-19T20:53:47Z",
+  "current_since": "2026-12-24T03:15:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:36:41Z",
+  "last_checked": "2026-12-24T03:15:58Z",
   "last_status": "ok",
   "name": "Mountfords",
   "no_rate_count": 0
@@ -23029,7 +23152,7 @@
   "current_since": "2026-12-19T20:54:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:37:44Z",
+  "last_checked": "2026-12-24T03:16:29Z",
   "last_status": "ok",
   "name": "Mr Roses",
   "no_rate_count": 0
@@ -23053,7 +23176,7 @@
   "current_since": "2026-12-19T20:55:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:38:15Z",
+  "last_checked": "2026-12-24T03:17:00Z",
   "last_status": "ok",
   "name": "Mr Vitamins",
   "no_rate_count": 0
@@ -23085,7 +23208,7 @@
   "current_since": "2026-12-19T20:56:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:38:46Z",
+  "last_checked": "2026-12-24T03:17:32Z",
   "last_status": "ok",
   "name": "Musashi",
   "no_rate_count": 0
@@ -23133,7 +23256,7 @@
   "current_since": "2026-12-19T20:57:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:39:17Z",
+  "last_checked": "2026-12-24T03:18:03Z",
   "last_status": "ok",
   "name": "Mustard Made",
   "no_rate_count": 0
@@ -23216,7 +23339,7 @@
   "current_since": "2026-12-19T20:58:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:40:20Z",
+  "last_checked": "2026-12-24T03:18:34Z",
   "last_status": "ok",
   "name": "My Generator",
   "no_rate_count": 0
@@ -23270,7 +23393,7 @@
   "current_since": "2026-12-19T20:59:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:40:53Z",
+  "last_checked": "2026-12-24T03:19:06Z",
   "last_status": "ok",
   "name": "My Perfume Shop",
   "no_rate_count": 0
@@ -23294,7 +23417,7 @@
   "current_since": "2026-12-19T21:00:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:41:24Z",
+  "last_checked": "2026-12-24T03:19:37Z",
   "last_status": "ok",
   "name": "myBrainCo",
   "no_rate_count": 0
@@ -23389,7 +23512,7 @@
   "current_since": "2026-12-19T21:01:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:42:27Z",
+  "last_checked": "2026-12-24T03:20:08Z",
   "last_status": "ok",
   "name": "Myer",
   "no_rate_count": 0
@@ -23445,7 +23568,7 @@
   "current_since": "2026-12-19T21:01:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:42:58Z",
+  "last_checked": "2026-12-24T03:20:39Z",
   "last_status": "ok",
   "name": "MyHomeware",
   "no_rate_count": 0
@@ -23469,7 +23592,7 @@
   "current_since": "2026-12-19T21:02:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:43:29Z",
+  "last_checked": "2026-12-24T03:21:10Z",
   "last_status": "ok",
   "name": "Myhosmart",
   "no_rate_count": 0
@@ -23549,7 +23672,7 @@
   "current_since": "2026-12-19T21:03:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:44:31Z",
+  "last_checked": "2026-12-24T03:21:41Z",
   "last_status": "ok",
   "name": "MYOB",
   "no_rate_count": 0
@@ -23597,7 +23720,7 @@
   "current_since": "2026-12-19T21:04:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:45:02Z",
+  "last_checked": "2026-12-24T03:22:13Z",
   "last_status": "ok",
   "name": "Mysterium VPN",
   "no_rate_count": 0
@@ -23688,7 +23811,7 @@
   "current_since": "2026-12-19T21:05:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:45:33Z",
+  "last_checked": "2026-12-24T03:22:44Z",
   "last_status": "ok",
   "name": "MyTopia",
   "no_rate_count": 0
@@ -23712,7 +23835,7 @@
   "current_since": "2026-12-19T21:05:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:46:05Z",
+  "last_checked": "2026-12-24T03:23:15Z",
   "last_status": "ok",
   "name": "Nadula",
   "no_rate_count": 0
@@ -23736,7 +23859,7 @@
   "current_since": "2026-12-19T21:06:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:46:36Z",
+  "last_checked": "2026-12-24T03:23:47Z",
   "last_status": "ok",
   "name": "NAJO",
   "no_rate_count": 0
@@ -23792,7 +23915,7 @@
   "current_since": "2026-12-19T21:07:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:47:38Z",
+  "last_checked": "2026-12-24T03:24:18Z",
   "last_status": "ok",
   "name": "Naked Harvest",
   "no_rate_count": 0
@@ -23840,7 +23963,7 @@
   "current_since": "2026-12-19T21:08:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:48:10Z",
+  "last_checked": "2026-12-24T03:24:50Z",
   "last_status": "ok",
   "name": "Nala",
   "no_rate_count": 0
@@ -23864,7 +23987,7 @@
   "current_since": "2026-12-19T21:08:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:48:41Z",
+  "last_checked": "2026-12-24T03:25:21Z",
   "last_status": "ok",
   "name": "Naploungewear",
   "no_rate_count": 0
@@ -23888,7 +24011,7 @@
   "current_since": "2026-12-19T21:09:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:49:13Z",
+  "last_checked": "2026-12-24T03:25:53Z",
   "last_status": "ok",
   "name": "Napoleon Perdis",
   "no_rate_count": 0
@@ -23912,7 +24035,7 @@
   "current_since": "2026-12-19T21:09:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:49:44Z",
+  "last_checked": "2026-12-24T03:26:24Z",
   "last_status": "ok",
   "name": "Nat'V Basics",
   "no_rate_count": 0
@@ -23960,7 +24083,7 @@
   "current_since": "2026-12-19T21:11:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T02:50:17Z",
+  "last_checked": "2026-12-24T03:26:56Z",
   "last_status": "ok",
   "name": "Natural Cycles",
   "no_rate_count": 0
@@ -29021,18 +29144,26 @@
    "value": 22.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 22.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 7.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 22.0
    }
   },
-  "current_since": "2026-12-23T05:37:24Z",
+  "current_since": "2026-12-24T03:28:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T05:37:24Z",
+  "last_checked": "2026-12-24T03:28:29Z",
   "last_status": "ok",
   "name": "Roamless",
   "no_rate_count": 0
@@ -29469,18 +29600,26 @@
    "value": 3.5
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 3.5
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 3.5
    }
   },
-  "current_since": "2026-12-23T06:04:39Z",
+  "current_since": "2026-12-24T03:29:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-23T06:04:39Z",
+  "last_checked": "2026-12-24T03:29:00Z",
   "last_status": "ok",
   "name": "Rydges Hotels & Resorts",
   "no_rate_count": 0
