@@ -11,5 +11,34 @@
    "unit": "%",
    "value": 12.0
   }
+ },
+ {
+  "from": "2026-12-24T17:11:44Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 2.5
+  },
+  "tiers": [
+   {
+    "cap": "Capped at RM35 per order",
+    "cap_amount": 35.0,
+    "label": "Regular (Full-Priced Items)",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "cap": "Capped at RM35 per order",
+    "cap_amount": 35.0,
+    "label": "Outlet (Discounted Items)",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-24T17:11:44Z"
  }
 ]

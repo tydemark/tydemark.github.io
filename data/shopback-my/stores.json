@@ -1808,40 +1808,28 @@
  },
  "bonds": {
   "best": {
-   "at": "2026-12-21T07:45:43Z",
+   "at": "2026-12-24T17:05:17Z",
    "unit": "%",
-   "up_to": true,
-   "value": 4.0
+   "up_to": false,
+   "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 4.0
+    "up_to": false,
+    "value": 10.0
    },
-   "tiers": [
-    {
-     "label": "New Customer",
-     "rate": {
-      "unit": "%",
-      "value": 4.0
-     }
-    },
-    {
-     "label": "Existing Customer",
-     "rate": {
-      "unit": "%",
-      "value": 2.5
-     }
-    }
-   ]
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
   },
-  "current_since": "2026-12-21T07:45:43Z",
+  "current_since": "2026-12-24T17:05:17Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T12:18:22Z",
+  "last_checked": "2026-12-24T17:05:17Z",
   "last_status": "ok",
   "name": "BONDS",
   "no_rate_count": 0
@@ -1872,47 +1860,28 @@
  },
  "booking-com": {
   "best": {
-   "at": "2026-12-22T17:05:04Z",
+   "at": "2026-12-24T16:58:51Z",
    "unit": "%",
    "up_to": true,
-   "value": 9.0
+   "value": 10.0
   },
   "category": "Travel",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 5.5
+    "value": 10.0
    },
-   "tiers": [
-    {
-     "label": "Stays",
-     "rate": {
-      "unit": "%",
-      "value": 5.5
-     }
-    },
-    {
-     "label": "Car Rental",
-     "rate": {
-      "unit": "%",
-      "value": 5.0
-     }
-    },
-    {
-     "label": "Attractions",
-     "rate": {
-      "unit": "%",
-      "value": 4.5
-     }
-    }
-   ]
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
   },
-  "current_since": "2026-12-23T17:03:47Z",
+  "current_since": "2026-12-24T16:58:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T15:22:15Z",
+  "last_checked": "2026-12-24T16:58:51Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -2696,40 +2665,28 @@
  },
  "cotton-on": {
   "best": {
-   "at": "2026-12-21T07:41:14Z",
+   "at": "2026-12-24T17:10:18Z",
    "unit": "%",
-   "up_to": true,
-   "value": 6.0
+   "up_to": false,
+   "value": 14.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 6.0
+    "up_to": false,
+    "value": 14.0
    },
-   "tiers": [
-    {
-     "label": "New Customer",
-     "rate": {
-      "unit": "%",
-      "value": 6.0
-     }
-    },
-    {
-     "label": "Existing Customer",
-     "rate": {
-      "unit": "%",
-      "value": 4.0
-     }
-    }
-   ]
+   "upsized": {
+    "unit": "%",
+    "value": 14.0
+   }
   },
-  "current_since": "2026-12-21T07:41:14Z",
+  "current_since": "2026-12-24T17:10:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T12:11:44Z",
+  "last_checked": "2026-12-24T17:10:18Z",
   "last_status": "ok",
   "name": "Cotton On",
   "no_rate_count": 0
@@ -3169,7 +3126,7 @@
   "current_since": "2026-12-21T14:22:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T16:05:57Z",
+  "last_checked": "2026-12-24T17:12:27Z",
   "last_status": "ok",
   "name": "Duitgini",
   "no_rate_count": 0
@@ -3193,10 +3150,10 @@
   "current_since": "2026-12-21T14:23:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T16:06:38Z",
+  "last_checked": "2026-12-24T17:13:11Z",
   "last_status": "no_rate",
   "name": "Stores Malaysia - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "dusit-hotels": {
   "first_seen": "2026-12-21T03:39:43Z",
@@ -3302,24 +3259,32 @@
  },
  "ecco-my": {
   "best": {
-   "at": "2026-12-21T07:43:48Z",
+   "at": "2026-12-24T17:03:51Z",
    "unit": "%",
    "up_to": false,
-   "value": 4.0
+   "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T07:43:48Z",
+  "current_since": "2026-12-24T17:03:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T12:15:32Z",
+  "last_checked": "2026-12-24T17:03:51Z",
   "last_status": "ok",
   "name": "ECCO",
   "no_rate_count": 0
@@ -3415,7 +3380,7 @@
   "current_since": "2026-12-21T14:28:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T16:11:51Z",
+  "last_checked": "2026-12-24T17:13:54Z",
   "last_status": "ok",
   "name": "Emergent",
   "no_rate_count": 0,
@@ -3493,7 +3458,7 @@
   "current_since": "2026-12-21T14:28:53Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T16:12:30Z",
+  "last_checked": "2026-12-24T17:14:37Z",
   "last_status": "ok",
   "name": "END. Clothing",
   "no_rate_count": 0
@@ -3525,7 +3490,7 @@
   "current_since": "2026-12-21T14:30:11Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T16:13:48Z",
+  "last_checked": "2026-12-24T17:15:19Z",
   "last_status": "ok",
   "name": "Enjoy Travel",
   "no_rate_count": 0
@@ -3589,7 +3554,7 @@
   "current_since": "2026-12-21T14:34:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T16:17:40Z",
+  "last_checked": "2026-12-24T17:16:02Z",
   "last_status": "ok",
   "name": "Etihad Airways",
   "no_rate_count": 0
@@ -3613,7 +3578,7 @@
   "current_since": "2026-12-21T14:34:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T16:18:19Z",
+  "last_checked": "2026-12-24T17:16:45Z",
   "last_status": "ok",
   "name": "ETravelSim",
   "no_rate_count": 0
@@ -3669,7 +3634,7 @@
   "current_since": "2026-12-21T14:37:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T16:21:32Z",
+  "last_checked": "2026-12-24T17:17:28Z",
   "last_status": "ok",
   "name": "EVT Stays",
   "no_rate_count": 0
@@ -3757,7 +3722,7 @@
   "current_since": "2026-12-21T14:39:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T16:22:50Z",
+  "last_checked": "2026-12-24T17:18:10Z",
   "last_status": "ok",
   "name": "Experian",
   "no_rate_count": 0
@@ -3825,7 +3790,7 @@
   "current_since": "2026-12-21T14:41:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T16:24:45Z",
+  "last_checked": "2026-12-24T17:18:54Z",
   "last_status": "ok",
   "name": "Fabrique",
   "no_rate_count": 0
@@ -4384,7 +4349,7 @@
   "current_since": "2026-12-23T17:56:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:26:31Z",
+  "last_checked": "2026-12-24T17:21:47Z",
   "last_status": "ok",
   "name": "GetYourGuide",
   "no_rate_count": 0
@@ -4994,18 +4959,61 @@
    "value": 20.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 20.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 7.5
+   },
+   "tiers": [
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 20.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 7.5
+     }
+    },
+    {
+     "label": "Hotels",
+     "rate": {
+      "unit": "%",
+      "value": 11.2
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
+    },
+    {
+     "label": "Flights",
+     "rate": {
+      "unit": "%",
+      "value": 5.6
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 20.0
    }
   },
-  "current_since": "2026-12-22T17:06:21Z",
+  "current_since": "2026-12-24T17:01:42Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T15:12:09Z",
+  "last_checked": "2026-12-24T17:01:42Z",
   "last_status": "ok",
   "name": "HopeGoo",
   "no_rate_count": 0
@@ -5076,24 +5084,28 @@
  },
  "hp-my": {
   "best": {
-   "at": "2026-12-21T06:19:25Z",
+   "at": "2026-12-24T17:08:09Z",
    "unit": "%",
    "up_to": false,
-   "value": 3.0
+   "value": 8.0
   },
   "category": "Electronics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 3.0
+    "value": 8.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.0
    }
   },
-  "current_since": "2026-12-21T06:19:25Z",
+  "current_since": "2026-12-24T17:08:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T11:29:02Z",
+  "last_checked": "2026-12-24T17:08:09Z",
   "last_status": "ok",
   "name": "HP",
   "no_rate_count": 0
@@ -5236,28 +5248,28 @@
  },
  "ihg-hotels-resorts": {
   "best": {
-   "at": "2026-12-23T17:06:24Z",
+   "at": "2026-12-24T17:06:43Z",
    "unit": "%",
    "up_to": false,
-   "value": 7.5
+   "value": 9.0
   },
   "category": "Travel",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.5
+    "value": 9.0
    },
    "upsized": {
     "unit": "%",
-    "value": 7.5
+    "value": 9.0
    }
   },
-  "current_since": "2026-12-23T17:06:24Z",
+  "current_since": "2026-12-24T17:06:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:25:04Z",
+  "last_checked": "2026-12-24T17:06:43Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -5560,24 +5572,28 @@
  },
  "jd-sports": {
   "best": {
-   "at": "2026-12-21T07:43:10Z",
+   "at": "2026-12-24T17:03:08Z",
    "unit": "%",
    "up_to": false,
-   "value": 4.0
+   "value": 14.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 4.0
+    "value": 14.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 14.0
    }
   },
-  "current_since": "2026-12-21T07:43:10Z",
+  "current_since": "2026-12-24T17:03:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T12:14:36Z",
+  "last_checked": "2026-12-24T17:03:08Z",
   "last_status": "ok",
   "name": "JD Sports",
   "no_rate_count": 0
@@ -6008,7 +6024,7 @@
   "current_since": "2026-12-23T17:05:45Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:24:21Z",
+  "last_checked": "2026-12-24T17:20:20Z",
   "last_status": "ok",
   "name": "Kiehl’s",
   "no_rate_count": 0
@@ -6079,28 +6095,28 @@
  },
  "kkday": {
   "best": {
-   "at": "2026-12-22T17:07:38Z",
+   "at": "2026-12-24T17:07:26Z",
    "unit": "%",
    "up_to": true,
-   "value": 15.0
+   "value": 18.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 15.0
+    "value": 18.0
    },
    "upsized": {
     "unit": "%",
-    "value": 15.0
+    "value": 18.0
    }
   },
-  "current_since": "2026-12-22T17:07:38Z",
+  "current_since": "2026-12-24T17:07:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T15:15:32Z",
+  "last_checked": "2026-12-24T17:07:26Z",
   "last_status": "ok",
   "name": "KKday",
   "no_rate_count": 0
@@ -6311,7 +6327,7 @@
   "current_since": "2026-12-23T17:05:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:23:38Z",
+  "last_checked": "2026-12-24T17:19:37Z",
   "last_status": "ok",
   "name": "Lancôme",
   "no_rate_count": 0
@@ -6458,24 +6474,28 @@
  },
  "lazada": {
   "best": {
-   "at": "2026-12-21T03:43:54Z",
+   "at": "2026-12-24T16:58:07Z",
    "unit": "%",
    "up_to": true,
-   "value": 8.0
+   "value": 40.0
   },
   "category": "Marketplace",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 8.0
+    "value": 40.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 40.0
    }
   },
-  "current_since": "2026-12-21T03:43:54Z",
+  "current_since": "2026-12-24T16:58:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:36:49Z",
+  "last_checked": "2026-12-24T16:58:07Z",
   "last_status": "ok",
   "name": "Lazada",
   "no_rate_count": 0
@@ -6506,24 +6526,28 @@
  },
  "lazadaofficialstore": {
   "best": {
-   "at": "2026-12-21T19:08:17Z",
+   "at": "2026-12-24T17:02:25Z",
    "unit": "%",
    "up_to": true,
-   "value": 8.0
+   "value": 40.0
   },
   "category": "Marketplace",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 8.0
+    "value": 40.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 40.0
    }
   },
-  "current_since": "2026-12-21T19:08:17Z",
+  "current_since": "2026-12-24T17:02:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T21:09:00Z",
+  "last_checked": "2026-12-24T17:02:25Z",
   "last_status": "ok",
   "name": "Lazada Official Store",
   "no_rate_count": 0
@@ -6594,47 +6618,28 @@
  },
  "lenovo-uk": {
   "best": {
-   "at": "2026-12-21T03:51:35Z",
+   "at": "2026-12-24T17:00:59Z",
    "unit": "%",
-   "up_to": true,
-   "value": 2.0
+   "up_to": false,
+   "value": 4.5
   },
   "category": "Electronics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 2.0
+    "up_to": false,
+    "value": 4.5
    },
-   "tiers": [
-    {
-     "label": "EDU Online Sale",
-     "rate": {
-      "unit": "%",
-      "value": 2.0
-     }
-    },
-    {
-     "label": "SMB Pro",
-     "rate": {
-      "unit": "%",
-      "value": 2.0
-     }
-    },
-    {
-     "label": "Online Sale",
-     "rate": {
-      "unit": "%",
-      "value": 1.5
-     }
-    }
-   ]
+   "upsized": {
+    "unit": "%",
+    "value": 4.5
+   }
   },
-  "current_since": "2026-12-21T03:51:35Z",
+  "current_since": "2026-12-24T17:00:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:25:49Z",
+  "last_checked": "2026-12-24T17:00:59Z",
   "last_status": "ok",
   "name": "Lenovo",
   "no_rate_count": 0
@@ -6847,40 +6852,28 @@
  },
  "love-bonito": {
   "best": {
-   "at": "2026-12-21T07:46:21Z",
+   "at": "2026-12-24T17:06:00Z",
    "unit": "%",
-   "up_to": true,
-   "value": 5.0
+   "up_to": false,
+   "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 5.0
+    "up_to": false,
+    "value": 10.0
    },
-   "tiers": [
-    {
-     "label": "New Customer",
-     "rate": {
-      "unit": "%",
-      "value": 5.0
-     }
-    },
-    {
-     "label": "Existing Customer",
-     "rate": {
-      "unit": "%",
-      "value": 1.0
-     }
-    }
-   ]
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
+   }
   },
-  "current_since": "2026-12-21T07:46:21Z",
+  "current_since": "2026-12-24T17:06:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T12:19:19Z",
+  "last_checked": "2026-12-24T17:06:00Z",
   "last_status": "ok",
   "name": "Love, Bonito Malaysia",
   "no_rate_count": 0
@@ -7097,22 +7090,22 @@
    "value": 4.0
   },
   "category": "Travel",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 3.0
+    "value": 4.0
    },
    "upsized": {
     "unit": "%",
-    "value": 3.0
+    "value": 4.0
    }
   },
-  "current_since": "2026-12-22T17:06:59Z",
+  "current_since": "2026-12-24T17:08:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T15:13:50Z",
+  "last_checked": "2026-12-24T17:08:51Z",
   "last_status": "ok",
   "name": "Malaysia Airlines",
   "no_rate_count": 0,
@@ -8065,47 +8058,28 @@
  },
  "net-a-porter": {
   "best": {
-   "at": "2026-12-21T07:44:26Z",
+   "at": "2026-12-24T17:04:34Z",
    "unit": "%",
    "up_to": true,
-   "value": 2.5
+   "value": 4.8
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 2.5
+    "value": 4.8
    },
-   "tiers": [
-    {
-     "label": "Full-Priced (New Customers)",
-     "rate": {
-      "unit": "%",
-      "value": 2.5
-     }
-    },
-    {
-     "label": "Beauty",
-     "rate": {
-      "unit": "%",
-      "value": 2.0
-     }
-    },
-    {
-     "label": "Clearance",
-     "rate": {
-      "unit": "%",
-      "value": 1.5
-     }
-    }
-   ]
+   "upsized": {
+    "unit": "%",
+    "value": 4.8
+   }
   },
-  "current_since": "2026-12-21T07:44:26Z",
+  "current_since": "2026-12-24T17:04:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T12:16:29Z",
+  "last_checked": "2026-12-24T17:04:34Z",
   "last_status": "ok",
   "name": "NET-A-PORTER",
   "no_rate_count": 0
@@ -8128,24 +8102,56 @@
  },
  "newbalancemy": {
   "best": {
-   "at": "2026-12-21T07:41:53Z",
+   "at": "2026-12-24T17:11:01Z",
    "unit": "%",
    "up_to": false,
-   "value": 3.5
+   "value": 14.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 14.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.5
+   },
+   "tiers": [
+    {
+     "label": "Others",
+     "rate": {
+      "unit": "%",
+      "value": 14.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Fixed Price & Welcome Code",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 14.0
    }
   },
-  "current_since": "2026-12-21T07:41:53Z",
+  "current_since": "2026-12-24T17:11:01Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T12:12:42Z",
+  "last_checked": "2026-12-24T17:11:01Z",
   "last_status": "ok",
   "name": "New Balance",
   "no_rate_count": 0
@@ -8861,7 +8867,7 @@
   "current_since": "2026-12-24T01:21:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:27:14Z",
+  "last_checked": "2026-12-24T17:22:30Z",
   "last_status": "ok",
   "name": "Pan Pacific Hotels Group",
   "no_rate_count": 0
@@ -9544,7 +9550,7 @@
   "current_since": "2026-12-23T17:07:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:25:47Z",
+  "last_checked": "2026-12-24T17:21:03Z",
   "last_status": "ok",
   "name": "Puma MY",
   "no_rate_count": 0
@@ -10107,47 +10113,24 @@
  },
  "samsung": {
   "best": {
-   "at": "2026-12-21T06:18:08Z",
+   "at": "2026-12-24T17:09:35Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.5
+   "value": 4.0
   },
   "category": "Electronics",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 1.5
-   },
-   "tiers": [
-    {
-     "label": "VD - TV, TV Accessory, Home Audio, Audio Video Accessory, Monitor",
-     "rate": {
-      "unit": "%",
-      "value": 1.5
-     }
-    },
-    {
-     "label": "DA - Air Conditioner, Microwave, Oven, Refrigerator, Vacuum Cleaner, Washing Machine, System AC",
-     "rate": {
-      "unit": "%",
-      "value": 1.5
-     }
-    },
-    {
-     "label": "MX - Mobile (Galaxy S, Galaxy Z, Galaxy A, Galaxy Tab S, Galaxy Tab A, Galaxy Watch, Galaxy Buds, Galaxy M, Galaxy Fit, Galaxy Note), Mobile Accessories, Computer, Computer Accessory, Memory",
-     "rate": {
-      "unit": "%",
-      "value": 1.5
-     }
-    }
-   ]
+    "value": 4.0
+   }
   },
-  "current_since": "2026-12-21T06:18:08Z",
+  "current_since": "2026-12-24T17:09:35Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T11:27:08Z",
+  "last_checked": "2026-12-24T17:09:35Z",
   "last_status": "ok",
   "name": "Samsung",
   "no_rate_count": 0
@@ -10480,28 +10463,24 @@
  },
  "shopee-official-store": {
   "best": {
-   "at": "2026-12-21T03:41:59Z",
+   "at": "2026-12-24T16:57:25Z",
    "unit": "%",
-   "up_to": false,
-   "value": 0.1
+   "up_to": true,
+   "value": 40.0
   },
   "category": "Marketplace",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 0.1
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 0.1
+    "up_to": true,
+    "value": 40.0
    }
   },
-  "current_since": "2026-12-21T03:41:59Z",
+  "current_since": "2026-12-24T16:57:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:36:10Z",
+  "last_checked": "2026-12-24T16:57:25Z",
   "last_status": "ok",
   "name": "Shopee Official Store",
   "no_rate_count": 0,
@@ -12578,27 +12557,43 @@
    "value": 12.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 12.0
+    "value": 2.5
    },
-   "upsized": {
-    "unit": "%",
-    "value": 12.0
-   }
+   "tiers": [
+    {
+     "cap": "Capped at RM35 per order",
+     "cap_amount": 35.0,
+     "label": "Regular (Full-Priced Items)",
+     "rate": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "cap": "Capped at RM35 per order",
+     "cap_amount": 35.0,
+     "label": "Outlet (Discounted Items)",
+     "rate": {
+      "unit": "%",
+      "value": 2.5
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-21T03:56:05Z",
+  "current_since": "2026-12-24T17:11:44Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:28:26Z",
+  "last_checked": "2026-12-24T17:11:44Z",
   "last_status": "ok",
   "name": "Under Armour",
   "no_rate_count": 0,
   "terms": [
-   "Capped at RM46.66 per order"
+   "Capped at RM35 per order"
   ]
  },
  "une-olive-en-provence": {
@@ -12635,24 +12630,28 @@
  },
  "uniqlo-my": {
   "best": {
-   "at": "2026-12-21T03:48:22Z",
+   "at": "2026-12-24T16:59:33Z",
    "unit": "%",
    "up_to": false,
-   "value": 2.0
+   "value": 7.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 2.0
+    "value": 7.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-21T03:48:22Z",
+  "current_since": "2026-12-24T16:59:33Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:39:23Z",
+  "last_checked": "2026-12-24T16:59:33Z",
   "last_status": "ok",
   "name": "UNIQLO",
   "no_rate_count": 0
@@ -13411,27 +13410,34 @@
  },
  "zalora": {
   "best": {
-   "at": "2026-12-21T03:50:18Z",
+   "at": "2026-12-24T17:00:16Z",
    "unit": "%",
    "up_to": false,
-   "value": 4.5
+   "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 4.5
+    "value": 10.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T03:50:18Z",
+  "current_since": "2026-12-24T17:00:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:41:19Z",
+  "last_checked": "2026-12-24T17:00:16Z",
   "last_status": "ok",
   "name": "ZALORA",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at RM40 per order"
+  ]
  },
  "zarra-zaura-signature": {
   "first_seen": "2026-12-21T03:39:43Z",

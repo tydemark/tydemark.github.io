@@ -7,5 +7,46 @@
    "value": 3.5
   },
   "to": "2026-12-24T12:12:42Z"
+ },
+ {
+  "from": "2026-12-24T17:11:01Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 14.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 3.5
+  },
+  "tiers": [
+   {
+    "label": "Others",
+    "rate": {
+     "unit": "%",
+     "value": 14.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "Fixed Price & Welcome Code",
+    "rate": {
+     "unit": "%",
+     "value": 0.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-24T17:11:01Z",
+  "upsized": {
+   "unit": "%",
+   "value": 14.0
+  }
  }
 ]
