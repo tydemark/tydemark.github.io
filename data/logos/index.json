@@ -78998,6 +78998,208 @@
    "www.oursacredsanctuary.com 200"
   ]
  },
+ "ourtime": {
+  "checked": "2026-12-24T17:48:24Z",
+  "name": "Ourtime",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ourtime.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "outbackequipment": {
+  "checked": "2026-12-24T17:48:27Z",
+  "domain": "www.outbackequipment.com.au",
+  "file": "outbackequipment.png",
+  "name": "Outback Equipment",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.outbackequipment.com.au 200"
+  ]
+ },
+ "outdooractive": {
+  "checked": "2026-12-24T17:48:34Z",
+  "domain": "www.outdooractive.com",
+  "file": "outdooractive.png",
+  "name": "Outdooractive",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.outdooractive.com 200"
+  ]
+ },
+ "outdoorgearexchange": {
+  "checked": "2026-12-24T17:48:52Z",
+  "name": "Outdoor Gear Exchange",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.outdoorgearexchange.com 403",
+   "www.outdoor-gear-exchange.com 0",
+   "outdoor-gear-exchange.com 0",
+   "www.outdoorgear.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "outdoormaster": {
+  "checked": "2026-12-24T17:48:57Z",
+  "domain": "outdoormaster.com",
+  "file": "outdoormaster.png",
+  "name": "Outdoor Master",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.outdoormaster.com 200"
+  ]
+ },
+ "outdoorvoices": {
+  "checked": "2026-12-24T17:49:01Z",
+  "domain": "www.outdoorvoices.com",
+  "file": "outdoorvoices.png",
+  "name": "Outdoor Voices",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.outdoorvoices.com 200"
+  ]
+ },
+ "outfyt": {
+  "checked": "2026-12-24T17:50:25Z",
+  "name": "Outfyt",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.outfyt.com.sg 0",
+   "outfyt.com.sg 0",
+   "www.outfyt.sg 0",
+   "outfyt.sg 0",
+   "www.outfyt.com 0",
+   "outfyt.com 0"
+  ],
+  "why": "no site found"
+ },
+ "outl1": {
+  "checked": "2026-12-24T17:50:29Z",
+  "name": "Outl1",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.outl1.com 0",
+   "outl1.com 0"
+  ],
+  "why": "no site found"
+ },
+ "outlet46de": {
+  "checked": "2026-12-24T17:50:44Z",
+  "domain": "www.outlet46.de",
+  "file": "outlet46de.jpg",
+  "name": "outlet46.de",
+  "px": 230,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.outlet46de.com 0",
+   "outlet46de.com 0",
+   "www.outlet46-de.com 0",
+   "outlet46-de.com 0",
+   "www.outlet46.com 200"
+  ]
+ },
+ "outpost": {
+  "checked": "2026-12-24T17:50:50Z",
+  "domain": "www.lunaroutpost.com",
+  "file": "outpost.png",
+  "name": "Outpost",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.outpost.com 200"
+  ]
+ },
+ "outree": {
+  "checked": "2026-12-24T17:50:56Z",
+  "domain": "outree.com",
+  "file": "outree.jpg",
+  "name": "Outree",
+  "px": 17,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.outree.com 200"
+  ]
+ },
+ "outside": {
+  "checked": "2026-12-24T17:51:11Z",
+  "name": "Outside",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.outside.com.sg 0",
+   "outside.com.sg 0",
+   "www.outside.sg 0",
+   "outside.sg 200 other",
+   "www.outside.com 0",
+   "outside.com 0"
+  ],
+  "why": "no site found"
+ },
+ "outspot": {
+  "checked": "2026-12-24T17:51:47Z",
+  "name": "Outspot",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.outspot.com 0",
+   "outspot.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ovago": {
+  "checked": "2026-12-24T17:51:52Z",
+  "domain": "ovago.com",
+  "file": "ovago.png",
+  "name": "Ovago",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ovago.com 200"
+  ]
+ },
+ "over": {
+  "checked": "2026-12-24T17:52:28Z",
+  "name": "OVER",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.over.com 0",
+   "over.com 0"
+  ],
+  "why": "no site found"
+ },
+ "overeasyprint": {
+  "checked": "2026-12-24T17:52:42Z",
+  "domain": "www.overeasyprint.com",
+  "file": "overeasyprint.ico",
+  "name": "OverEasyPrint",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.overeasyprint.com.sg 0",
+   "overeasyprint.com.sg 0",
+   "www.overeasyprint.sg 0",
+   "overeasyprint.sg 0",
+   "www.overeasyprint.com 200"
+  ]
+ },
  "overstock": {
   "checked": "2026-12-22T05:56:30Z",
   "name": "Overstock",
@@ -79008,6 +79210,41 @@
   ],
   "why": "store site refused"
  },
+ "overtons": {
+  "checked": "2026-12-24T17:52:46Z",
+  "domain": "www.overtons.com",
+  "file": "overtons.ico",
+  "name": "Overton's",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.overtons.com 200"
+  ]
+ },
+ "ovoenergyeconnex": {
+  "checked": "2026-12-24T17:52:51Z",
+  "domain": "www.ovoenergy.com.au",
+  "file": "ovoenergyeconnex.webp",
+  "name": "OVO Energy (Econnex)",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ovoenergy.com.au 200"
+  ]
+ },
+ "ovsfashion": {
+  "checked": "2026-12-24T17:52:58Z",
+  "name": "OVS Fashion",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ovsfashion.com 200 other",
+   "www.ovs-fashion.com 0",
+   "ovs-fashion.com 0"
+  ],
+  "why": "no site found"
+ },
  "owlet": {
   "checked": "2026-12-21T16:00:42Z",
   "name": "Owlet",
@@ -79017,6 +79254,54 @@
    "www.owlet.com 200 other"
   ],
   "why": "no site found"
+ },
+ "owljourney": {
+  "checked": "2026-12-24T17:52:58Z",
+  "name": "\u5967\u4e01\u4e01\u63ea\u4f60\u8a02\u623f (OwlJourney)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "owltingmarket": {
+  "checked": "2026-12-24T17:53:14Z",
+  "domain": "www.owlting.com",
+  "file": "owltingmarket.png",
+  "name": "\u5967\u4e01\u4e01\u5e02\u96c6 OwlTing Market",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.owltingmarket.com 0",
+   "owltingmarket.com 0",
+   "www.owlting-market.com 0",
+   "owlting-market.com 0",
+   "www.owlting.com 200"
+  ]
+ },
+ "ownit": {
+  "checked": "2026-12-24T17:53:19Z",
+  "name": "Ownit",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ownit.com 0",
+   "ownit.com 0"
+  ],
+  "why": "no site found"
+ },
+ "oxfordbiolabs": {
+  "checked": "2026-12-24T17:53:42Z",
+  "domain": "www.oxfordbiolabs.com",
+  "file": "oxfordbiolabs.png",
+  "name": "Oxford Biolabs",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.oxfordbiolabs.co.nz 0",
+   "oxfordbiolabs.co.nz 200"
+  ]
  },
  "oxfordshop": {
   "checked": "2026-12-21T05:15:33Z",
@@ -79049,6 +79334,76 @@
   ],
   "why": "store site refused"
  },
+ "oxyenergy": {
+  "checked": "2026-12-24T17:53:45Z",
+  "domain": "www.oxyenergy.co.nz",
+  "file": "oxyenergy.jpg",
+  "name": "Oxyenergy",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.oxyenergy.co.nz 200"
+  ]
+ },
+ "oxygenclothing": {
+  "checked": "2026-12-24T17:54:38Z",
+  "domain": "www.oxygen.com.au",
+  "file": "oxygenclothing.ico",
+  "name": "Oxygen Clothing",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.oxygenclothing.com.au 0",
+   "oxygenclothing.com.au 0",
+   "www.oxygenclothing.com 0",
+   "oxygenclothing.com 0",
+   "www.oxygen-clothing.com.au 0",
+   "oxygen-clothing.com.au 0",
+   "www.oxygen-clothing.com 0",
+   "oxygen-clothing.com 0",
+   "www.oxygen.com.au 200"
+  ]
+ },
+ "oxygenplus": {
+  "checked": "2026-12-24T17:54:45Z",
+  "domain": "www.oxygen.com",
+  "file": "oxygenplus.png",
+  "name": "Oxygen Plus",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.oxygenplus.com robots",
+   "www.oxygen-plus.com 200 other",
+   "www.oxygen.com 200"
+  ]
+ },
+ "oystervpn": {
+  "checked": "2026-12-24T17:54:50Z",
+  "domain": "oystervpn.com",
+  "file": "oystervpn.png",
+  "name": "OysterVPN",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.oystervpn.com 200"
+  ]
+ },
+ "ozdingo": {
+  "checked": "2026-12-24T17:54:55Z",
+  "domain": "ozdingo.com.au",
+  "file": "ozdingo.png",
+  "name": "OzDingo",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ozdingo.com.au 200"
+  ]
+ },
  "ozhairandbeauty": {
   "checked": "2026-12-21T05:16:17Z",
   "domain": "www.ozhairandbeauty.com",
@@ -79063,6 +79418,228 @@
    "www.ozhairandbeauty.com 200"
   ]
  },
+ "ozmosis": {
+  "checked": "2026-12-24T17:54:59Z",
+  "domain": "www.ozmosis.com.au",
+  "file": "ozmosis.png",
+  "name": "Ozmosis",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ozmosis.com.au 200"
+  ]
+ },
+ "ozonmaskinse": {
+  "checked": "2026-12-24T17:55:11Z",
+  "name": "Ozonmaskin.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ozonmaskinse.com 0",
+   "ozonmaskinse.com 0",
+   "www.ozonmaskin-se.com 0",
+   "ozonmaskin-se.com 0",
+   "www.ozonmaskin.com 0",
+   "ozonmaskin.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ozsmartthings": {
+  "checked": "2026-12-24T17:55:15Z",
+  "domain": "www.ozsmartthings.com.au",
+  "file": "ozsmartthings.png",
+  "name": "Oz Smart Things",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ozsmartthings.com.au 200"
+  ]
+ },
+ "oztrail": {
+  "checked": "2026-12-24T17:55:18Z",
+  "domain": "www.oztrail.com.au",
+  "file": "oztrail.png",
+  "name": "OzTrail",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.oztrail.com.au 200"
+  ]
+ },
+ "ozzymattress": {
+  "checked": "2026-12-24T17:55:44Z",
+  "name": "Ozzy Mattress",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ozzymattress.com.sg 0",
+   "ozzymattress.com.sg 0",
+   "www.ozzymattress.sg 0",
+   "ozzymattress.sg 0",
+   "www.ozzymattress.com 0",
+   "ozzymattress.com 0",
+   "www.ozzy-mattress.com.sg 0",
+   "ozzy-mattress.com.sg 0",
+   "www.ozzy-mattress.sg 0",
+   "ozzy-mattress.sg 0",
+   "www.ozzy-mattress.com 0",
+   "ozzy-mattress.com 0"
+  ],
+  "why": "no site found"
+ },
+ "p1travel": {
+  "checked": "2026-12-24T17:55:49Z",
+  "domain": "www.p1travel.com",
+  "file": "p1travel.png",
+  "name": "P1 Travel",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.p1travel.com 200"
+  ]
+ },
+ "paapi": {
+  "checked": "2026-12-24T17:55:51Z",
+  "name": "Paapi",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.paapi.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "pacdora": {
+  "checked": "2026-12-24T17:55:54Z",
+  "domain": "www.pacdora.com",
+  "file": "pacdora.ico",
+  "name": "Pacdora",
+  "px": 200,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pacdora.com 200"
+  ]
+ },
+ "paceathletic": {
+  "checked": "2026-12-24T17:57:22Z",
+  "domain": "www.paceathletic.com",
+  "file": "paceathletic.png",
+  "name": "Pace Athletic",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.paceathletic.com.au 0",
+   "paceathletic.com.au 0",
+   "www.paceathletic.com 200"
+  ]
+ },
+ "pacificabeauty": {
+  "checked": "2026-12-24T17:57:26Z",
+  "domain": "www.pacificabeauty.com",
+  "file": "pacificabeauty.jpg",
+  "name": "Pacifica Beauty",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pacificabeauty.com 200"
+  ]
+ },
+ "packagefree": {
+  "checked": "2026-12-24T17:58:11Z",
+  "name": "Package Free",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.packagefree.com 0",
+   "packagefree.com 0",
+   "www.package-free.com 0",
+   "package-free.com 0",
+   "www.package.com 0",
+   "package.com 0"
+  ],
+  "why": "no site found"
+ },
+ "packagingsuppliesbymail": {
+  "checked": "2026-12-24T17:58:16Z",
+  "domain": "www.packagingsupplies.com",
+  "file": "packagingsuppliesbymail.png",
+  "name": "Packaging Supplies by Mail",
+  "px": 30,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.packagingsupplies.com 200"
+  ]
+ },
+ "packalighthouse": {
+  "checked": "2026-12-24T17:58:29Z",
+  "domain": "www.packalighthouse.com",
+  "file": "packalighthouse.ico",
+  "name": "PACKA LIGHTHOUSE",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.packalighthouse.com.sg 0",
+   "packalighthouse.com.sg 0",
+   "www.packalighthouse.sg 0",
+   "packalighthouse.sg 0",
+   "www.packalighthouse.com 200"
+  ]
+ },
+ "packedparty": {
+  "checked": "2026-12-24T17:58:33Z",
+  "domain": "www.packedparty.com",
+  "file": "packedparty.png",
+  "name": "Packed Party",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.packedparty.com 200"
+  ]
+ },
+ "packedwithpurpose": {
+  "checked": "2026-12-24T17:59:47Z",
+  "name": "Packed with Purpose",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.packedwithpurpose.com 0",
+   "packedwithpurpose.com 0",
+   "www.packed-with-purpose.com 0",
+   "packed-with-purpose.com 0",
+   "www.packedwith.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "packtive": {
+  "checked": "2026-12-24T17:59:51Z",
+  "name": "Packtive",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.packtive.com 0",
+   "packtive.com 0"
+  ],
+  "why": "no site found"
+ },
+ "pacsun": {
+  "checked": "2026-12-24T17:59:54Z",
+  "name": "PacSun",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.pacsun.com 403"
+  ],
+  "why": "store site refused"
+ },
  "paddocktopantry": {
   "checked": "2026-12-20T19:48:05Z",
   "domain": "paddocktopantry.co.nz",
@@ -79070,6 +79647,168 @@
   "name": "Paddock to Pantry",
   "px": 32,
   "status": "ok"
+ },
+ "padelmarket": {
+  "checked": "2026-12-24T17:59:59Z",
+  "domain": "padelmarket.com",
+  "file": "padelmarket.png",
+  "name": "Padel Market",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.padelmarket.com 200"
+  ]
+ },
+ "padelnuestro": {
+  "checked": "2026-12-24T18:00:15Z",
+  "domain": "padel.com",
+  "file": "padelnuestro.png",
+  "name": "Padel Nuestro",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.padelnuestro.com 200 other",
+   "www.padel-nuestro.com 0",
+   "padel-nuestro.com 0",
+   "www.padel.com 200"
+  ]
+ },
+ "padelxpert": {
+  "checked": "2026-12-24T18:00:20Z",
+  "name": "Padelxpert",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.padelxpert.com 0",
+   "padelxpert.com 0"
+  ],
+  "why": "no site found"
+ },
+ "padi": {
+  "checked": "2026-12-24T18:00:22Z",
+  "name": "PADI",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.padi.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "pagnianimports": {
+  "checked": "2026-12-24T18:00:27Z",
+  "domain": "pagnianimports.com.au",
+  "file": "pagnianimports.png",
+  "name": "Pagnian Imports",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pagnianimports.com.au 200"
+  ]
+ },
+ "paige": {
+  "checked": "2026-12-24T18:00:28Z",
+  "name": "Paige",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.paige.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "paintball": {
+  "checked": "2026-12-24T18:00:36Z",
+  "domain": "paintball.com",
+  "file": "paintball.png",
+  "name": "Paintball",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.paintball.com 200"
+  ]
+ },
+ "paiwellness": {
+  "checked": "2026-12-24T18:00:42Z",
+  "name": "PAI Wellness",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.paiwellness.com 403",
+   "www.pai-wellness.com 0",
+   "pai-wellness.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "palaceresorts": {
+  "checked": "2026-12-24T18:00:49Z",
+  "name": "Palace Resorts",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.palaceresorts.com 403",
+   "www.palace-resorts.com 200 other",
+   "www.palace.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "palazzoversacedubai": {
+  "checked": "2026-12-24T18:01:10Z",
+  "domain": "www.palazzoversace.com.au",
+  "name": "Palazzo Versace Dubai",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.palazzoversacedubai.com.au 0",
+   "palazzoversacedubai.com.au 0",
+   "www.palazzoversacedubai.com 0",
+   "palazzoversacedubai.com 0",
+   "www.palazzo-versace-dubai.com.au 0",
+   "palazzo-versace-dubai.com.au 0",
+   "www.palazzo-versace-dubai.com 0",
+   "palazzo-versace-dubai.com 0",
+   "www.palazzoversace.com.au 200"
+  ],
+  "why": "no icon"
+ },
+ "palettebox": {
+  "checked": "2026-12-24T18:01:18Z",
+  "domain": "www.palettebox.sg",
+  "file": "palettebox.jpg",
+  "name": "Palette Box",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.palettebox.com.sg 0",
+   "palettebox.com.sg 0",
+   "www.palettebox.sg 200"
+  ]
+ },
+ "palladium": {
+  "checked": "2026-12-24T18:01:23Z",
+  "name": "Palladium",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.palladium.com 0",
+   "palladium.com 0"
+  ],
+  "why": "no site found"
+ },
+ "palladiumboots": {
+  "checked": "2026-12-24T18:01:27Z",
+  "domain": "palladiumboots.com",
+  "file": "palladiumboots.png",
+  "name": "Palladium Boots",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.palladiumboots.com 200"
+  ]
  },
  "palmbeachjewelry": {
   "checked": "2026-12-21T16:59:52Z",
@@ -79082,6 +79821,28 @@
   "tried": [
    "www.palmbeachjewelry.com 200"
   ]
+ },
+ "pamperedchef": {
+  "checked": "2026-12-24T18:01:31Z",
+  "domain": "www.pamperedchef.com",
+  "file": "pamperedchef.ico",
+  "name": "Pampered Chef",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pamperedchef.com 200"
+  ]
+ },
+ "panashop": {
+  "checked": "2026-12-24T18:01:33Z",
+  "name": "PanaShop \u6a02\u8072\u724c\u5c08\u9580\u5e97",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.panashop.com 200 other"
+  ],
+  "why": "no site found"
  },
  "panasonic": {
   "checked": "2026-12-21T16:00:43Z",
@@ -79107,6 +79868,18 @@
   ],
   "why": "store site refused"
  },
+ "pandaoffice": {
+  "checked": "2026-12-24T18:01:39Z",
+  "domain": "www.pandaoffice.com",
+  "file": "pandaoffice.png",
+  "name": "Panda Office",
+  "px": 150,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pandaoffice.com 200"
+  ]
+ },
  "pandasecurity": {
   "checked": "2026-12-21T16:00:52Z",
   "domain": "www.pandasecurity.com",
@@ -79121,6 +79894,48 @@
    "www.pandasecurity.com 200"
   ]
  },
+ "pandora": {
+  "checked": "2026-12-24T18:02:50Z",
+  "domain": "www.pandora.com",
+  "file": "pandora.ico",
+  "name": "Pandora",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pandora.com.au 0",
+   "pandora.com.au 0",
+   "www.pandora.com 200"
+  ]
+ },
+ "panelplace": {
+  "checked": "2026-12-24T18:02:56Z",
+  "domain": "www.panelplace.com",
+  "file": "panelplace.ico",
+  "name": "PanelPlace",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.panelplace.com 200"
+  ]
+ },
+ "pannlampaspecialisten": {
+  "checked": "2026-12-24T18:03:09Z",
+  "domain": "pannlampa.com",
+  "file": "pannlampaspecialisten.png",
+  "name": "Pannlampa-specialisten",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pannlampaspecialisten.com 0",
+   "pannlampaspecialisten.com 0",
+   "www.pannlampa-specialisten.com 0",
+   "pannlampa-specialisten.com 0",
+   "www.pannlampa.com 200"
+  ]
+ },
  "panpacifichotelsgroup": {
   "checked": "2026-12-21T01:41:30Z",
   "domain": "www.panpacific.com",
@@ -79131,6 +79946,21 @@
   "status": "ok",
   "tried": [
    "www.panpacific.com 200"
+  ]
+ },
+ "paperclip": {
+  "checked": "2026-12-24T18:03:25Z",
+  "domain": "paperclip.com",
+  "file": "paperclip.svg",
+  "name": "Paperclip",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.paperclip.com.sg 0",
+   "paperclip.com.sg 0",
+   "www.paperclip.sg 0",
+   "paperclip.sg 0",
+   "www.paperclip.com 200"
   ]
  },
  "papique": {
