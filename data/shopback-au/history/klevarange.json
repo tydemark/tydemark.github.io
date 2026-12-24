@@ -7,5 +7,46 @@
    "value": 3.0
   },
   "to": "2026-12-23T00:05:30Z"
+ },
+ {
+  "from": "2026-12-24T01:30:01Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.4
+  },
+  "standard": {
+   "unit": "%",
+   "value": 3.0
+  },
+  "tiers": [
+   {
+    "label": "New Kleva Customer",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "Existing Kleva Customer",
+    "rate": {
+     "unit": "%",
+     "value": 5.6
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.8
+    }
+   }
+  ],
+  "to": "2026-12-24T01:30:01Z",
+  "upsized": {
+   "unit": "%",
+   "value": 8.4
+  }
  }
 ]
