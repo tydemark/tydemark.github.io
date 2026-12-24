@@ -120,5 +120,57 @@
    "unit": "%",
    "value": 15.0
   }
+ },
+ {
+  "from": "2026-12-24T17:24:19Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 6.0
+  },
+  "tiers": [
+   {
+    "label": "Airport Transfers",
+    "rate": {
+     "unit": "%",
+     "value": 15.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "Car Rentals",
+    "rate": {
+     "unit": "%",
+     "value": 13.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "Hotels & Homes",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.5
+    }
+   }
+  ],
+  "to": "2026-12-24T17:24:19Z",
+  "upsized": {
+   "unit": "%",
+   "value": 15.0
+  }
  }
 ]
