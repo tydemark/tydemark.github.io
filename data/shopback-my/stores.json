@@ -430,7 +430,7 @@
   "current_since": "2026-12-23T06:27:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T15:18:53Z",
+  "last_checked": "2026-12-24T22:08:41Z",
   "last_status": "ok",
   "name": "Airalo",
   "no_rate_count": 0
@@ -3691,7 +3691,7 @@
   "current_since": "2026-12-23T17:04:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T15:23:57Z",
+  "last_checked": "2026-12-24T22:13:17Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0,
@@ -4149,7 +4149,7 @@
   "current_since": "2026-12-22T17:04:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T15:10:29Z",
+  "last_checked": "2026-12-24T22:04:06Z",
   "last_status": "ok",
   "name": "foodpanda",
   "no_rate_count": 0,
@@ -5241,7 +5241,7 @@
   "current_since": "2026-12-23T17:03:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T15:20:34Z",
+  "last_checked": "2026-12-24T22:10:58Z",
   "last_status": "ok",
   "name": "iHerb",
   "no_rate_count": 0
@@ -6359,7 +6359,7 @@
   "current_since": "2026-12-21T19:03:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T21:04:30Z",
+  "last_checked": "2026-12-24T21:50:18Z",
   "last_status": "ok",
   "name": "Lane Crawford",
   "no_rate_count": 0
@@ -6391,7 +6391,7 @@
   "current_since": "2026-12-21T19:05:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T21:05:47Z",
+  "last_checked": "2026-12-24T21:52:37Z",
   "last_status": "ok",
   "name": "LapakGaming",
   "no_rate_count": 0
@@ -6434,16 +6434,12 @@
     "unit": "%",
     "up_to": false,
     "value": 3.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 3.0
    }
   },
   "current_since": "2026-12-21T19:07:38Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T21:08:22Z",
+  "last_checked": "2026-12-24T21:54:54Z",
   "last_status": "ok",
   "name": "Laters.com",
   "no_rate_count": 0
@@ -6687,7 +6683,7 @@
   "current_since": "2026-12-21T19:12:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T21:13:36Z",
+  "last_checked": "2026-12-24T21:57:12Z",
   "last_status": "ok",
   "name": "Liforme",
   "no_rate_count": 0
@@ -6759,7 +6755,7 @@
   "current_since": "2026-12-21T19:17:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T21:18:08Z",
+  "last_checked": "2026-12-24T21:59:30Z",
   "last_status": "ok",
   "name": "LIVLOLA",
   "no_rate_count": 0
@@ -12157,7 +12153,7 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
@@ -12166,40 +12162,40 @@
    },
    "standard": {
     "unit": "%",
-    "value": 2.5
+    "value": 6.0
    },
    "tiers": [
     {
-     "label": "eSIM",
+     "label": "Airport Transfers",
      "rate": {
       "unit": "%",
       "value": 15.0
      },
      "standard": {
       "unit": "%",
-      "value": 2.5
+      "value": 6.0
      }
     },
     {
-     "label": "Transportation, Travel Services, Leisure, Food and Beverages, Outdoor Activities and Wi-Fi",
+     "label": "Car Rentals",
      "rate": {
       "unit": "%",
-      "value": 9.0
+      "value": 12.0
      },
      "standard": {
       "unit": "%",
-      "value": 2.5
+      "value": 5.5
      }
     },
     {
-     "label": "Airport Transfers",
+     "label": "Hotels & Homes",
      "rate": {
       "unit": "%",
-      "value": 6.0
+      "value": 10.0
      },
      "standard": {
       "unit": "%",
-      "value": 6.0
+      "value": 4.5
      }
     }
    ],
@@ -12208,10 +12204,10 @@
     "value": 15.0
    }
   },
-  "current_since": "2026-12-22T17:03:47Z",
+  "current_since": "2026-12-24T22:01:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T15:08:48Z",
+  "last_checked": "2026-12-24T22:01:48Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0,
@@ -12408,7 +12404,7 @@
   "current_since": "2026-12-22T06:12:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T15:17:13Z",
+  "last_checked": "2026-12-24T22:06:24Z",
   "last_status": "ok",
   "name": "Turkish Airlines",
   "no_rate_count": 0
