@@ -8687,17 +8687,19 @@
  },
  "onthelist": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:47:24Z",
+  "last_checked": "2026-12-24T01:15:58Z",
   "last_status": "no_rate",
   "name": "OnTheList",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:15:58Z"
  },
  "oommi": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:48:04Z",
+  "last_checked": "2026-12-24T01:16:37Z",
   "last_status": "no_rate",
   "name": "OOMMI",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:16:37Z"
  },
  "oppo": {
   "best": {
@@ -8725,31 +8727,35 @@
  },
  "orbis": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:48:42Z",
+  "last_checked": "2026-12-24T01:17:15Z",
   "last_status": "no_rate",
   "name": "ORBIS",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:17:15Z"
  },
  "orgga": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:49:20Z",
+  "last_checked": "2026-12-24T01:17:53Z",
   "last_status": "no_rate",
   "name": "ORGGA",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:17:53Z"
  },
  "origin-mattress": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:49:59Z",
+  "last_checked": "2026-12-24T01:18:32Z",
   "last_status": "no_rate",
   "name": "Origin Mattress",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:18:32Z"
  },
  "oshka-co": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:50:37Z",
+  "last_checked": "2026-12-24T01:19:11Z",
   "last_status": "no_rate",
   "name": "oshka.co",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:19:11Z"
  },
  "otter-box": {
   "first_seen": "2026-12-21T03:39:43Z",
@@ -8759,17 +8765,19 @@
  },
  "outpost": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:51:16Z",
+  "last_checked": "2026-12-24T01:19:49Z",
   "last_status": "no_rate",
   "name": "Outpost",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:19:49Z"
  },
  "over": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:51:55Z",
+  "last_checked": "2026-12-24T01:20:28Z",
   "last_status": "no_rate",
   "name": "OVER",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:20:28Z"
  },
  "pai-wellness": {
   "best": {
@@ -8806,35 +8814,39 @@
   "current_since": "2026-12-21T22:58:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:52:33Z",
+  "last_checked": "2026-12-24T01:21:07Z",
   "last_status": "ok",
   "name": "PAI Wellness",
   "no_rate_count": 0
  },
  "pan-pacific-hotels": {
   "best": {
-   "at": "2026-12-21T22:59:29Z",
+   "at": "2026-12-24T01:21:46Z",
    "unit": "%",
    "up_to": false,
-   "value": 3.0
+   "value": 6.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 6.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 3.0
    },
    "upsized": {
     "unit": "%",
-    "value": 3.0
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-21T22:59:29Z",
+  "current_since": "2026-12-24T01:21:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:53:12Z",
+  "last_checked": "2026-12-24T01:21:46Z",
   "last_status": "ok",
   "name": "Pan Pacific Hotels Group",
   "no_rate_count": 0
@@ -8882,17 +8894,18 @@
   "current_since": "2026-12-21T23:00:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:53:51Z",
+  "last_checked": "2026-12-24T01:22:24Z",
   "last_status": "ok",
   "name": "PanelPlace",
   "no_rate_count": 0
  },
  "parca": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:54:29Z",
+  "last_checked": "2026-12-24T01:23:03Z",
   "last_status": "no_rate",
   "name": "Parca",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:23:03Z"
  },
  "paulas-choice": {
   "best": {
@@ -8920,10 +8933,11 @@
  },
  "pazzion-malaysia": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:55:08Z",
+  "last_checked": "2026-12-24T01:23:42Z",
   "last_status": "no_rate",
   "name": "Pazzion",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:23:42Z"
  },
  "pedro": {
   "best": {
@@ -8944,7 +8958,7 @@
   "current_since": "2026-12-21T23:02:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:55:47Z",
+  "last_checked": "2026-12-24T01:24:20Z",
   "last_status": "ok",
   "name": "Pedro",
   "no_rate_count": 0
@@ -8991,45 +9005,50 @@
   "current_since": "2026-12-21T23:02:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:56:26Z",
+  "last_checked": "2026-12-24T01:24:59Z",
   "last_status": "ok",
   "name": "Pelago",
   "no_rate_count": 0
  },
  "peninsular-and-co": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:57:05Z",
+  "last_checked": "2026-12-24T01:25:37Z",
   "last_status": "no_rate",
   "name": "Peninsular & Co",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:25:37Z"
  },
  "perfect-blend-wellness": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:57:44Z",
+  "last_checked": "2026-12-24T01:26:15Z",
   "last_status": "no_rate",
   "name": "Perfect Blend Wellness",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:26:15Z"
  },
  "perfect-vision-modern-goldview": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:58:23Z",
+  "last_checked": "2026-12-24T01:26:54Z",
   "last_status": "no_rate",
   "name": "Perfect Vision",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:26:54Z"
  },
  "perfume-borong-malaya": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:59:02Z",
+  "last_checked": "2026-12-24T01:27:33Z",
   "last_status": "no_rate",
   "name": "Perfume Borong Malaya",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:27:33Z"
  },
  "perfumevalet": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-22T23:59:40Z",
+  "last_checked": "2026-12-24T01:28:11Z",
   "last_status": "no_rate",
   "name": "PerfumeValet",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:28:11Z"
  },
  "pestle-mortar-clothing": {
   "best": {
@@ -9050,38 +9069,42 @@
   "current_since": "2026-12-21T23:06:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:00:19Z",
+  "last_checked": "2026-12-24T01:28:50Z",
   "last_status": "ok",
   "name": "Pestle & Mortar Clothing",
   "no_rate_count": 0
  },
  "petea": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:00:58Z",
+  "last_checked": "2026-12-24T01:29:28Z",
   "last_status": "no_rate",
   "name": "Petea",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:29:28Z"
  },
  "petikita": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:01:37Z",
+  "last_checked": "2026-12-24T01:30:07Z",
   "last_status": "no_rate",
   "name": "Petikita",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:30:07Z"
  },
  "petra": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:02:16Z",
+  "last_checked": "2026-12-24T01:30:46Z",
   "last_status": "no_rate",
   "name": "Petra",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:30:46Z"
  },
  "petronas-shop": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:02:55Z",
+  "last_checked": "2026-12-24T01:31:24Z",
   "last_status": "no_rate",
   "name": "Petronas Shop",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:31:24Z"
  },
  "pets-wonderland": {
   "best": {
@@ -9109,38 +9132,43 @@
  },
  "photobook-voucher": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:03:33Z",
+  "last_checked": "2026-12-24T01:32:02Z",
   "last_status": "no_rate",
   "name": "Photobook Malaysia",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:32:02Z"
  },
  "pieces-by-raeesa": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:04:12Z",
+  "last_checked": "2026-12-24T01:32:41Z",
   "last_status": "no_rate",
   "name": "Pieces By Raeesa",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:32:41Z"
  },
  "pierre-cardin-lingerie-my": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:04:50Z",
+  "last_checked": "2026-12-24T01:33:19Z",
   "last_status": "no_rate",
   "name": "Pierre Cardin Lingerie",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:33:19Z"
  },
  "pijot-jewelry": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:05:29Z",
+  "last_checked": "2026-12-24T01:33:58Z",
   "last_status": "no_rate",
   "name": "Pijot Jewelry",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:33:58Z"
  },
  "pixels-booth-event": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:06:08Z",
+  "last_checked": "2026-12-24T01:34:36Z",
   "last_status": "no_rate",
   "name": "Pixels Booth Events",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:34:36Z"
  },
  "plaud": {
   "best": {
@@ -9172,38 +9200,43 @@
  },
  "pokoks": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:06:46Z",
+  "last_checked": "2026-12-24T01:35:14Z",
   "last_status": "no_rate",
   "name": "POKOKS",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:35:14Z"
  },
  "polar": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:07:26Z",
+  "last_checked": "2026-12-24T01:35:53Z",
   "last_status": "no_rate",
   "name": "Polar",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:35:53Z"
  },
  "policy-street": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:08:04Z",
+  "last_checked": "2026-12-24T01:36:31Z",
   "last_status": "no_rate",
   "name": "Policy Street",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:36:31Z"
  },
  "polo-haus": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:08:44Z",
+  "last_checked": "2026-12-24T01:37:09Z",
   "last_status": "no_rate",
   "name": "Polo Haus",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:37:09Z"
  },
  "polywatch": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:09:22Z",
+  "last_checked": "2026-12-24T01:37:48Z",
   "last_status": "no_rate",
   "name": "Poly Watch Marketing Sdn. Bhd.",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:37:48Z"
  },
  "poplook": {
   "best": {
@@ -9224,31 +9257,34 @@
   "current_since": "2026-12-21T23:16:17Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:10:01Z",
+  "last_checked": "2026-12-24T01:38:26Z",
   "last_status": "ok",
   "name": "Poplook",
   "no_rate_count": 0
  },
  "popsical-my": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:10:40Z",
+  "last_checked": "2026-12-24T01:39:05Z",
   "last_status": "no_rate",
   "name": "Popsical (MY)",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:39:05Z"
  },
  "posey-babies": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:11:18Z",
+  "last_checked": "2026-12-24T01:39:43Z",
   "last_status": "no_rate",
   "name": "Posey Babies",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:39:43Z"
  },
  "preety-hair": {
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:11:57Z",
+  "last_checked": "2026-12-24T01:40:22Z",
   "last_status": "no_rate",
   "name": "Preety Hair",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-23T01:40:22Z"
  },
  "preply-learners": {
   "best": {
@@ -9269,7 +9305,7 @@
   "current_since": "2026-12-21T23:18:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-23T00:12:36Z",
+  "last_checked": "2026-12-24T01:41:01Z",
   "last_status": "ok",
   "name": "Preply Learners",
   "no_rate_count": 0
