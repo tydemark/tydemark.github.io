@@ -139,5 +139,49 @@
    }
   ],
   "to": "2026-12-24T13:27:26Z"
+ },
+ {
+  "from": "2026-12-24T15:10:29Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 18.0
+  },
+  "tiers": [
+   {
+    "label": "공항 픽업",
+    "rate": {
+     "unit": "%",
+     "value": 18.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "호텔 & 숙소",
+    "rate": {
+     "unit": "%",
+     "value": 11.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   },
+   {
+    "label": "렌터카",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   }
+  ],
+  "to": "2026-12-24T15:10:29Z"
  }
 ]
