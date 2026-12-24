@@ -64020,6 +64020,16 @@
   "name": "Lululemon",
   "status": "none"
  },
+ "lululemonnz": {
+  "checked": "2026-12-24T04:59:26Z",
+  "name": "lululemon NZ",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lululemon.co.nz 403"
+  ],
+  "why": "store site answered 403"
+ },
  "lulus": {
   "checked": "2026-12-21T15:06:25Z",
   "name": "Lulu's",
@@ -64032,6 +64042,39 @@
   ],
   "why": "store site refused"
  },
+ "lumary": {
+  "checked": "2026-12-24T04:59:32Z",
+  "domain": "lumary.com",
+  "name": "Lumary",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lumary.com 200"
+  ],
+  "why": "no icon"
+ },
+ "lumedeodorant": {
+  "checked": "2026-12-24T04:59:39Z",
+  "name": "Lume Deodorant",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lumedeodorant.com 200 other",
+   "www.lume-deodorant.com 0",
+   "lume-deodorant.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lumee": {
+  "checked": "2026-12-24T04:59:42Z",
+  "name": "LuMee",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lumee.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "lumens": {
   "checked": "2026-12-22T02:09:29Z",
   "name": "Lumens",
@@ -64039,6 +64082,19 @@
   "status": "none",
   "tried": [
    "www.lumens.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "lumierehair": {
+  "checked": "2026-12-24T04:59:53Z",
+  "name": "Lumiere Hair",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lumierehair.com 403",
+   "www.lumiere-hair.com 0",
+   "lumiere-hair.com 0",
+   "www.lumiere.com 200 other"
   ],
   "why": "store site refused"
  },
@@ -64053,6 +64109,168 @@
   ],
   "why": "no icon"
  },
+ "luminess": {
+  "checked": "2026-12-24T04:59:58Z",
+  "name": "Luminess",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luminess.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "luminskin": {
+  "checked": "2026-12-24T05:00:33Z",
+  "domain": "www.lumin.co.nz",
+  "file": "luminskin.png",
+  "name": "Lumin Skin",
+  "px": 80,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.luminskin.co.nz 0",
+   "luminskin.co.nz 0",
+   "www.luminskin.com 200 other",
+   "www.luminskin.nz 0",
+   "luminskin.nz 0",
+   "www.lumin-skin.co.nz 0",
+   "lumin-skin.co.nz 0",
+   "www.lumin-skin.com 0",
+   "lumin-skin.com 0",
+   "www.lumin-skin.nz 0",
+   "lumin-skin.nz 0",
+   "www.lumin.co.nz 200"
+  ]
+ },
+ "lummiislandwild": {
+  "checked": "2026-12-24T05:00:38Z",
+  "domain": "lummiislandwild.com",
+  "file": "lummiislandwild.png",
+  "name": "Lummi Island Wild",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lummiislandwild.com 200"
+  ]
+ },
+ "lumoenergyeconnex": {
+  "checked": "2026-12-24T05:00:39Z",
+  "name": "Lumo Energy (Econnex)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lumoenergy.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "lumonol": {
+  "checked": "2026-12-24T05:00:43Z",
+  "name": "Lumonol",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lumonol.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lunaplay": {
+  "checked": "2026-12-24T05:01:07Z",
+  "name": "Luna Play",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lunaplay.com.sg 0",
+   "lunaplay.com.sg 0",
+   "www.lunaplay.sg 0",
+   "lunaplay.sg 0",
+   "www.lunaplay.com 403",
+   "www.luna-play.com.sg 0",
+   "luna-play.com.sg 0",
+   "www.luna-play.sg 0",
+   "luna-play.sg 0",
+   "www.luna-play.com 0",
+   "luna-play.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "lunazone": {
+  "checked": "2026-12-24T05:01:11Z",
+  "domain": "www.lunazone.com",
+  "file": "lunazone.svg",
+  "name": "Lunazone",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lunazone.com 200"
+  ]
+ },
+ "lundsbrunnresort": {
+  "checked": "2026-12-24T05:01:22Z",
+  "name": "Lundsbrunn Resort",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lundsbrunnresort.com 0",
+   "lundsbrunnresort.com 0",
+   "www.lundsbrunn-resort.com 0",
+   "lundsbrunn-resort.com 0",
+   "www.lundsbrunn.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "lunox": {
+  "checked": "2026-12-24T05:01:27Z",
+  "domain": "www.lunox.com",
+  "file": "lunox.ico",
+  "name": "Lunox",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lunox.com 200"
+  ]
+ },
+ "luonkos": {
+  "checked": "2026-12-24T05:01:37Z",
+  "domain": "luonkos.com",
+  "file": "luonkos.png",
+  "name": "Luonkos",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.luonkos.com.au 0",
+   "luonkos.com.au 0",
+   "www.luonkos.com 200"
+  ]
+ },
+ "lush": {
+  "checked": "2026-12-24T05:01:39Z",
+  "name": "LUSH",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lush.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "lushaddiction": {
+  "checked": "2026-12-24T05:01:52Z",
+  "domain": "lushaddiction.com",
+  "file": "lushaddiction.png",
+  "name": "Lush addiction",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lushaddiction.com.sg 0",
+   "lushaddiction.com.sg 0",
+   "www.lushaddiction.sg 0",
+   "lushaddiction.sg 0",
+   "www.lushaddiction.com 200"
+  ]
+ },
  "lusini": {
   "checked": "2026-12-21T20:50:53Z",
   "name": "Lusini",
@@ -64062,6 +64280,44 @@
    "www.lusini.com 403"
   ],
   "why": "store site refused"
+ },
+ "lussocitta": {
+  "checked": "2026-12-24T05:02:04Z",
+  "domain": "www.lussocitta.com",
+  "file": "lussocitta.jpg",
+  "name": "Lussocitta",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lussocitta.com.sg 0",
+   "lussocitta.com.sg 0",
+   "www.lussocitta.sg 0",
+   "lussocitta.sg 0",
+   "www.lussocitta.com 200"
+  ]
+ },
+ "lustjakt": {
+  "checked": "2026-12-24T05:02:11Z",
+  "domain": "lustjakt.com",
+  "file": "lustjakt.png",
+  "name": "Lustjakt",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lustjakt.com 200"
+  ]
+ },
+ "lustly": {
+  "checked": "2026-12-24T05:02:13Z",
+  "name": "Lustly",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lustly.com 200 other"
+  ],
+  "why": "no site found"
  },
  "luvlou": {
   "checked": "2026-12-21T05:10:43Z",
@@ -64089,6 +64345,187 @@
    "www.luvmehair.com 200"
   ]
  },
+ "luxcasese": {
+  "checked": "2026-12-24T05:02:26Z",
+  "domain": "www.luxcase.com",
+  "name": "Lux-case.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luxcasese.com 0",
+   "luxcasese.com 0",
+   "www.lux-case-se.com 0",
+   "lux-case-se.com 0",
+   "www.luxcase.com 200"
+  ],
+  "why": "no icon"
+ },
+ "luxebidet": {
+  "checked": "2026-12-24T05:02:31Z",
+  "domain": "luxebidet.com",
+  "file": "luxebidet.png",
+  "name": "LUXE Bidet",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.luxebidet.com 200"
+  ]
+ },
+ "luxendraonlinestore": {
+  "checked": "2026-12-24T05:02:34Z",
+  "name": "Luxendra Online Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luxendra.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "luxeviora": {
+  "checked": "2026-12-24T05:02:39Z",
+  "domain": "luxeviora.com",
+  "file": "luxeviora.jpg",
+  "name": "Luxeviora",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.luxeviora.com 200"
+  ]
+ },
+ "luxeworldbymegafurniture": {
+  "checked": "2026-12-24T05:02:50Z",
+  "name": "Luxeworld by Megafurniture",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luxeworld.com.sg 0",
+   "luxeworld.com.sg 0",
+   "www.luxeworld.sg 0",
+   "luxeworld.sg 0",
+   "www.luxeworld.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "luxffinity": {
+  "checked": "2026-12-24T05:03:01Z",
+  "name": "Luxffinity",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luxffinity.com.sg 0",
+   "luxffinity.com.sg 0",
+   "www.luxffinity.sg 0",
+   "luxffinity.sg 0",
+   "www.luxffinity.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "luxgripsocks": {
+  "checked": "2026-12-24T05:03:24Z",
+  "name": "Lux Grip Socks",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luxgripsocks.com.au 0",
+   "luxgripsocks.com.au 0",
+   "www.luxgripsocks.com 0",
+   "luxgripsocks.com 0",
+   "www.lux-grip-socks.com.au 0",
+   "lux-grip-socks.com.au 0",
+   "www.lux-grip-socks.com 0",
+   "lux-grip-socks.com 0",
+   "www.luxgrip.com.au 0",
+   "luxgrip.com.au 0",
+   "www.luxgrip.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "luxlumens": {
+  "checked": "2026-12-24T05:03:46Z",
+  "domain": "lux-lumens.sg",
+  "file": "luxlumens.png",
+  "name": "Lux Lumens",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.luxlumens.com.sg 0",
+   "luxlumens.com.sg 0",
+   "www.luxlumens.sg 0",
+   "luxlumens.sg 0",
+   "www.luxlumens.com 403",
+   "www.lux-lumens.com.sg 0",
+   "lux-lumens.com.sg 0",
+   "www.lux-lumens.sg 0",
+   "lux-lumens.sg 200"
+  ]
+ },
+ "luxoliving": {
+  "checked": "2026-12-24T05:03:50Z",
+  "domain": "www.luxoliving.com.au",
+  "file": "luxoliving.png",
+  "name": "Luxo Living",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.luxoliving.com.au 200"
+  ]
+ },
+ "luxorlinens": {
+  "checked": "2026-12-24T05:04:03Z",
+  "domain": "luxorlinens.com",
+  "file": "luxorlinens.png",
+  "name": "Luxor Linens",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.luxorlinens.com 200"
+  ]
+ },
+ "luxsoie": {
+  "checked": "2026-12-24T05:04:07Z",
+  "name": "LuxSoie",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luxsoie.com 0",
+   "luxsoie.com 0"
+  ],
+  "why": "no site found"
+ },
+ "luxurycloset": {
+  "checked": "2026-12-24T05:04:24Z",
+  "domain": "www.mbcm.com",
+  "name": "Luxury Closet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luxurycloset.com 0",
+   "luxurycloset.com 0",
+   "www.luxury-closet.com robots",
+   "www.luxury.com 200"
+  ],
+  "why": "no icon"
+ },
+ "luxurydogshop": {
+  "checked": "2026-12-24T05:04:40Z",
+  "name": "LuxuryDog.Shop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luxurydogshop.com 0",
+   "luxurydogshop.com 0",
+   "www.luxurydog-shop.com 0",
+   "luxurydog-shop.com 0",
+   "www.luxurydog.com 0",
+   "luxurydog.com 0"
+  ],
+  "why": "no site found"
+ },
  "luxuryescapes": {
   "checked": "2026-12-21T04:18:09Z",
   "domain": "luxuryescapes.com:443",
@@ -64103,6 +64540,86 @@
    "www.luxuryescapes.com 200"
   ]
  },
+ "luxurykitchen4u": {
+  "checked": "2026-12-24T05:04:43Z",
+  "name": "Luxurykitchen4u",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luxurykitchen4u.com 404"
+  ],
+  "why": "no site found"
+ },
+ "luxuryperfumemalaysia": {
+  "checked": "2026-12-24T05:04:47Z",
+  "domain": "www.luxuryperfumemalaysia.com",
+  "name": "Luxury Perfume Malaysia",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luxuryperfumemalaysia.com 200"
+  ],
+  "why": "no icon"
+ },
+ "luxusdigitallock": {
+  "checked": "2026-12-24T05:05:25Z",
+  "name": "Luxus Digital Lock",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.luxusdigitallock.com.sg 0",
+   "luxusdigitallock.com.sg 0",
+   "www.luxusdigitallock.sg 0",
+   "luxusdigitallock.sg 0",
+   "www.luxusdigitallock.com 200 other",
+   "www.luxus-digital-lock.com.sg 0",
+   "luxus-digital-lock.com.sg 0",
+   "www.luxus-digital-lock.sg 0",
+   "luxus-digital-lock.sg 0",
+   "www.luxus-digital-lock.com 0",
+   "luxus-digital-lock.com 0",
+   "www.luxusdigital.com.sg 0"
+  ],
+  "why": "store site refused"
+ },
+ "luzerne": {
+  "checked": "2026-12-24T05:05:57Z",
+  "domain": "luzerne.com",
+  "file": "luzerne.png",
+  "name": "Luzerne",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.luzerne.com.sg 0",
+   "luzerne.com.sg 200"
+  ]
+ },
+ "lvkredit": {
+  "checked": "2026-12-24T05:06:06Z",
+  "name": "LV-Kredit",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lvkredit.com 0",
+   "lvkredit.com 0",
+   "www.lv-kredit.com 0",
+   "lv-kredit.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lvly": {
+  "checked": "2026-12-24T05:06:10Z",
+  "domain": "www.lvly.com.au",
+  "file": "lvly.jpg",
+  "name": "LVLY",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lvly.com.au 200"
+  ]
+ },
  "lycamobile": {
   "checked": "2026-12-21T09:19:01Z",
   "domain": "www.lycamobile.com.au",
@@ -64113,6 +64630,55 @@
   "status": "ok",
   "tried": [
    "www.lycamobile.com.au 200"
+  ]
+ },
+ "lyft": {
+  "checked": "2026-12-24T05:06:13Z",
+  "domain": "www.lyft.com",
+  "file": "lyft.png",
+  "name": "Lyft",
+  "px": 150,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lyft.com 200"
+  ]
+ },
+ "lyka": {
+  "checked": "2026-12-24T05:06:20Z",
+  "domain": "www.lyka.com",
+  "file": "lyka.ico",
+  "name": "Lyka",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lyka.com.au 200 other",
+   "www.lyka.com 200"
+  ]
+ },
+ "lyko": {
+  "checked": "2026-12-24T05:06:28Z",
+  "domain": "lyko.com",
+  "file": "lyko.png",
+  "name": "Lyko",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lyko.com 200"
+  ]
+ },
+ "lylescott": {
+  "checked": "2026-12-24T05:06:32Z",
+  "domain": "www.lyleandscott.com",
+  "file": "lylescott.png",
+  "name": "Lyle & Scott",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lyleandscott.com 200"
   ]
  },
  "lylo": {
@@ -64128,6 +64694,91 @@
    "lylo.nz 0"
   ],
   "why": "store site refused"
+ },
+ "lyreco": {
+  "checked": "2026-12-24T05:06:37Z",
+  "domain": "www.lyreco.com",
+  "file": "lyreco.ico",
+  "name": "Lyreco",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lyreco.com 200"
+  ]
+ },
+ "lysman": {
+  "checked": "2026-12-24T05:06:48Z",
+  "domain": "www.lysman.com",
+  "file": "lysman.ico",
+  "name": "Lysman",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lysman.com 200"
+  ]
+ },
+ "lysse": {
+  "checked": "2026-12-24T05:06:52Z",
+  "name": "Lysse",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lysse.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lyteprotein": {
+  "checked": "2026-12-24T05:07:17Z",
+  "name": "Lyte Protein",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lyteprotein.com.sg 0",
+   "lyteprotein.com.sg 0",
+   "www.lyteprotein.sg 0",
+   "lyteprotein.sg 0",
+   "www.lyteprotein.com 0",
+   "lyteprotein.com 0",
+   "www.lyte-protein.com.sg 0",
+   "lyte-protein.com.sg 0",
+   "www.lyte-protein.sg 0",
+   "lyte-protein.sg 0",
+   "www.lyte-protein.com 0",
+   "lyte-protein.com 0"
+  ],
+  "why": "no site found"
+ },
+ "m2": {
+  "checked": "2026-12-24T05:07:17Z",
+  "name": "M2",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "maaji": {
+  "checked": "2026-12-24T05:07:19Z",
+  "name": "Maaji",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.maaji.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "mabelslabels": {
+  "checked": "2026-12-24T05:07:27Z",
+  "domain": "mabelslabels.com:443",
+  "file": "mabelslabels.png",
+  "name": "Mabel's Labels",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.mabelslabels.com 200"
+  ]
  },
  "mac": {
   "checked": "2026-12-21T15:06:29Z",
@@ -64148,6 +64799,73 @@
   "name": "MAC Cosmetics",
   "px": 48,
   "status": "ok"
+ },
+ "macduggal": {
+  "checked": "2026-12-24T05:07:32Z",
+  "domain": "macduggal.com",
+  "file": "macduggal.png",
+  "name": "Mac Duggal",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.macduggal.com 200"
+  ]
+ },
+ "machino": {
+  "checked": "2026-12-24T05:07:40Z",
+  "domain": "machino.com",
+  "file": "machino.png",
+  "name": "Machino",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.machino.com 200"
+  ]
+ },
+ "mackagecom": {
+  "checked": "2026-12-24T05:07:51Z",
+  "name": "MACKAGE.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.mackage.com 200 other",
+   "www.mackagecom.com 0",
+   "mackagecom.com 0",
+   "www.mackage-com.com 0",
+   "mackage-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "mackeeper": {
+  "checked": "2026-12-24T05:08:01Z",
+  "domain": "mackeeper.com",
+  "file": "mackeeper.png",
+  "name": "Mackeeper",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.mackeeper.co.nz 0",
+   "mackeeper.co.nz 0",
+   "www.mackeeper.com 200"
+  ]
+ },
+ "mackenzielimited": {
+  "checked": "2026-12-24T05:08:14Z",
+  "name": "Mackenzie Limited",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.mackenzielimited.com 0",
+   "mackenzielimited.com 0",
+   "www.mackenzie-limited.com 0",
+   "mackenzie-limited.com 0",
+   "www.mackenzie.com 0",
+   "mackenzie.com 0"
+  ],
+  "why": "no site found"
  },
  "macofalltrades": {
   "checked": "2026-12-21T15:06:40Z",
@@ -64171,6 +64889,20 @@
   "px": 180,
   "rule": 2,
   "status": "ok"
+ },
+ "macsalescom": {
+  "checked": "2026-12-24T05:08:25Z",
+  "name": "MacSales.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.macsales.com 200 other",
+   "www.macsalescom.com 0",
+   "macsalescom.com 0",
+   "www.macsales-com.com 0",
+   "macsales-com.com 0"
+  ],
+  "why": "no site found"
  },
  "macys": {
   "checked": "2026-12-21T09:19:01Z",
@@ -64202,6 +64934,38 @@
   ],
   "why": "no icon"
  },
+ "macyssingapore": {
+  "checked": "2026-12-24T05:09:21Z",
+  "name": "Macy's Singapore",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.macys.com.sg 0",
+   "macys.com.sg 0",
+   "www.macys.sg 0",
+   "macys.sg 0",
+   "www.macys.com robots",
+   "www.macy-s.com.sg 0",
+   "macy-s.com.sg 0",
+   "www.macy-s.sg 0",
+   "macy-s.sg 0",
+   "www.macy-s.com 0",
+   "macy-s.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "madametussauds": {
+  "checked": "2026-12-24T05:09:27Z",
+  "domain": "www.madametussauds.com",
+  "file": "madametussauds.png",
+  "name": "Madame Tussauds (\u9999\u6e2f\u675c\u838e\u592b\u4eba\u881f\u50cf\u9928)",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.madametussauds.com 200"
+  ]
+ },
  "madametussaudsbangkok": {
   "checked": "2026-12-21T15:08:43Z",
   "domain": "www.madametussauds.com",
@@ -64222,6 +64986,27 @@
    "www.madametussauds.com.au 200"
   ]
  },
+ "madametussaudshongkong": {
+  "checked": "2026-12-24T05:09:52Z",
+  "name": "Madame Tussauds Hong Kong",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.madametussaudshongkong.com.au 0",
+   "madametussaudshongkong.com.au 0",
+   "www.madametussaudshongkong.com 0",
+   "madametussaudshongkong.com 0",
+   "www.madame-tussauds-hong-kong.com.au 0",
+   "madame-tussauds-hong-kong.com.au 0",
+   "www.madame-tussauds-hong-kong.com 0",
+   "madame-tussauds-hong-kong.com 0",
+   "www.madametussaudshong.com.au 0",
+   "madametussaudshong.com.au 0",
+   "www.madametussaudshong.com 0",
+   "madametussaudshong.com 0"
+  ],
+  "why": "no site found"
+ },
  "madametussaudssingapore": {
   "checked": "2026-12-21T05:10:51Z",
   "domain": "www.madametussauds.com",
@@ -64234,6 +65019,98 @@
    "www.madametussauds.com.au 200"
   ]
  },
+ "madametussaudssydney": {
+  "checked": "2026-12-24T05:11:24Z",
+  "domain": "www.madametussauds.com",
+  "file": "madametussaudssydney.png",
+  "name": "Madame Tussauds Sydney",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.madametussaudssydney.com.au 0",
+   "madametussaudssydney.com.au 0",
+   "www.madametussaudssydney.com 0",
+   "madametussaudssydney.com 0",
+   "www.madame-tussauds-sydney.com.au 0",
+   "madame-tussauds-sydney.com.au 0",
+   "www.madame-tussauds-sydney.com 0",
+   "madame-tussauds-sydney.com 0",
+   "www.madametussauds.com.au 200"
+  ]
+ },
+ "madametussaudstokyo": {
+  "checked": "2026-12-24T05:12:49Z",
+  "domain": "www.madametussauds.com",
+  "file": "madametussaudstokyo.png",
+  "name": "Madame Tussauds Tokyo",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.madametussaudstokyo.com.au 0",
+   "madametussaudstokyo.com.au 0",
+   "www.madametussaudstokyo.com 0",
+   "madametussaudstokyo.com 0",
+   "www.madame-tussauds-tokyo.com.au 0",
+   "madame-tussauds-tokyo.com.au 0",
+   "www.madame-tussauds-tokyo.com 0",
+   "madame-tussauds-tokyo.com 0",
+   "www.madametussauds.com.au 200"
+  ]
+ },
+ "madamm": {
+  "checked": "2026-12-24T05:12:51Z",
+  "name": "MadamM",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.madamm.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "madampartum": {
+  "checked": "2026-12-24T05:13:17Z",
+  "domain": "www.madampartum.com",
+  "file": "madampartum.png",
+  "name": "Madam Partum",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.madampartum.com.sg 0",
+   "madampartum.com.sg 0",
+   "www.madampartum.sg 0",
+   "madampartum.sg 0",
+   "www.madampartum.com 200"
+  ]
+ },
+ "maddedesign": {
+  "checked": "2026-12-24T05:13:28Z",
+  "domain": "www.madde-design.se",
+  "file": "maddedesign.png",
+  "name": "Madde Design",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.maddedesign.com 0",
+   "maddedesign.com 0",
+   "www.madde-design.com 200"
+  ]
+ },
+ "madetrade": {
+  "checked": "2026-12-24T05:13:35Z",
+  "name": "Made Trade",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.madetrade.com 301",
+   "www.made-trade.com 0",
+   "made-trade.com 0"
+  ],
+  "why": "no site found"
+ },
  "madewell": {
   "checked": "2026-12-22T02:09:38Z",
   "domain": "www.madewell.com",
@@ -64244,6 +65121,89 @@
   "status": "ok",
   "tried": [
    "www.madewell.com 200"
+  ]
+ },
+ "madisonpark": {
+  "checked": "2026-12-24T05:13:42Z",
+  "domain": "madisonpark.com",
+  "file": "madisonpark.png",
+  "name": "Madison Park",
+  "px": 300,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.madisonpark.com 200"
+  ]
+ },
+ "madisonreed": {
+  "checked": "2026-12-24T05:13:50Z",
+  "domain": "www.madison-reed.com",
+  "file": "madisonreed.ico",
+  "name": "Madison Reed",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.madisonreed.com 0",
+   "madisonreed.com 0",
+   "www.madison-reed.com 200"
+  ]
+ },
+ "madpaws": {
+  "checked": "2026-12-24T05:13:53Z",
+  "name": "Mad Paws",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.madpaws.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "madre": {
+  "checked": "2026-12-24T05:14:00Z",
+  "domain": "www.madre.com",
+  "file": "madre.png",
+  "name": "Madre",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.madre.com 200"
+  ]
+ },
+ "maeglobalsingapore": {
+  "checked": "2026-12-24T05:14:21Z",
+  "name": "Mae Global - Singapore",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.maeglobal.com.sg 0",
+   "maeglobal.com.sg 0",
+   "www.maeglobal.sg 0",
+   "maeglobal.sg 0",
+   "www.maeglobal.com 403",
+   "www.mae-global.com.sg 0",
+   "mae-global.com.sg 0",
+   "www.mae-global.sg 0",
+   "mae-global.sg 0",
+   "www.mae-global.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "maerzmuenchen": {
+  "checked": "2026-12-24T05:14:35Z",
+  "domain": "www.maerz.com",
+  "file": "maerzmuenchen.ico",
+  "name": "MAERZ Muenchen",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.maerzmuenchen.com 0",
+   "maerzmuenchen.com 0",
+   "www.maerz-muenchen.com 0",
+   "maerz-muenchen.com 0",
+   "www.maerz.com 200"
   ]
  },
  "magazinescom": {
