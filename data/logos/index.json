@@ -59016,6 +59016,71 @@
   ],
   "why": "no site found"
  },
+ "lampenwelt": {
+  "checked": "2026-12-24T01:09:32Z",
+  "domain": "www.lampenwelt.de",
+  "file": "lampenwelt.png",
+  "name": "Lampenwelt",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lampenwelt.com 200"
+  ]
+ },
+ "lampsladdarse": {
+  "checked": "2026-12-24T01:09:45Z",
+  "name": "Lampsladdar.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lampsladdarse.com 0",
+   "lampsladdarse.com 0",
+   "www.lampsladdar-se.com 0",
+   "lampsladdar-se.com 0",
+   "www.lampsladdar.com 0",
+   "lampsladdar.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lampster": {
+  "checked": "2026-12-24T01:09:47Z",
+  "name": "Lampster",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lampster.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "lanasleep": {
+  "checked": "2026-12-24T01:10:01Z",
+  "domain": "lanasleep.com",
+  "file": "lanasleep.png",
+  "name": "Lana Sleep",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lanasleep.com.sg 0",
+   "lanasleep.com.sg 0",
+   "www.lanasleep.sg 0",
+   "lanasleep.sg 0",
+   "www.lanasleep.com 200"
+  ]
+ },
+ "lancel": {
+  "checked": "2026-12-24T01:10:07Z",
+  "domain": "lancel.com",
+  "file": "lancel.ico",
+  "name": "Lancel",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lancel.com 200"
+  ]
+ },
  "lancme": {
   "checked": "2026-12-21T10:14:17Z",
   "name": "Lanc\u00f4me",
@@ -59047,6 +59112,37 @@
   ],
   "why": "store site answered 403"
  },
+ "landalgreenparks": {
+  "checked": "2026-12-24T01:10:21Z",
+  "domain": "www.landal.com",
+  "file": "landalgreenparks.jpg",
+  "name": "Landal GreenParks",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.landalgreenparks.com 0",
+   "landalgreenparks.com 0",
+   "www.landal-greenparks.com 0",
+   "landal-greenparks.com 0",
+   "www.landal.com 200"
+  ]
+ },
+ "landingpad": {
+  "checked": "2026-12-24T01:10:35Z",
+  "name": "Landingpad",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.landingpad.com.sg 0",
+   "landingpad.com.sg 0",
+   "www.landingpad.sg 0",
+   "landingpad.sg 0",
+   "www.landingpad.com 0",
+   "landingpad.com 0"
+  ],
+  "why": "no site found"
+ },
  "landsend": {
   "checked": "2026-12-21T15:01:38Z",
   "domain": "www.landsend.com",
@@ -59056,6 +59152,21 @@
   "rule": 3,
   "status": "ok",
   "tried": [
+   "www.landsend.com 200"
+  ]
+ },
+ "landsendoutfitters": {
+  "checked": "2026-12-24T01:10:44Z",
+  "domain": "www.landsend.com",
+  "file": "landsendoutfitters.png",
+  "name": "Lands' End Outfitters",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.landsendoutfitters.com 200 other",
+   "www.lands-end-outfitters.com 0",
+   "lands-end-outfitters.com 0",
    "www.landsend.com 200"
   ]
  },
@@ -59090,6 +59201,18 @@
   ],
   "why": "no site found"
  },
+ "langenfeld": {
+  "checked": "2026-12-24T01:10:50Z",
+  "domain": "www.langenfeld.com",
+  "file": "langenfeld.png",
+  "name": "Langenfeld",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.langenfeld.com 200"
+  ]
+ },
  "langhamhongkong": {
   "checked": "2026-12-21T05:07:04Z",
   "domain": "www.langham.com",
@@ -59118,6 +59241,177 @@
    "www.langham.com 200"
   ]
  },
+ "langhamsydney": {
+  "checked": "2026-12-24T01:11:24Z",
+  "domain": "www.langham.com",
+  "file": "langhamsydney.png",
+  "name": "Langham Sydney",
+  "px": 80,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.langhamsydney.co.nz 0",
+   "langhamsydney.co.nz 0",
+   "www.langhamsydney.com 0",
+   "langhamsydney.com 0",
+   "www.langhamsydney.nz 0",
+   "langhamsydney.nz 0",
+   "www.langham-sydney.co.nz 0",
+   "langham-sydney.co.nz 0",
+   "www.langham-sydney.com 0",
+   "langham-sydney.com 0",
+   "www.langham-sydney.nz 0",
+   "langham-sydney.nz 0"
+  ]
+ },
+ "langtonsfinewine": {
+  "checked": "2026-12-24T01:11:49Z",
+  "name": "LANGTONS Fine Wine",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.langtonsfinewine.com.au 0",
+   "langtonsfinewine.com.au 0",
+   "www.langtonsfinewine.com 0",
+   "langtonsfinewine.com 0",
+   "www.langtons-fine-wine.com.au 0",
+   "langtons-fine-wine.com.au 0",
+   "www.langtons-fine-wine.com 0",
+   "langtons-fine-wine.com 0",
+   "www.langtonsfine.com.au 0",
+   "langtonsfine.com.au 0",
+   "www.langtonsfine.com 0",
+   "langtonsfine.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lania": {
+  "checked": "2026-12-24T01:11:51Z",
+  "name": "Lania",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lania.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lanolips": {
+  "checked": "2026-12-24T01:11:56Z",
+  "domain": "lanolips.com.au",
+  "file": "lanolips.png",
+  "name": "Lanolips",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lanolips.com.au 200"
+  ]
+ },
+ "lanza": {
+  "checked": "2026-12-24T01:12:00Z",
+  "domain": "www.lanza.com",
+  "file": "lanza.png",
+  "name": "L'ANZA",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lanza.com 200"
+  ]
+ },
+ "lapakgaming": {
+  "checked": "2026-12-24T01:12:05Z",
+  "domain": "www.lapakgaming.com",
+  "file": "lapakgaming.png",
+  "name": "LapakGaming",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lapakgaming.com 200"
+  ]
+ },
+ "lapecheswim": {
+  "checked": "2026-12-24T01:12:43Z",
+  "name": "La Peche Swim",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lapecheswim.com.sg 0",
+   "lapecheswim.com.sg 0",
+   "www.lapecheswim.sg 0",
+   "lapecheswim.sg 0",
+   "www.lapecheswim.com 0",
+   "lapecheswim.com 0",
+   "www.la-peche-swim.com.sg 0",
+   "la-peche-swim.com.sg 0",
+   "www.la-peche-swim.sg 0",
+   "la-peche-swim.sg 0",
+   "www.la-peche-swim.com 0",
+   "la-peche-swim.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lapis": {
+  "checked": "2026-12-24T01:12:46Z",
+  "domain": "www.lapis.com",
+  "file": "lapis.png",
+  "name": "Lapis",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lapis.com 200"
+  ]
+ },
+ "lappeliten": {
+  "checked": "2026-12-24T01:12:52Z",
+  "name": "Lappeliten",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lappeliten.com 0",
+   "lappeliten.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lappoteket": {
+  "checked": "2026-12-24T01:13:00Z",
+  "domain": "lappoteket.se",
+  "name": "Lappoteket",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lappoteket.com 200"
+  ],
+  "why": "no icon"
+ },
+ "larineco": {
+  "checked": "2026-12-24T01:13:11Z",
+  "name": "Larine Co",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.larineco.com 0",
+   "larineco.com 0",
+   "www.larine-co.com 0",
+   "larine-co.com 0",
+   "www.larine.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "larney": {
+  "checked": "2026-12-24T01:13:17Z",
+  "domain": "ca.linkedin.com",
+  "file": "larney.ico",
+  "name": "Larney",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.larney.com 200"
+  ]
+ },
  "larocheposay": {
   "checked": "2026-12-21T15:01:39Z",
   "name": "La Roche-Posay",
@@ -59127,6 +59421,105 @@
    "www.larocheposay.com.au robots"
   ],
   "why": "store site closed to robots"
+ },
+ "larroud": {
+  "checked": "2026-12-24T01:13:21Z",
+  "name": "Larroud\u00e9",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.larroud.com 0",
+   "larroud.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lartisanparfumeur": {
+  "checked": "2026-12-24T01:13:35Z",
+  "name": "L'Artisan Parfumeur",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lartisanparfumeur.com 0",
+   "lartisanparfumeur.com 0",
+   "www.l-artisan-parfumeur.com 0",
+   "l-artisan-parfumeur.com 0",
+   "www.lartisan.com 0",
+   "lartisan.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lascana": {
+  "checked": "2026-12-24T01:13:38Z",
+  "domain": "www.lascana.com",
+  "file": "lascana.png",
+  "name": "Lascana",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lascana.com 200"
+  ]
+ },
+ "laserawaybeauty": {
+  "checked": "2026-12-24T01:13:43Z",
+  "domain": "www.labeauty.com",
+  "file": "laserawaybeauty.png",
+  "name": "LaserAway Beauty",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.laserawaybeauty.com 200"
+  ]
+ },
+ "lasevgicom": {
+  "checked": "2026-12-24T01:13:48Z",
+  "domain": "lasevgi.com",
+  "name": "lasevgi.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lasevgi.com 200"
+  ],
+  "why": "no icon"
+ },
+ "lashpire": {
+  "checked": "2026-12-24T01:14:03Z",
+  "name": "Lashpire",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lashpire.com.sg 0",
+   "lashpire.com.sg 0",
+   "www.lashpire.sg 0",
+   "lashpire.sg 0",
+   "www.lashpire.com 0",
+   "lashpire.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lasportiva": {
+  "checked": "2026-12-24T01:14:09Z",
+  "name": "La Sportiva",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lasportiva.com robots",
+   "www.la-sportiva.com 0",
+   "la-sportiva.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "lassie": {
+  "checked": "2026-12-24T01:14:13Z",
+  "name": "Lassie",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lassie.com 0",
+   "lassie.com 0"
+  ],
+  "why": "no site found"
  },
  "lastminutecom": {
   "checked": "2026-12-21T15:02:09Z",
@@ -59149,6 +59542,20 @@
   ],
   "why": "store site answered 429"
  },
+ "lastminutede": {
+  "checked": "2026-12-24T01:14:23Z",
+  "name": "lastminute.de",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lastminutede.com 0",
+   "lastminutede.com 0",
+   "www.lastminute-de.com 0",
+   "lastminute-de.com 0",
+   "www.lastminute.com robots"
+  ],
+  "why": "store site refused"
+ },
  "lastpass": {
   "checked": "2026-12-20T22:02:13Z",
   "domain": "www.lastpass.com",
@@ -59157,6 +59564,40 @@
   "px": 64,
   "rule": 2,
   "status": "ok"
+ },
+ "lastseason": {
+  "checked": "2026-12-24T01:14:49Z",
+  "name": "Last Season",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lastseason.co.nz 0",
+   "lastseason.co.nz 0",
+   "www.lastseason.com 0",
+   "lastseason.com 0",
+   "www.lastseason.nz 0",
+   "lastseason.nz 0",
+   "www.last-season.co.nz 0",
+   "last-season.co.nz 0",
+   "www.last-season.com 0",
+   "last-season.com 0",
+   "www.last-season.nz 0",
+   "last-season.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "latamairlines": {
+  "checked": "2026-12-24T01:14:57Z",
+  "name": "LATAM Airlines",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.latamairlines.com robots",
+   "www.latam-airlines.com 0",
+   "latam-airlines.com 0",
+   "www.latam.com robots"
+  ],
+  "why": "store site refused"
  },
  "laterscom": {
   "checked": "2026-12-20T22:02:18Z",
@@ -59175,6 +59616,67 @@
   "px": 96,
   "rule": 2,
   "status": "ok"
+ },
+ "latestbuyhk": {
+  "checked": "2026-12-24T01:15:09Z",
+  "domain": "www.latestbuy.com",
+  "file": "latestbuyhk.png",
+  "name": "LatestBuy HK",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.latestbuyhk.com 0",
+   "latestbuyhk.com 0",
+   "www.latestbuy-hk.com 0",
+   "latestbuy-hk.com 0",
+   "www.latestbuy.com 200"
+  ]
+ },
+ "latesundayafternoon": {
+  "checked": "2026-12-24T01:15:14Z",
+  "domain": "latesundayafternoon.com",
+  "file": "latesundayafternoon.png",
+  "name": "Late Sunday Afternoon",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.latesundayafternoon.com 200"
+  ]
+ },
+ "lather": {
+  "checked": "2026-12-24T01:15:18Z",
+  "domain": "www.lather.com",
+  "file": "lather.svg",
+  "name": "LATHER",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lather.com 200"
+  ]
+ },
+ "laufbar": {
+  "checked": "2026-12-24T01:15:20Z",
+  "name": "Laufbar",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.laufbar.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "laundrysheets": {
+  "checked": "2026-12-24T01:15:26Z",
+  "domain": "laundrysheets.com",
+  "file": "laundrysheets.png",
+  "name": "Laundry Sheets",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.laundrysheets.com 200"
+  ]
  },
  "laurageller": {
   "checked": "2026-12-21T15:02:17Z",
@@ -59202,6 +59704,105 @@
    "www.laurastar.com.au 200"
   ]
  },
+ "lavana": {
+  "checked": "2026-12-24T01:15:31Z",
+  "domain": "www.lavanajewellery.com.au",
+  "file": "lavana.png",
+  "name": "Lavana",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lavana.com.au 200"
+  ]
+ },
+ "lavazza": {
+  "checked": "2026-12-24T01:15:37Z",
+  "domain": "www.lavazza.com",
+  "file": "lavazza.png",
+  "name": "Lavazza",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lavazza.com 200"
+  ]
+ },
+ "lavella": {
+  "checked": "2026-12-24T01:15:43Z",
+  "name": "La' Vella",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lavella.com 200 other",
+   "www.la-vella.com 0",
+   "la-vella.com 0"
+  ],
+  "why": "no site found"
+ },
+ "lavval": {
+  "checked": "2026-12-24T01:15:49Z",
+  "domain": "lavval.com.sg",
+  "file": "lavval.png",
+  "name": "Lavval",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lavval.com.sg 200"
+  ]
+ },
+ "lawaabaya": {
+  "checked": "2026-12-24T01:16:03Z",
+  "domain": "lawaabaya.com",
+  "file": "lawaabaya.png",
+  "name": "LAWA ABAYA",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lawaabaya.com.sg 0",
+   "lawaabaya.com.sg 0",
+   "www.lawaabaya.sg 0",
+   "lawaabaya.sg 0",
+   "www.lawaabaya.com 200"
+  ]
+ },
+ "lawdepot": {
+  "checked": "2026-12-24T01:16:06Z",
+  "domain": "www.lawdepot.com",
+  "file": "lawdepot.ico",
+  "name": "LawDepot",
+  "px": 129,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lawdepot.com 200"
+  ]
+ },
+ "layla": {
+  "checked": "2026-12-24T01:16:43Z",
+  "name": "Layla",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.layla.com 0",
+   "layla.com 0"
+  ],
+  "why": "no site found"
+ },
+ "laylasleep": {
+  "checked": "2026-12-24T01:16:48Z",
+  "domain": "laylasleep.com",
+  "file": "laylasleep.ico",
+  "name": "Layla Sleep",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.laylasleep.com 200"
+  ]
+ },
  "lazada": {
   "checked": "2026-12-21T07:38:45Z",
   "name": "Lazada",
@@ -59211,6 +59812,16 @@
    "www.lazada.com.sg 0",
    "lazada.com.sg 0",
    "www.lazada.sg 200 other",
+   "www.lazada.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lazadalazmall": {
+  "checked": "2026-12-24T01:16:55Z",
+  "name": "Lazada - LazMall",
+  "rule": 3,
+  "status": "none",
+  "tried": [
    "www.lazada.com 200 other"
   ],
   "why": "no site found"
@@ -59225,6 +59836,224 @@
    "lazada.com.sg 0",
    "www.lazada.sg 200 other",
    "www.lazada.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lazadaonzerofy": {
+  "checked": "2026-12-24T01:17:08Z",
+  "name": "Lazada (on Zerofy)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lazada.com.sg 0",
+   "lazada.com.sg 0",
+   "www.lazada.sg 200 other",
+   "www.lazada.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lazadastandardchartered": {
+  "checked": "2026-12-24T01:17:17Z",
+  "name": "Lazada (Standard Chartered)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lazada.com.sg 0",
+   "lazada.com.sg 0",
+   "www.lazada.sg 200 other",
+   "www.lazada.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lazadatngewallet": {
+  "checked": "2026-12-24T01:17:21Z",
+  "name": "Lazada (TNG eWallet)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lazada.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "lazarusnaturals": {
+  "checked": "2026-12-24T01:17:31Z",
+  "domain": "www.lazarus.com",
+  "file": "lazarusnaturals.png",
+  "name": "Lazarus Naturals",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lazarusnaturals.com robots",
+   "www.lazarus-naturals.com 0",
+   "lazarus-naturals.com 0",
+   "www.lazarus.com 200"
+  ]
+ },
+ "lazyjranchwear": {
+  "checked": "2026-12-24T01:17:36Z",
+  "domain": "lazyjranchwear.com",
+  "file": "lazyjranchwear.png",
+  "name": "Lazy J Ranch Wear",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lazyjranchwear.com 200"
+  ]
+ },
+ "lazyone": {
+  "checked": "2026-12-24T01:17:41Z",
+  "domain": "lazyone.com",
+  "file": "lazyone.png",
+  "name": "Lazy One",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lazyone.com 200"
+  ]
+ },
+ "lazypanda": {
+  "checked": "2026-12-24T01:17:54Z",
+  "domain": "lazy-panda.com",
+  "file": "lazypanda.jpg",
+  "name": "Lazy Panda",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lazypanda.com 0",
+   "lazypanda.com 0",
+   "www.lazy-panda.com 200"
+  ]
+ },
+ "leam": {
+  "checked": "2026-12-24T01:18:00Z",
+  "domain": "www.leam.com",
+  "file": "leam.ico",
+  "name": "Leam",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.leam.com 200"
+  ]
+ },
+ "lean1": {
+  "checked": "2026-12-24T01:18:04Z",
+  "domain": "www.lean1.com",
+  "file": "lean1.png",
+  "name": "Lean1",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lean1.com 200"
+  ]
+ },
+ "learnlaughspeak": {
+  "checked": "2026-12-24T01:18:17Z",
+  "domain": "learnlaughspeak.com",
+  "name": "Learn Laugh Speak",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.learnlaughspeak.com.au 0",
+   "learnlaughspeak.com.au 0",
+   "www.learnlaughspeak.com 200"
+  ],
+  "why": "no icon"
+ },
+ "learnworlds": {
+  "checked": "2026-12-24T01:18:23Z",
+  "domain": "learnworlds.com.au",
+  "file": "learnworlds.jpg",
+  "name": "Learnworlds",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.learnworlds.com.au 200"
+  ]
+ },
+ "leatheravenue": {
+  "checked": "2026-12-24T01:19:10Z",
+  "domain": "www.leather.com",
+  "name": "Leather Avenue",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.leatheravenue.com 0",
+   "leatheravenue.com 0",
+   "www.leather-avenue.com 0",
+   "leather-avenue.com 0",
+   "www.leather.com 200"
+  ],
+  "why": "no icon"
+ },
+ "leatherman": {
+  "checked": "2026-12-24T01:19:14Z",
+  "domain": "www.leatherman.com",
+  "file": "leatherman.png",
+  "name": "Leatherman",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.leatherman.com 200"
+  ]
+ },
+ "lebara": {
+  "checked": "2026-12-24T01:19:15Z",
+  "name": "Lebara",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lebara.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "lebear": {
+  "checked": "2026-12-24T01:19:27Z",
+  "name": "LeBear",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lebear.com.sg 0",
+   "lebear.com.sg 0",
+   "www.lebear.sg 0",
+   "lebear.sg 0",
+   "www.lebear.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "lebrewlife": {
+  "checked": "2026-12-24T01:19:27Z",
+  "name": "\u6a02\u6b65\u5496\u5561 (le brewlife)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "lebuahotelsresorts": {
+  "checked": "2026-12-24T01:19:52Z",
+  "name": "Lebua Hotels & Resorts",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lebuahotelsandresorts.com.au 0",
+   "lebuahotelsandresorts.com.au 0",
+   "www.lebuahotelsandresorts.com 0",
+   "lebuahotelsandresorts.com 0",
+   "www.lebua-hotels-and-resorts.com.au 0",
+   "lebua-hotels-and-resorts.com.au 0",
+   "www.lebua-hotels-and-resorts.com 0",
+   "lebua-hotels-and-resorts.com 0",
+   "www.lebuahotelsand.com.au 0",
+   "lebuahotelsand.com.au 0",
+   "www.lebuahotelsand.com 0",
+   "lebuahotelsand.com 0"
   ],
   "why": "no site found"
  },
@@ -59253,6 +60082,69 @@
   ],
   "why": "store site closed to robots"
  },
+ "lecuore": {
+  "checked": "2026-12-24T01:20:06Z",
+  "domain": "lecuore.com",
+  "file": "lecuore.png",
+  "name": "Le Cuore",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lecuore.com.sg 0",
+   "lecuore.com.sg 0",
+   "www.lecuore.sg 0",
+   "lecuore.sg 0",
+   "www.lecuore.com 200"
+  ]
+ },
+ "ledgeloungers": {
+  "checked": "2026-12-24T01:20:11Z",
+  "domain": "ledgeloungers.com",
+  "file": "ledgeloungers.png",
+  "name": "Ledge Loungers",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ledgeloungers.com 200"
+  ]
+ },
+ "lednordic": {
+  "checked": "2026-12-24T01:20:19Z",
+  "domain": "led-nordic.com",
+  "file": "lednordic.png",
+  "name": "LED Nordic",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.lednordic.com 403",
+   "www.led-nordic.com 200"
+  ]
+ },
+ "lee": {
+  "checked": "2026-12-24T01:20:20Z",
+  "name": "Lee",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.lee.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "leejeans": {
+  "checked": "2026-12-24T01:20:58Z",
+  "name": "Lee Jeans",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.leejeans.com robots",
+   "www.lee-jeans.com 0",
+   "lee-jeans.com 0"
+  ],
+  "why": "store site refused"
+ },
  "leemathews": {
   "checked": "2026-12-21T05:07:23Z",
   "domain": "cogentcompanies.com",
@@ -59268,6 +60160,18 @@
    "leemathews.com 200"
   ]
  },
+ "leesa": {
+  "checked": "2026-12-24T01:21:01Z",
+  "domain": "www.leesa.com",
+  "file": "leesa.ico",
+  "name": "Leesa",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.leesa.com 200"
+  ]
+ },
  "legalzoom": {
   "checked": "2026-12-22T01:08:19Z",
   "domain": "www.legalzoom.com",
@@ -59278,6 +60182,80 @@
   "status": "ok",
   "tried": [
    "www.legalzoom.com 200"
+  ]
+ },
+ "legate": {
+  "checked": "2026-12-24T01:21:16Z",
+  "domain": "legate.com.sg",
+  "file": "legate.jpg",
+  "name": "LeGate",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.legate.com.sg 200"
+  ]
+ },
+ "legendairymilk": {
+  "checked": "2026-12-24T01:21:26Z",
+  "domain": "legendairymilk.sg",
+  "file": "legendairymilk.png",
+  "name": "Legendairy Milk",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.legendairymilk.com.sg 0",
+   "legendairymilk.com.sg 0",
+   "www.legendairymilk.sg 200"
+  ]
+ },
+ "legendary": {
+  "checked": "2026-12-24T01:21:29Z",
+  "domain": "www.legendary.com",
+  "file": "legendary.png",
+  "name": "Legendary",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.legendary.com 200"
+  ]
+ },
+ "leggo": {
+  "checked": "2026-12-24T01:21:35Z",
+  "domain": "legandgo.com",
+  "file": "leggo.png",
+  "name": "leg&go",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.legandgo.com 200"
+  ]
+ },
+ "legimi": {
+  "checked": "2026-12-24T01:21:40Z",
+  "domain": "www.legimi.com",
+  "file": "legimi.ico",
+  "name": "Legimi",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.legimi.com 200"
+  ]
+ },
+ "legionathletics": {
+  "checked": "2026-12-24T01:21:44Z",
+  "domain": "legionathletics.com",
+  "file": "legionathletics.png",
+  "name": "Legion Athletics",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.legionathletics.com 200"
   ]
  },
  "lego": {
@@ -59303,10 +60281,99 @@
   ],
   "why": "store site refused"
  },
+ "legoeheritagematernity": {
+  "checked": "2026-12-24T01:22:11Z",
+  "name": "Legoe Heritage Maternity",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.legoeheritagematernity.com.au 0",
+   "legoeheritagematernity.com.au 0",
+   "www.legoeheritagematernity.com 0",
+   "legoeheritagematernity.com 0",
+   "www.legoe-heritage-maternity.com.au 0",
+   "legoe-heritage-maternity.com.au 0",
+   "www.legoe-heritage-maternity.com 0",
+   "legoe-heritage-maternity.com 0",
+   "www.legoeheritage.com.au 0",
+   "legoeheritage.com.au 0",
+   "www.legoeheritage.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "legolanddiscoverycenterosaka": {
+  "checked": "2026-12-24T01:23:38Z",
+  "name": "LEGOLAND Discovery Center Osaka",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.legolanddiscoverycenterosaka.com.au 0",
+   "legolanddiscoverycenterosaka.com.au 0",
+   "www.legolanddiscoverycenterosaka.com 0",
+   "legolanddiscoverycenterosaka.com 0",
+   "www.legoland-discovery-center-osaka.com.au 0",
+   "legoland-discovery-center-osaka.com.au 0",
+   "www.legoland-discovery-center-osaka.com 0",
+   "legoland-discovery-center-osaka.com 0",
+   "www.legolanddiscoverycenter.com.au 0",
+   "legolanddiscoverycenter.com.au 0",
+   "www.legolanddiscoverycenter.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "legolanddiscoverycentre": {
+  "checked": "2026-12-24T01:23:44Z",
+  "domain": "www.legolanddiscoverycentre.com",
+  "file": "legolanddiscoverycentre.png",
+  "name": "LEGOLAND Discovery Centre",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.legolanddiscoverycentre.com 200"
+  ]
+ },
+ "legolanddiscoverycentrehongkong": {
+  "checked": "2026-12-24T01:24:09Z",
+  "name": "LEGOLAND Discovery Centre Hong Kong",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.legolanddiscoverycentrehongkong.com.au 0",
+   "legolanddiscoverycentrehongkong.com.au 0",
+   "www.legolanddiscoverycentrehongkong.com 0",
+   "legolanddiscoverycentrehongkong.com 0",
+   "www.legoland-discovery-centre-hong-kong.com.au 0",
+   "legoland-discovery-centre-hong-kong.com.au 0",
+   "www.legoland-discovery-centre-hong-kong.com 0",
+   "legoland-discovery-centre-hong-kong.com 0",
+   "www.legolanddiscoverycentrehong.com.au 0",
+   "legolanddiscoverycentrehong.com.au 0",
+   "www.legolanddiscoverycentrehong.com 0",
+   "legolanddiscoverycentrehong.com 0"
+  ],
+  "why": "no site found"
+ },
  "legolanddiscoverycentremelbourne": {
   "checked": "2026-12-20T19:02:10Z",
   "name": "Legoland Discovery Centre Melbourne",
   "status": "none"
+ },
+ "legolandhotels": {
+  "checked": "2026-12-24T01:25:26Z",
+  "domain": "www.legoland.com",
+  "file": "legolandhotels.png",
+  "name": "LEGOLAND Hotels",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.legolandhotels.com 0",
+   "legolandhotels.com 0",
+   "www.legoland-hotels.com 0",
+   "legoland-hotels.com 0",
+   "www.legoland.com 200"
+  ]
  },
  "lenovo": {
   "checked": "2026-12-20T21:54:08Z",
