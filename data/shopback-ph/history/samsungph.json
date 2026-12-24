@@ -42,5 +42,49 @@
    }
   ],
   "to": "2026-12-23T05:08:14Z"
+ },
+ {
+  "from": "2026-12-24T06:04:44Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 5.0
+  },
+  "tiers": [
+   {
+    "label": "CE Sitewide, Galaxy S26 Ultra, Galaxy S26, Galaxy Z Fold8, Galaxy S26 FE, Galaxy Tab S12 Ultra 5G, Galaxy Z Fold8 Ultra, Galaxy Z Flip8",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "8kg Top load Washer DualStorm™",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   },
+   {
+    "label": "Galaxy Tab S12+, Galaxy A57 5G, Galaxy Buds4 Pro",
+    "rate": {
+     "unit": "%",
+     "value": 3.57
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-24T06:04:44Z"
  }
 ]
