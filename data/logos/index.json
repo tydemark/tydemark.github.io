@@ -74137,6 +74137,18 @@
    "www.nespresso.com 200"
   ]
  },
+ "nestbedding": {
+  "checked": "2026-12-24T14:05:56Z",
+  "domain": "www.nestbedding.com",
+  "file": "nestbedding.png",
+  "name": "Nest Bedding",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nestbedding.com 200"
+  ]
+ },
  "nestedbean": {
   "checked": "2026-12-21T15:57:38Z",
   "domain": "www.nestedbean.com",
@@ -74147,6 +74159,33 @@
   "status": "ok",
   "tried": [
    "www.nestedbean.com 200"
+  ]
+ },
+ "nestlehkeshop": {
+  "checked": "2026-12-24T14:06:09Z",
+  "name": "Nestle HK eShop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nestlehkeshop.com 0",
+   "nestlehkeshop.com 0",
+   "www.nestle-hk-eshop.com 0",
+   "nestle-hk-eshop.com 0",
+   "www.nestlehk.com 0",
+   "nestlehk.com 0"
+  ],
+  "why": "no site found"
+ },
+ "nestnewyork": {
+  "checked": "2026-12-24T14:06:13Z",
+  "domain": "www.nestnewyork.com",
+  "file": "nestnewyork.png",
+  "name": "NEST New York",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nestnewyork.com 200"
   ]
  },
  "netaporter": {
@@ -74168,6 +74207,40 @@
   ],
   "why": "store site refused"
  },
+ "netart": {
+  "checked": "2026-12-24T14:06:18Z",
+  "domain": "www.netart.com",
+  "file": "netart.ico",
+  "name": "netart",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.netart.com 200"
+  ]
+ },
+ "netatmo": {
+  "checked": "2026-12-24T14:06:19Z",
+  "name": "Netatmo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.netatmo.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "netcologne": {
+  "checked": "2026-12-24T14:06:30Z",
+  "domain": "www.netcologne.de",
+  "file": "netcologne.png",
+  "name": "NetCologne",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.netcologne.com 200"
+  ]
+ },
  "netgear": {
   "checked": "2026-12-22T04:57:34Z",
   "domain": "www.netgear.com",
@@ -74178,6 +74251,72 @@
   "status": "ok",
   "tried": [
    "www.netgear.com 200"
+  ]
+ },
+ "nettomarkendiscount": {
+  "checked": "2026-12-24T14:06:43Z",
+  "name": "Netto Marken-Discount",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nettomarkendiscount.com 0",
+   "nettomarkendiscount.com 0",
+   "www.netto-marken-discount.com 0",
+   "netto-marken-discount.com 0",
+   "www.nettomarken.com 0",
+   "nettomarken.com 0"
+  ],
+  "why": "no site found"
+ },
+ "nettoreisen": {
+  "checked": "2026-12-24T14:06:57Z",
+  "name": "Netto Reisen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nettoreisen.com 0",
+   "nettoreisen.com 0",
+   "www.netto-reisen.com 0",
+   "netto-reisen.com 0",
+   "www.netto.com 0",
+   "netto.com 0"
+  ],
+  "why": "no site found"
+ },
+ "neubodi": {
+  "checked": "2026-12-24T14:07:06Z",
+  "domain": "www.neubodi.com",
+  "file": "neubodi.ico",
+  "name": "Neubodi",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.neubodi.com 200"
+  ]
+ },
+ "neuesbad": {
+  "checked": "2026-12-24T14:07:08Z",
+  "name": "neuesbad",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.neuesbad.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "neverfullydressed": {
+  "checked": "2026-12-24T14:07:18Z",
+  "domain": "www.neverfullydressed.com",
+  "file": "neverfullydressed.png",
+  "name": "Never Fully Dressed",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.neverfullydressed.com.au 0",
+   "neverfullydressed.com.au 0",
+   "www.neverfullydressed.com 200"
   ]
  },
  "neverlandstore": {
@@ -74194,6 +74333,38 @@
   ],
   "why": "store site refused"
  },
+ "newagefsg": {
+  "checked": "2026-12-24T14:07:23Z",
+  "domain": "newagefsg.com.sg",
+  "name": "NewAge FSG",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newagefsg.com.sg 200"
+  ],
+  "why": "no icon"
+ },
+ "newagegaia": {
+  "checked": "2026-12-24T14:08:01Z",
+  "name": "NewAge Gaia",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newagegaia.com.sg 200 other",
+   "www.newagegaia.sg 0",
+   "newagegaia.sg 0",
+   "www.newagegaia.com 0",
+   "newagegaia.com 0",
+   "www.newage-gaia.com.sg 0",
+   "newage-gaia.com.sg 0",
+   "www.newage-gaia.sg 0",
+   "newage-gaia.sg 0",
+   "www.newage-gaia.com 0",
+   "newage-gaia.com 0",
+   "www.newage.com.sg 0"
+  ],
+  "why": "no site found"
+ },
  "newbalance": {
   "checked": "2026-12-20T22:58:49Z",
   "name": "New Balance",
@@ -74204,6 +74375,74 @@
   ],
   "why": "store site closed to robots"
  },
+ "newbalancereconsidered": {
+  "checked": "2026-12-24T14:08:06Z",
+  "domain": "newbalancereconsidered.com",
+  "file": "newbalancereconsidered.png",
+  "name": "New Balance Reconsidered",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.newbalancereconsidered.com 200"
+  ]
+ },
+ "newbotanic": {
+  "checked": "2026-12-24T14:08:13Z",
+  "name": "New Botanic",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newbotanic.com 403",
+   "www.new-botanic.com 0",
+   "new-botanic.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "newchic": {
+  "checked": "2026-12-24T14:08:15Z",
+  "name": "Newchic",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newchic.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "newchiccom": {
+  "checked": "2026-12-24T14:08:53Z",
+  "name": "Newchic.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newchic.com 200 other",
+   "www.newchiccom.co.nz 0",
+   "newchiccom.co.nz 0",
+   "www.newchiccom.com 0",
+   "newchiccom.com 0",
+   "www.newchiccom.nz 0",
+   "newchiccom.nz 0",
+   "www.newchic-com.co.nz 0",
+   "newchic-com.co.nz 0",
+   "www.newchic-com.com 0",
+   "newchic-com.com 0",
+   "www.newchic-com.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "newdirectionsaromatics": {
+  "checked": "2026-12-24T14:09:01Z",
+  "name": "New Directions Aromatics",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newdirectionsaromatics.com 403",
+   "www.new-directions-aromatics.com 0",
+   "new-directions-aromatics.com 0",
+   "www.newdirections.com robots"
+  ],
+  "why": "store site refused"
+ },
  "newegg": {
   "checked": "2026-12-22T04:57:36Z",
   "name": "Newegg",
@@ -74213,6 +74452,45 @@
    "www.newegg.com 403"
   ],
   "why": "store site refused"
+ },
+ "neweggbusiness": {
+  "checked": "2026-12-24T14:09:11Z",
+  "domain": "newegg-business.com",
+  "file": "neweggbusiness.png",
+  "name": "Newegg Business",
+  "px": 424,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.neweggbusiness.com 403",
+   "www.newegg-business.com 0",
+   "newegg-business.com 200"
+  ]
+ },
+ "newenergie": {
+  "checked": "2026-12-24T14:09:54Z",
+  "name": "NEW Energie",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newenergie.com 0",
+   "newenergie.com 0",
+   "www.new-energie.com 0",
+   "new-energie.com 0"
+  ],
+  "why": "no site found"
+ },
+ "newentor": {
+  "checked": "2026-12-24T14:09:59Z",
+  "domain": "newentor.com.au",
+  "file": "newentor.ico",
+  "name": "Newentor",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.newentor.com.au 200"
+  ]
  },
  "newera": {
   "checked": "2026-12-21T15:58:00Z",
@@ -74244,6 +74522,137 @@
   "tried": [
    "www.neweracap.com.au 200"
   ]
+ },
+ "neweramalaysia": {
+  "checked": "2026-12-24T14:10:09Z",
+  "name": "New Era Malaysia",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.neweramalaysia.com 200 other",
+   "www.new-era-malaysia.com 0",
+   "new-era-malaysia.com 0",
+   "www.newera.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "newfrogcom": {
+  "checked": "2026-12-24T14:10:49Z",
+  "name": "Newfrog.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newfrog.com 0",
+   "newfrog.com 0",
+   "www.newfrogcom.co.nz 0",
+   "newfrogcom.co.nz 0",
+   "www.newfrogcom.com 0",
+   "newfrogcom.com 0",
+   "www.newfrogcom.nz 0",
+   "newfrogcom.nz 0",
+   "www.newfrog-com.co.nz 0",
+   "newfrog-com.co.nz 0",
+   "www.newfrog-com.com 0",
+   "newfrog-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "newone": {
+  "checked": "2026-12-24T14:10:58Z",
+  "name": "new one",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newone.com 200 other",
+   "www.new-one.com 0",
+   "new-one.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "newper": {
+  "checked": "2026-12-24T14:10:58Z",
+  "name": "\ub274\ud37c\ub9c8\ucf13 (Newper)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "newport": {
+  "checked": "2026-12-24T14:11:00Z",
+  "name": "Newport",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newport.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "newspaperscom": {
+  "checked": "2026-12-24T14:11:08Z",
+  "name": "Newspapers.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.newspapers.com 403",
+   "www.newspaperscom.com 200 other",
+   "www.newspapers-com.com 0",
+   "newspapers-com.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "newyorkpass": {
+  "checked": "2026-12-24T14:11:25Z",
+  "domain": "www.newyork.com.au",
+  "file": "newyorkpass.png",
+  "name": "New York Pass",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.newyorkpass.com.au 0",
+   "newyorkpass.com.au 0",
+   "www.newyorkpass.com robots",
+   "www.new-york-pass.com.au 0",
+   "new-york-pass.com.au 0",
+   "www.new-york-pass.com robots",
+   "www.newyork.com.au 200"
+  ]
+ },
+ "newyorkyankees": {
+  "checked": "2026-12-24T14:11:30Z",
+  "domain": "www.mlb.com",
+  "file": "newyorkyankees.png",
+  "name": "New York Yankees",
+  "px": 173,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.newyorkyankees.com 200"
+  ]
+ },
+ "newzealandnature": {
+  "checked": "2026-12-24T14:11:36Z",
+  "domain": "nature.co.nz",
+  "file": "newzealandnature.png",
+  "name": "New Zealand Nature",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nature.co.nz 0",
+   "nature.co.nz 200"
+  ]
+ },
+ "nexsmart": {
+  "checked": "2026-12-24T14:12:44Z",
+  "name": "Nexsmart",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nexsmart.com 0",
+   "nexsmart.com 0"
+  ],
+  "why": "no site found"
  },
  "next": {
   "checked": "2026-12-22T04:57:39Z",
@@ -74278,6 +74687,42 @@
   ],
   "why": "no icon"
  },
+ "nextory": {
+  "checked": "2026-12-24T14:12:51Z",
+  "domain": "nextory.com",
+  "file": "nextory.png",
+  "name": "Nextory",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nextory.com 200"
+  ]
+ },
+ "nextritionpet": {
+  "checked": "2026-12-24T14:12:54Z",
+  "domain": "www.nextritionpet.com",
+  "file": "nextritionpet.png",
+  "name": "Nextrition Pet",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nextritionpet.com 200"
+  ]
+ },
+ "nfl": {
+  "checked": "2026-12-24T14:12:58Z",
+  "domain": "www.nfl.com",
+  "file": "nfl.png",
+  "name": "NFL+",
+  "px": 2000,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nfl.com 200"
+  ]
+ },
  "nflshop": {
   "checked": "2026-12-21T15:55:29Z",
   "name": "NFL Shop",
@@ -74287,6 +74732,58 @@
    "www.nflshop.com.au 403"
   ],
   "why": "store site answered 403"
+ },
+ "nfstrike": {
+  "checked": "2026-12-24T14:13:03Z",
+  "domain": "www.nfstrike.com",
+  "file": "nfstrike.jpg",
+  "name": "NFStrike",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nfstrike.com 200"
+  ]
+ },
+ "nhbynuritaharith": {
+  "checked": "2026-12-24T14:13:03Z",
+  "name": "NH by Nurita Harith",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "no site found"
+ },
+ "nhcvitamins": {
+  "checked": "2026-12-24T14:13:17Z",
+  "domain": "www.nhc.com",
+  "file": "nhcvitamins.png",
+  "name": "NHC Vitamins",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nhcvitamins.com.sg 0",
+   "nhcvitamins.com.sg 0",
+   "www.nhcvitamins.sg 0",
+   "nhcvitamins.sg 0",
+   "www.nhcvitamins.com 200"
+  ]
+ },
+ "nhhotels": {
+  "checked": "2026-12-24T14:14:21Z",
+  "name": "NH Hotels",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nhhotels.com.au 0",
+   "nhhotels.com.au 0",
+   "www.nhhotels.com 0",
+   "nhhotels.com 0",
+   "www.nh-hotels.com.au 0",
+   "nh-hotels.com.au 0",
+   "www.nh-hotels.com robots"
+  ],
+  "why": "store site refused"
  },
  "nhlshop": {
   "checked": "2026-12-21T15:55:45Z",
@@ -74304,6 +74801,27 @@
   ],
   "why": "store site refused"
  },
+ "nibviacompareclub": {
+  "checked": "2026-12-24T14:14:47Z",
+  "name": "nib via Compare Club",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nibviacompareclub.com.au 0",
+   "nibviacompareclub.com.au 0",
+   "www.nibviacompareclub.com 0",
+   "nibviacompareclub.com 0",
+   "www.nib-via-compare-club.com.au 0",
+   "nib-via-compare-club.com.au 0",
+   "www.nib-via-compare-club.com 0",
+   "nib-via-compare-club.com 0",
+   "www.nibviacompare.com.au 0",
+   "nibviacompare.com.au 0",
+   "www.nibviacompare.com 0",
+   "nibviacompare.com 0"
+  ],
+  "why": "no site found"
+ },
  "niccolohotels": {
   "checked": "2026-12-20T22:03:52Z",
   "domain": "www.niccolohotels.com",
@@ -74311,6 +74829,28 @@
   "name": "Niccolo Hotels",
   "rule": 2,
   "status": "ok"
+ },
+ "nicebeauty": {
+  "checked": "2026-12-24T14:14:57Z",
+  "domain": "nicebeauty.com",
+  "file": "nicebeauty.png",
+  "name": "Nicebeauty",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nicebeauty.com 200"
+  ]
+ },
+ "nicegoods": {
+  "checked": "2026-12-24T14:14:59Z",
+  "name": "nicegoods \u751f\u6d3b\u597d\u6771\u897f",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nicegoods.com 200 other"
+  ],
+  "why": "no site found"
  },
  "nichebeauty": {
   "checked": "2026-12-22T04:57:53Z",
@@ -74326,6 +74866,52 @@
    "www.niche-beauty.com 200"
   ]
  },
+ "nichii": {
+  "checked": "2026-12-24T14:15:05Z",
+  "domain": "nichii.com",
+  "file": "nichii.png",
+  "name": "nichii",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nichii.com 200"
+  ]
+ },
+ "nicokick": {
+  "checked": "2026-12-24T14:15:10Z",
+  "domain": "nicokick.com",
+  "file": "nicokick.ico",
+  "name": "Nicokick",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nicokick.com 200"
+  ]
+ },
+ "nighslee": {
+  "checked": "2026-12-24T14:15:14Z",
+  "name": "Nighslee",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nighslee.com 0",
+   "nighslee.com 0"
+  ],
+  "why": "no site found"
+ },
+ "nightlark": {
+  "checked": "2026-12-24T14:15:18Z",
+  "domain": "www.nightlark.com",
+  "file": "nightlark.svg",
+  "name": "Night Lark",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nightlark.com 200"
+  ]
+ },
  "nike": {
   "checked": "2026-12-21T04:13:33Z",
   "domain": "www.nike.com",
@@ -74336,6 +74922,69 @@
   "status": "ok",
   "tried": [
    "www.nike.co.nz 200"
+  ]
+ },
+ "nikemy": {
+  "checked": "2026-12-24T14:15:27Z",
+  "name": "Nike MY",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nikemy.com 0",
+   "nikemy.com 0",
+   "www.nike-my.com 0",
+   "nike-my.com 0"
+  ],
+  "why": "no site found"
+ },
+ "nikesg": {
+  "checked": "2026-12-24T14:16:14Z",
+  "domain": "www.nike.com",
+  "file": "nikesg.png",
+  "name": "Nike SG",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nike.com.sg 0",
+   "nike.com.sg 0",
+   "www.nike.sg 0",
+   "nike.sg 0",
+   "www.nike.com 200"
+  ]
+ },
+ "nikon": {
+  "checked": "2026-12-24T14:16:20Z",
+  "name": "Nikon",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nikon.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "nililotan": {
+  "checked": "2026-12-24T14:16:24Z",
+  "domain": "www.nililotan.com",
+  "file": "nililotan.jpg",
+  "name": "Nili Lotan",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nililotan.com 200"
+  ]
+ },
+ "ninashoes": {
+  "checked": "2026-12-24T14:16:29Z",
+  "domain": "ninashoes.com",
+  "file": "ninashoes.png",
+  "name": "Nina Shoes",
+  "px": 112,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ninashoes.com 200"
   ]
  },
  "ninewest": {
@@ -74351,6 +75000,238 @@
    "ninewest.co.nz 0",
    "www.ninewest.com 200"
   ]
+ },
+ "ninewickerave": {
+  "checked": "2026-12-24T14:17:17Z",
+  "name": "Nine Wicker Ave",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ninewickerave.com.sg 0",
+   "ninewickerave.com.sg 0",
+   "www.ninewickerave.sg 0",
+   "ninewickerave.sg 0",
+   "www.ninewickerave.com 0",
+   "ninewickerave.com 0",
+   "www.nine-wicker-ave.com.sg 0",
+   "nine-wicker-ave.com.sg 0",
+   "www.nine-wicker-ave.sg 0",
+   "nine-wicker-ave.sg 0",
+   "www.nine-wicker-ave.com 0",
+   "nine-wicker-ave.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ninhao": {
+  "checked": "2026-12-24T14:18:01Z",
+  "name": "Nin Hao \u60a8\u597d\u98a8\u683c\u9078\u7269",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ninhao.com 0",
+   "ninhao.com 0",
+   "www.nin-hao.com 0",
+   "nin-hao.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ninjakitchen": {
+  "checked": "2026-12-24T14:18:40Z",
+  "name": "Ninja Kitchen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ninjakitchen.co.nz 200 other",
+   "www.ninjakitchen.com 200 other",
+   "www.ninjakitchen.nz 0",
+   "ninjakitchen.nz 0",
+   "www.ninja-kitchen.co.nz 0",
+   "ninja-kitchen.co.nz 0",
+   "www.ninja-kitchen.com 0",
+   "ninja-kitchen.com 0",
+   "www.ninja-kitchen.nz 0",
+   "ninja-kitchen.nz 0",
+   "www.ninja.co.nz 200 other",
+   "www.ninja.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ninjashark": {
+  "checked": "2026-12-24T14:18:47Z",
+  "domain": "ninjashark.com.au",
+  "file": "ninjashark.png",
+  "name": "Ninja Shark",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ninjashark.com 200"
+  ]
+ },
+ "ninjawifi": {
+  "checked": "2026-12-24T14:19:18Z",
+  "domain": "ninja.com.au",
+  "file": "ninjawifi.ico",
+  "name": "Ninja Wifi",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ninjawifi.com.au 0",
+   "ninjawifi.com.au 0",
+   "www.ninjawifi.com 403",
+   "www.ninja-wifi.com.au 0",
+   "ninja-wifi.com.au 0",
+   "www.ninja-wifi.com 0",
+   "ninja-wifi.com 0",
+   "www.ninja.com.au 200"
+  ]
+ },
+ "ninonana": {
+  "checked": "2026-12-24T14:19:35Z",
+  "domain": "ninonana.com",
+  "file": "ninonana.png",
+  "name": "Nino Nana",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ninonana.com.sg 0",
+   "ninonana.com.sg 0",
+   "www.ninonana.sg 0",
+   "ninonana.sg 0",
+   "www.ninonana.com 0",
+   "ninonana.com 200"
+  ]
+ },
+ "nissahijab": {
+  "checked": "2026-12-24T14:19:40Z",
+  "domain": "nissahijab.com",
+  "file": "nissahijab.png",
+  "name": "Nissa Hijab",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nissahijab.com 200"
+  ]
+ },
+ "nitacosmetics": {
+  "checked": "2026-12-24T14:19:45Z",
+  "domain": "nitacosmetics.com",
+  "file": "nitacosmetics.png",
+  "name": "Nita Cosmetics",
+  "px": 95,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nitacosmetics.com 200"
+  ]
+ },
+ "nitradoww": {
+  "checked": "2026-12-24T14:20:00Z",
+  "domain": "server.nitrado.net:443",
+  "file": "nitradoww.png",
+  "name": "Nitrado WW",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nitradoww.com 0",
+   "nitradoww.com 0",
+   "www.nitrado-ww.com 0",
+   "nitrado-ww.com 0",
+   "www.nitrado.com 200"
+  ]
+ },
+ "niuniu": {
+  "checked": "2026-12-24T14:20:07Z",
+  "name": "NIUNIU \u8863\u6ae5",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.niuniu.com 0",
+   "niuniu.com 0"
+  ],
+  "why": "no site found"
+ },
+ "niupipo": {
+  "checked": "2026-12-24T14:20:12Z",
+  "domain": "niupipo.com",
+  "file": "niupipo.jpg",
+  "name": "Niupipo",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.niupipo.com 200"
+  ]
+ },
+ "nividas": {
+  "checked": "2026-12-24T14:20:16Z",
+  "domain": "www.nividas.com",
+  "file": "nividas.png",
+  "name": "Nividas",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nividas.com 200"
+  ]
+ },
+ "nivocase": {
+  "checked": "2026-12-24T14:20:25Z",
+  "domain": "www.nivocase.com",
+  "file": "nivocase.png",
+  "name": "NIVOCASE",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nivocase.com 200"
+  ]
+ },
+ "nixon": {
+  "checked": "2026-12-24T14:20:29Z",
+  "domain": "www.nixon.com",
+  "file": "nixon.png",
+  "name": "Nixon",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.nixon.com 200"
+  ]
+ },
+ "nnefurniture": {
+  "checked": "2026-12-24T14:20:39Z",
+  "domain": "www.nneliving.com.au",
+  "name": "NNE Furniture",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nnefurniture.com.au 0",
+   "nnefurniture.com.au 0",
+   "www.nnefurniture.com 200"
+  ],
+  "why": "no icon"
+ },
+ "nntuniforms": {
+  "checked": "2026-12-24T14:20:57Z",
+  "name": "NNT Uniforms",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.nntuniforms.com.au 0",
+   "nntuniforms.com.au 0",
+   "www.nntuniforms.com 0",
+   "nntuniforms.com 0",
+   "www.nnt-uniforms.com.au 0",
+   "nnt-uniforms.com.au 0",
+   "www.nnt-uniforms.com 0",
+   "nnt-uniforms.com 0"
+  ],
+  "why": "no site found"
  },
  "no7beauty": {
   "checked": "2026-12-22T04:57:59Z",
