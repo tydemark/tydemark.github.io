@@ -312,7 +312,7 @@
    "value": 20.0
   },
   "category": "Travel",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
@@ -350,7 +350,7 @@
      "label": "Hotels",
      "rate": {
       "unit": "%",
-      "value": 4.0
+      "value": 7.0
      },
      "standard": {
       "unit": "%",
@@ -363,10 +363,10 @@
     "value": 20.0
    }
   },
-  "current_since": "2026-12-24T21:20:08Z",
+  "current_since": "2026-12-25T18:10:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-25T11:20:01Z",
+  "last_checked": "2026-12-25T18:10:56Z",
   "last_status": "ok",
   "name": "Agoda",
   "no_rate_count": 0
@@ -3155,7 +3155,7 @@
   "current_since": "2026-12-21T14:22:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T17:12:27Z",
+  "last_checked": "2026-12-25T17:49:33Z",
   "last_status": "ok",
   "name": "Duitgini",
   "no_rate_count": 0
@@ -3179,10 +3179,11 @@
   "current_since": "2026-12-21T14:23:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T17:13:11Z",
+  "last_checked": "2026-12-25T17:51:31Z",
   "last_status": "no_rate",
   "name": "Stores Malaysia - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-24T17:51:31Z"
  },
  "dusit-hotels": {
   "first_seen": "2026-12-21T03:39:43Z",
@@ -3409,7 +3410,7 @@
   "current_since": "2026-12-21T14:28:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T17:13:54Z",
+  "last_checked": "2026-12-25T17:53:29Z",
   "last_status": "ok",
   "name": "Emergent",
   "no_rate_count": 0,
@@ -3487,7 +3488,7 @@
   "current_since": "2026-12-21T14:28:53Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T17:14:37Z",
+  "last_checked": "2026-12-25T17:55:24Z",
   "last_status": "ok",
   "name": "END. Clothing",
   "no_rate_count": 0
@@ -3519,7 +3520,7 @@
   "current_since": "2026-12-21T14:30:11Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T17:15:19Z",
+  "last_checked": "2026-12-25T17:57:21Z",
   "last_status": "ok",
   "name": "Enjoy Travel",
   "no_rate_count": 0
@@ -3583,7 +3584,7 @@
   "current_since": "2026-12-21T14:34:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T17:16:02Z",
+  "last_checked": "2026-12-25T17:59:17Z",
   "last_status": "ok",
   "name": "Etihad Airways",
   "no_rate_count": 0
@@ -3607,7 +3608,7 @@
   "current_since": "2026-12-21T14:34:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T17:16:45Z",
+  "last_checked": "2026-12-25T18:01:13Z",
   "last_status": "ok",
   "name": "ETravelSim",
   "no_rate_count": 0
@@ -3663,7 +3664,7 @@
   "current_since": "2026-12-21T14:37:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T17:17:28Z",
+  "last_checked": "2026-12-25T18:03:10Z",
   "last_status": "ok",
   "name": "EVT Stays",
   "no_rate_count": 0
@@ -3751,7 +3752,7 @@
   "current_since": "2026-12-21T14:39:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T17:18:10Z",
+  "last_checked": "2026-12-25T18:05:07Z",
   "last_status": "ok",
   "name": "Experian",
   "no_rate_count": 0
@@ -3819,7 +3820,7 @@
   "current_since": "2026-12-21T14:41:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T17:18:54Z",
+  "last_checked": "2026-12-25T18:07:03Z",
   "last_status": "ok",
   "name": "Fabrique",
   "no_rate_count": 0
@@ -4178,7 +4179,7 @@
   "current_since": "2026-12-22T17:04:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-25T11:21:33Z",
+  "last_checked": "2026-12-25T18:12:53Z",
   "last_status": "ok",
   "name": "foodpanda",
   "no_rate_count": 0,
@@ -9600,7 +9601,7 @@
   "current_since": "2026-12-21T17:07:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-25T11:19:16Z",
+  "last_checked": "2026-12-25T18:08:59Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
