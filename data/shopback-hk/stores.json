@@ -4598,19 +4598,19 @@
    "value": 23.0
   },
   "category": "化妝品",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 22.0
+    "value": 13.0
    },
    "tiers": [
     {
      "label": "特定產品 (請到下方連結查看)",
      "rate": {
       "unit": "%",
-      "value": 22.0
+      "value": 13.0
      },
      "standard": {
       "unit": "%",
@@ -4621,7 +4621,7 @@
      "label": "全部商品",
      "rate": {
       "unit": "%",
-      "value": 12.0
+      "value": 3.0
      },
      "standard": {
       "unit": "%",
@@ -4630,10 +4630,10 @@
     }
    ]
   },
-  "current_since": "2026-12-23T18:02:27Z",
+  "current_since": "2026-12-25T21:10:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T14:31:04Z",
+  "last_checked": "2026-12-25T21:10:00Z",
   "last_status": "ok",
   "name": "Jo Malone London",
   "no_rate_count": 0
@@ -5501,18 +5501,18 @@
    "value": 10.0
   },
   "category": "時尚服飾",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.0
+    "value": 2.5
    }
   },
-  "current_since": "2026-12-23T18:07:29Z",
+  "current_since": "2026-12-25T21:15:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T14:31:43Z",
+  "last_checked": "2026-12-25T21:15:02Z",
   "last_status": "ok",
   "name": "Love Bonito",
   "no_rate_count": 0
@@ -6457,7 +6457,7 @@
   "current_since": "2026-12-23T17:21:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T14:29:06Z",
+  "last_checked": "2026-12-25T20:54:54Z",
   "last_status": "ok",
   "name": "NordVPN",
   "no_rate_count": 0
@@ -7201,7 +7201,7 @@
   "current_since": "2026-12-24T14:14:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T14:30:25Z",
+  "last_checked": "2026-12-25T21:04:58Z",
   "last_status": "ok",
   "name": "Pricerite 實惠",
   "no_rate_count": 0
@@ -7956,7 +7956,7 @@
    "value": 11.0
   },
   "category": "時尚服飾",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
@@ -7964,17 +7964,6 @@
     "value": 10.0
    },
    "tiers": [
-    {
-     "label": "全部商品 (部分商品除外)",
-     "rate": {
-      "unit": "%",
-      "value": 10.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 3.0
-     }
-    },
     {
      "label": "Jacquemus, Vivienne Westwood (RTW), Mulberry, Bottega Veneta, Chloe 產品",
      "rate": {
@@ -7987,22 +7976,33 @@
      }
     },
     {
-     "label": "聖誕倒數月曆",
+     "label": "Jellycat",
      "rate": {
       "unit": "%",
-      "value": 9.0
+      "value": 6.0
      },
      "standard": {
       "unit": "%",
-      "value": 0.0
+      "value": 6.0
+     }
+    },
+    {
+     "label": "全部商品 (部分商品除外)",
+     "rate": {
+      "unit": "%",
+      "value": 3.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.0
      }
     }
    ]
   },
-  "current_since": "2026-12-23T17:24:17Z",
+  "current_since": "2026-12-25T20:59:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T14:29:46Z",
+  "last_checked": "2026-12-25T20:59:56Z",
   "last_status": "ok",
   "name": "Selfridges",
   "no_rate_count": 0
