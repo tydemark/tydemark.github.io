@@ -110300,6 +110300,52 @@
    "www.underpar.com 200"
   ]
  },
+ "understatement": {
+  "checked": "2026-12-25T21:43:31Z",
+  "name": "Understatement",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.understatement.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "understatementunderwear": {
+  "checked": "2026-12-25T21:43:38Z",
+  "domain": "www.shopunderstatement.com",
+  "file": "understatementunderwear.png",
+  "name": "Understatement Underwear",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.understatementunderwear.com 200"
+  ]
+ },
+ "undiemeister": {
+  "checked": "2026-12-25T21:43:43Z",
+  "domain": "undiemeister.com",
+  "file": "undiemeister.png",
+  "name": "Undiemeister",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.undiemeister.com 200"
+  ]
+ },
+ "uneoliveenprovence": {
+  "checked": "2026-12-25T21:43:49Z",
+  "domain": "www.uneoliveenprovence.com",
+  "file": "uneoliveenprovence.ico",
+  "name": "Une Olive en Provence",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.uneoliveenprovence.com 200"
+  ]
+ },
  "unepiece": {
   "checked": "2026-12-21T06:10:15Z",
   "domain": "unepiece.com",
@@ -110338,6 +110384,44 @@
   ],
   "why": "no site found"
  },
+ "unihertz": {
+  "checked": "2026-12-25T21:43:52Z",
+  "domain": "www.unihertz.com",
+  "file": "unihertz.png",
+  "name": "Unihertz",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.unihertz.com 200"
+  ]
+ },
+ "uniko": {
+  "checked": "2026-12-25T21:44:03Z",
+  "name": "Uniko",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.uniko.com.sg 0",
+   "uniko.com.sg 0",
+   "www.uniko.sg 0",
+   "uniko.sg 0",
+   "www.uniko.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "unineed": {
+  "checked": "2026-12-25T21:44:09Z",
+  "domain": "www.unineed.com",
+  "file": "unineed.png",
+  "name": "Unineed",
+  "px": 352,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.unineed.com 200"
+  ]
+ },
  "unionbay": {
   "checked": "2026-12-21T20:52:51Z",
   "domain": "www.unionbay.com",
@@ -110368,6 +110452,119 @@
    "uniquevintage.com 200"
   ]
  },
+ "unitedshades": {
+  "checked": "2026-12-25T21:44:52Z",
+  "name": "United Shades",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.unitedshades.com 0",
+   "unitedshades.com 0",
+   "www.united-shades.com 200 other",
+   "www.united.com 0",
+   "united.com 0"
+  ],
+  "why": "no site found"
+ },
+ "unitedvacations": {
+  "checked": "2026-12-25T21:46:05Z",
+  "name": "United Vacations",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.unitedvacations.com 0",
+   "unitedvacations.com robots",
+   "www.united-vacations.com 0",
+   "united-vacations.com 0",
+   "www.united.com 0",
+   "united.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "uniteedesigning": {
+  "checked": "2026-12-25T21:46:20Z",
+  "name": "UNITEE Designing",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.uniteedesigning.com 0",
+   "uniteedesigning.com 0",
+   "www.unitee-designing.com 0",
+   "unitee-designing.com 0",
+   "www.unitee.com 0",
+   "unitee.com 0"
+  ],
+  "why": "no site found"
+ },
+ "unitravel": {
+  "checked": "2026-12-25T21:46:20Z",
+  "name": "\u65c5\u5929\u4e0b (Uni travel)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "universalstandard": {
+  "checked": "2026-12-25T21:46:24Z",
+  "domain": "www.universalstandard.com",
+  "file": "universalstandard.jpg",
+  "name": "Universal Standard",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.universalstandard.com 200"
+  ]
+ },
+ "universegaminglogic": {
+  "checked": "2026-12-25T21:46:27Z",
+  "domain": "www.universegaminglogic.com",
+  "name": "Universe Gaming Logic",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.universegaminglogic.com 200"
+  ],
+  "why": "no icon"
+ },
+ "unix": {
+  "checked": "2026-12-25T21:46:36Z",
+  "domain": "www.unix.sg",
+  "file": "unix.png",
+  "name": "Unix",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.unix.com.sg 0",
+   "unix.com.sg 0",
+   "www.unix.sg 200"
+  ]
+ },
+ "unlimitedbiking": {
+  "checked": "2026-12-25T21:46:39Z",
+  "domain": "www.unlimitedbiking.com",
+  "file": "unlimitedbiking.png",
+  "name": "Unlimited Biking",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.unlimitedbiking.com 200"
+  ]
+ },
+ "unsprung": {
+  "checked": "2026-12-25T21:46:42Z",
+  "domain": "www.unsprung.com.sg",
+  "file": "unsprung.jpg",
+  "name": "Unsprung",
+  "px": 228,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.unsprung.com.sg 200"
+  ]
+ },
  "untilgone": {
   "checked": "2026-12-22T14:58:51Z",
   "domain": "untilgone.com",
@@ -110394,6 +110591,32 @@
    "www.untouchedworld.com 200"
   ]
  },
+ "untuckit": {
+  "checked": "2026-12-25T21:46:47Z",
+  "domain": "www.untuckit.com",
+  "file": "untuckit.png",
+  "name": "UNTUCKit",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.untuckit.com 200"
+  ]
+ },
+ "uperabotgallery": {
+  "checked": "2026-12-25T21:47:00Z",
+  "name": "Uperabot Gallery",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.uperabotgallery.com 0",
+   "uperabotgallery.com 0",
+   "www.uperabot-gallery.com 0",
+   "uperabot-gallery.com 0",
+   "www.uperabot.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "uperfect": {
   "checked": "2026-12-22T14:59:01Z",
   "domain": "uperfect.com",
@@ -110408,6 +110631,39 @@
    "www.uperfect.com 200"
   ]
  },
+ "upforward": {
+  "checked": "2026-12-25T21:47:02Z",
+  "name": "UPFORWARD",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.upforward.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "upgradknowledgehut": {
+  "checked": "2026-12-25T21:47:35Z",
+  "domain": "www.upgrad.com",
+  "file": "upgradknowledgehut.ico",
+  "name": "Upgrad Knowledgehut",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.upgradknowledgehut.co.nz 0",
+   "upgradknowledgehut.co.nz 0",
+   "www.upgradknowledgehut.com 0",
+   "upgradknowledgehut.com 0",
+   "www.upgradknowledgehut.nz 0",
+   "upgradknowledgehut.nz 0",
+   "www.upgrad-knowledgehut.co.nz 0",
+   "upgrad-knowledgehut.co.nz 0",
+   "www.upgrad-knowledgehut.com 0",
+   "upgrad-knowledgehut.com 0",
+   "www.upgrad-knowledgehut.nz 0",
+   "upgrad-knowledgehut.nz 0"
+  ]
+ },
  "uppababy": {
   "checked": "2026-12-21T17:05:05Z",
   "domain": "uppababy.com.au",
@@ -110419,6 +110675,135 @@
   ],
   "why": "no icon"
  },
+ "uppercutse": {
+  "checked": "2026-12-25T21:47:45Z",
+  "name": "Uppercut.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.uppercutse.com 0",
+   "uppercutse.com 0",
+   "www.uppercut-se.com 0",
+   "uppercut-se.com 0",
+   "www.uppercut.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "upsizedcashback": {
+  "checked": "2026-12-25T21:48:08Z",
+  "name": "Upsized Cashback",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.upsizedcashback.com.au 0",
+   "upsizedcashback.com.au 0",
+   "www.upsizedcashback.com 0",
+   "upsizedcashback.com 0",
+   "www.upsized-cashback.com.au 0",
+   "upsized-cashback.com.au 0",
+   "www.upsized-cashback.com 0",
+   "upsized-cashback.com 0",
+   "www.upsized.com.au 0",
+   "upsized.com.au 0",
+   "www.upsized.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "upwork": {
+  "checked": "2026-12-25T21:48:11Z",
+  "name": "Upwork",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.upwork.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "urbanears": {
+  "checked": "2026-12-25T21:48:14Z",
+  "domain": "www.urbanears.com",
+  "file": "urbanears.ico",
+  "name": "Urbanears",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.urbanears.com 200"
+  ]
+ },
+ "urbankari": {
+  "checked": "2026-12-25T21:49:25Z",
+  "name": "URBAN KARI",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.urbankari.com.sg 0",
+   "urbankari.com.sg 0",
+   "www.urbankari.sg 0",
+   "urbankari.sg 0",
+   "www.urbankari.com 0",
+   "urbankari.com 0",
+   "www.urban-kari.com.sg 0",
+   "urban-kari.com.sg 0",
+   "www.urban-kari.sg 0",
+   "urban-kari.sg 0",
+   "www.urban-kari.com 0",
+   "urban-kari.com 0"
+  ],
+  "why": "no site found"
+ },
+ "urbanmood": {
+  "checked": "2026-12-25T21:49:34Z",
+  "domain": "urbanmood.sg",
+  "file": "urbanmood.jpg",
+  "name": "Urban Mood",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.urbanmood.com.sg 0",
+   "urbanmood.com.sg 0",
+   "www.urbanmood.sg 200"
+  ]
+ },
+ "urbanoutfitters": {
+  "checked": "2026-12-25T21:50:29Z",
+  "name": "Urban Outfitters",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.urbanoutfitters.com robots",
+   "www.urban-outfitters.com 0",
+   "urban-outfitters.com 0",
+   "www.urban.com 0",
+   "urban.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "urbansales": {
+  "checked": "2026-12-25T21:50:33Z",
+  "domain": "www.urbansales.co.nz",
+  "file": "urbansales.png",
+  "name": "Urban Sales",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.urbansales.co.nz 200"
+  ]
+ },
+ "urbanskinrx": {
+  "checked": "2026-12-25T21:50:38Z",
+  "domain": "urbanskinrx.com",
+  "file": "urbanskinrx.png",
+  "name": "Urban Skin Rx",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.urbanskinrx.com 200"
+  ]
+ },
  "urbanstar": {
   "checked": "2026-12-22T14:59:06Z",
   "name": "URBANSTAR",
@@ -110427,6 +110812,82 @@
   "tried": [
    "www.urbanstar.com 0",
    "urbanstar.com 0"
+  ],
+  "why": "no site found"
+ },
+ "urbanstems": {
+  "checked": "2026-12-25T21:50:43Z",
+  "domain": "urbanstems.com",
+  "file": "urbanstems.png",
+  "name": "UrbanStems",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.urbanstems.com 200"
+  ]
+ },
+ "urbanwarriorstore": {
+  "checked": "2026-12-25T21:51:08Z",
+  "name": "Urban Warrior Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.urbanwarrior.com 200 other",
+   "www.urban-warrior.com 0",
+   "urban-warrior.com 0",
+   "www.urban.com 0",
+   "urban.com 0"
+  ],
+  "why": "no site found"
+ },
+ "uretse": {
+  "checked": "2026-12-25T21:51:16Z",
+  "name": "Uret.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.uretse.com 0",
+   "uretse.com 0",
+   "www.uret-se.com 0",
+   "uret-se.com 0"
+  ],
+  "why": "no site found"
+ },
+ "urlaubsguru": {
+  "checked": "2026-12-25T21:51:21Z",
+  "name": "Urlaubsguru",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.urlaubsguru.com 0",
+   "urlaubsguru.com 0"
+  ],
+  "why": "no site found"
+ },
+ "urmart": {
+  "checked": "2026-12-25T21:51:28Z",
+  "domain": "urmart.com",
+  "file": "urmart.ico",
+  "name": "Urmart",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.urmart.com 200"
+  ]
+ },
+ "urpenn": {
+  "checked": "2026-12-25T21:51:39Z",
+  "name": "Ur&Penn",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.urandpenn.com 0",
+   "urandpenn.com 0",
+   "www.ur-and-penn.com 0",
+   "ur-and-penn.com 0",
+   "www.urand.com 200 other"
   ],
   "why": "no site found"
  },
@@ -110443,6 +110904,172 @@
    "www.ursime.com 200"
   ]
  },
+ "usaloveshoppe": {
+  "checked": "2026-12-25T21:51:44Z",
+  "domain": "usaloveshoppe.com",
+  "file": "usaloveshoppe.png",
+  "name": "USA Loveshoppe",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.usaloveshoppe.com 200"
+  ]
+ },
+ "uschess": {
+  "checked": "2026-12-25T21:51:50Z",
+  "domain": "new.uschess.org",
+  "file": "uschess.png",
+  "name": "US Chess",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.uschess.com 200"
+  ]
+ },
+ "uschessfederationsales": {
+  "checked": "2026-12-25T21:52:03Z",
+  "name": "US Chess Federation Sales",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.uschessfederationsales.com 0",
+   "uschessfederationsales.com 0",
+   "www.us-chess-federation-sales.com 0",
+   "us-chess-federation-sales.com 0",
+   "www.uschessfederation.com 0",
+   "uschessfederation.com 0"
+  ],
+  "why": "no site found"
+ },
+ "uschesssales": {
+  "checked": "2026-12-25T21:52:07Z",
+  "domain": "www.uscfsales.com",
+  "file": "uschesssales.png",
+  "name": "US Chess Sales",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.uschesssales.com 200"
+  ]
+ },
+ "usclinicals": {
+  "checked": "2026-12-25T21:53:36Z",
+  "domain": "www.us-clinicals.com",
+  "file": "usclinicals.png",
+  "name": "US Clinicals",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.usclinicals.com.sg 0",
+   "usclinicals.com.sg 0",
+   "www.usclinicals.sg 0",
+   "usclinicals.sg 0",
+   "www.usclinicals.com 0",
+   "usclinicals.com 0",
+   "www.us-clinicals.com.sg 0",
+   "us-clinicals.com.sg 0",
+   "www.us-clinicals.sg 0",
+   "us-clinicals.sg 0",
+   "www.us-clinicals.com 200"
+  ]
+ },
+ "ushotelscomus": {
+  "checked": "2026-12-25T21:53:36Z",
+  "name": "\ud638\ud154\uc2a4\ub2f7\ucef4 US (Hotels.com US)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "usimsa": {
+  "checked": "2026-12-25T21:53:36Z",
+  "name": "\uc720\uc2ec\uc0ac (Usimsa)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "uspoloassn": {
+  "checked": "2026-12-25T21:53:41Z",
+  "domain": "uspoloassn.com",
+  "file": "uspoloassn.png",
+  "name": "U.S. Polo Assn.",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.uspoloassn.com 200"
+  ]
+ },
+ "uspoloassociation": {
+  "checked": "2026-12-25T21:54:25Z",
+  "name": "US Polo Association",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.uspoloassociation.com 0",
+   "uspoloassociation.com 0",
+   "www.us-polo-association.com 0",
+   "us-polo-association.com 0",
+   "www.uspolo.com 0",
+   "uspolo.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ustorephilippines": {
+  "checked": "2026-12-25T21:54:37Z",
+  "domain": "www.ustore.com",
+  "name": "Ustore Philippines",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ustorephilippines.com 0",
+   "ustorephilippines.com 0",
+   "www.ustore-philippines.com 0",
+   "ustore-philippines.com 0",
+   "www.ustore.com 200"
+  ],
+  "why": "no icon"
+ },
+ "utrechtartsupplies": {
+  "checked": "2026-12-25T21:55:19Z",
+  "name": "Utrecht Art Supplies",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.utrechtartsupplies.com 0",
+   "utrechtartsupplies.com 0",
+   "www.utrecht-art-supplies.com 0",
+   "utrecht-art-supplies.com 0",
+   "www.utrechtart.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "vacationsbymarriott": {
+  "checked": "2026-12-25T21:55:23Z",
+  "name": "Vacations by Marriott",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.vacations.com 0",
+   "vacations.com 0"
+  ],
+  "why": "no site found"
+ },
+ "vagamo": {
+  "checked": "2026-12-25T21:55:25Z",
+  "name": "Vagamo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.vagamo.com 403"
+  ],
+  "why": "store site refused"
+ },
  "vaio": {
   "checked": "2026-12-21T20:52:57Z",
   "domain": "vaio.com",
@@ -110455,6 +111082,44 @@
    "www.vaio.com 200"
   ]
  },
+ "vajper": {
+  "checked": "2026-12-25T21:55:31Z",
+  "domain": "vajper.com",
+  "file": "vajper.png",
+  "name": "Vajper",
+  "px": 170,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.vajper.com 200"
+  ]
+ },
+ "valascarves": {
+  "checked": "2026-12-25T21:55:37Z",
+  "name": "Vala Scarves",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.valascarves.com 200 other",
+   "www.vala-scarves.com 0",
+   "vala-scarves.com 0"
+  ],
+  "why": "no site found"
+ },
+ "valascarveskb": {
+  "checked": "2026-12-25T21:55:47Z",
+  "name": "Vala Scarves KB",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.valascarveskb.com 0",
+   "valascarveskb.com 200 other",
+   "www.vala-scarves-kb.com 0",
+   "vala-scarves-kb.com 0",
+   "www.valascarves.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "valerion": {
   "checked": "2026-12-22T07:14:57Z",
   "domain": "www.valerion.com",
@@ -110465,6 +111130,125 @@
   "status": "ok",
   "tried": [
    "www.valerion.com 200"
+  ]
+ },
+ "vallesy": {
+  "checked": "2026-12-25T21:55:51Z",
+  "name": "Vallesy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.vallesy.com 0",
+   "vallesy.com 0"
+  ],
+  "why": "no site found"
+ },
+ "valleyfoodstorage": {
+  "checked": "2026-12-25T21:55:56Z",
+  "domain": "valleyfoodstorage.com",
+  "file": "valleyfoodstorage.png",
+  "name": "Valley Food Storage",
+  "px": 94,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.valleyfoodstorage.com 200"
+  ]
+ },
+ "valmano": {
+  "checked": "2026-12-25T21:55:57Z",
+  "name": "VALMANO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.valmano.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "valmont": {
+  "checked": "2026-12-25T21:56:01Z",
+  "domain": "www.valmont.com",
+  "file": "valmont.ico",
+  "name": "Valmont",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.valmont.com 200"
+  ]
+ },
+ "valoresthetics": {
+  "checked": "2026-12-25T21:56:12Z",
+  "domain": "www.valorep.com",
+  "file": "valoresthetics.webp",
+  "name": "Valor Esthetics",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.valoresthetics.com 403",
+   "www.valor-esthetics.com 200 other",
+   "www.valor.com 200"
+  ]
+ },
+ "valostore": {
+  "checked": "2026-12-25T21:56:18Z",
+  "domain": "www.valostore.com",
+  "file": "valostore.png",
+  "name": "Valostore",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.valostore.com 200"
+  ]
+ },
+ "vamo": {
+  "checked": "2026-12-25T21:56:21Z",
+  "name": "Vamo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.vamo.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "vancaro": {
+  "checked": "2026-12-25T21:56:27Z",
+  "domain": "www.vancaro.com",
+  "file": "vancaro.ico",
+  "name": "Vancaro",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.vancaro.com 200"
+  ]
+ },
+ "vandringsstavarspecialistense": {
+  "checked": "2026-12-25T21:56:39Z",
+  "name": "Vandringsstavar-specialisten.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.vandringsstavarspecialistense.com 0",
+   "vandringsstavarspecialistense.com 0",
+   "www.vandringsstavar-specialisten-se.com 0",
+   "vandringsstavar-specialisten-se.com 0",
+   "www.vandringsstavarspecialisten.com 0",
+   "vandringsstavarspecialisten.com 0"
+  ],
+  "why": "no site found"
+ },
+ "vangraaf": {
+  "checked": "2026-12-25T21:56:47Z",
+  "domain": "www.vangraaf.com",
+  "file": "vangraaf.png",
+  "name": "VAN GRAAF",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.vangraaf.com 200"
   ]
  },
  "vanheusen": {
@@ -110486,6 +111270,41 @@
   ],
   "why": "store site refused"
  },
+ "vanicream": {
+  "checked": "2026-12-25T21:56:51Z",
+  "domain": "www.vanicream.com",
+  "file": "vanicream.png",
+  "name": "Vanicream \u8587\u9713\u808c\u672c",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.vanicream.com 200"
+  ]
+ },
+ "vanmoof": {
+  "checked": "2026-12-25T21:56:55Z",
+  "domain": "www.vanmoof.com",
+  "name": "VanMoof",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.vanmoof.com 200"
+  ],
+  "why": "no icon"
+ },
+ "vannabelt": {
+  "checked": "2026-12-25T21:56:58Z",
+  "domain": "www.vannabelt.com",
+  "file": "vannabelt.png",
+  "name": "Vanna Belt",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.vannabelt.com 200"
+  ]
+ },
  "vans": {
   "checked": "2026-12-20T13:06:00Z",
   "domain": "www.vans.co.nz",
@@ -110493,6 +111312,87 @@
   "name": "Vans",
   "px": 64,
   "status": "ok"
+ },
+ "vapesourcing": {
+  "checked": "2026-12-25T21:57:08Z",
+  "domain": "vapesourcing.com",
+  "file": "vapesourcing.ico",
+  "name": "VapeSourcing",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.vapesourcing.co.nz 0",
+   "vapesourcing.co.nz 0",
+   "www.vapesourcing.com 200"
+  ]
+ },
+ "variadesign": {
+  "checked": "2026-12-25T21:57:12Z",
+  "domain": "variadesignbuild.com",
+  "file": "variadesign.webp",
+  "name": "Varia Design",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.variadesign.com 200"
+  ]
+ },
+ "variante": {
+  "checked": "2026-12-25T21:57:27Z",
+  "domain": "variant.com",
+  "file": "variante.svg",
+  "name": "V A R I A N T E",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.variante.com 0",
+   "variante.com 0",
+   "www.v-a-r-i-a-n-t-e.com 0",
+   "v-a-r-i-a-n-t-e.com 0",
+   "www.variant.com 200"
+  ]
+ },
+ "varnahvoguishboutique": {
+  "checked": "2026-12-25T21:57:40Z",
+  "name": "VARNAH VOGUISH BOUTIQUE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.varnahvoguishboutique.com 0",
+   "varnahvoguishboutique.com 0",
+   "www.varnah-voguish-boutique.com 0",
+   "varnah-voguish-boutique.com 0",
+   "www.varnahvoguish.com 409"
+  ],
+  "why": "no site found"
+ },
+ "varsitybase": {
+  "checked": "2026-12-25T21:57:45Z",
+  "domain": "varsitybase.com",
+  "file": "varsitybase.png",
+  "name": "Varsity Base",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.varsitybase.com 200"
+  ]
+ },
+ "vassaspikmattan": {
+  "checked": "2026-12-25T21:58:31Z",
+  "name": "Vassa Spikmattan",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.vassaspikmattan.com 0",
+   "vassaspikmattan.com 0",
+   "www.vassa-spikmattan.com 0",
+   "vassa-spikmattan.com 0",
+   "www.vassa.com 0",
+   "vassa.com 0"
+  ],
+  "why": "no site found"
  },
  "vaya": {
   "checked": "2026-12-21T20:53:19Z",
