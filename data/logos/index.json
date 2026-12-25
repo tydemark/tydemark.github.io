@@ -87897,6 +87897,103 @@
    "www.remitly.com.au 200"
   ]
  },
+ "renaissancehotels": {
+  "checked": "2026-12-25T01:10:42Z",
+  "domain": "www.renaissance.com",
+  "file": "renaissancehotels.svg",
+  "name": "Renaissance Hotels",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.renaissancehotels.com robots",
+   "www.renaissance-hotels.com 0",
+   "renaissance-hotels.com 0",
+   "www.renaissance.com 200"
+  ]
+ },
+ "renasorganic": {
+  "checked": "2026-12-25T01:10:46Z",
+  "domain": "renasorganic.com",
+  "file": "renasorganic.png",
+  "name": "Rena's Organic",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.renasorganic.com 200"
+  ]
+ },
+ "renata": {
+  "checked": "2026-12-25T01:10:53Z",
+  "name": "RENATA \u857e\u5a1c\u5854",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.renata.com 301"
+  ],
+  "why": "no site found"
+ },
+ "renderforest": {
+  "checked": "2026-12-25T01:10:58Z",
+  "domain": "www.renderforest.com",
+  "file": "renderforest.ico",
+  "name": "Renderforest",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.renderforest.com 200"
+  ]
+ },
+ "reneerouleau": {
+  "checked": "2026-12-25T01:11:09Z",
+  "name": "Renee Rouleau",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.reneerouleau.com 200 other",
+   "www.renee-rouleau.com 0",
+   "renee-rouleau.com 0",
+   "www.renee.com 0",
+   "renee.com 0"
+  ],
+  "why": "no site found"
+ },
+ "renewed": {
+  "checked": "2026-12-25T01:11:14Z",
+  "name": "reNewed",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.renewed.com 0",
+   "renewed.com 0"
+  ],
+  "why": "no site found"
+ },
+ "renewlife": {
+  "checked": "2026-12-25T01:11:18Z",
+  "domain": "www.renewlife.com",
+  "file": "renewlife.png",
+  "name": "RenewLife",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.renewlife.com 200"
+  ]
+ },
+ "rennoa": {
+  "checked": "2026-12-25T01:11:23Z",
+  "domain": "www.rennoa.com",
+  "file": "rennoa.png",
+  "name": "Rennoa",
+  "px": 44,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rennoa.com 200"
+  ]
+ },
  "renogy": {
   "checked": "2026-12-21T16:06:06Z",
   "domain": "www.renogy.com.au",
@@ -87907,6 +88004,78 @@
    "www.renogy.com.au 200"
   ],
   "why": "no icon"
+ },
+ "renovatorstore": {
+  "checked": "2026-12-25T01:11:31Z",
+  "domain": "renovator.com.au",
+  "file": "renovatorstore.png",
+  "name": "Renovator Store",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.renovator.com.au 200"
+  ]
+ },
+ "renpho": {
+  "checked": "2026-12-25T01:11:38Z",
+  "domain": "renpho.com",
+  "file": "renpho.png",
+  "name": "Renpho",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.renpho.com 200"
+  ]
+ },
+ "renta": {
+  "checked": "2026-12-25T01:11:46Z",
+  "domain": "renta.com",
+  "file": "renta.png",
+  "name": "Renta! \u4e82\u642d",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.renta.com 200"
+  ]
+ },
+ "rentalcars": {
+  "checked": "2026-12-25T01:11:49Z",
+  "name": "RentalCars \u65c5\u9014\u5ba2",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rentalcars.com 405"
+  ],
+  "why": "no site found"
+ },
+ "rentalcover": {
+  "checked": "2026-12-25T01:11:59Z",
+  "domain": "rentalcover.com",
+  "file": "rentalcover.png",
+  "name": "Rental Cover",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rentalcover.co.nz 0",
+   "rentalcover.co.nz 0",
+   "www.rentalcover.com 200"
+  ]
+ },
+ "renttherunway": {
+  "checked": "2026-12-25T01:12:02Z",
+  "domain": "www.renttherunway.com",
+  "file": "renttherunway.png",
+  "name": "Rent the Runway",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.renttherunway.com 200"
+  ]
  },
  "reolink": {
   "checked": "2026-12-21T16:06:11Z",
@@ -87919,6 +88088,227 @@
   "tried": [
    "www.reolink.com 200"
   ]
+ },
+ "repeats": {
+  "checked": "2026-12-25T01:12:07Z",
+  "domain": "repeats.com",
+  "file": "repeats.png",
+  "name": "Repeats",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.repeats.com 200"
+  ]
+ },
+ "replacements": {
+  "checked": "2026-12-25T01:12:09Z",
+  "name": "Replacements",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.replacements.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "replacementsltd": {
+  "checked": "2026-12-25T01:13:28Z",
+  "name": "Replacements Ltd.",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.replacementsltd.com 0",
+   "replacementsltd.com 0",
+   "www.replacements-ltd.com 0",
+   "replacements-ltd.com 0",
+   "www.replacements.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "reppa": {
+  "checked": "2026-12-25T01:13:33Z",
+  "name": "Reppa",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.reppa.com 0",
+   "reppa.com 0"
+  ],
+  "why": "no site found"
+ },
+ "repprovisions": {
+  "checked": "2026-12-25T01:13:38Z",
+  "domain": "repprovisions.com",
+  "file": "repprovisions.png",
+  "name": "REP Provisions",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.repprovisions.com 200"
+  ]
+ },
+ "reseguiden": {
+  "checked": "2026-12-25T01:13:59Z",
+  "name": "Reseguiden",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.reseguiden.com 0",
+   "reseguiden.com 0"
+  ],
+  "why": "no site found"
+ },
+ "reservationscom": {
+  "checked": "2026-12-25T01:14:03Z",
+  "domain": "www.reservations.com",
+  "file": "reservationscom.png",
+  "name": "Reservations.com",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.reservations.com 200"
+  ]
+ },
+ "reservdelar24": {
+  "checked": "2026-12-25T01:14:08Z",
+  "name": "Reservdelar24",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.reservdelar24.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "residenceinn": {
+  "checked": "2026-12-25T01:14:17Z",
+  "domain": "www.residence.com",
+  "name": "Residence Inn",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.residenceinn.com robots",
+   "www.residence-inn.com 0",
+   "residence-inn.com 0",
+   "www.residence.com 200"
+  ],
+  "why": "no icon"
+ },
+ "reskompaniet": {
+  "checked": "2026-12-25T01:14:21Z",
+  "name": "Reskompaniet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.reskompaniet.com 0",
+   "reskompaniet.com 0"
+  ],
+  "why": "no site found"
+ },
+ "resmed": {
+  "checked": "2026-12-25T01:14:24Z",
+  "domain": "www.resmed.com.au",
+  "file": "resmed.png",
+  "name": "ResMed",
+  "px": 200,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.resmed.com.au 200"
+  ]
+ },
+ "resmednewzealand": {
+  "checked": "2026-12-25T01:14:27Z",
+  "domain": "www.resmed.co.nz",
+  "file": "resmednewzealand.png",
+  "name": "Resmed New Zealand",
+  "px": 200,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.resmed.co.nz 200"
+  ]
+ },
+ "resortpass": {
+  "checked": "2026-12-25T01:14:31Z",
+  "domain": "www.resortpass.com",
+  "file": "resortpass.ico",
+  "name": "Resort Pass",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.resortpass.com 200"
+  ]
+ },
+ "resortsworld": {
+  "checked": "2026-12-25T01:16:47Z",
+  "name": "Resorts World",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.resortsworld.com.sg 0",
+   "resortsworld.com.sg 0",
+   "www.resortsworld.sg 0",
+   "resortsworld.sg 0",
+   "www.resortsworld.com 0",
+   "resortsworld.com robots",
+   "www.resorts-world.com.sg 0",
+   "resorts-world.com.sg 0",
+   "www.resorts-world.sg 0",
+   "resorts-world.sg 0",
+   "www.resorts-world.com 200 other",
+   "www.resorts.com.sg 0"
+  ],
+  "why": "store site refused"
+ },
+ "resortsworldlasvegas": {
+  "checked": "2026-12-25T01:16:51Z",
+  "domain": "www.rwlasvegas.com",
+  "file": "resortsworldlasvegas.png",
+  "name": "Resorts World Las Vegas",
+  "px": 300,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.resortsworldlasvegas.com 200"
+  ]
+ },
+ "respecthealth": {
+  "checked": "2026-12-25T01:16:56Z",
+  "domain": "respecthealth.com.au",
+  "file": "respecthealth.jpg",
+  "name": "Respect Health",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.respecthealth.com.au 200"
+  ]
+ },
+ "rest": {
+  "checked": "2026-12-25T01:17:02Z",
+  "domain": "rest.com",
+  "file": "rest.png",
+  "name": "Rest",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rest.com 200"
+  ]
+ },
+ "restli": {
+  "checked": "2026-12-25T01:17:07Z",
+  "name": "Restli",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.restli.com 0",
+   "restli.com 0"
+  ],
+  "why": "no site found"
  },
  "restockitcom": {
   "checked": "2026-12-21T17:56:30Z",
@@ -87934,6 +88324,126 @@
   ],
   "why": "store site refused"
  },
+ "restreligion": {
+  "checked": "2026-12-25T01:17:12Z",
+  "domain": "restreligion.com",
+  "file": "restreligion.svg",
+  "name": "Rest Religion",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.restreligion.com 200"
+  ]
+ },
+ "retab": {
+  "checked": "2026-12-25T01:17:12Z",
+  "name": "RE:TAB",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "no site found"
+ },
+ "retissue": {
+  "checked": "2026-12-25T01:17:14Z",
+  "name": "ReTissue",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.retissue.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "retouch": {
+  "checked": "2026-12-25T01:17:18Z",
+  "name": "Retouch",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.retouch.com 0",
+   "retouch.com 0"
+  ],
+  "why": "no site found"
+ },
+ "retroplace": {
+  "checked": "2026-12-25T01:17:24Z",
+  "name": "retroplace",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.retroplace.com 0",
+   "retroplace.com 0"
+  ],
+  "why": "no site found"
+ },
+ "retrosuperfuture": {
+  "checked": "2026-12-25T01:17:33Z",
+  "domain": "retrosuperfuture.sg",
+  "file": "retrosuperfuture.jpg",
+  "name": "Retrosuperfuture",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.retrosuperfuture.com.sg 0",
+   "retrosuperfuture.com.sg 0",
+   "www.retrosuperfuture.sg 200"
+  ]
+ },
+ "retrotapeter": {
+  "checked": "2026-12-25T01:17:40Z",
+  "domain": "www.retrotapeter.se",
+  "file": "retrotapeter.png",
+  "name": "Retrotapeter",
+  "px": 118,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.retrotapeter.com 200"
+  ]
+ },
+ "reveredartistry": {
+  "checked": "2026-12-25T01:17:54Z",
+  "domain": "reveredartistry.com",
+  "name": "Revered Artistry",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.reveredartistry.com.sg 0",
+   "reveredartistry.com.sg 0",
+   "www.reveredartistry.sg 0",
+   "reveredartistry.sg 0",
+   "www.reveredartistry.com 200"
+  ],
+  "why": "no icon"
+ },
+ "revergoods": {
+  "checked": "2026-12-25T01:18:07Z",
+  "domain": "revergoods.com",
+  "file": "revergoods.jpg",
+  "name": "Rever Goods",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.revergoods.com.sg 0",
+   "revergoods.com.sg 0",
+   "www.revergoods.sg 0",
+   "revergoods.sg 0",
+   "www.revergoods.com 200"
+  ]
+ },
+ "reversible": {
+  "checked": "2026-12-25T01:18:45Z",
+  "name": "Reversible",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.reversible.com.au 0",
+   "reversible.com.au 0",
+   "www.reversible.com 403"
+  ],
+  "why": "store site refused"
+ },
  "review": {
   "checked": "2026-12-20T19:52:15Z",
   "domain": "www.review.co.nz",
@@ -87941,6 +88451,107 @@
   "name": "Review",
   "px": 180,
   "status": "ok"
+ },
+ "revitalash": {
+  "checked": "2026-12-25T01:18:49Z",
+  "domain": "www.revitalash.com",
+  "file": "revitalash.png",
+  "name": "RevitaLash",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.revitalash.com 200"
+  ]
+ },
+ "revitalashcosmetics": {
+  "checked": "2026-12-25T01:18:57Z",
+  "domain": "www.revitalash.com",
+  "file": "revitalashcosmetics.png",
+  "name": "RevitaLash Cosmetics",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.revitalashcosmetics.com 0",
+   "revitalashcosmetics.com 0",
+   "www.revitalash-cosmetics.com robots",
+   "www.revitalash.com 200"
+  ]
+ },
+ "revivalanimalhealth": {
+  "checked": "2026-12-25T01:19:02Z",
+  "domain": "revivalanimal.com",
+  "file": "revivalanimalhealth.svg",
+  "name": "Revival Animal Health",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.revivalanimalhealth.com 200"
+  ]
+ },
+ "revivecollagen": {
+  "checked": "2026-12-25T01:19:07Z",
+  "domain": "us.revivecollagen.com",
+  "file": "revivecollagen.png",
+  "name": "Revive Collagen",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.revivecollagen.com 200"
+  ]
+ },
+ "revivedsmiles": {
+  "checked": "2026-12-25T01:19:12Z",
+  "domain": "revivedsmiles.com",
+  "file": "revivedsmiles.jpg",
+  "name": "Revived Smiles",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.revivedsmiles.com 200"
+  ]
+ },
+ "reviveskincare": {
+  "checked": "2026-12-25T01:19:26Z",
+  "domain": "revive.com",
+  "file": "reviveskincare.png",
+  "name": "ReVive Skincare",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.reviveskincare.com 200 other",
+   "www.revive-skincare.com 0",
+   "revive-skincare.com 0",
+   "www.revive.com 200"
+  ]
+ },
+ "reviwall": {
+  "checked": "2026-12-25T01:19:31Z",
+  "domain": "reviwall.com",
+  "file": "reviwall.jpg",
+  "name": "Reviwall",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.reviwall.com 200"
+  ]
+ },
+ "revo": {
+  "checked": "2026-12-25T01:19:37Z",
+  "domain": "revo.com",
+  "file": "revo.png",
+  "name": "Revo",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.revo.com 200"
+  ]
  },
  "revolutionbeauty": {
   "checked": "2026-12-21T04:19:39Z",
@@ -87955,6 +88566,16 @@
    "revolutionbeauty.co.nz 0",
    "www.revolutionbeauty.com 200"
   ]
+ },
+ "revolutionrace": {
+  "checked": "2026-12-25T01:19:39Z",
+  "name": "RevolutionRace",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.revolutionrace.com 200 other"
+  ],
+  "why": "no site found"
  },
  "revolve": {
   "checked": "2026-12-21T05:18:29Z",
@@ -87980,6 +88601,66 @@
    "www.revzilla.com 200"
   ]
  },
+ "rewe": {
+  "checked": "2026-12-25T01:19:44Z",
+  "name": "Rewe",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rewe.com 0",
+   "rewe.com 0"
+  ],
+  "why": "no site found"
+ },
+ "rewereisen": {
+  "checked": "2026-12-25T01:20:26Z",
+  "name": "REWE Reisen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rewereisen.com 0",
+   "rewereisen.com 0",
+   "www.rewe-reisen.com 0",
+   "rewe-reisen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "rexing": {
+  "checked": "2026-12-25T01:20:32Z",
+  "domain": "rexing.com",
+  "file": "rexing.png",
+  "name": "Rexing",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rexing.com 200"
+  ]
+ },
+ "rhodeskin": {
+  "checked": "2026-12-25T01:20:36Z",
+  "domain": "www.rhodeskin.com",
+  "file": "rhodeskin.png",
+  "name": "Rhode Skin",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rhodeskin.com 200"
+  ]
+ },
+ "riaeyewear": {
+  "checked": "2026-12-25T01:20:41Z",
+  "domain": "riaeyewear.com",
+  "file": "riaeyewear.png",
+  "name": "RIA Eyewear",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.riaeyewear.com 200"
+  ]
+ },
  "ribblecycles": {
   "checked": "2026-12-22T03:02:17Z",
   "domain": "www.ribblecycles.co.uk",
@@ -87990,6 +88671,108 @@
   "tried": [
    "www.ribblecycles.com 200"
   ]
+ },
+ "ricebean": {
+  "checked": "2026-12-25T01:21:21Z",
+  "name": "\u7c73\u8c46\u7f8e\u9e97\u7814\u7a76\u6240 Rice Bean",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ricebean.com 0",
+   "ricebean.com 0",
+   "www.rice-bean.com 0",
+   "rice-bean.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ricorinaldi": {
+  "checked": "2026-12-25T01:21:25Z",
+  "domain": "www.ricorinaldi.com",
+  "file": "ricorinaldi.png",
+  "name": "Rico Rinaldi",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ricorinaldi.com 200"
+  ]
+ },
+ "rideelectric": {
+  "checked": "2026-12-25T01:21:30Z",
+  "domain": "rideelectric.com.au",
+  "file": "rideelectric.png",
+  "name": "Ride Electric",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rideelectric.com.au 200"
+  ]
+ },
+ "riffar": {
+  "checked": "2026-12-25T01:21:33Z",
+  "name": "Riffar",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.riffar.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "riffraffbaby": {
+  "checked": "2026-12-25T01:21:38Z",
+  "domain": "riffraffbaby.com",
+  "file": "riffraffbaby.png",
+  "name": "Riff Raff Baby",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.riffraffbaby.com 200"
+  ]
+ },
+ "righteousfelon": {
+  "checked": "2026-12-25T01:21:42Z",
+  "domain": "www.righteousfelon.com",
+  "file": "righteousfelon.png",
+  "name": "Righteous Felon",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.righteousfelon.com 200"
+  ]
+ },
+ "righteousfelonjerky": {
+  "checked": "2026-12-25T01:21:51Z",
+  "domain": "www.righteousfelon.com",
+  "file": "righteousfelonjerky.png",
+  "name": "Righteous Felon Jerky",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.righteousfelonjerky.com 0",
+   "righteousfelonjerky.com robots",
+   "www.righteous-felon-jerky.com 0",
+   "righteous-felon-jerky.com 0",
+   "www.righteousfelon.com 200"
+  ]
+ },
+ "rindchensweinkontor": {
+  "checked": "2026-12-25T01:22:04Z",
+  "name": "Rindchen's Weinkontor",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rindchensweinkontor.com 0",
+   "rindchensweinkontor.com 0",
+   "www.rindchen-s-weinkontor.com 0",
+   "rindchen-s-weinkontor.com 0",
+   "www.rindchens.com 0",
+   "rindchens.com 0"
+  ],
+  "why": "no site found"
  },
  "ring": {
   "checked": "2026-12-22T08:19:35Z",
@@ -88003,6 +88786,98 @@
    "www.ring.com 200"
   ]
  },
+ "ringgitplus": {
+  "checked": "2026-12-25T01:22:11Z",
+  "domain": "ringgitplus.com",
+  "file": "ringgitplus.png",
+  "name": "Ringgit Plus",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ringgitplus.com 200"
+  ]
+ },
+ "ripcurl": {
+  "checked": "2026-12-25T01:22:17Z",
+  "domain": "www.ripcurl.com.au",
+  "file": "ripcurl.png",
+  "name": "Rip Curl",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ripcurl.com.au 200"
+  ]
+ },
+ "ripleys": {
+  "checked": "2026-12-25T01:22:20Z",
+  "domain": "www.ripleys.com",
+  "file": "ripleys.png",
+  "name": "Ripley's",
+  "px": 301,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ripleys.com 200"
+  ]
+ },
+ "ripleysbelieveitornot": {
+  "checked": "2026-12-25T01:22:33Z",
+  "name": "Ripley's Believe It or Not!",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ripleysbelieveitornot.com 0",
+   "ripleysbelieveitornot.com 0",
+   "www.ripley-s-believe-it-or-not.com 0",
+   "ripley-s-believe-it-or-not.com 0",
+   "www.ripleysbelieveitor.com 0",
+   "ripleysbelieveitor.com 0"
+  ],
+  "why": "no site found"
+ },
+ "rishitea": {
+  "checked": "2026-12-25T01:22:45Z",
+  "domain": "www.rishi-tea.com",
+  "file": "rishitea.png",
+  "name": "Rishi Tea",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rishitea.com 0",
+   "rishitea.com 0",
+   "www.rishi-tea.com 200"
+  ]
+ },
+ "risis": {
+  "checked": "2026-12-25T01:22:51Z",
+  "domain": "risis.com",
+  "file": "risis.png",
+  "name": "RISIS",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.risis.com.sg 200"
+  ]
+ },
+ "risskovbilsemester": {
+  "checked": "2026-12-25T01:23:08Z",
+  "domain": "www.risskov.com",
+  "file": "risskovbilsemester.svg",
+  "name": "Risskov Bilsemester",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.risskovbilsemester.com 0",
+   "risskovbilsemester.com 0",
+   "www.risskov-bilsemester.com 0",
+   "risskov-bilsemester.com 0",
+   "www.risskov.com 200"
+  ]
+ },
  "ritani": {
   "checked": "2026-12-22T08:19:37Z",
   "name": "Ritani",
@@ -88012,6 +88887,90 @@
    "www.ritani.com 403"
   ],
   "why": "store site refused"
+ },
+ "ritualzeroproof": {
+  "checked": "2026-12-25T01:23:12Z",
+  "domain": "www.ritualzeroproof.com",
+  "file": "ritualzeroproof.png",
+  "name": "Ritual Zero Proof",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ritualzeroproof.com 200"
+  ]
+ },
+ "rizmanruzaini": {
+  "checked": "2026-12-25T01:23:16Z",
+  "domain": "rizmanruzaini.com",
+  "file": "rizmanruzaini.jpg",
+  "name": "Rizman Ruzaini",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rizmanruzaini.com 200"
+  ]
+ },
+ "rjconcept": {
+  "checked": "2026-12-25T01:23:31Z",
+  "domain": "rj-concept.com",
+  "file": "rjconcept.png",
+  "name": "RJ concept \u96c5\u8857\u56b4\u9078",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rjconcept.com 200 other",
+   "www.rj-concept.com 200"
+  ]
+ },
+ "rmk": {
+  "checked": "2026-12-25T01:23:32Z",
+  "name": "RMK",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rmk.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "rmsbeauty": {
+  "checked": "2026-12-25T01:23:35Z",
+  "domain": "www.rmsbeauty.com",
+  "file": "rmsbeauty.png",
+  "name": "RMS Beauty",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rmsbeauty.com 200"
+  ]
+ },
+ "roadtrippers": {
+  "checked": "2026-12-25T01:23:41Z",
+  "domain": "roadtrippers.com",
+  "file": "roadtrippers.ico",
+  "name": "Roadtrippers",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.roadtrippers.com 200"
+  ]
+ },
+ "roamless": {
+  "checked": "2026-12-25T01:23:50Z",
+  "domain": "roamless.com",
+  "file": "roamless.svg",
+  "name": "Roamless",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.roamless.com.au 0",
+   "roamless.com.au 0",
+   "www.roamless.com 200"
+  ]
  },
  "roamlessesim": {
   "checked": "2026-12-22T08:19:50Z",
@@ -88025,6 +88984,67 @@
    "www.roamless-esim.com 0",
    "roamless-esim.com 0",
    "www.roamless.com 200"
+  ]
+ },
+ "roastmarket": {
+  "checked": "2026-12-25T01:23:55Z",
+  "domain": "www.roastmarket.com",
+  "file": "roastmarket.ico",
+  "name": "Roastmarket",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.roastmarket.com 200"
+  ]
+ },
+ "robertbarakett": {
+  "checked": "2026-12-25T01:23:59Z",
+  "domain": "robertbarakett.com",
+  "name": "Robert Barakett",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.robertbarakett.com 200"
+  ],
+  "why": "no icon"
+ },
+ "robertgraham": {
+  "checked": "2026-12-25T01:24:45Z",
+  "domain": "robert.com",
+  "file": "robertgraham.jpg",
+  "name": "Robert Graham",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.robertgraham.com 0",
+   "robertgraham.com 0",
+   "www.robert-graham.com 200 other",
+   "www.robert.com 200"
+  ]
+ },
+ "robertmondaviwinery": {
+  "checked": "2026-12-25T01:24:51Z",
+  "domain": "robertmondaviwinery.com",
+  "file": "robertmondaviwinery.svg",
+  "name": "Robert Mondavi Winery",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.robertmondaviwinery.com 200"
+  ]
+ },
+ "robinskitchen": {
+  "checked": "2026-12-25T01:24:54Z",
+  "domain": "www.robinskitchen.com.au",
+  "file": "robinskitchen.ico",
+  "name": "Robins Kitchen",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.robinskitchen.com.au 200"
   ]
  },
  "robinsons": {
@@ -88053,6 +89073,18 @@
    "www.roborock.com 200"
   ]
  },
+ "robotime": {
+  "checked": "2026-12-25T01:25:00Z",
+  "domain": "robotime.com",
+  "file": "robotime.jpg",
+  "name": "Robotime",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.robotime.com 200"
+  ]
+ },
  "rockbottomgolf": {
   "checked": "2026-12-21T16:06:11Z",
   "name": "\ub85d \ubcf4\ud140 \uace8\ud504 (Rock Bottom Golf)",
@@ -88060,6 +89092,18 @@
   "status": "none",
   "tried": [],
   "why": "short name"
+ },
+ "rockbros": {
+  "checked": "2026-12-25T01:25:07Z",
+  "domain": "rockbros.com",
+  "file": "rockbros.png",
+  "name": "ROCKBROS",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rockbros.com 200"
+  ]
  },
  "rocketlanguages": {
   "checked": "2026-12-21T16:06:17Z",
@@ -88070,6 +89114,18 @@
   "status": "ok",
   "tried": [
    "www.rocketlanguages.co.nz 200"
+  ]
+ },
+ "rocketlawyer": {
+  "checked": "2026-12-25T01:25:11Z",
+  "domain": "www.rocketlawyer.com",
+  "file": "rocketlawyer.png",
+  "name": "Rocket Lawyer",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rocketlawyer.com 200"
   ]
  },
  "rockmans": {
@@ -88086,6 +89142,18 @@
    "rockmans.nz 0"
   ],
   "why": "no site found"
+ },
+ "rockport": {
+  "checked": "2026-12-25T01:25:14Z",
+  "domain": "www.rockport.com",
+  "file": "rockport.png",
+  "name": "Rockport",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rockport.com 200"
+  ]
  },
  "rockstaroriginal": {
   "checked": "2026-12-22T09:56:12Z",
@@ -88113,6 +89181,44 @@
    "rockwear.nz 0"
   ],
   "why": "no site found"
+ },
+ "rockyboots": {
+  "checked": "2026-12-25T01:25:19Z",
+  "domain": "rockyboots.com",
+  "file": "rockyboots.png",
+  "name": "Rocky Boots",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rockyboots.com 200"
+  ]
+ },
+ "rocskincare": {
+  "checked": "2026-12-25T01:25:22Z",
+  "domain": "www.rocskincare.com",
+  "file": "rocskincare.png",
+  "name": "RoC Skincare",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rocskincare.com 200"
+  ]
+ },
+ "rodalink": {
+  "checked": "2026-12-25T01:25:35Z",
+  "name": "Rodalink",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rodalink.com.sg 0",
+   "rodalink.com.sg 0",
+   "www.rodalink.sg 0",
+   "rodalink.sg 0",
+   "www.rodalink.com robots"
+  ],
+  "why": "store site refused"
  },
  "rokid": {
   "checked": "2026-12-22T09:56:21Z",
