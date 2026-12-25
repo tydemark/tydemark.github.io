@@ -100012,6 +100012,16 @@
    "www.studioj.com 200"
   ]
  },
+ "studioshop": {
+  "checked": "2026-12-25T12:57:47Z",
+  "name": "Studioshop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.studioshop.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "stutterheim": {
   "checked": "2026-12-22T11:56:31Z",
   "domain": "stutterheim.com",
@@ -100023,6 +100033,50 @@
   "tried": [
    "www.stutterheim.com 200"
   ]
+ },
+ "stylekorean": {
+  "checked": "2026-12-25T12:57:51Z",
+  "domain": "www.stylekorean.com",
+  "file": "stylekorean.png",
+  "name": "StyleKorean",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.stylekorean.com 200"
+  ]
+ },
+ "stylepalace": {
+  "checked": "2026-12-25T12:58:17Z",
+  "domain": "style-palace.com",
+  "file": "stylepalace.jpg",
+  "name": "Style Palace",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.stylepalace.com.sg 0",
+   "stylepalace.com.sg 0",
+   "www.stylepalace.sg 0",
+   "stylepalace.sg 0",
+   "www.stylepalace.com 200 other",
+   "www.style-palace.com.sg 0",
+   "style-palace.com.sg 0",
+   "www.style-palace.sg 0",
+   "style-palace.sg 0",
+   "www.style-palace.com 200"
+  ]
+ },
+ "styleper": {
+  "checked": "2026-12-25T12:58:21Z",
+  "name": "Styleper",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.styleper.com 0",
+   "styleper.com 0"
+  ],
+  "why": "no site found"
  },
  "stylerunner": {
   "checked": "2026-12-21T01:47:43Z",
@@ -100066,6 +100120,99 @@
   ],
   "why": "store site refused"
  },
+ "stylingagentense": {
+  "checked": "2026-12-25T12:58:37Z",
+  "domain": "stylingagenten.com",
+  "file": "stylingagentense.png",
+  "name": "Stylingagenten.se",
+  "px": 138,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.stylingagentense.com 0",
+   "stylingagentense.com 0",
+   "www.stylingagenten-se.com 0",
+   "stylingagenten-se.com 0",
+   "www.stylingagenten.com 200"
+  ]
+ },
+ "stylintrucks": {
+  "checked": "2026-12-25T12:58:49Z",
+  "name": "Stylin' Trucks",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.stylintrucks.com 200 other",
+   "www.stylin-trucks.com 0",
+   "stylin-trucks.com 0",
+   "www.stylin.com 0",
+   "stylin.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "subconceptstore": {
+  "checked": "2026-12-25T12:58:54Z",
+  "domain": "subconcept.com",
+  "file": "subconceptstore.ico",
+  "name": "SUB Concept Store",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.subconcept.com 0",
+   "subconcept.com 200"
+  ]
+ },
+ "subjekt": {
+  "checked": "2026-12-25T12:58:58Z",
+  "name": "Subjekt",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.subjekt.com 0",
+   "subjekt.com 0"
+  ],
+  "why": "no site found"
+ },
+ "subtype": {
+  "checked": "2026-12-25T12:59:00Z",
+  "name": "SUBTYPE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.subtype.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "succulentstudios": {
+  "checked": "2026-12-25T12:59:11Z",
+  "name": "Succulent Studios",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.succulentstudios.com 403",
+   "www.succulent-studios.com 0",
+   "succulent-studios.com 0",
+   "www.succulent.com 0",
+   "succulent.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "suekasueka": {
+  "checked": "2026-12-25T12:59:25Z",
+  "name": "Sueka Sueka",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.suekasueka.com 0",
+   "suekasueka.com 0",
+   "www.sueka-sueka.com 0",
+   "sueka-sueka.com 0",
+   "www.sueka.com 0",
+   "sueka.com 0"
+  ],
+  "why": "no site found"
+ },
  "sugar": {
   "checked": "2026-12-21T17:01:22Z",
   "domain": "hilcodigital.com",
@@ -100079,6 +100226,100 @@
    "sugar.com 200"
   ]
  },
+ "sugarboxing": {
+  "checked": "2026-12-25T12:59:30Z",
+  "domain": "www.sugarboxing.com.sg",
+  "file": "sugarboxing.webp",
+  "name": "Sugar Boxing",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sugarboxing.com.sg 200"
+  ]
+ },
+ "sugardollmahqotasg": {
+  "checked": "2026-12-25T13:00:15Z",
+  "name": "Sugardoll (@mahqota_sg)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sugardoll.com.sg 0",
+   "sugardoll.com.sg 0",
+   "www.sugardoll.sg 0",
+   "sugardoll.sg 0",
+   "www.sugardoll.com 0",
+   "sugardoll.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sugarfina": {
+  "checked": "2026-12-25T13:00:16Z",
+  "name": "Sugarfina",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sugarfina.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "sugarhome": {
+  "checked": "2026-12-25T13:00:18Z",
+  "name": "SUGARHOME",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sugarhome.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sugoi": {
+  "checked": "2026-12-25T13:00:21Z",
+  "name": "Sugoi",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sugoi.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sugru": {
+  "checked": "2026-12-25T13:00:25Z",
+  "domain": "www.tesa.com",
+  "file": "sugru.png",
+  "name": "Sugru",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sugru.com 200"
+  ]
+ },
+ "suitable": {
+  "checked": "2026-12-25T13:00:30Z",
+  "name": "Suitable",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.suitable.com 0",
+   "suitable.com 0"
+  ],
+  "why": "no site found"
+ },
+ "suitmilleniacollection": {
+  "checked": "2026-12-25T13:00:42Z",
+  "name": "Suit Millenia Collection",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.suitmilleniacollection.com 0",
+   "suitmilleniacollection.com 0",
+   "www.suit-millenia-collection.com 0",
+   "suit-millenia-collection.com 0",
+   "www.suitmillenia.com 0",
+   "suitmillenia.com 0"
+  ],
+  "why": "no site found"
+ },
  "suitnegozi": {
   "checked": "2026-12-22T11:56:37Z",
   "domain": "row.suitnegozi.com",
@@ -100091,6 +100332,31 @@
    "www.suitnegozi.com 200"
   ]
  },
+ "sukigrocermnlofficialstore": {
+  "checked": "2026-12-25T13:00:46Z",
+  "name": "SukiGrocerMNL Official Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sukigrocermnl.com 0",
+   "sukigrocermnl.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sullenclothing": {
+  "checked": "2026-12-25T13:01:00Z",
+  "name": "Sullen Clothing",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sullenclothing.com 200 other",
+   "www.sullen-clothing.com 0",
+   "sullen-clothing.com 0",
+   "www.sullen.com 0",
+   "sullen.com 0"
+  ],
+  "why": "no site found"
+ },
  "sulwhasoo": {
   "checked": "2026-12-22T11:56:41Z",
   "name": "Sulwhasoo",
@@ -100100,6 +100366,39 @@
    "www.sulwhasoo.com 200 other"
   ],
   "why": "no site found"
+ },
+ "summerville": {
+  "checked": "2026-12-25T13:01:36Z",
+  "name": "Summerville",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.summerville.com 0",
+   "summerville.com 0"
+  ],
+  "why": "no site found"
+ },
+ "summisummi": {
+  "checked": "2026-12-25T13:01:41Z",
+  "domain": "summisummi.com.au",
+  "file": "summisummi.png",
+  "name": "Summi Summi",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.summisummi.com.au 200"
+  ]
+ },
+ "sunbeam": {
+  "checked": "2026-12-25T13:01:43Z",
+  "name": "Sunbeam",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sunbeam.com 403"
+  ],
+  "why": "store site refused"
  },
  "sunberhair": {
   "checked": "2026-12-22T11:56:50Z",
@@ -100113,6 +100412,78 @@
    "www.sunberhair.com.au 0",
    "sunberhair.com.au 0",
    "www.sunberhair.com 200"
+  ]
+ },
+ "sundaybedding": {
+  "checked": "2026-12-25T13:01:57Z",
+  "domain": "sundaybedding.com",
+  "file": "sundaybedding.png",
+  "name": "Sunday Bedding",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sundaybedding.com.sg 0",
+   "sundaybedding.com.sg 0",
+   "www.sundaybedding.sg 0",
+   "sundaybedding.sg 0",
+   "www.sundaybedding.com 200"
+  ]
+ },
+ "sundayriley": {
+  "checked": "2026-12-25T13:02:01Z",
+  "domain": "sundayriley.com",
+  "file": "sundayriley.png",
+  "name": "Sunday Riley",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sundayriley.com 200"
+  ]
+ },
+ "sundaysfordogs": {
+  "checked": "2026-12-25T13:02:12Z",
+  "name": "Sundays for Dogs",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sundaysfordogs.com 200 other",
+   "www.sundays-for-dogs.com 0",
+   "sundays-for-dogs.com 0",
+   "www.sundaysfor.com 0",
+   "sundaysfor.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sundayshades": {
+  "checked": "2026-12-25T13:02:24Z",
+  "domain": "www.sundayshades.com",
+  "file": "sundayshades.png",
+  "name": "Sunday Shades",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sundayshades.com.sg 0",
+   "sundayshades.com.sg 0",
+   "www.sundayshades.sg 0",
+   "sundayshades.sg 0",
+   "www.sundayshades.com 200"
+  ]
+ },
+ "sunglassesboutique": {
+  "checked": "2026-12-25T13:02:33Z",
+  "domain": "www.sunglassesboutique.com",
+  "file": "sunglassesboutique.jpg",
+  "name": "Sunglasses Boutique",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sunglassesboutique.co.nz 0",
+   "sunglassesboutique.co.nz 0",
+   "www.sunglassesboutique.com 200"
   ]
  },
  "sunglasshut": {
@@ -100137,6 +100508,21 @@
   ],
   "why": "no icon"
  },
+ "sunjimise": {
+  "checked": "2026-12-25T13:02:45Z",
+  "name": "SUNJIMISE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sunjimise.com.sg 0",
+   "sunjimise.com.sg 0",
+   "www.sunjimise.sg 0",
+   "sunjimise.sg 0",
+   "www.sunjimise.com 0",
+   "sunjimise.com 0"
+  ],
+  "why": "no site found"
+ },
  "sunnylife": {
   "checked": "2026-12-21T06:07:40Z",
   "domain": "www.sunnylife.com",
@@ -100149,6 +100535,21 @@
    "www.sunnylife.co.nz 0",
    "sunnylife.co.nz 0",
    "www.sunnylife.com 200"
+  ]
+ },
+ "sunnysports": {
+  "checked": "2026-12-25T13:03:36Z",
+  "domain": "www.sunny.com",
+  "file": "sunnysports.png",
+  "name": "Sunny Sports",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sunnysports.com 403",
+   "www.sunny-sports.com 0",
+   "sunny-sports.com 0",
+   "www.sunny.com 200"
   ]
  },
  "sunphuquocairways": {
@@ -100197,6 +100598,32 @@
    "sunsiyamresorts.com 200"
   ]
  },
+ "sunski": {
+  "checked": "2026-12-25T13:03:41Z",
+  "domain": "sunski.com",
+  "file": "sunski.png",
+  "name": "Sunski",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sunski.com 200"
+  ]
+ },
+ "suntransferscom": {
+  "checked": "2026-12-25T13:03:51Z",
+  "name": "Suntransfers.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.suntransfers.com 200 other",
+   "www.suntransferscom.com 0",
+   "suntransferscom.com 0",
+   "www.suntransfers-com.com 0",
+   "suntransfers-com.com 0"
+  ],
+  "why": "no site found"
+ },
  "sunwarrior": {
   "checked": "2026-12-21T17:01:30Z",
   "name": "Sunwarrior",
@@ -100209,6 +100636,42 @@
   ],
   "why": "store site refused"
  },
+ "sunwebsolresor": {
+  "checked": "2026-12-25T13:03:55Z",
+  "domain": "www.sunweb.com",
+  "file": "sunwebsolresor.png",
+  "name": "Sunweb - Solresor",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sunweb.com 200"
+  ]
+ },
+ "sunwebvinterresor": {
+  "checked": "2026-12-25T13:03:57Z",
+  "domain": "www.sunweb.com",
+  "file": "sunwebvinterresor.png",
+  "name": "Sunweb - Vinterresor",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sunweb.com 200"
+  ]
+ },
+ "supcase": {
+  "checked": "2026-12-25T13:04:03Z",
+  "domain": "supcase.com",
+  "file": "supcase.png",
+  "name": "SupCase",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.supcase.com 200"
+  ]
+ },
  "superalink": {
   "checked": "2026-12-20T22:05:58Z",
   "domain": "www.superalink.com",
@@ -100218,6 +100681,73 @@
   "rule": 2,
   "status": "ok"
  },
+ "superbcutpro": {
+  "checked": "2026-12-25T13:04:13Z",
+  "name": "\u597d\u526a\u624d\u9aee\u7269\u6240 Superbcut Pro",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.superbcutpro.com 0",
+   "superbcutpro.com 0",
+   "www.superbcut-pro.com 0",
+   "superbcut-pro.com 0",
+   "www.superbcut.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "superboxplus": {
+  "checked": "2026-12-25T13:04:16Z",
+  "name": "SuperBoxPlus",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.superboxplus.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "superbuy": {
+  "checked": "2026-12-25T13:04:20Z",
+  "domain": "www.superbuy.com",
+  "file": "superbuy.svg",
+  "name": "SuperBuy \u5e02\u96c6",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.superbuy.com 200"
+  ]
+ },
+ "supercheapauto": {
+  "checked": "2026-12-25T13:04:25Z",
+  "domain": "www.supercheapauto.com.au",
+  "file": "supercheapauto.png",
+  "name": "Supercheap Auto",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.supercheapauto.com.au 200"
+  ]
+ },
+ "supercheapsigns": {
+  "checked": "2026-12-25T13:04:30Z",
+  "domain": "www.supercheapsigns.com",
+  "file": "supercheapsigns.png",
+  "name": "Super Cheap Signs",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.supercheapsigns.com 200"
+  ]
+ },
+ "superdeal": {
+  "checked": "2026-12-25T13:04:30Z",
+  "name": "\ub124\uc774\ubc84\ud50c\ub7ec\uc2a4 \uc2a4\ud1a0\uc5b4 \uc288\ud37c\ud560\uc778 (Super deal)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
  "superdry": {
   "checked": "2026-12-20T13:02:08Z",
   "domain": "superdry.com.au",
@@ -100225,6 +100755,78 @@
   "name": "Superdry",
   "px": 180,
   "status": "ok"
+ },
+ "superdryuk": {
+  "checked": "2026-12-25T13:04:52Z",
+  "domain": "www.superdry-uk.com",
+  "file": "superdryuk.png",
+  "name": "Superdry UK",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.superdryuk.co.nz 0",
+   "superdryuk.co.nz 0",
+   "www.superdryuk.com 200 other",
+   "www.superdryuk.nz 0",
+   "superdryuk.nz 0",
+   "www.superdry-uk.co.nz 0",
+   "superdry-uk.co.nz 0",
+   "www.superdry-uk.com 200"
+  ]
+ },
+ "superdryusa": {
+  "checked": "2026-12-25T13:05:07Z",
+  "domain": "superdryusa.com",
+  "file": "superdryusa.png",
+  "name": "Superdry USA",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.superdryusa.co.nz 0",
+   "superdryusa.co.nz 0",
+   "www.superdryusa.com 200"
+  ]
+ },
+ "superga": {
+  "checked": "2026-12-25T13:05:13Z",
+  "domain": "superga.com.sg",
+  "file": "superga.png",
+  "name": "Superga",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.superga.com.sg 200"
+  ]
+ },
+ "supergoop": {
+  "checked": "2026-12-25T13:05:18Z",
+  "domain": "supergoop.com",
+  "file": "supergoop.png",
+  "name": "Supergoop",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.supergoop.com 200"
+  ]
+ },
+ "supergurl": {
+  "checked": "2026-12-25T13:05:30Z",
+  "domain": "www.supergurl.com",
+  "name": "SuperGurl",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.supergurl.com.sg 0",
+   "supergurl.com.sg 0",
+   "www.supergurl.sg 0",
+   "supergurl.sg 0",
+   "www.supergurl.com 200"
+  ],
+  "why": "no icon"
  },
  "superhumanmail": {
   "checked": "2026-12-22T04:59:44Z",
@@ -100243,6 +100845,272 @@
   ],
   "why": "store site answered 308"
  },
+ "superjeweler": {
+  "checked": "2026-12-25T13:05:35Z",
+  "domain": "www.superjeweler.com",
+  "file": "superjeweler.ico",
+  "name": "Super Jeweler",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.superjeweler.com 200"
+  ]
+ },
+ "supermamalab": {
+  "checked": "2026-12-25T13:05:42Z",
+  "domain": "supermamalab.store",
+  "file": "supermamalab.png",
+  "name": "Supermama Lab",
+  "px": 20,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.supermamalab.com 200"
+  ]
+ },
+ "superpaws": {
+  "checked": "2026-12-25T13:05:50Z",
+  "domain": "www.superpaws.sg",
+  "file": "superpaws.png",
+  "name": "Super Paws",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.superpaws.com.sg 0",
+   "superpaws.com.sg 0",
+   "www.superpaws.sg 200"
+  ]
+ },
+ "superpets": {
+  "checked": "2026-12-25T13:05:59Z",
+  "domain": "www.superpets.sg",
+  "file": "superpets.jpg",
+  "name": "Superpets",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.superpets.com.sg 0",
+   "superpets.com.sg 0",
+   "www.superpets.sg 200"
+  ]
+ },
+ "superpoint": {
+  "checked": "2026-12-25T13:05:59Z",
+  "name": "\ub124\uc774\ubc84\ud50c\ub7ec\uc2a4 \uc2a4\ud1a0\uc5b4 \uc288\ud37c\uc801\ub9bd (Super point)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "supersleeperpro": {
+  "checked": "2026-12-25T13:06:04Z",
+  "domain": "supersleeperpro.com.au",
+  "file": "supersleeperpro.svg",
+  "name": "Super Sleeper Pro",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.supersleeperpro.com.au 200"
+  ]
+ },
+ "supersmart": {
+  "checked": "2026-12-25T13:06:09Z",
+  "domain": "www.supersmart.com",
+  "file": "supersmart.png",
+  "name": "Super Smart",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.supersmart.com 200"
+  ]
+ },
+ "supersmile": {
+  "checked": "2026-12-25T13:06:12Z",
+  "domain": "www.supersmile.com",
+  "name": "Supersmile",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.supersmile.com 200"
+  ],
+  "why": "no icon"
+ },
+ "superspares": {
+  "checked": "2026-12-25T13:06:16Z",
+  "domain": "www.superspares.com.au",
+  "file": "superspares.png",
+  "name": "Superspares",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.superspares.com.au 200"
+  ]
+ },
+ "supersports": {
+  "checked": "2026-12-25T13:06:17Z",
+  "name": "Supersports",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.supersports.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "supertone": {
+  "checked": "2026-12-25T13:06:29Z",
+  "domain": "www.supertone.com",
+  "file": "supertone.ico",
+  "name": "SUPERTONE",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.supertone.com.sg 0",
+   "supertone.com.sg 0",
+   "www.supertone.sg 0",
+   "supertone.sg 0",
+   "www.supertone.com 200"
+  ]
+ },
+ "supplementmart": {
+  "checked": "2026-12-25T13:06:33Z",
+  "domain": "www.supplementmart.com.au",
+  "file": "supplementmart.png",
+  "name": "Supplement Mart",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.supplementmart.com.au 200"
+  ]
+ },
+ "suppliesoutlet": {
+  "checked": "2026-12-25T13:06:38Z",
+  "domain": "suppliesoutlet.com",
+  "file": "suppliesoutlet.png",
+  "name": "Supplies Outlet",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.suppliesoutlet.com 200"
+  ]
+ },
+ "supportcom": {
+  "checked": "2026-12-25T13:06:43Z",
+  "domain": "www.support.com",
+  "name": "Support.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.support.com 200"
+  ],
+  "why": "no icon"
+ },
+ "supre": {
+  "checked": "2026-12-25T13:06:49Z",
+  "domain": "supre.com.au",
+  "file": "supre.ico",
+  "name": "Supre",
+  "px": 50,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.supre.com.au 200"
+  ]
+ },
+ "supremesuspensions": {
+  "checked": "2026-12-25T13:07:40Z",
+  "domain": "supreme.com",
+  "file": "supremesuspensions.png",
+  "name": "Supreme Suspensions",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.supremesuspensions.com 0",
+   "supremesuspensions.com 0",
+   "www.supreme-suspensions.com 200 other",
+   "www.supreme.com 200"
+  ]
+ },
+ "supsport": {
+  "checked": "2026-12-25T13:07:50Z",
+  "name": "SUP Sport",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.supsport.com 0",
+   "supsport.com 0",
+   "www.sup-sport.com 0",
+   "sup-sport.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "supworld": {
+  "checked": "2026-12-25T13:07:56Z",
+  "name": "Supworld",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.supworld.com 0",
+   "supworld.com 0"
+  ],
+  "why": "no site found"
+ },
+ "surefit": {
+  "checked": "2026-12-25T13:08:02Z",
+  "name": "Sure Fit",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.surefit.com 0",
+   "surefit.com 0",
+   "www.sure-fit.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "suressedirectbank": {
+  "checked": "2026-12-25T13:08:21Z",
+  "name": "Suresse Direct Bank",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.suressedirectbank.com 0",
+   "suressedirectbank.com 0",
+   "www.suresse-direct-bank.com 0",
+   "suresse-direct-bank.com 0",
+   "www.suressedirect.com 0",
+   "suressedirect.com 0"
+  ],
+  "why": "no site found"
+ },
+ "surfdivenski": {
+  "checked": "2026-12-25T13:08:46Z",
+  "name": "Surf Dive 'n Ski",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.surfdivenski.com.au 0",
+   "surfdivenski.com.au 0",
+   "www.surfdivenski.com 0",
+   "surfdivenski.com 0",
+   "www.surf-dive-n-ski.com.au 0",
+   "surf-dive-n-ski.com.au 0",
+   "www.surf-dive-n-ski.com 0",
+   "surf-dive-n-ski.com 0",
+   "www.surfdiven.com.au 0",
+   "surfdiven.com.au 0",
+   "www.surfdiven.com 0",
+   "surfdiven.com 0"
+  ],
+  "why": "no site found"
+ },
  "surfshark": {
   "checked": "2026-12-21T04:13:46Z",
   "domain": "surfshark.com",
@@ -100260,6 +101128,32 @@
   "name": "Surfshark VPN",
   "status": "none"
  },
+ "surfsidesupply": {
+  "checked": "2026-12-25T13:08:50Z",
+  "domain": "www.surfsidesupply.com",
+  "file": "surfsidesupply.jpg",
+  "name": "Surfside Supply",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.surfsidesupply.com 200"
+  ]
+ },
+ "surfstitch": {
+  "checked": "2026-12-25T13:08:59Z",
+  "domain": "surfstitch.com",
+  "file": "surfstitch.png",
+  "name": "SurfStitch",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.surfstitch.co.nz 0",
+   "surfstitch.co.nz 0",
+   "www.surfstitch.com 200"
+  ]
+ },
  "surlatable": {
   "checked": "2026-12-21T19:57:35Z",
   "domain": "www.surlatable.com",
@@ -100271,6 +101165,17 @@
   "tried": [
    "www.surlatable.com 200"
   ]
+ },
+ "survey": {
+  "checked": "2026-12-25T13:09:03Z",
+  "domain": "www.survey.com.au",
+  "name": "Survey",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.survey.com.au 200"
+  ],
+  "why": "no icon"
  },
  "surveywall": {
   "checked": "2026-12-21T04:13:26Z",
@@ -100291,6 +101196,56 @@
   ],
   "why": "no icon"
  },
+ "susannafalkenjewellery": {
+  "checked": "2026-12-25T13:09:17Z",
+  "domain": "susannafalken.com",
+  "file": "susannafalkenjewellery.jpg",
+  "name": "Susanna Falken Jewellery",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.susannafalkenjewellery.com 0",
+   "susannafalkenjewellery.com 0",
+   "www.susanna-falken-jewellery.com 0",
+   "susanna-falken-jewellery.com 0",
+   "www.susannafalken.com 200"
+  ]
+ },
+ "susenjisg": {
+  "checked": "2026-12-25T13:09:21Z",
+  "domain": "3qsusenjimichelle.com.sg",
+  "file": "susenjisg.jpg",
+  "name": "Susenji SG",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.susenji.com.sg 200"
+  ]
+ },
+ "suslet": {
+  "checked": "2026-12-25T13:09:26Z",
+  "name": "Suslet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.suslet.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "sussan": {
+  "checked": "2026-12-25T13:09:33Z",
+  "domain": "www.sussan.com.au",
+  "file": "sussan.png",
+  "name": "Sussan",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sussan.com.au 200"
+  ]
+ },
  "suunto": {
   "checked": "2026-12-20T22:06:34Z",
   "domain": "www.suunto.com",
@@ -100300,10 +101255,156 @@
   "rule": 2,
   "status": "ok"
  },
+ "suzannegrae": {
+  "checked": "2026-12-25T13:09:40Z",
+  "domain": "www.suzannegrae.com.au",
+  "file": "suzannegrae.png",
+  "name": "Suzanne Grae",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.suzannegrae.com.au 200"
+  ]
+ },
+ "suzyameergroup": {
+  "checked": "2026-12-25T13:10:19Z",
+  "name": "SuzyAmeer Group",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.suzyameergroup.com.sg 0",
+   "suzyameergroup.com.sg 0",
+   "www.suzyameergroup.sg 0",
+   "suzyameergroup.sg 0",
+   "www.suzyameergroup.com 0",
+   "suzyameergroup.com 0",
+   "www.suzyameer-group.com.sg 0",
+   "suzyameer-group.com.sg 0",
+   "www.suzyameer-group.sg 0",
+   "suzyameer-group.sg 0",
+   "www.suzyameer-group.com 0",
+   "suzyameer-group.com 0"
+  ],
+  "why": "no site found"
+ },
+ "svealandselbolag": {
+  "checked": "2026-12-25T13:10:28Z",
+  "domain": "www.svealandselbolag.se",
+  "file": "svealandselbolag.png",
+  "name": "Svealands Elbolag",
+  "px": 150,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.svealandselbolag.com 200"
+  ]
+ },
+ "svelanddjurfrskringar": {
+  "checked": "2026-12-25T13:10:40Z",
+  "name": "Sveland Djurf\u00f6rs\u00e4kringar",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.svelanddjurfrskringar.com 0",
+   "svelanddjurfrskringar.com 0",
+   "www.sveland-djurf-rs-kringar.com 0",
+   "sveland-djurf-rs-kringar.com 0",
+   "www.svelanddjurfrs.com 0",
+   "svelanddjurfrs.com 0"
+  ],
+  "why": "no site found"
+ },
+ "svinando": {
+  "checked": "2026-12-25T13:10:47Z",
+  "domain": "www.svinando.com",
+  "file": "svinando.svg",
+  "name": "Svinando",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.svinando.com 200"
+  ]
+ },
+ "swan": {
+  "checked": "2026-12-25T13:10:53Z",
+  "domain": "www.swanbitcoin.com",
+  "file": "swan.png",
+  "name": "Swan \u5929\u9d5d\u5167\u8863",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.swan.com 200"
+  ]
+ },
+ "swanheritage": {
+  "checked": "2026-12-25T13:10:59Z",
+  "domain": "swanheritage.com",
+  "file": "swanheritage.png",
+  "name": "Swan Heritage",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.swanheritage.com 200"
+  ]
+ },
+ "swanncommunications": {
+  "checked": "2026-12-25T13:11:09Z",
+  "domain": "swanncommunications.com",
+  "file": "swanncommunications.ico",
+  "name": "Swann Communications",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.swanncommunications.com.au 0",
+   "swanncommunications.com.au 0",
+   "www.swanncommunications.com 0",
+   "swanncommunications.com 200"
+  ]
+ },
+ "swanson": {
+  "checked": "2026-12-25T13:11:15Z",
+  "domain": "www.swansonvitamins.com",
+  "file": "swanson.png",
+  "name": "Swanson",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.swanson.com 200"
+  ]
+ },
+ "swanwicksleep": {
+  "checked": "2026-12-25T13:11:18Z",
+  "domain": "www.swanwicksleep.com",
+  "file": "swanwicksleep.png",
+  "name": "Swanwick Sleep",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.swanwicksleep.com 200"
+  ]
+ },
  "swarovski": {
   "checked": "2026-12-20T21:03:50Z",
   "name": "Swarovski",
   "status": "none"
+ },
+ "swb": {
+  "checked": "2026-12-25T13:11:23Z",
+  "domain": "dn.com",
+  "file": "swb.ico",
+  "name": "swb",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.swb.com 200"
+  ]
  },
  "sweat": {
   "checked": "2026-12-22T13:04:42Z",
@@ -100316,6 +101417,79 @@
   "tried": [
    "www.sweat.com.au 200"
   ]
+ },
+ "sweatinc": {
+  "checked": "2026-12-25T13:12:02Z",
+  "domain": "www.sweat.com.sg",
+  "file": "sweatinc.png",
+  "name": "SWEAT INC",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sweatinc.com.sg 0",
+   "sweatinc.com.sg 0",
+   "www.sweatinc.sg 0",
+   "sweatinc.sg 0",
+   "www.sweatinc.com 0",
+   "sweatinc.com 0",
+   "www.sweat-inc.com.sg 0",
+   "sweat-inc.com.sg 0",
+   "www.sweat-inc.sg 0",
+   "sweat-inc.sg 0",
+   "www.sweat-inc.com 0",
+   "sweat-inc.com 0"
+  ]
+ },
+ "sweatsciencestudio": {
+  "checked": "2026-12-25T13:12:14Z",
+  "domain": "www.sweatsciencestudio.com",
+  "file": "sweatsciencestudio.webp",
+  "name": "Sweat Science Studio",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sweatsciencestudio.com.sg 0",
+   "sweatsciencestudio.com.sg 0",
+   "www.sweatsciencestudio.sg 0",
+   "sweatsciencestudio.sg 0",
+   "www.sweatsciencestudio.com 200"
+  ]
+ },
+ "sweatybetty": {
+  "checked": "2026-12-25T13:12:18Z",
+  "domain": "www.sweatybetty.com",
+  "file": "sweatybetty.png",
+  "name": "Sweaty Betty",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sweatybetty.com 200"
+  ]
+ },
+ "swedishcold": {
+  "checked": "2026-12-25T13:12:23Z",
+  "domain": "swedishcold.com",
+  "file": "swedishcold.png",
+  "name": "Swedish Cold",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.swedishcold.com 200"
+  ]
+ },
+ "swedoffice": {
+  "checked": "2026-12-25T13:12:59Z",
+  "name": "SwedOffice",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.swedoffice.com 0",
+   "swedoffice.com 0"
+  ],
+  "why": "no site found"
  },
  "sweelee": {
   "checked": "2026-12-21T10:15:19Z",
