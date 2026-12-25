@@ -267,7 +267,7 @@
   "current_since": "2026-12-21T04:42:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:09:58Z",
+  "last_checked": "2026-12-25T11:04:48Z",
   "last_status": "ok",
   "name": "Adobe",
   "no_rate_count": 0
@@ -366,7 +366,7 @@
   "current_since": "2026-12-24T21:20:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-25T04:28:29Z",
+  "last_checked": "2026-12-25T11:20:01Z",
   "last_status": "ok",
   "name": "Agoda",
   "no_rate_count": 0
@@ -406,7 +406,7 @@
   "current_since": "2026-12-21T04:46:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:10:41Z",
+  "last_checked": "2026-12-25T11:05:34Z",
   "last_status": "ok",
   "name": "Air India",
   "no_rate_count": 0
@@ -1457,7 +1457,7 @@
   "current_since": "2026-12-21T04:36:40Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:04:52Z",
+  "last_checked": "2026-12-25T10:59:27Z",
   "last_status": "ok",
   "name": "Banggood",
   "no_rate_count": 0
@@ -1753,7 +1753,7 @@
   "current_since": "2026-12-21T05:10:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:14:18Z",
+  "last_checked": "2026-12-25T11:09:24Z",
   "last_status": "ok",
   "name": "BIG Pharmacy",
   "no_rate_count": 0
@@ -2418,7 +2418,7 @@
   "current_since": "2026-12-21T05:16:45Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:20:46Z",
+  "last_checked": "2026-12-25T11:16:14Z",
   "last_status": "ok",
   "name": "CircleDNA",
   "no_rate_count": 0
@@ -2450,7 +2450,7 @@
   "current_since": "2026-12-21T05:18:01Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:22:12Z",
+  "last_checked": "2026-12-25T11:17:44Z",
   "last_status": "ok",
   "name": "Coco & Eve",
   "no_rate_count": 0
@@ -2538,7 +2538,7 @@
   "current_since": "2026-12-21T05:17:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:21:30Z",
+  "last_checked": "2026-12-25T11:16:59Z",
   "last_status": "ok",
   "name": "Colourpop",
   "no_rate_count": 0
@@ -2894,7 +2894,7 @@
   "current_since": "2026-12-21T04:36:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:04:09Z",
+  "last_checked": "2026-12-25T10:58:42Z",
   "last_status": "ok",
   "name": "DHGate",
   "no_rate_count": 0
@@ -4157,7 +4157,7 @@
   "current_since": "2026-12-22T17:04:25Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-25T04:32:21Z",
+  "last_checked": "2026-12-25T11:21:33Z",
   "last_status": "ok",
   "name": "foodpanda",
   "no_rate_count": 0,
@@ -4329,10 +4329,11 @@
   "current_since": "2026-12-21T04:37:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:06:21Z",
+  "last_checked": "2026-12-25T11:01:00Z",
   "last_status": "no_rate",
   "name": "Stores Malaysia - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-24T11:01:00Z"
  },
  "getyourguide": {
   "best": {
@@ -4613,7 +4614,7 @@
   "current_since": "2026-12-21T05:10:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:13:35Z",
+  "last_checked": "2026-12-25T11:08:38Z",
   "last_status": "ok",
   "name": "Guardian",
   "no_rate_count": 0
@@ -5461,10 +5462,10 @@
   "current_since": "2026-12-21T05:08:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:12:51Z",
+  "last_checked": "2026-12-25T11:07:52Z",
   "last_status": "no_rate",
   "name": "Stores Malaysia - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 1
+  "no_rate_count": 2
  },
  "isani-malaysia": {
   "first_seen": "2026-12-21T03:39:43Z",
@@ -6280,7 +6281,7 @@
   "current_since": "2026-12-21T04:35:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:03:26Z",
+  "last_checked": "2026-12-25T10:57:57Z",
   "last_status": "ok",
   "name": "LamboPlace",
   "no_rate_count": 0
@@ -6452,7 +6453,7 @@
   "current_since": "2026-12-21T04:37:19Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:05:36Z",
+  "last_checked": "2026-12-25T11:00:13Z",
   "last_status": "ok",
   "name": "LatestBuy",
   "no_rate_count": 0
@@ -6784,7 +6785,7 @@
   "current_since": "2026-12-21T05:16:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:20:03Z",
+  "last_checked": "2026-12-25T11:15:29Z",
   "last_status": "ok",
   "name": "Lookfantastic",
   "no_rate_count": 0
@@ -7650,7 +7651,7 @@
   "current_since": "2026-12-21T04:39:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:07:48Z",
+  "last_checked": "2026-12-25T11:02:31Z",
   "last_status": "ok",
   "name": "Momcozy",
   "no_rate_count": 0
@@ -7706,7 +7707,7 @@
   "current_since": "2026-12-21T04:39:55Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:08:31Z",
+  "last_checked": "2026-12-25T11:03:17Z",
   "last_status": "ok",
   "name": "Motherhood",
   "no_rate_count": 0
@@ -7896,7 +7897,7 @@
   "current_since": "2026-12-21T05:12:54Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:16:27Z",
+  "last_checked": "2026-12-25T11:11:39Z",
   "last_status": "ok",
   "name": "Myprotein",
   "no_rate_count": 0
@@ -8547,7 +8548,7 @@
   "current_since": "2026-12-21T05:11:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:15:01Z",
+  "last_checked": "2026-12-25T11:10:09Z",
   "last_status": "ok",
   "name": "Olive Young",
   "no_rate_count": 0
@@ -8928,7 +8929,7 @@
   "current_since": "2026-12-21T05:13:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:17:10Z",
+  "last_checked": "2026-12-25T11:12:25Z",
   "last_status": "ok",
   "name": "Paula's Choice",
   "no_rate_count": 0
@@ -9575,7 +9576,7 @@
   "current_since": "2026-12-21T17:07:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-25T04:26:31Z",
+  "last_checked": "2026-12-25T11:19:16Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
@@ -9899,7 +9900,7 @@
   "current_since": "2026-12-21T04:34:44Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:02:43Z",
+  "last_checked": "2026-12-25T10:57:12Z",
   "last_status": "ok",
   "name": "Robinsons",
   "no_rate_count": 0
@@ -10171,7 +10172,7 @@
   "current_since": "2026-12-21T05:14:11Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:17:53Z",
+  "last_checked": "2026-12-25T11:13:11Z",
   "last_status": "ok",
   "name": "Sasa",
   "no_rate_count": 0
@@ -10211,7 +10212,7 @@
   "current_since": "2026-12-21T05:12:15Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:15:44Z",
+  "last_checked": "2026-12-25T11:10:54Z",
   "last_status": "ok",
   "name": "Sasa Malaysia",
   "no_rate_count": 0
@@ -11015,7 +11016,7 @@
   "current_since": "2026-12-21T05:14:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:18:36Z",
+  "last_checked": "2026-12-25T11:13:57Z",
   "last_status": "ok",
   "name": "Strawberrynet",
   "no_rate_count": 0
@@ -11071,7 +11072,7 @@
   "current_since": "2026-12-21T05:15:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:19:20Z",
+  "last_checked": "2026-12-25T11:14:43Z",
   "last_status": "ok",
   "name": "Stylevana",
   "no_rate_count": 0
@@ -11367,7 +11368,7 @@
   "current_since": "2026-12-21T04:38:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:07:04Z",
+  "last_checked": "2026-12-25T11:01:45Z",
   "last_status": "ok",
   "name": "Taobao",
   "no_rate_count": 0
@@ -11439,7 +11440,7 @@
   "current_since": "2026-12-21T05:07:45Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:12:06Z",
+  "last_checked": "2026-12-25T11:07:05Z",
   "last_status": "ok",
   "name": "Tealive",
   "no_rate_count": 0
@@ -11637,10 +11638,11 @@
   "current_since": "2026-12-21T04:40:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:09:15Z",
+  "last_checked": "2026-12-25T11:04:03Z",
   "last_status": "no_rate",
   "name": "Stores Malaysia - Online Shopping Discounts & Vouchers",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-24T11:04:03Z"
  },
  "the-olive-tree": {
   "first_seen": "2026-12-21T03:39:43Z",
@@ -12188,7 +12190,7 @@
   "current_since": "2026-12-24T22:01:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-25T04:30:25Z",
+  "last_checked": "2026-12-25T11:20:47Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0,
@@ -12900,7 +12902,7 @@
   "current_since": "2026-12-21T05:18:40Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:22:55Z",
+  "last_checked": "2026-12-25T11:18:30Z",
   "last_status": "ok",
   "name": "Vindamall",
   "no_rate_count": 0
@@ -13116,7 +13118,7 @@
   "current_since": "2026-12-21T04:34:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:02:00Z",
+  "last_checked": "2026-12-25T10:56:26Z",
   "last_status": "ok",
   "name": "Wish",
   "no_rate_count": 0
@@ -13499,7 +13501,7 @@
   "current_since": "2026-12-21T05:07:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T10:11:23Z",
+  "last_checked": "2026-12-25T11:06:19Z",
   "last_status": "ok",
   "name": "ZUS Coffee Merchandise",
   "no_rate_count": 0
