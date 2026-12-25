@@ -92351,6 +92351,100 @@
    "www.secretlab.sg 200"
   ]
  },
+ "securemyemail": {
+  "checked": "2026-12-25T05:01:50Z",
+  "domain": "www.securemyemail.com",
+  "file": "securemyemail.png",
+  "name": "SecureMyEmail",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.securemyemail.com 200"
+  ]
+ },
+ "seedsman": {
+  "checked": "2026-12-25T05:01:55Z",
+  "domain": "www.seedsman.com",
+  "file": "seedsman.png",
+  "name": "Seedsman",
+  "px": 1024,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.seedsman.com 200"
+  ]
+ },
+ "seenhaircare": {
+  "checked": "2026-12-25T05:02:04Z",
+  "name": "SEEN Haircare",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.seenhaircare.com 0",
+   "seenhaircare.com 0",
+   "www.seen-haircare.com 0",
+   "seen-haircare.com 0"
+  ],
+  "why": "no site found"
+ },
+ "seezona": {
+  "checked": "2026-12-25T05:02:47Z",
+  "name": "Seezona",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.seezona.com 0",
+   "seezona.com 0"
+  ],
+  "why": "no site found"
+ },
+ "segwayninebot": {
+  "checked": "2026-12-25T05:02:53Z",
+  "domain": "www.segwayninebot.com.au",
+  "file": "segwayninebot.png",
+  "name": "Segway Ninebot",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.segwayninebot.com.au 200"
+  ]
+ },
+ "seidensticker": {
+  "checked": "2026-12-25T05:02:59Z",
+  "domain": "www.seidensticker.com",
+  "file": "seidensticker.png",
+  "name": "Seidensticker",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.seidensticker.com 200"
+  ]
+ },
+ "sejfa": {
+  "checked": "2026-12-25T05:03:02Z",
+  "name": "Sejfa",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sejfa.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sekvens": {
+  "checked": "2026-12-25T05:03:09Z",
+  "domain": "www.sekvens.com",
+  "file": "sekvens.png",
+  "name": "Sekvens",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sekvens.com 200"
+  ]
+ },
  "selectblinds": {
   "checked": "2026-12-22T10:53:38Z",
   "domain": "www.selectblinds.com",
@@ -92361,6 +92455,18 @@
   "status": "ok",
   "tried": [
    "www.selectblinds.com 200"
+  ]
+ },
+ "selected": {
+  "checked": "2026-12-25T05:03:14Z",
+  "domain": "www.selected.com",
+  "file": "selected.png",
+  "name": "SELECTED",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.selected.com 200"
   ]
  },
  "selfridges": {
@@ -92377,6 +92483,92 @@
    "www.selfridges.com 200"
   ]
  },
+ "selfridgesco": {
+  "checked": "2026-12-25T05:03:29Z",
+  "name": "Selfridges & Co.",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.selfridgesandco.com 0",
+   "selfridgesandco.com 0",
+   "www.selfridges-and-co.com 0",
+   "selfridges-and-co.com 0",
+   "www.selfridgesand.com 0",
+   "selfridgesand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sellectioninstalment": {
+  "checked": "2026-12-25T05:03:40Z",
+  "name": "Sellection Instalment",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sellectioninstalment.com 0",
+   "sellectioninstalment.com 0",
+   "www.sellection-instalment.com 0",
+   "sellection-instalment.com 0",
+   "www.sellection.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sellpy": {
+  "checked": "2026-12-25T05:03:42Z",
+  "name": "Sellpy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sellpy.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "selma": {
+  "checked": "2026-12-25T05:03:47Z",
+  "domain": "www.selma.com",
+  "file": "selma.png",
+  "name": "Selma",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.selma.com 200"
+  ]
+ },
+ "semattor": {
+  "checked": "2026-12-25T05:03:53Z",
+  "name": "SE Mattor",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.semattor.com robots",
+   "www.se-mattor.com 0",
+   "se-mattor.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "sembo": {
+  "checked": "2026-12-25T05:04:01Z",
+  "domain": "www.sembo.com",
+  "file": "sembo.png",
+  "name": "Sembo",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sembo.com 200"
+  ]
+ },
+ "semuauntukdia": {
+  "checked": "2026-12-25T05:04:05Z",
+  "name": "Semuauntukdia",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.semuauntukdia.com 0",
+   "semuauntukdia.com 0"
+  ],
+  "why": "no site found"
+ },
  "sendflowers": {
   "checked": "2026-12-21T18:58:47Z",
   "domain": "www.sendflowers.com",
@@ -92389,6 +92581,32 @@
    "www.sendflowers.com 200"
   ]
  },
+ "sendfx": {
+  "checked": "2026-12-25T05:04:17Z",
+  "name": "SendFX",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sendfx.co.nz 0",
+   "sendfx.co.nz 0",
+   "www.sendfx.com 200 other",
+   "www.sendfx.nz 0",
+   "sendfx.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "sendplants": {
+  "checked": "2026-12-25T05:04:22Z",
+  "domain": "sendplants.com",
+  "file": "sendplants.png",
+  "name": "Send Plants",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sendplants.com 200"
+  ]
+ },
  "senetic": {
   "checked": "2026-12-22T04:00:42Z",
   "name": "Senetic",
@@ -92399,6 +92617,16 @@
   ],
   "why": "no site found"
  },
+ "seniorlife": {
+  "checked": "2026-12-25T05:04:24Z",
+  "name": "Seniorlife",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.seniorlife.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "sennheiser": {
   "checked": "2026-12-20T19:58:48Z",
   "domain": "www.sennheiser.com",
@@ -92406,6 +92634,82 @@
   "name": "Sennheiser",
   "px": 16,
   "status": "ok"
+ },
+ "senser": {
+  "checked": "2026-12-25T05:04:27Z",
+  "name": "Senser",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.senser.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sensica": {
+  "checked": "2026-12-25T05:04:31Z",
+  "domain": "sensica.com",
+  "file": "sensica.png",
+  "name": "Sensica",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sensica.com 200"
+  ]
+ },
+ "sensilab": {
+  "checked": "2026-12-25T05:04:36Z",
+  "domain": "www.sensilab.com",
+  "file": "sensilab.png",
+  "name": "Sensilab",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sensilab.com 200"
+  ]
+ },
+ "sensilabeurope": {
+  "checked": "2026-12-25T05:04:46Z",
+  "domain": "www.sensilab.com",
+  "file": "sensilabeurope.png",
+  "name": "Sensilab Europe",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sensilabeurope.com 0",
+   "sensilabeurope.com 0",
+   "www.sensilab-europe.com 0",
+   "sensilab-europe.com 0",
+   "www.sensilab.com 200"
+  ]
+ },
+ "sensuous": {
+  "checked": "2026-12-25T05:04:52Z",
+  "domain": "sensuous.com.au",
+  "file": "sensuous.png",
+  "name": "Sensuous",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sensuous.com.au 200"
+  ]
+ },
+ "sentrypc": {
+  "checked": "2026-12-25T05:05:01Z",
+  "domain": "www.sentrypc.com",
+  "file": "sentrypc.png",
+  "name": "SentryPC",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sentrypc.co.nz 0",
+   "sentrypc.co.nz 0",
+   "www.sentrypc.com 200"
+  ]
  },
  "sephora": {
   "checked": "2026-12-20T22:59:11Z",
@@ -92420,6 +92724,320 @@
   ],
   "why": "store site answered 403"
  },
+ "sephoracom": {
+  "checked": "2026-12-25T05:05:08Z",
+  "name": "Sephora.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sephora.com robots",
+   "www.sephoracom.com 200 other",
+   "www.sephora-com.com 0",
+   "sephora-com.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "serengeti": {
+  "checked": "2026-12-25T05:05:13Z",
+  "domain": "www.serengeti.com",
+  "file": "serengeti.png",
+  "name": "Serengeti",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.serengeti.com 200"
+  ]
+ },
+ "serenityhealthhomedecor": {
+  "checked": "2026-12-25T05:06:30Z",
+  "name": "Serenity Health & Home Decor",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.serenityhealthandhomedecor.com 0",
+   "serenityhealthandhomedecor.com 0",
+   "www.serenity-health-and-home-decor.com 0",
+   "serenity-health-and-home-decor.com 0",
+   "www.serenityhealthandhome.com 0",
+   "serenityhealthandhome.com 0"
+  ],
+  "why": "no site found"
+ },
+ "serenitykids": {
+  "checked": "2026-12-25T05:06:36Z",
+  "domain": "serenitykids.org",
+  "file": "serenitykids.ico",
+  "name": "Serenity Kids",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.serenitykids.com 200"
+  ]
+ },
+ "serlando": {
+  "checked": "2026-12-25T05:06:42Z",
+  "domain": "www.serlando.com",
+  "name": "Serlando \u8a69\u862d\u6735",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.serlando.com 200"
+  ],
+  "why": "no icon"
+ },
+ "sesamecare": {
+  "checked": "2026-12-25T05:06:47Z",
+  "domain": "sesamecare.com",
+  "file": "sesamecare.png",
+  "name": "Sesame Care",
+  "px": 150,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sesamecare.com 200"
+  ]
+ },
+ "sesameplace": {
+  "checked": "2026-12-25T05:06:52Z",
+  "domain": "sesameplace.com",
+  "file": "sesameplace.png",
+  "name": "Sesame Place",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sesameplace.com 200"
+  ]
+ },
+ "severin": {
+  "checked": "2026-12-25T05:07:00Z",
+  "domain": "severin.com",
+  "file": "severin.png",
+  "name": "Severin",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.severin.com 200"
+  ]
+ },
+ "sexonic": {
+  "checked": "2026-12-25T05:07:02Z",
+  "name": "Sexonic",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sexonic.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sextoycity": {
+  "checked": "2026-12-25T05:07:05Z",
+  "name": "Sextoycity",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sextoycity.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "seymayka": {
+  "checked": "2026-12-25T05:07:08Z",
+  "domain": "www.seymayka.com",
+  "file": "seymayka.jpg",
+  "name": "Seymayka",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.seymayka.com 200"
+  ]
+ },
+ "sfanytime": {
+  "checked": "2026-12-25T05:07:13Z",
+  "domain": "www.sfanytime.com",
+  "file": "sfanytime.png",
+  "name": "SF Anytime",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sfanytime.com 200"
+  ]
+ },
+ "sghomemade": {
+  "checked": "2026-12-25T05:07:36Z",
+  "name": "SG Homemade",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.homemade.com.sg 0",
+   "homemade.com.sg 0",
+   "www.homemade.sg 0",
+   "homemade.sg 0",
+   "www.homemade.com 0",
+   "homemade.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sgmattress": {
+  "checked": "2026-12-25T05:07:47Z",
+  "name": "SG Mattress",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.mattress.com.sg 200 other",
+   "www.mattress.sg 0",
+   "mattress.sg 0",
+   "www.mattress.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "sgorganic": {
+  "checked": "2026-12-25T05:08:33Z",
+  "name": "SG Organic",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.organic.com.sg 0",
+   "organic.com.sg 0",
+   "www.organic.sg 0",
+   "organic.sg 0",
+   "www.organic.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "sgpilates": {
+  "checked": "2026-12-25T05:08:38Z",
+  "domain": "www.pilates.com.sg",
+  "file": "sgpilates.jpg",
+  "name": "SG PILATES",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pilates.com.sg 200"
+  ]
+ },
+ "sgtoydisplay": {
+  "checked": "2026-12-25T05:08:52Z",
+  "name": "Sgtoydisplay",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sgtoydisplay.com.sg 0",
+   "sgtoydisplay.com.sg 0",
+   "www.sgtoydisplay.sg 0",
+   "sgtoydisplay.sg 0",
+   "www.sgtoydisplay.com 0",
+   "sgtoydisplay.com 429"
+  ],
+  "why": "store site refused"
+ },
+ "shaabayaexclusive": {
+  "checked": "2026-12-25T05:09:05Z",
+  "name": "Shaabaya Exclusive",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shaabayaexclusive.com 0",
+   "shaabayaexclusive.com 0",
+   "www.shaabaya-exclusive.com 0",
+   "shaabaya-exclusive.com 0",
+   "www.shaabaya.com 0",
+   "shaabaya.com 0"
+  ],
+  "why": "no site found"
+ },
+ "shafikamaslan": {
+  "checked": "2026-12-25T05:09:18Z",
+  "name": "Shafika Maslan",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shafikamaslan.com 0",
+   "shafikamaslan.com 0",
+   "www.shafika-maslan.com 0",
+   "shafika-maslan.com 0",
+   "www.shafika.com 0",
+   "shafika.com 0"
+  ],
+  "why": "no site found"
+ },
+ "shapee": {
+  "checked": "2026-12-25T05:09:22Z",
+  "name": "SHAPEE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shapee.com 0",
+   "shapee.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "shapenbarefootcom": {
+  "checked": "2026-12-25T05:09:35Z",
+  "name": "Shapenbarefoot.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shapenbarefoot.com 200 other",
+   "www.shapenbarefootcom.com 0",
+   "shapenbarefootcom.com 0",
+   "www.shapenbarefoot-com.com 0",
+   "shapenbarefoot-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sharenow": {
+  "checked": "2026-12-25T05:09:46Z",
+  "name": "SHARE NOW",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sharenow.com 200 other",
+   "www.share-now.com 200 other",
+   "www.share.com 502"
+  ],
+  "why": "no site found"
+ },
+ "sharisberries": {
+  "checked": "2026-12-25T05:09:53Z",
+  "domain": "www.berries.com",
+  "file": "sharisberries.png",
+  "name": "Shari's Berries",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sharisberries.com 0",
+   "sharisberries.com 200"
+  ]
+ },
+ "shark": {
+  "checked": "2026-12-25T05:09:55Z",
+  "name": "Shark",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shark.co.nz robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "sharkgaming": {
+  "checked": "2026-12-25T05:10:02Z",
+  "domain": "sharkgaming.com",
+  "file": "sharkgaming.png",
+  "name": "Shark Gaming",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sharkgaming.com 200"
+  ]
+ },
  "sharkninja": {
   "checked": "2026-12-20T19:58:54Z",
   "domain": "sharkninja.co.nz",
@@ -92427,6 +93045,30 @@
   "name": "Shark Ninja",
   "px": 180,
   "status": "ok"
+ },
+ "sharp": {
+  "checked": "2026-12-25T05:10:10Z",
+  "domain": "sharp.com.sg",
+  "file": "sharp.png",
+  "name": "Sharp",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sharp.com.sg 200"
+  ]
+ },
+ "sharperimage": {
+  "checked": "2026-12-25T05:10:15Z",
+  "domain": "sharperimage.com",
+  "file": "sharperimage.png",
+  "name": "Sharper Image",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sharperimage.com 200"
+  ]
  },
  "sharperimagecom": {
   "checked": "2026-12-22T10:53:49Z",
@@ -92442,6 +93084,22 @@
   ],
   "why": "no site found"
  },
+ "shashaglamco": {
+  "checked": "2026-12-25T05:10:30Z",
+  "name": "SHASHAGLAM.CO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shashaglam.co 0",
+   "shashaglam.co 0",
+   "www.shashaglamco.com 0",
+   "shashaglamco.com 0",
+   "www.shashaglam-co.com 0",
+   "shashaglam-co.com 0",
+   "www.shashaglam.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "shavershop": {
   "checked": "2026-12-21T01:45:27Z",
   "domain": "www.shavershop.co.nz",
@@ -92452,6 +93110,115 @@
   "status": "ok",
   "tried": [
    "www.shavershop.co.nz 200"
+  ]
+ },
+ "shawlpublika": {
+  "checked": "2026-12-25T05:10:35Z",
+  "domain": "www.shawlpublika.com",
+  "file": "shawlpublika.png",
+  "name": "ShawlPublika",
+  "px": 40,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shawlpublika.com 200"
+  ]
+ },
+ "shedazzle": {
+  "checked": "2026-12-25T05:10:42Z",
+  "name": "She Dazzle",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shedazzle.com 200 other",
+   "www.she-dazzle.com 0",
+   "she-dazzle.com 0"
+  ],
+  "why": "no site found"
+ },
+ "shedsupplements": {
+  "checked": "2026-12-25T05:10:47Z",
+  "domain": "shedsupplements.com",
+  "file": "shedsupplements.png",
+  "name": "Shed Supplements",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shedsupplements.com 200"
+  ]
+ },
+ "sheego": {
+  "checked": "2026-12-25T05:10:53Z",
+  "name": "sheego",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sheego.com 0",
+   "sheego.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sheetmusicplus": {
+  "checked": "2026-12-25T05:11:05Z",
+  "name": "Sheet Music Plus",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sheetmusicplus.com 403",
+   "www.sheet-music-plus.com 0",
+   "sheet-music-plus.com 0",
+   "www.sheetmusic.com 0",
+   "sheetmusic.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "sheetsociety": {
+  "checked": "2026-12-25T05:11:12Z",
+  "domain": "sheetsociety.com",
+  "file": "sheetsociety.png",
+  "name": "Sheet Society",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sheetsociety.com.au 200"
+  ]
+ },
+ "sheex": {
+  "checked": "2026-12-25T05:11:16Z",
+  "domain": "www.sheex.com",
+  "file": "sheex.png",
+  "name": "SHEEX",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sheex.com 200"
+  ]
+ },
+ "shefit": {
+  "checked": "2026-12-25T05:11:21Z",
+  "domain": "shefit.com",
+  "file": "shefit.png",
+  "name": "SHEFIT",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shefit.com 200"
+  ]
+ },
+ "shefumart": {
+  "checked": "2026-12-25T05:11:29Z",
+  "domain": "shefumart.com",
+  "file": "shefumart.png",
+  "name": "Shefumart",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shefumart.com 200"
   ]
  },
  "sheglam": {
@@ -92494,6 +93261,190 @@
   "px": 144,
   "rule": 2,
   "status": "ok"
+ },
+ "shelvingcom": {
+  "checked": "2026-12-25T05:11:39Z",
+  "name": "Shelving.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shelving.com 200 other",
+   "www.shelvingcom.com 0",
+   "shelvingcom.com 0",
+   "www.shelving-com.com 0",
+   "shelving-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "shepherdofsweden": {
+  "checked": "2026-12-25T05:11:43Z",
+  "domain": "www.shepherdofsweden.com",
+  "file": "shepherdofsweden.ico",
+  "name": "Shepherd of Sweden",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shepherdofsweden.com 200"
+  ]
+ },
+ "sheralee": {
+  "checked": "2026-12-25T05:14:14Z",
+  "domain": "www.shera.com",
+  "name": "Shera Lee",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sheralee.com 200 other",
+   "www.shera-lee.com 0",
+   "shera-lee.com 0",
+   "www.shera.com 200"
+  ],
+  "why": "no icon"
+ },
+ "sheraton": {
+  "checked": "2026-12-25T05:14:16Z",
+  "name": "Sheraton",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sheraton.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "sheridan": {
+  "checked": "2026-12-25T05:14:20Z",
+  "domain": "www.sheridan.com.au",
+  "file": "sheridan.ico",
+  "name": "Sheridan",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sheridan.com.au 200"
+  ]
+ },
+ "sheridanoutlet": {
+  "checked": "2026-12-25T05:14:24Z",
+  "domain": "www.sheridanoutlet.com.au",
+  "file": "sheridanoutlet.ico",
+  "name": "Sheridan Outlet",
+  "px": 128,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sheridanoutlet.com.au 200"
+  ]
+ },
+ "shhhsilk": {
+  "checked": "2026-12-25T05:14:49Z",
+  "name": "Shhh Silk",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shhhsilk.co.nz 0",
+   "shhhsilk.co.nz 0",
+   "www.shhhsilk.com robots",
+   "www.shhhsilk.nz 0",
+   "shhhsilk.nz 0",
+   "www.shhh-silk.co.nz 0",
+   "shhh-silk.co.nz 0",
+   "www.shhh-silk.com 0",
+   "shhh-silk.com 0",
+   "www.shhh-silk.nz 0",
+   "shhh-silk.nz 0"
+  ],
+  "why": "store site refused"
+ },
+ "shiekh": {
+  "checked": "2026-12-25T05:14:54Z",
+  "domain": "www.shiekh.com",
+  "file": "shiekh.png",
+  "name": "SHIEKH",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shiekh.com 200"
+  ]
+ },
+ "shiels": {
+  "checked": "2026-12-25T05:14:58Z",
+  "domain": "www.shiels.com.au",
+  "file": "shiels.png",
+  "name": "SHIELS",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shiels.com.au 200"
+  ]
+ },
+ "shiko": {
+  "checked": "2026-12-25T05:16:10Z",
+  "name": "Shiko",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shiko.com 0",
+   "shiko.com 0"
+  ],
+  "why": "no site found"
+ },
+ "shimmerlight": {
+  "checked": "2026-12-25T05:16:26Z",
+  "domain": "shimmernlight.com",
+  "file": "shimmerlight.png",
+  "name": "Shimmer & Light",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shimmerandlight.com.sg 0",
+   "shimmerandlight.com.sg 0",
+   "www.shimmerandlight.sg 0",
+   "shimmerandlight.sg 0",
+   "www.shimmerandlight.com 200"
+  ]
+ },
+ "shineon": {
+  "checked": "2026-12-25T05:16:31Z",
+  "domain": "shineon.co.nz",
+  "file": "shineon.png",
+  "name": "Shine On",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shineon.co.nz 200"
+  ]
+ },
+ "shinesty": {
+  "checked": "2026-12-25T05:16:36Z",
+  "domain": "shinesty.com",
+  "file": "shinesty.png",
+  "name": "Shinesty",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shinesty.com 200"
+  ]
+ },
+ "shinnotea": {
+  "checked": "2026-12-25T05:16:51Z",
+  "domain": "shinnotea.com",
+  "name": "Shinno Tea",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shinnotea.com.sg 0",
+   "shinnotea.com.sg 0",
+   "www.shinnotea.sg 0",
+   "shinnotea.sg 0",
+   "www.shinnotea.com 200"
+  ],
+  "why": "no icon"
  },
  "shiseido": {
   "checked": "2026-12-22T10:54:03Z",
