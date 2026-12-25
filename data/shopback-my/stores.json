@@ -42,7 +42,7 @@
   "current_since": "2026-12-21T04:03:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:32:18Z",
+  "last_checked": "2026-12-25T10:06:21Z",
   "last_status": "ok",
   "name": "4S eSim",
   "no_rate_count": 0
@@ -148,12 +148,16 @@
     "unit": "%",
     "up_to": false,
     "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
    }
   },
   "current_since": "2026-12-21T04:07:01Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:32:57Z",
+  "last_checked": "2026-12-25T10:07:22Z",
   "last_status": "ok",
   "name": "ALL Accor+",
   "no_rate_count": 0
@@ -632,7 +636,7 @@
   "current_since": "2026-12-21T04:29:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:40:03Z",
+  "last_checked": "2026-12-25T10:18:33Z",
   "last_status": "ok",
   "name": "AliExpress",
   "no_rate_count": 0,
@@ -790,7 +794,7 @@
   "current_since": "2026-12-21T04:30:50Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:41:21Z",
+  "last_checked": "2026-12-25T10:20:35Z",
   "last_status": "ok",
   "name": "Amazon sg",
   "no_rate_count": 0
@@ -2379,7 +2383,7 @@
   "current_since": "2026-12-21T03:56:44Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:29:04Z",
+  "last_checked": "2026-12-25T10:01:14Z",
   "last_status": "ok",
   "name": "Cinch",
   "no_rate_count": 0,
@@ -2718,7 +2722,7 @@
   "current_since": "2026-12-21T04:24:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:35:32Z",
+  "last_checked": "2026-12-25T10:11:26Z",
   "last_status": "ok",
   "name": "Coursera",
   "no_rate_count": 0
@@ -3050,7 +3054,7 @@
   "current_since": "2026-12-21T04:32:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:43:17Z",
+  "last_checked": "2026-12-25T10:23:40Z",
   "last_status": "ok",
   "name": "DOKODEMO",
   "no_rate_count": 0
@@ -3256,7 +3260,7 @@
   "current_since": "2026-12-21T04:30:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:40:42Z",
+  "last_checked": "2026-12-25T10:19:34Z",
   "last_status": "ok",
   "name": "ebay",
   "no_rate_count": 0
@@ -3415,7 +3419,7 @@
   "current_since": "2026-12-21T03:59:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:31:01Z",
+  "last_checked": "2026-12-25T10:04:20Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -3754,7 +3758,7 @@
   "current_since": "2026-12-21T04:23:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:34:53Z",
+  "last_checked": "2026-12-25T10:10:26Z",
   "last_status": "ok",
   "name": "ExpressVPN",
   "no_rate_count": 0
@@ -4910,7 +4914,7 @@
   "current_since": "2026-12-21T03:57:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:29:43Z",
+  "last_checked": "2026-12-25T10:02:16Z",
   "last_status": "ok",
   "name": "H&M",
   "no_rate_count": 0
@@ -6500,7 +6504,7 @@
   "current_since": "2026-12-21T04:32:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:42:38Z",
+  "last_checked": "2026-12-25T10:22:38Z",
   "last_status": "ok",
   "name": "Lazada (TNG eWallet)",
   "no_rate_count": 0
@@ -6823,7 +6827,7 @@
   "current_since": "2026-12-21T04:27:36Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:38:07Z",
+  "last_checked": "2026-12-25T10:15:30Z",
   "last_status": "ok",
   "name": "Lotus's",
   "no_rate_count": 0,
@@ -6953,16 +6957,12 @@
     "unit": "%",
     "up_to": true,
     "value": 3.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 3.0
    }
   },
   "current_since": "2026-12-21T04:25:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:36:10Z",
+  "last_checked": "2026-12-25T10:12:27Z",
   "last_status": "ok",
   "name": "Luxury Escapes",
   "no_rate_count": 0
@@ -9723,7 +9723,7 @@
   "current_since": "2026-12-21T04:23:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:34:14Z",
+  "last_checked": "2026-12-25T10:09:25Z",
   "last_status": "ok",
   "name": "Rakuten Travel",
   "no_rate_count": 0
@@ -10552,7 +10552,7 @@
   "current_since": "2026-12-21T04:33:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:43:56Z",
+  "last_checked": "2026-12-25T10:24:41Z",
   "last_status": "ok",
   "name": "Simply Wholesale",
   "no_rate_count": 0
@@ -10656,7 +10656,7 @@
   "current_since": "2026-12-21T04:26:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:36:49Z",
+  "last_checked": "2026-12-25T10:13:28Z",
   "last_status": "ok",
   "name": "Skyscanner",
   "no_rate_count": 0
@@ -10880,7 +10880,7 @@
   "current_since": "2026-12-21T04:31:29Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:41:59Z",
+  "last_checked": "2026-12-25T10:21:36Z",
   "last_status": "ok",
   "name": "Spritzer",
   "no_rate_count": 0
@@ -11219,7 +11219,7 @@
   "current_since": "2026-12-21T03:58:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:30:22Z",
+  "last_checked": "2026-12-25T10:03:18Z",
   "last_status": "ok",
   "name": "Surfshark",
   "no_rate_count": 0
@@ -11279,7 +11279,7 @@
   "current_since": "2026-12-21T03:59:57Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:31:39Z",
+  "last_checked": "2026-12-25T10:05:20Z",
   "last_status": "ok",
   "name": "Swarovski",
   "no_rate_count": 0
@@ -11495,7 +11495,7 @@
   "current_since": "2026-12-21T04:28:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:38:46Z",
+  "last_checked": "2026-12-25T10:16:31Z",
   "last_status": "ok",
   "name": "Temu",
   "no_rate_count": 0,
@@ -11916,7 +11916,7 @@
   "current_since": "2026-12-21T04:28:53Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:39:25Z",
+  "last_checked": "2026-12-25T10:17:32Z",
   "last_status": "ok",
   "name": "Tmall",
   "no_rate_count": 0
@@ -12289,7 +12289,7 @@
   "current_since": "2026-12-21T04:22:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:33:35Z",
+  "last_checked": "2026-12-25T10:08:23Z",
   "last_status": "ok",
   "name": "Trivago",
   "no_rate_count": 0
@@ -12988,7 +12988,7 @@
   "current_since": "2026-12-21T03:54:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:27:47Z",
+  "last_checked": "2026-12-25T10:00:14Z",
   "last_status": "ok",
   "name": "Watsons",
   "no_rate_count": 0
@@ -13348,7 +13348,7 @@
   "current_since": "2026-12-21T04:26:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:37:28Z",
+  "last_checked": "2026-12-25T10:14:29Z",
   "last_status": "ok",
   "name": "YoloFoods",
   "no_rate_count": 0
