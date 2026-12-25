@@ -7,5 +7,57 @@
    "value": 4.2
   },
   "to": "2026-12-24T22:10:53Z"
+ },
+ {
+  "from": "2026-12-25T23:13:29Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 6.3
+  },
+  "standard": {
+   "unit": "%",
+   "value": 4.2
+  },
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 6.3
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.2
+    }
+   },
+   {
+    "label": "Gift Cards",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.8
+    }
+   },
+   {
+    "label": "Spa Bookings",
+    "rate": {
+     "unit": "%",
+     "value": 0.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   }
+  ],
+  "to": "2026-12-25T23:13:29Z",
+  "upsized": {
+   "unit": "%",
+   "value": 6.3
+  }
  }
 ]
