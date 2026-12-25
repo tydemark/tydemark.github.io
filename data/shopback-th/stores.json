@@ -1528,42 +1528,18 @@
    "value": 10.0
   },
   "category": "ท่องเที่ยว",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 10.0
-   },
-   "tiers": [
-    {
-     "label": "จองโรงแรม",
-     "rate": {
-      "unit": "%",
-      "value": 10.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.5
-     }
-    },
-    {
-     "label": "กิจกรรม",
-     "rate": {
-      "unit": "%",
-      "value": 2.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.0
-     }
-    }
-   ]
+    "value": 5.5
+   }
   },
-  "current_since": "2026-12-24T17:25:12Z",
+  "current_since": "2026-12-25T21:10:45Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-25T14:26:40Z",
+  "last_checked": "2026-12-25T21:10:45Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -2043,18 +2019,18 @@
    "value": 10.0
   },
   "category": "ท่องเที่ยว",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
+    "value": 4.0
    }
   },
-  "current_since": "2026-12-24T17:22:23Z",
+  "current_since": "2026-12-25T21:06:33Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-25T14:23:52Z",
+  "last_checked": "2026-12-25T21:06:33Z",
   "last_status": "ok",
   "name": "Hotels.com",
   "no_rate_count": 0
@@ -4701,7 +4677,7 @@
   "current_since": "2026-12-24T17:16:45Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-25T14:21:04Z",
+  "last_checked": "2026-12-25T21:02:22Z",
   "last_status": "ok",
   "name": "Tops Online",
   "no_rate_count": 0
@@ -4811,7 +4787,7 @@
    "value": 18.0
   },
   "category": "ท่องเที่ยว",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
@@ -4831,17 +4807,6 @@
      }
     },
     {
-     "label": "โรงแรมและที่พัก",
-     "rate": {
-      "unit": "%",
-      "value": 12.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.5
-     }
-    },
-    {
      "label": "บริการรถรับ-ส่งสนามบิน",
      "rate": {
       "unit": "%",
@@ -4851,13 +4816,24 @@
       "unit": "%",
       "value": 6.0
      }
+    },
+    {
+     "label": "โรงแรมและที่พัก",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
     }
    ]
   },
-  "current_since": "2026-12-24T17:08:20Z",
+  "current_since": "2026-12-25T20:53:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-25T14:12:41Z",
+  "last_checked": "2026-12-25T20:53:58Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -5038,18 +5014,18 @@
    "value": 10.0
   },
   "category": "แฟชั่น",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
+    "value": 4.0
    }
   },
-  "current_since": "2026-12-24T17:30:49Z",
+  "current_since": "2026-12-25T21:14:57Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-25T14:32:16Z",
+  "last_checked": "2026-12-25T21:14:57Z",
   "last_status": "ok",
   "name": "Under Armour",
   "no_rate_count": 0
@@ -5073,7 +5049,7 @@
   "current_since": "2026-12-24T17:13:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-25T14:18:17Z",
+  "last_checked": "2026-12-25T20:58:10Z",
   "last_status": "ok",
   "name": "Uniqlo",
   "no_rate_count": 0
