@@ -108878,6 +108878,39 @@
    "www.trudiamonds.com 200"
   ]
  },
+ "true": {
+  "checked": "2026-12-25T20:44:55Z",
+  "name": "True",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.true.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "truearth": {
+  "checked": "2026-12-25T20:45:03Z",
+  "name": "Tru Earth",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.truearth.com 200 other",
+   "www.tru-earth.com 0",
+   "tru-earth.com 0"
+  ],
+  "why": "no site found"
+ },
+ "truebotanicals": {
+  "checked": "2026-12-25T20:45:08Z",
+  "domain": "truebotanicals.com",
+  "file": "truebotanicals.svg",
+  "name": "True Botanicals",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.truebotanicals.com 200"
+  ]
+ },
  "trueclassictees": {
   "checked": "2026-12-22T14:10:53Z",
   "domain": "www.trueclassictees.com",
@@ -108893,6 +108926,144 @@
    "www.trueclassic.com 200"
   ]
  },
+ "trueimage": {
+  "checked": "2026-12-25T20:45:12Z",
+  "domain": "www.trueimage.com",
+  "file": "trueimage.png",
+  "name": "True Image",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.trueimage.com 200"
+  ]
+ },
+ "trueleafmarket": {
+  "checked": "2026-12-25T20:45:17Z",
+  "domain": "trueleafmarket.com",
+  "file": "trueleafmarket.jpg",
+  "name": "True Leaf Market",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.trueleafmarket.com 200"
+  ]
+ },
+ "truenutrition": {
+  "checked": "2026-12-25T20:45:21Z",
+  "domain": "truenutrition.com",
+  "file": "truenutrition.png",
+  "name": "True Nutrition",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.truenutrition.com 200"
+  ]
+ },
+ "truereligion": {
+  "checked": "2026-12-25T20:45:26Z",
+  "name": "True Religion",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.truereligion.com 307",
+   "www.true-religion.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "truewerk": {
+  "checked": "2026-12-25T20:45:28Z",
+  "name": "Truewerk",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.truewerk.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "truff": {
+  "checked": "2026-12-25T20:45:34Z",
+  "domain": "www.truff.com",
+  "name": "TRUFF",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.truff.com 200"
+  ],
+  "why": "no icon"
+ },
+ "trufflescookie": {
+  "checked": "2026-12-25T20:46:12Z",
+  "name": "TRUFFLES&COOKIE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.trufflesandcookie.com.sg 0",
+   "trufflesandcookie.com.sg 0",
+   "www.trufflesandcookie.sg 0",
+   "trufflesandcookie.sg 0",
+   "www.trufflesandcookie.com 0",
+   "trufflesandcookie.com 0",
+   "www.truffles-and-cookie.com.sg 0",
+   "truffles-and-cookie.com.sg 0",
+   "www.truffles-and-cookie.sg 0",
+   "truffles-and-cookie.sg 0",
+   "www.truffles-and-cookie.com 0",
+   "truffles-and-cookie.com 0"
+  ],
+  "why": "no site found"
+ },
+ "truffulaforest": {
+  "checked": "2026-12-25T20:46:27Z",
+  "domain": "www.truffulaforest.com",
+  "file": "truffulaforest.ico",
+  "name": "Truffula Forest",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.truffulaforest.com.sg 0",
+   "truffulaforest.com.sg 0",
+   "www.truffulaforest.sg 0",
+   "truffulaforest.sg 0",
+   "www.truffulaforest.com 200"
+  ]
+ },
+ "trulife": {
+  "checked": "2026-12-25T20:46:36Z",
+  "domain": "trulife.com.sg",
+  "file": "trulife.png",
+  "name": "Trulife",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.trulife.com.sg 200"
+  ]
+ },
+ "trulymuslimah": {
+  "checked": "2026-12-25T20:48:20Z",
+  "name": "Truly Muslimah",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.trulymuslimah.com.sg 0",
+   "trulymuslimah.com.sg 0",
+   "www.trulymuslimah.sg 0",
+   "trulymuslimah.sg 0",
+   "www.trulymuslimah.com 200 other",
+   "www.truly-muslimah.com.sg 0",
+   "truly-muslimah.com.sg 0",
+   "www.truly-muslimah.sg 0",
+   "truly-muslimah.sg 0",
+   "www.truly-muslimah.com 0",
+   "truly-muslimah.com 0",
+   "www.truly.com.sg 0"
+  ],
+  "why": "no site found"
+ },
  "truniagen": {
   "checked": "2026-12-22T14:10:56Z",
   "domain": "www.truniagen.com",
@@ -108905,6 +109076,65 @@
    "www.truniagen.com 200"
   ]
  },
+ "trustedtoursandattractions": {
+  "checked": "2026-12-25T20:48:32Z",
+  "name": "Trusted Tours and Attractions",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.trustedtoursandattractions.com 0",
+   "trustedtoursandattractions.com 0",
+   "www.trusted-tours-and-attractions.com 0",
+   "trusted-tours-and-attractions.com 0",
+   "www.trustedtoursand.com 0",
+   "trustedtoursand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "tryp": {
+  "checked": "2026-12-25T20:48:37Z",
+  "domain": "www.tryp.com",
+  "file": "tryp.png",
+  "name": "TRYP",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tryp.com 200"
+  ]
+ },
+ "tsarbomba": {
+  "checked": "2026-12-25T20:48:42Z",
+  "domain": "tsarbomba.com",
+  "file": "tsarbomba.png",
+  "name": "Tsarbomba",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tsarbomba.com 200"
+  ]
+ },
+ "tsbliving": {
+  "checked": "2026-12-25T20:48:46Z",
+  "domain": "www.tsbliving.co.nz",
+  "file": "tsbliving.jpg",
+  "name": "TSB Living",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tsbliving.co.nz 200"
+  ]
+ },
+ "tstation": {
+  "checked": "2026-12-25T20:48:46Z",
+  "name": "\ud2f0\uc2a4\ud14c\uc774\uc158 (tstation)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
  "ttline": {
   "checked": "2026-12-22T05:57:27Z",
   "name": "TT-Line",
@@ -108916,6 +109146,64 @@
   ],
   "why": "store site refused"
  },
+ "ttvshopping": {
+  "checked": "2026-12-25T20:48:50Z",
+  "name": "\u771f\u4eab\u8cfcTTVSHOPPING",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ttvshopping.com 0",
+   "ttvshopping.com 0"
+  ],
+  "why": "no site found"
+ },
+ "tudungpeople": {
+  "checked": "2026-12-25T20:48:55Z",
+  "domain": "tudungpeople.com",
+  "file": "tudungpeople.svg",
+  "name": "TudungPeople",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tudungpeople.com 200"
+  ]
+ },
+ "tudungruffle": {
+  "checked": "2026-12-25T20:48:59Z",
+  "domain": "www.tudungruffle.com",
+  "file": "tudungruffle.png",
+  "name": "Tudung Ruffle",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tudungruffle.com 200"
+  ]
+ },
+ "tuftinasia": {
+  "checked": "2026-12-25T20:49:14Z",
+  "domain": "tuftinasia.com",
+  "file": "tuftinasia.png",
+  "name": "Tuftin' Asia",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tuftinasia.com 200"
+  ]
+ },
+ "tuftneedle": {
+  "checked": "2026-12-25T20:49:18Z",
+  "domain": "www.tuftandneedle.com",
+  "file": "tuftneedle.png",
+  "name": "Tuft & Needle",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tuftandneedle.com 200"
+  ]
+ },
  "tuftpaw": {
   "checked": "2026-12-22T14:11:00Z",
   "domain": "www.tuftandpaw.com",
@@ -108925,6 +109213,18 @@
   "status": "ok",
   "tried": [
    "www.tuftandpaw.com 200"
+  ]
+ },
+ "tuicom": {
+  "checked": "2026-12-25T20:49:26Z",
+  "domain": "www.tui.com",
+  "file": "tuicom.png",
+  "name": "Tui.com",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tui.com 200"
   ]
  },
  "tuicruises": {
@@ -108940,6 +109240,74 @@
   ],
   "why": "no site found"
  },
+ "tuissblindsonline": {
+  "checked": "2026-12-25T20:49:45Z",
+  "name": "Tuiss Blinds Online",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tuissblinds.com.au 0",
+   "tuissblinds.com.au 0",
+   "www.tuissblinds.com 0",
+   "tuissblinds.com 0",
+   "www.tuiss-blinds.com.au 0",
+   "tuiss-blinds.com.au 0",
+   "www.tuiss-blinds.com 0",
+   "tuiss-blinds.com 0",
+   "www.tuiss.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "tulaskincare": {
+  "checked": "2026-12-25T20:49:52Z",
+  "name": "TULA Skincare",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tulaskincare.com 200 other",
+   "www.tula-skincare.com 0",
+   "tula-skincare.com 0"
+  ],
+  "why": "no site found"
+ },
+ "tulio": {
+  "checked": "2026-12-25T20:49:57Z",
+  "domain": "tulio.com.au",
+  "file": "tulio.png",
+  "name": "Tulio",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tulio.com.au 200"
+  ]
+ },
+ "tulipart": {
+  "checked": "2026-12-25T20:49:59Z",
+  "name": "TulipArt",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tulipart.com 502"
+  ],
+  "why": "no site found"
+ },
+ "tumbleweedplants": {
+  "checked": "2026-12-25T20:50:13Z",
+  "domain": "tumbleweedplants.com",
+  "file": "tumbleweedplants.jpg",
+  "name": "Tumbleweed Plants",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tumbleweedplants.com.sg 0",
+   "tumbleweedplants.com.sg 0",
+   "www.tumbleweedplants.sg 0",
+   "tumbleweedplants.sg 0",
+   "www.tumbleweedplants.com 200"
+  ]
+ },
  "tumi": {
   "checked": "2026-12-20T21:05:36Z",
   "domain": "www.tumi.com.au",
@@ -108948,10 +109316,291 @@
   "px": 196,
   "status": "ok"
  },
+ "tuneprotect": {
+  "checked": "2026-12-25T20:50:18Z",
+  "domain": "www.tuneprotect.com",
+  "file": "tuneprotect.png",
+  "name": "Tune Protect",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tuneprotect.com 200"
+  ]
+ },
+ "tuneprotecttravelinsurance": {
+  "checked": "2026-12-25T20:50:22Z",
+  "domain": "www.tuneprotect.com",
+  "file": "tuneprotecttravelinsurance.png",
+  "name": "Tune Protect - Travel Insurance",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tuneprotect.com 200"
+  ]
+ },
+ "turboitalia": {
+  "checked": "2026-12-25T20:50:54Z",
+  "domain": "www.turbo.com.sg",
+  "file": "turboitalia.png",
+  "name": "TURBO ITALIA",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.turboitalia.com.sg 0",
+   "turboitalia.com.sg 0",
+   "www.turboitalia.sg 0",
+   "turboitalia.sg 0",
+   "www.turboitalia.com 403",
+   "www.turbo-italia.com.sg 0",
+   "turbo-italia.com.sg 0",
+   "www.turbo-italia.sg 0",
+   "turbo-italia.sg 0",
+   "www.turbo-italia.com 200 other",
+   "www.turbo.com.sg 200"
+  ]
+ },
+ "turbopass": {
+  "checked": "2026-12-25T20:50:58Z",
+  "domain": "www.turbopass.com",
+  "file": "turbopass.png",
+  "name": "Turbopass",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.turbopass.com 200"
+  ]
+ },
+ "turbotax": {
+  "checked": "2026-12-25T20:51:03Z",
+  "domain": "turbotax.intuit.com",
+  "file": "turbotax.svg",
+  "name": "TurboTax",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.turbotax.com 200"
+  ]
+ },
+ "turbotechco": {
+  "checked": "2026-12-25T20:51:08Z",
+  "domain": "www.turbotechco.com",
+  "file": "turbotechco.ico",
+  "name": "TurboTech Co.",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.turbotechco.com 200"
+  ]
+ },
+ "turismedebarcelona": {
+  "checked": "2026-12-25T20:51:22Z",
+  "name": "Turisme de Barcelona",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.turismedebarcelona.com 0",
+   "turismedebarcelona.com 0",
+   "www.turisme-de-barcelona.com 0",
+   "turisme-de-barcelona.com 0",
+   "www.turismede.com 0",
+   "turismede.com 0"
+  ],
+  "why": "no site found"
+ },
  "turkishairlines": {
   "checked": "2026-12-20T15:49:41Z",
   "name": "Turkish Airlines",
   "status": "none"
+ },
+ "turtlewax": {
+  "checked": "2026-12-25T20:51:26Z",
+  "domain": "www.turtlewax.com",
+  "file": "turtlewax.png",
+  "name": "Turtle Wax",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.turtlewax.com 200"
+  ]
+ },
+ "tushbaby": {
+  "checked": "2026-12-25T20:51:32Z",
+  "domain": "tushbaby.com",
+  "file": "tushbaby.png",
+  "name": "Tushbaby",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tushbaby.com 200"
+  ]
+ },
+ "tv4play": {
+  "checked": "2026-12-25T20:51:38Z",
+  "name": "TV4 Play",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tv4play.com robots",
+   "www.tv4-play.com 0",
+   "tv4-play.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "tvcmall": {
+  "checked": "2026-12-25T20:51:41Z",
+  "domain": "www.tvcmall.com",
+  "file": "tvcmall.ico",
+  "name": "TVCMall",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tvcmall.com 200"
+  ]
+ },
+ "tvshopnz": {
+  "checked": "2026-12-25T20:51:47Z",
+  "domain": "tvshop.co.nz",
+  "file": "tvshopnz.jpg",
+  "name": "TV Shop NZ",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.tvshop.co.nz 200"
+  ]
+ },
+ "tvstoreonline": {
+  "checked": "2026-12-25T20:51:47Z",
+  "name": "TV Store Online",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "twear": {
+  "checked": "2026-12-25T20:51:49Z",
+  "name": "Twear",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.twear.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "twentyshandy": {
+  "checked": "2026-12-25T20:51:59Z",
+  "name": "Twenty's Handy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.twentyshandy.com 0",
+   "twentyshandy.com 0",
+   "www.twenty-s-handy.com 0",
+   "twenty-s-handy.com 0",
+   "www.twentys.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "twiningsteashop": {
+  "checked": "2026-12-25T20:53:16Z",
+  "name": "Twinings Teashop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.twiningsteashop.com 0",
+   "twiningsteashop.com 0",
+   "www.twinings-teashop.com 0",
+   "twinings-teashop.com 0",
+   "www.twinings.com 0",
+   "twinings.com 0"
+  ],
+  "why": "no site found"
+ },
+ "twist": {
+  "checked": "2026-12-25T20:53:21Z",
+  "domain": "twist.com:443",
+  "file": "twist.png",
+  "name": "TWIST",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.twist.com 200"
+  ]
+ },
+ "twl": {
+  "checked": "2026-12-25T20:53:26Z",
+  "domain": "twl.com.au",
+  "file": "twl.png",
+  "name": "TWL",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.twl.com.au 200"
+  ]
+ },
+ "twohalves": {
+  "checked": "2026-12-25T20:53:52Z",
+  "name": "Two Halves",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.twohalves.com.sg 0",
+   "twohalves.com.sg 0",
+   "www.twohalves.sg 0",
+   "twohalves.sg 0",
+   "www.twohalves.com 200 other",
+   "www.two-halves.com.sg 0",
+   "two-halves.com.sg 0",
+   "www.two-halves.sg 0",
+   "two-halves.sg 0",
+   "www.two-halves.com 0",
+   "two-halves.com 0"
+  ],
+  "why": "no site found"
+ },
+ "twolips": {
+  "checked": "2026-12-25T20:54:02Z",
+  "name": "Twolips",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.twolips.com.sg 0",
+   "twolips.com.sg 0",
+   "www.twolips.sg 0",
+   "twolips.sg 0",
+   "www.twolips.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "twopages": {
+  "checked": "2026-12-25T20:54:03Z",
+  "name": "TWOPAGES",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.twopages.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "twowgo": {
+  "checked": "2026-12-25T20:54:04Z",
+  "name": "twowgo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.twowgo.com robots"
+  ],
+  "why": "store site refused"
  },
  "twygskincare": {
   "checked": "2026-12-21T06:09:48Z",
@@ -108967,6 +109616,51 @@
    "www.twygskincare.com 200"
   ]
  },
+ "txg": {
+  "checked": "2026-12-25T20:54:10Z",
+  "name": "TXG \u91ab\u7642\u6f38\u9032\u5f0f\u6e1b\u58d3\u896a",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.txg.com 0",
+   "txg.com 0"
+  ],
+  "why": "no site found"
+ },
+ "tymo": {
+  "checked": "2026-12-25T20:54:38Z",
+  "name": "TYMO",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tymo.com 0",
+   "tymo.com 0"
+  ],
+  "why": "no site found"
+ },
+ "tyngre": {
+  "checked": "2026-12-25T20:54:43Z",
+  "name": "Tyngre",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tyngre.com 0",
+   "tyngre.com 0"
+  ],
+  "why": "no site found"
+ },
+ "typhur": {
+  "checked": "2026-12-25T20:54:46Z",
+  "domain": "www.typhur.com",
+  "file": "typhur.png",
+  "name": "Typhur",
+  "px": 80,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.typhur.com 200"
+  ]
+ },
  "typo": {
   "checked": "2026-12-21T06:04:53Z",
   "name": "Typo",
@@ -108976,6 +109670,32 @@
    "www.typo.co.nz 403"
   ],
   "why": "store site answered 403"
+ },
+ "typographycom": {
+  "checked": "2026-12-25T20:54:59Z",
+  "name": "Typography.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.typography.com 200 other",
+   "www.typographycom.com 0",
+   "typographycom.com 0",
+   "www.typography-com.com 0",
+   "typography-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "tyraanne": {
+  "checked": "2026-12-25T20:55:05Z",
+  "name": "Tyra Anne",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.tyraanne.com robots",
+   "www.tyra-anne.com 0",
+   "tyra-anne.com 0"
+  ],
+  "why": "store site refused"
  },
  "tyroola": {
   "checked": "2026-12-21T06:09:54Z",
@@ -108988,6 +109708,18 @@
   "tried": [
    "www.tyroola.co.nz 200"
   ]
+ },
+ "ubeauty": {
+  "checked": "2026-12-25T20:55:14Z",
+  "name": "U Beauty",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ubeauty.com 403",
+   "www.u-beauty.com 0",
+   "u-beauty.com 0"
+  ],
+  "why": "store site refused"
  },
  "uber": {
   "checked": "2026-12-22T07:14:47Z",
@@ -109015,6 +109747,30 @@
    "www.ubereats.com 200"
   ]
  },
+ "uberrideruber": {
+  "checked": "2026-12-25T20:55:20Z",
+  "domain": "www.uber-rider.com",
+  "name": "Uber Rider (Uber)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.uberrider.com 200 other",
+   "www.uber-rider.com 200"
+  ],
+  "why": "no icon"
+ },
+ "ubersuggest": {
+  "checked": "2026-12-25T20:55:25Z",
+  "domain": "ubersuggest.com",
+  "file": "ubersuggest.png",
+  "name": "Ubersuggest",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ubersuggest.com 200"
+  ]
+ },
  "ubigi": {
   "checked": "2026-12-20T22:08:21Z",
   "domain": "www.ubigi.com",
@@ -109023,6 +109779,57 @@
   "px": 180,
   "rule": 2,
   "status": "ok"
+ },
+ "ubisoftstore": {
+  "checked": "2026-12-25T20:56:52Z",
+  "domain": "www.ubisoft.com",
+  "file": "ubisoftstore.ico",
+  "name": "Ubisoft Store",
+  "px": 150,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ubisoft.com.sg 0",
+   "ubisoft.com.sg 0",
+   "www.ubisoft.sg 0",
+   "ubisoft.sg 0",
+   "www.ubisoft.com 200"
+  ]
+ },
+ "ubuy": {
+  "checked": "2026-12-25T20:56:53Z",
+  "name": "Ubuy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ubuy.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "ubuysweden": {
+  "checked": "2026-12-25T20:57:02Z",
+  "name": "Ubuy Sweden",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ubuysweden.com 0",
+   "ubuysweden.com 0",
+   "www.ubuy-sweden.com 0",
+   "ubuy-sweden.com 0"
+  ],
+  "why": "no site found"
+ },
+ "udacity": {
+  "checked": "2026-12-25T20:57:06Z",
+  "domain": "www.udacity.com",
+  "file": "udacity.png",
+  "name": "Udacity",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.udacity.com 200"
+  ]
  },
  "udemy": {
   "checked": "2026-12-20T23:03:51Z",
@@ -109048,6 +109855,17 @@
    "www.ufc.com 200"
   ]
  },
+ "ugears": {
+  "checked": "2026-12-25T20:57:10Z",
+  "name": "UGears",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ugears.com 0",
+   "ugears.com 0"
+  ],
+  "why": "no site found"
+ },
  "ugg": {
   "checked": "2026-12-21T10:16:19Z",
   "name": "UGG",
@@ -109068,6 +109886,30 @@
   "px": 32,
   "status": "ok"
  },
+ "uglychristmassweater": {
+  "checked": "2026-12-25T20:57:14Z",
+  "domain": "www.uglychristmassweater.com",
+  "file": "uglychristmassweater.png",
+  "name": "Ugly Christmas Sweater",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.uglychristmassweater.com 200"
+  ]
+ },
+ "uglystik": {
+  "checked": "2026-12-25T20:57:17Z",
+  "domain": "www.uglystik.com",
+  "file": "uglystik.png",
+  "name": "Ugly Stik",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.uglystik.com 200"
+  ]
+ },
  "ugreen": {
   "checked": "2026-12-22T07:14:53Z",
   "domain": "www.ugreen.com",
@@ -109079,6 +109921,45 @@
   "tried": [
    "www.ugreen.com.au 200 other",
    "www.ugreen.com 200"
+  ]
+ },
+ "ukcheapss": {
+  "checked": "2026-12-25T20:57:26Z",
+  "domain": "ukcheapss.com",
+  "file": "ukcheapss.png",
+  "name": "UKCHEAPSS",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ukcheapss.com 200"
+  ]
+ },
+ "ukozu": {
+  "checked": "2026-12-25T20:57:31Z",
+  "name": "UKOZU",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ukozu.com 0",
+   "ukozu.com 0"
+  ],
+  "why": "no site found"
+ },
+ "ukulelemovement": {
+  "checked": "2026-12-25T20:57:44Z",
+  "domain": "ukulelemovement.com",
+  "file": "ukulelemovement.png",
+  "name": "Ukulele Movement",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ukulelemovement.com.sg 0",
+   "ukulelemovement.com.sg 0",
+   "www.ukulelemovement.sg 0",
+   "ukulelemovement.sg 0",
+   "www.ukulelemovement.com 200"
   ]
  },
  "ulike": {
@@ -109093,6 +109974,69 @@
    "www.ulike.com 200"
   ]
  },
+ "ullapopken": {
+  "checked": "2026-12-25T20:57:47Z",
+  "name": "Ulla Popken",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ullapopken.com robots",
+   "www.ulla-popken.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "ulleo": {
+  "checked": "2026-12-25T20:57:54Z",
+  "domain": "ulleo.com",
+  "file": "ulleo.png",
+  "name": "Ulleo",
+  "px": 1971,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ulleo.com.au 200"
+  ]
+ },
+ "ullmax": {
+  "checked": "2026-12-25T20:58:00Z",
+  "domain": "www.ullmax.com",
+  "file": "ullmax.ico",
+  "name": "Ullmax",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ullmax.com 200"
+  ]
+ },
+ "ulrikadavidsson": {
+  "checked": "2026-12-25T20:58:12Z",
+  "domain": "www.ulrika.com",
+  "file": "ulrikadavidsson.ico",
+  "name": "Ulrika Davidsson",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ulrikadavidsson.com 0",
+   "ulrikadavidsson.com 0",
+   "www.ulrika-davidsson.com 0",
+   "ulrika-davidsson.com 0",
+   "www.ulrika.com 200"
+  ]
+ },
+ "ulta": {
+  "checked": "2026-12-25T20:58:15Z",
+  "domain": "www.ulta.com",
+  "file": "ulta.png",
+  "name": "ULTA",
+  "px": 1024,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ulta.com 200"
+  ]
+ },
  "ultabeauty": {
   "checked": "2026-12-21T20:52:47Z",
   "domain": "www.ulta.com",
@@ -109103,6 +110047,86 @@
   "status": "ok",
   "tried": [
    "www.ultabeauty.com 200"
+  ]
+ },
+ "ulti": {
+  "checked": "2026-12-25T20:58:23Z",
+  "domain": "www.ulti.sg",
+  "file": "ulti.jpg",
+  "name": "ULTi",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ulti.com.sg 0",
+   "ulti.com.sg 0",
+   "www.ulti.sg 200"
+  ]
+ },
+ "ultimateears": {
+  "checked": "2026-12-25T20:58:27Z",
+  "domain": "www.ultimateears.com",
+  "file": "ultimateears.png",
+  "name": "Ultimate Ears",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ultimateears.com 200"
+  ]
+ },
+ "ultimateoutdoors": {
+  "checked": "2026-12-25T20:58:33Z",
+  "domain": "www.ultimate.com",
+  "file": "ultimateoutdoors.ico",
+  "name": "Ultimate Outdoors",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ultimateoutdoors.com robots",
+   "www.ultimate-outdoors.com 403",
+   "www.ultimate.com 200"
+  ]
+ },
+ "ultraceuticals": {
+  "checked": "2026-12-25T20:58:37Z",
+  "domain": "www.ultraceuticals.com.au",
+  "file": "ultraceuticals.png",
+  "name": "Ultraceuticals",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ultraceuticals.com.au 200"
+  ]
+ },
+ "ultrahuman": {
+  "checked": "2026-12-25T20:58:42Z",
+  "domain": "www.ultrahuman.com",
+  "file": "ultrahuman.png",
+  "name": "Ultrahuman",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ultrahuman.com 200"
+  ]
+ },
+ "ultrahumanhealthcare": {
+  "checked": "2026-12-25T20:58:54Z",
+  "domain": "www.ultrahuman.com",
+  "file": "ultrahumanhealthcare.png",
+  "name": "Ultrahuman Healthcare",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ultrahumanhealthcare.com 0",
+   "ultrahumanhealthcare.com 0",
+   "www.ultrahuman-healthcare.com 0",
+   "ultrahuman-healthcare.com 0",
+   "www.ultrahuman.com 200"
   ]
  },
  "ultramobile": {
@@ -109133,6 +110157,30 @@
   ],
   "why": "no icon"
  },
+ "umall": {
+  "checked": "2026-12-25T20:58:57Z",
+  "domain": "www.umall.com.au",
+  "file": "umall.png",
+  "name": "Umall",
+  "px": 152,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.umall.com.au 200"
+  ]
+ },
+ "umbra": {
+  "checked": "2026-12-25T20:59:01Z",
+  "domain": "www.umbra.com",
+  "file": "umbra.png",
+  "name": "Umbra",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.umbra.com 200"
+  ]
+ },
  "umbro": {
   "checked": "2026-12-21T17:04:48Z",
   "domain": "www.umbro.com.au",
@@ -109144,6 +110192,80 @@
    "www.umbro.com.au 200"
   ]
  },
+ "umma": {
+  "checked": "2026-12-25T20:59:08Z",
+  "domain": "www.ummaonline.com",
+  "file": "umma.png",
+  "name": "Umma",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.umma.com 200"
+  ]
+ },
+ "umomasshop": {
+  "checked": "2026-12-25T20:59:21Z",
+  "domain": "umomasshop.com",
+  "file": "umomasshop.png",
+  "name": "uMoMasShop",
+  "px": 300,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.umomasshop.com 200"
+  ]
+ },
+ "umzugspreisvergleich": {
+  "checked": "2026-12-25T20:59:27Z",
+  "name": "Umzugspreisvergleich",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.umzugspreisvergleich.com 0",
+   "umzugspreisvergleich.com 0"
+  ],
+  "why": "no site found"
+ },
+ "unbeatablesalecom": {
+  "checked": "2026-12-25T20:59:37Z",
+  "name": "UnbeatableSale.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.unbeatablesale.com 403",
+   "www.unbeatablesalecom.com 0",
+   "unbeatablesalecom.com 0",
+   "www.unbeatablesale-com.com 0",
+   "unbeatablesale-com.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "unbloat": {
+  "checked": "2026-12-25T20:59:44Z",
+  "domain": "unbloat.me",
+  "file": "unbloat.png",
+  "name": "Unbloat",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.unbloat.com 0",
+   "unbloat.com 200"
+  ]
+ },
+ "unclebudshemp": {
+  "checked": "2026-12-25T20:59:47Z",
+  "domain": "www.unclebudshemp.com",
+  "file": "unclebudshemp.png",
+  "name": "Uncle Bud's Hemp",
+  "px": 168,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.unclebudshemp.com 200"
+  ]
+ },
  "underarmour": {
   "checked": "2026-12-20T21:06:16Z",
   "domain": "www.underarmour.com.au",
@@ -109151,6 +110273,20 @@
   "name": "Under Armour",
   "px": 180,
   "status": "ok"
+ },
+ "undercovertouristcom": {
+  "checked": "2026-12-25T20:59:56Z",
+  "name": "UnderCoverTourist.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.undercovertourist.com robots",
+   "www.undercovertouristcom.com 0",
+   "undercovertouristcom.com 0",
+   "www.undercovertourist-com.com 0",
+   "undercovertourist-com.com 0"
+  ],
+  "why": "store site refused"
  },
  "underpar": {
   "checked": "2026-12-22T14:58:35Z",
