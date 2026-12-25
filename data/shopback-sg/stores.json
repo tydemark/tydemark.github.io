@@ -715,10 +715,11 @@
   "current_since": "2026-12-19T04:52:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T13:12:56Z",
+  "last_checked": "2026-12-25T14:04:20Z",
   "last_status": "no_rate",
   "name": "Beauty",
-  "no_rate_count": 2
+  "no_rate_count": 3,
+  "parked_until": "2027-01-24T14:04:20Z"
  },
  "amazon": {
   "best": {
@@ -762,7 +763,7 @@
   "current_since": "2026-12-19T04:53:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T13:14:00Z",
+  "last_checked": "2026-12-25T14:05:29Z",
   "last_status": "ok",
   "name": "Amazon SG",
   "no_rate_count": 0,
@@ -808,7 +809,7 @@
   "current_since": "2026-12-19T04:54:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T13:15:05Z",
+  "last_checked": "2026-12-25T14:06:38Z",
   "last_status": "ok",
   "name": "Ameliorate",
   "no_rate_count": 0
@@ -832,7 +833,7 @@
   "current_since": "2026-12-19T04:55:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T13:16:08Z",
+  "last_checked": "2026-12-25T14:07:48Z",
   "last_status": "ok",
   "name": "American Tourister",
   "no_rate_count": 0
@@ -856,7 +857,7 @@
   "current_since": "2026-12-19T04:55:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T13:17:11Z",
+  "last_checked": "2026-12-25T14:08:58Z",
   "last_status": "ok",
   "name": "Amore Mall",
   "no_rate_count": 0
@@ -916,7 +917,7 @@
   "current_since": "2026-12-19T04:58:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T13:18:15Z",
+  "last_checked": "2026-12-25T14:10:08Z",
   "last_status": "ok",
   "name": "ANTA",
   "no_rate_count": 0
@@ -956,7 +957,7 @@
   "current_since": "2026-12-19T05:00:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T13:19:19Z",
+  "last_checked": "2026-12-25T14:11:18Z",
   "last_status": "ok",
   "name": "Antonioli",
   "no_rate_count": 0
@@ -1012,7 +1013,7 @@
   "current_since": "2026-12-19T05:02:43Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T13:20:23Z",
+  "last_checked": "2026-12-25T14:12:28Z",
   "last_status": "ok",
   "name": "Apple Music",
   "no_rate_count": 0
@@ -1036,7 +1037,7 @@
   "current_since": "2026-12-19T05:03:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T13:21:26Z",
+  "last_checked": "2026-12-25T14:13:38Z",
   "last_status": "ok",
   "name": "Apple Store Online",
   "no_rate_count": 0
@@ -1068,7 +1069,7 @@
   "current_since": "2026-12-19T05:04:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T13:22:30Z",
+  "last_checked": "2026-12-25T14:14:48Z",
   "last_status": "ok",
   "name": "Arabian Adventures",
   "no_rate_count": 0
@@ -1108,7 +1109,7 @@
   "current_since": "2026-12-19T05:05:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-24T13:23:34Z",
+  "last_checked": "2026-12-25T14:15:59Z",
   "last_status": "ok",
   "name": "Arsenal Direct",
   "no_rate_count": 0
@@ -3144,7 +3145,7 @@
   "current_since": "2026-12-24T16:19:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-25T06:28:07Z",
+  "last_checked": "2026-12-25T14:19:27Z",
   "last_status": "ok",
   "name": "Cotton On",
   "no_rate_count": 0
@@ -4250,7 +4251,7 @@
   "current_since": "2026-12-20T13:06:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-25T07:42:19Z",
+  "last_checked": "2026-12-25T14:26:26Z",
   "last_status": "ok",
   "name": "element14",
   "no_rate_count": 0
@@ -4953,7 +4954,7 @@
   "current_since": "2026-12-24T17:20:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-25T06:32:12Z",
+  "last_checked": "2026-12-25T14:24:06Z",
   "last_status": "ok",
   "name": "FARFETCH",
   "no_rate_count": 0
@@ -5076,7 +5077,7 @@
   "current_since": "2026-12-21T17:02:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-25T06:33:14Z",
+  "last_checked": "2026-12-25T14:25:16Z",
   "last_status": "ok",
   "name": "Fever",
   "no_rate_count": 0
@@ -6964,7 +6965,7 @@
   "current_since": "2026-12-24T16:17:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-25T06:27:06Z",
+  "last_checked": "2026-12-25T14:18:17Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -8177,7 +8178,7 @@
   "current_since": "2026-12-24T16:20:14Z",
   "details_read": true,
   "first_seen": "2026-12-20T13:02:36Z",
-  "last_checked": "2026-12-25T06:29:09Z",
+  "last_checked": "2026-12-25T14:20:37Z",
   "last_status": "ok",
   "name": "Lazada",
   "no_rate_count": 0
@@ -8384,7 +8385,7 @@
   "current_since": "2026-12-24T16:17:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-25T06:26:05Z",
+  "last_checked": "2026-12-25T14:17:08Z",
   "last_status": "ok",
   "name": "Lenovo",
   "no_rate_count": 0
@@ -10546,7 +10547,7 @@
   "current_since": "2026-12-20T15:01:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-25T07:43:55Z",
+  "last_checked": "2026-12-25T14:27:35Z",
   "last_status": "ok",
   "name": "Olive Young",
   "no_rate_count": 0
@@ -12918,7 +12919,7 @@
   "current_since": "2026-12-24T16:20:59Z",
   "details_read": true,
   "first_seen": "2026-12-20T13:02:36Z",
-  "last_checked": "2026-12-25T06:30:10Z",
+  "last_checked": "2026-12-25T14:21:47Z",
   "last_status": "ok",
   "name": "Shopee",
   "no_rate_count": 0,
@@ -15075,7 +15076,7 @@
   "current_since": "2026-12-24T17:24:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-25T07:45:30Z",
+  "last_checked": "2026-12-25T14:28:44Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -16205,7 +16206,7 @@
   "current_since": "2026-12-24T16:21:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-25T06:31:11Z",
+  "last_checked": "2026-12-25T14:22:56Z",
   "last_status": "ok",
   "name": "Xandro Lab",
   "no_rate_count": 0
