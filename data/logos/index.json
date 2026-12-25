@@ -104794,6 +104794,125 @@
   "px": 180,
   "status": "ok"
  },
+ "thememo": {
+  "checked": "2026-12-25T16:49:45Z",
+  "domain": "thememo.com.au",
+  "file": "thememo.png",
+  "name": "The Memo",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thememo.com.au 200"
+  ]
+ },
+ "themenloclub": {
+  "checked": "2026-12-25T16:50:31Z",
+  "name": "The Menlo Club",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.themenloclub.com 0",
+   "themenloclub.com 0",
+   "www.the-menlo-club.com 0",
+   "the-menlo-club.com 0",
+   "www.themenlo.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "themet": {
+  "checked": "2026-12-25T16:50:48Z",
+  "name": "The MET",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.themet.com 0",
+   "themet.com 0",
+   "www.the-met.com 0",
+   "the-met.com 0"
+  ],
+  "why": "no site found"
+ },
+ "themetstore": {
+  "checked": "2026-12-25T16:50:55Z",
+  "name": "The MET Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.themet.com 0",
+   "themet.com 0",
+   "www.the-met.com 0",
+   "the-met.com 0"
+  ],
+  "why": "no site found"
+ },
+ "theminlist": {
+  "checked": "2026-12-25T16:51:35Z",
+  "name": "The Min List",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.theminlist.com.sg 0",
+   "theminlist.com.sg 0",
+   "www.theminlist.sg 0",
+   "theminlist.sg 0",
+   "www.theminlist.com 200 other",
+   "www.the-min-list.com.sg 0",
+   "the-min-list.com.sg 0",
+   "www.the-min-list.sg 0",
+   "the-min-list.sg 0",
+   "www.the-min-list.com 0",
+   "the-min-list.com 0",
+   "www.themin.com.sg 0"
+  ],
+  "why": "no site found"
+ },
+ "themokara": {
+  "checked": "2026-12-25T16:51:40Z",
+  "domain": "www.themokara.com",
+  "name": "The Mokara",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.themokara.com 200"
+  ],
+  "why": "no icon"
+ },
+ "themomentslab": {
+  "checked": "2026-12-25T16:52:18Z",
+  "domain": "themoments.com",
+  "file": "themomentslab.png",
+  "name": "The Moments Lab",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.themomentslab.com.sg 0",
+   "themomentslab.com.sg 0",
+   "www.themomentslab.sg 0",
+   "themomentslab.sg 0",
+   "www.themomentslab.com robots",
+   "www.the-moments-lab.com.sg 0",
+   "the-moments-lab.com.sg 0",
+   "www.the-moments-lab.sg 0",
+   "the-moments-lab.sg 0",
+   "www.the-moments-lab.com 0",
+   "the-moments-lab.com 0",
+   "www.themoments.com.sg 0"
+  ]
+ },
+ "thenewtrend": {
+  "checked": "2026-12-25T16:52:24Z",
+  "domain": "thenewtrend.com.au",
+  "file": "thenewtrend.jpg",
+  "name": "The New Trend",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thenewtrend.com.au 200"
+  ]
+ },
  "thenewyorktimesstore": {
   "checked": "2026-12-21T17:02:52Z",
   "domain": "www.thenewyork.com",
@@ -104825,10 +104944,65 @@
   "px": 500,
   "status": "ok"
  },
+ "thenorevain": {
+  "checked": "2026-12-25T16:52:29Z",
+  "domain": "thenorevain.com",
+  "file": "thenorevain.png",
+  "name": "The Norevain",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thenorevain.com 200"
+  ]
+ },
  "thenorthface": {
   "checked": "2026-12-20T21:04:36Z",
   "name": "The North Face",
   "status": "none"
+ },
+ "thenorthfacecomau": {
+  "checked": "2026-12-25T16:52:31Z",
+  "name": "Thenorthface.com.au",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thenorthface.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "theoilyblends": {
+  "checked": "2026-12-25T16:53:07Z",
+  "name": "The Oily Blends",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.theoilyblends.com.sg 0",
+   "theoilyblends.com.sg 0",
+   "www.theoilyblends.sg 0",
+   "theoilyblends.sg 0",
+   "www.theoilyblends.com robots",
+   "www.the-oily-blends.com.sg 0",
+   "the-oily-blends.com.sg 0",
+   "www.the-oily-blends.sg 0",
+   "the-oily-blends.sg 0",
+   "www.the-oily-blends.com 0",
+   "the-oily-blends.com 0",
+   "www.theoily.com.sg 0"
+  ],
+  "why": "store site refused"
+ },
+ "theolivetree": {
+  "checked": "2026-12-25T16:53:12Z",
+  "domain": "www.theolivetree.com",
+  "file": "theolivetree.png",
+  "name": "The Olive Tree",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theolivetree.com 200"
+  ]
  },
  "theoodie": {
   "checked": "2026-12-21T17:02:57Z",
@@ -104842,6 +105016,18 @@
    "www.theoodie.com.au 200"
   ]
  },
+ "theorganicskinco": {
+  "checked": "2026-12-25T16:53:18Z",
+  "domain": "theorganicskinco.com",
+  "file": "theorganicskinco.png",
+  "name": "The Organic Skin Co.",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theorganicskinco.com.au 200"
+  ]
+ },
  "theory": {
   "checked": "2026-12-21T17:02:57Z",
   "name": "\ub760\uc5b4\ub9ac (Theory)",
@@ -104849,6 +105035,22 @@
   "status": "none",
   "tried": [],
   "why": "short name"
+ },
+ "theoutcallspa": {
+  "checked": "2026-12-25T16:53:33Z",
+  "domain": "www.theoutcallspa.com",
+  "file": "theoutcallspa.png",
+  "name": "The Outcall Spa",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theoutcallspa.com.sg 0",
+   "theoutcallspa.com.sg 0",
+   "www.theoutcallspa.sg 0",
+   "theoutcallspa.sg 0",
+   "www.theoutcallspa.com 200"
+  ]
  },
  "theoutnet": {
   "checked": "2026-12-21T17:03:11Z",
@@ -104866,6 +105068,194 @@
    "www.theoutnet.com 200"
   ]
  },
+ "thepaisleybox": {
+  "checked": "2026-12-25T16:53:39Z",
+  "domain": "thepaisleybox.com",
+  "file": "thepaisleybox.png",
+  "name": "The Paisley Box",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thepaisleybox.com 200"
+  ]
+ },
+ "theparkingspot": {
+  "checked": "2026-12-25T16:53:46Z",
+  "name": "The Parking Spot",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.theparkingspot.com robots",
+   "www.the-parking-spot.com robots",
+   "www.theparking.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "thepeachbox": {
+  "checked": "2026-12-25T16:53:56Z",
+  "domain": "thepeachbox.com",
+  "file": "thepeachbox.webp",
+  "name": "ThePeachBox",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thepeachbox.co.nz 0",
+   "thepeachbox.co.nz 0",
+   "www.thepeachbox.com 200"
+  ]
+ },
+ "thepeppycurator": {
+  "checked": "2026-12-25T16:54:14Z",
+  "domain": "thepeppycurator.com",
+  "file": "thepeppycurator.jpg",
+  "name": "The Peppy Curator",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thepeppycurator.com.sg 0",
+   "thepeppycurator.com.sg 0",
+   "www.thepeppycurator.sg 0",
+   "thepeppycurator.sg 0",
+   "www.thepeppycurator.com 0",
+   "thepeppycurator.com 200"
+  ]
+ },
+ "theperfectrug": {
+  "checked": "2026-12-25T16:54:17Z",
+  "domain": "www.theperfectrug.com",
+  "file": "theperfectrug.ico",
+  "name": "The Perfect Rug",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theperfectrug.com 200"
+  ]
+ },
+ "thepetposterstore": {
+  "checked": "2026-12-25T16:54:24Z",
+  "domain": "thepetposter.com",
+  "file": "thepetposterstore.png",
+  "name": "The Pet Poster Store",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thepetposter.com 200"
+  ]
+ },
+ "thephoenix": {
+  "checked": "2026-12-25T16:54:39Z",
+  "domain": "the-phoenix.com",
+  "file": "thephoenix.png",
+  "name": "The Phoenix",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thephoenix.com.au 200 other",
+   "www.thephoenix.com 200 other",
+   "www.the-phoenix.com.au 0",
+   "the-phoenix.com.au 0",
+   "www.the-phoenix.com 200"
+  ]
+ },
+ "theplanettraveller": {
+  "checked": "2026-12-25T16:55:21Z",
+  "domain": "sg.theplanettraveller.com",
+  "file": "theplanettraveller.png",
+  "name": "The Planet Traveller",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theplanettraveller.com.sg 0",
+   "theplanettraveller.com.sg 0",
+   "www.theplanettraveller.sg 0",
+   "theplanettraveller.sg 0",
+   "www.theplanettraveller.com 200"
+  ]
+ },
+ "theplantparty": {
+  "checked": "2026-12-25T16:55:24Z",
+  "domain": "www.theplantparty.com",
+  "name": "The plant party",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.theplantparty.com 200"
+  ],
+  "why": "no icon"
+ },
+ "theplushclub": {
+  "checked": "2026-12-25T16:55:37Z",
+  "domain": "www.theplushclub.com",
+  "file": "theplushclub.jpg",
+  "name": "The Plush Club",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theplushclub.com.sg 0",
+   "theplushclub.com.sg 0",
+   "www.theplushclub.sg 0",
+   "theplushclub.sg 0",
+   "www.theplushclub.com 200"
+  ]
+ },
+ "thepoppingcompany": {
+  "checked": "2026-12-25T16:55:43Z",
+  "domain": "thepoppingcompany.se",
+  "file": "thepoppingcompany.png",
+  "name": "The Popping Company",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thepoppingcompany.com 200"
+  ]
+ },
+ "theportablemonitor": {
+  "checked": "2026-12-25T16:55:56Z",
+  "domain": "the-portable-monitor.tech",
+  "file": "theportablemonitor.jpg",
+  "name": "The Portable Monitor",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theportablemonitor.com 200 other",
+   "www.the-portable-monitor.com 200"
+  ]
+ },
+ "theprisonerwinecompany": {
+  "checked": "2026-12-25T16:56:01Z",
+  "domain": "theprisonerwinecompany.com",
+  "file": "theprisonerwinecompany.png",
+  "name": "The Prisoner Wine Company",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theprisonerwinecompany.com 200"
+  ]
+ },
+ "thepyramidcollection": {
+  "checked": "2026-12-25T16:56:12Z",
+  "name": "The Pyramid Collection",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thepyramidcollection.com 0",
+   "thepyramidcollection.com 0",
+   "www.the-pyramid-collection.com 0",
+   "the-pyramid-collection.com 0",
+   "www.thepyramid.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "therabody": {
   "checked": "2026-12-21T17:03:15Z",
   "domain": "www.therabody.com.au",
@@ -104876,6 +105266,221 @@
   "status": "ok",
   "tried": [
    "www.therabody.com.au 200"
+  ]
+ },
+ "thermoflask": {
+  "checked": "2026-12-25T16:56:17Z",
+  "domain": "thermoflask.com",
+  "file": "thermoflask.webp",
+  "name": "ThermoFlask",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thermoflask.com 200"
+  ]
+ },
+ "thermos": {
+  "checked": "2026-12-25T16:56:17Z",
+  "name": "\u81b3\u9b54\u5e2b (Thermos)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "therowspace": {
+  "checked": "2026-12-25T16:56:26Z",
+  "domain": "www.therowspace.sg",
+  "name": "The Row Space",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.therowspace.com.sg 0",
+   "therowspace.com.sg 0",
+   "www.therowspace.sg 200"
+  ],
+  "why": "no icon"
+ },
+ "thesak": {
+  "checked": "2026-12-25T16:56:30Z",
+  "domain": "www.thesak.com",
+  "file": "thesak.png",
+  "name": "The Sak",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thesak.com 200"
+  ]
+ },
+ "thesensehouse": {
+  "checked": "2026-12-25T16:56:49Z",
+  "domain": "thesensehouse.com",
+  "file": "thesensehouse.png",
+  "name": "The Sense House",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thesensehouse.com.sg 0",
+   "thesensehouse.com.sg 0",
+   "www.thesensehouse.sg 0",
+   "thesensehouse.sg 0",
+   "www.thesensehouse.com 200"
+  ]
+ },
+ "theshelvingstore": {
+  "checked": "2026-12-25T16:56:55Z",
+  "name": "The Shelving Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.theshelving.com 200 other",
+   "www.the-shelving.com 0",
+   "the-shelving.com 0"
+  ],
+  "why": "no site found"
+ },
+ "thesightseeingpass": {
+  "checked": "2026-12-25T16:58:12Z",
+  "name": "The Sightseeing Pass",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thesightseeingpass.com 0",
+   "thesightseeingpass.com 0",
+   "www.the-sightseeing-pass.com 0",
+   "the-sightseeing-pass.com 0",
+   "www.thesightseeing.com 0",
+   "thesightseeing.com 0"
+  ],
+  "why": "no site found"
+ },
+ "thesingaporewheelchair": {
+  "checked": "2026-12-25T16:58:36Z",
+  "name": "THE SINGAPORE WHEELCHAIR",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thewheelchair.com.sg 0",
+   "thewheelchair.com.sg 0",
+   "www.thewheelchair.sg 0",
+   "thewheelchair.sg 0",
+   "www.thewheelchair.com 200 other",
+   "www.the-wheelchair.com.sg 0",
+   "the-wheelchair.com.sg 0",
+   "www.the-wheelchair.sg 0",
+   "the-wheelchair.sg 0",
+   "www.the-wheelchair.com 0",
+   "the-wheelchair.com 0"
+  ],
+  "why": "no site found"
+ },
+ "thesixbells": {
+  "checked": "2026-12-25T16:58:41Z",
+  "domain": "www.thesixbells.com",
+  "file": "thesixbells.png",
+  "name": "The Six Bells",
+  "px": 25,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thesixbells.com 200"
+  ]
+ },
+ "thesnistore": {
+  "checked": "2026-12-25T16:58:47Z",
+  "name": "The SNI STORE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thesni.com robots",
+   "www.the-sni.com 0",
+   "the-sni.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "thesocialhub": {
+  "checked": "2026-12-25T16:59:39Z",
+  "domain": "www.thesocial.com",
+  "file": "thesocialhub.jpg",
+  "name": "The Social Hub",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thesocialhub.com 0",
+   "thesocialhub.com 0",
+   "www.the-social-hub.com 0",
+   "the-social-hub.com 0",
+   "www.thesocial.com 200"
+  ]
+ },
+ "thesoleilgirl": {
+  "checked": "2026-12-25T16:59:55Z",
+  "domain": "thesoleilgirl.com",
+  "file": "thesoleilgirl.png",
+  "name": "The Soleil Girl",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thesoleilgirl.com.sg 0",
+   "thesoleilgirl.com.sg 0",
+   "www.thesoleilgirl.sg 0",
+   "thesoleilgirl.sg 0",
+   "www.thesoleilgirl.com 200"
+  ]
+ },
+ "thesolist": {
+  "checked": "2026-12-25T17:00:00Z",
+  "domain": "thesolist.com",
+  "file": "thesolist.png",
+  "name": "The Solist",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thesolist.com 200"
+  ]
+ },
+ "thesomewhereco": {
+  "checked": "2026-12-25T17:00:09Z",
+  "domain": "thesomewhereco.com",
+  "file": "thesomewhereco.png",
+  "name": "The Somewhere Co.",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thesomewhereco.com.au 200 other",
+   "www.thesomewhereco.com 200"
+  ]
+ },
+ "thesophialabel": {
+  "checked": "2026-12-25T17:00:22Z",
+  "domain": "www.thesophialabel.com",
+  "name": "The Sophia Label",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thesophialabel.com.sg 0",
+   "thesophialabel.com.sg 0",
+   "www.thesophialabel.sg 0",
+   "thesophialabel.sg 0",
+   "www.thesophialabel.com 200"
+  ],
+  "why": "no icon"
+ },
+ "thespaace": {
+  "checked": "2026-12-25T17:00:28Z",
+  "domain": "www.thespaace.com",
+  "file": "thespaace.jpg",
+  "name": "THE SPAACE",
+  "px": 128,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thespaace.com 200"
   ]
  },
  "thesslstore": {
@@ -104898,6 +105503,158 @@
   ],
   "why": "store site refused"
  },
+ "thestarinfriscotours": {
+  "checked": "2026-12-25T17:00:41Z",
+  "domain": "thestarinfrisco.com",
+  "file": "thestarinfriscotours.png",
+  "name": "The Star in Frisco Tours",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thestarinfriscotours.com 0",
+   "thestarinfriscotours.com 0",
+   "www.the-star-in-frisco-tours.com 0",
+   "the-star-in-frisco-tours.com 0",
+   "www.thestarinfrisco.com 200"
+  ]
+ },
+ "thestitchery": {
+  "checked": "2026-12-25T17:00:46Z",
+  "name": "The Stitchery",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thestitchery.com 200 other",
+   "www.the-stitchery.com 404"
+  ],
+  "why": "no site found"
+ },
+ "thestorknest": {
+  "checked": "2026-12-25T17:01:18Z",
+  "domain": "www.thestork.io",
+  "file": "thestorknest.png",
+  "name": "The Stork Nest",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thestorknest.co.nz 200 other",
+   "www.thestorknest.com 200 other",
+   "www.thestorknest.nz 0",
+   "thestorknest.nz 0",
+   "www.the-stork-nest.co.nz 0",
+   "the-stork-nest.co.nz 0",
+   "www.the-stork-nest.com 0",
+   "the-stork-nest.com 0",
+   "www.the-stork-nest.nz 0",
+   "the-stork-nest.nz 0",
+   "www.thestork.co.nz 200"
+  ]
+ },
+ "thestrathotel": {
+  "checked": "2026-12-25T17:01:32Z",
+  "domain": "thestrat.com",
+  "file": "thestrathotel.png",
+  "name": "The STRAT Hotel",
+  "px": 181,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thestrathotel.com 0",
+   "thestrathotel.com 0",
+   "www.the-strat-hotel.com 0",
+   "the-strat-hotel.com 0",
+   "www.thestrat.com 200"
+  ]
+ },
+ "thestylesoiree": {
+  "checked": "2026-12-25T17:02:07Z",
+  "name": "The Style Soiree",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thestylesoiree.com.sg 0",
+   "thestylesoiree.com.sg 0",
+   "www.thestylesoiree.sg 200 other",
+   "www.thestylesoiree.com 403",
+   "www.the-style-soiree.com.sg 0",
+   "the-style-soiree.com.sg 0",
+   "www.the-style-soiree.sg 0",
+   "the-style-soiree.sg 0",
+   "www.the-style-soiree.com 0",
+   "the-style-soiree.com 0",
+   "www.thestyle.com.sg 0",
+   "thestyle.com.sg 0"
+  ],
+  "why": "store site refused"
+ },
+ "thesuppliesshops": {
+  "checked": "2026-12-25T17:02:13Z",
+  "domain": "www.suppliesshops.com",
+  "file": "thesuppliesshops.ico",
+  "name": "The Supplies Shops",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thesuppliesshops.com 200"
+  ]
+ },
+ "thesweatco": {
+  "checked": "2026-12-25T17:02:20Z",
+  "name": "THESWEATCO.",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thesweatco.com 0",
+   "thesweatco.com 0"
+  ],
+  "why": "no site found"
+ },
+ "thetableguy": {
+  "checked": "2026-12-25T17:02:58Z",
+  "domain": "www.thetable.com",
+  "name": "The Table Guy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thetableguy.com.sg 0",
+   "thetableguy.com.sg 0",
+   "www.thetableguy.sg 0",
+   "thetableguy.sg 0",
+   "www.thetableguy.com 0",
+   "thetableguy.com 0",
+   "www.the-table-guy.com.sg 0",
+   "the-table-guy.com.sg 0",
+   "www.the-table-guy.sg 0",
+   "the-table-guy.sg 0",
+   "www.the-table-guy.com 0",
+   "the-table-guy.com 0"
+  ],
+  "why": "no icon"
+ },
+ "thetatamishop": {
+  "checked": "2026-12-25T17:03:35Z",
+  "name": "The Tatami Shop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thetatamishop.com.sg 0",
+   "thetatamishop.com.sg 0",
+   "www.thetatamishop.sg 0",
+   "thetatamishop.sg 0",
+   "www.thetatamishop.com 0",
+   "thetatamishop.com 0",
+   "www.the-tatami-shop.com.sg 0",
+   "the-tatami-shop.com.sg 0",
+   "www.the-tatami-shop.sg 0",
+   "the-tatami-shop.sg 0",
+   "www.the-tatami-shop.com 0",
+   "the-tatami-shop.com 0"
+  ],
+  "why": "store site refused"
+ },
  "thetightspot": {
   "checked": "2026-12-22T13:06:19Z",
   "domain": "www.thetightspot.com",
@@ -104909,6 +105666,49 @@
   "tried": [
    "www.thetightspot.com 200"
   ]
+ },
+ "thetinselrack": {
+  "checked": "2026-12-25T17:03:48Z",
+  "domain": "thetinselrack.com",
+  "file": "thetinselrack.png",
+  "name": "The Tinsel Rack",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thetinselrack.com.sg 0",
+   "thetinselrack.com.sg 0",
+   "www.thetinselrack.sg 0",
+   "thetinselrack.sg 0",
+   "www.thetinselrack.com 200"
+  ]
+ },
+ "thetinystepsbabystore": {
+  "checked": "2026-12-25T17:03:59Z",
+  "name": "The Tiny Steps Babystore",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thetinystepsbabystore.com 0",
+   "thetinystepsbabystore.com 0",
+   "www.the-tiny-steps-babystore.com 0",
+   "the-tiny-steps-babystore.com 0",
+   "www.thetinysteps.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "thetowelshop": {
+  "checked": "2026-12-25T17:04:08Z",
+  "name": "The Towel Shop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thetowelshop.com 403",
+   "www.the-towel-shop.com 0",
+   "the-towel-shop.com 0",
+   "www.thetowel.com 403"
+  ],
+  "why": "store site refused"
  },
  "thetravelstore": {
   "checked": "2026-12-22T04:01:10Z",
@@ -104924,6 +105724,59 @@
    "www.thetravel.sg 0",
    "thetravel.sg 0",
    "www.thetravel.com 200"
+  ]
+ },
+ "thetrybe": {
+  "checked": "2026-12-25T17:04:13Z",
+  "domain": "www.thetrybe.com.au",
+  "file": "thetrybe.png",
+  "name": "The Trybe",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.thetrybe.com.au 200"
+  ]
+ },
+ "thetuicollection": {
+  "checked": "2026-12-25T17:04:28Z",
+  "domain": "thetuicollection.com",
+  "name": "The Tui Collection",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.thetuicollection.com.sg 0",
+   "thetuicollection.com.sg 0",
+   "www.thetuicollection.sg 0",
+   "thetuicollection.sg 0",
+   "www.thetuicollection.com 200"
+  ],
+  "why": "no icon"
+ },
+ "theuggshop": {
+  "checked": "2026-12-25T17:04:34Z",
+  "domain": "theuggshop.com.au",
+  "file": "theuggshop.png",
+  "name": "The UGG Shop",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theuggshop.com.au 200"
+  ]
+ },
+ "theundone": {
+  "checked": "2026-12-25T17:04:42Z",
+  "domain": "www.theundone.com",
+  "file": "theundone.png",
+  "name": "The UNDONE",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.theundone.co.nz 0",
+   "theundone.co.nz 0",
+   "www.theundone.com 200"
   ]
  },
  "thewalkingcompany": {
