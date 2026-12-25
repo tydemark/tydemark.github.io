@@ -7,5 +7,57 @@
    "value": 5.0
   },
   "to": "2026-12-25T11:08:03Z"
+ },
+ {
+  "from": "2026-12-25T17:17:42Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 5.0
+  },
+  "tiers": [
+   {
+    "label": "Hotels",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Activity",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Package",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-25T17:17:42Z",
+  "upsized": {
+   "unit": "%",
+   "value": 9.0
+  }
  }
 ]

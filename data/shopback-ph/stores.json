@@ -1524,22 +1524,18 @@
    "value": 3.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 3.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 3.0
+    "value": 1.0
    }
   },
-  "current_since": "2026-12-21T03:46:28Z",
+  "current_since": "2026-12-25T17:09:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-25T07:20:07Z",
+  "last_checked": "2026-12-25T17:09:20Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -1650,24 +1646,67 @@
  },
  "expedia-promo-code": {
   "best": {
-   "at": "2026-12-21T05:22:46Z",
+   "at": "2026-12-25T17:17:42Z",
    "unit": "%",
    "up_to": true,
-   "value": 5.0
+   "value": 9.0
   },
   "category": "Travel",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 5.0
+   },
+   "tiers": [
+    {
+     "label": "Hotels",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Activity",
+     "rate": {
+      "unit": "%",
+      "value": 2.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Package",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
    }
   },
-  "current_since": "2026-12-21T05:22:46Z",
+  "current_since": "2026-12-25T17:17:42Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-25T11:08:03Z",
+  "last_checked": "2026-12-25T17:17:42Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -1976,7 +2015,7 @@
   "current_since": "2026-12-23T16:13:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-25T10:29:44Z",
+  "last_checked": "2026-12-25T17:21:53Z",
   "last_status": "ok",
   "name": "GetYourGuide",
   "no_rate_count": 0
@@ -3456,28 +3495,32 @@
  },
  "nike": {
   "best": {
-   "at": "2026-12-21T03:51:38Z",
+   "at": "2026-12-25T17:00:59Z",
    "unit": "%",
-   "up_to": true,
-   "value": 5.0
+   "up_to": false,
+   "value": 10.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 5.0
+    "up_to": false,
+    "value": 10.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
    },
    "upsized": {
     "unit": "%",
-    "value": 5.0
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T03:51:38Z",
+  "current_since": "2026-12-25T17:00:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-25T07:29:29Z",
+  "last_checked": "2026-12-25T17:00:59Z",
   "last_status": "ok",
   "name": "Nike",
   "no_rate_count": 0
@@ -3994,12 +4037,12 @@
    "value": 15.0
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 15.0
+    "value": 11.0
    },
    "standard": {
     "unit": "%",
@@ -4007,13 +4050,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 15.0
+    "value": 11.0
    }
   },
-  "current_since": "2026-12-24T16:21:18Z",
+  "current_since": "2026-12-25T17:13:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-25T14:25:15Z",
+  "last_checked": "2026-12-25T17:13:31Z",
   "last_status": "ok",
   "name": "Puma",
   "no_rate_count": 0
@@ -5045,61 +5088,18 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 11.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 4.0
-   },
-   "tiers": [
-    {
-     "label": "Hotels & Homes",
-     "rate": {
-      "unit": "%",
-      "value": 11.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.0
-     }
-    },
-    {
-     "label": "Airport Transfers",
-     "rate": {
-      "unit": "%",
-      "value": 11.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 6.0
-     }
-    },
-    {
-     "label": "Car Rentals",
-     "rate": {
-      "unit": "%",
-      "value": 8.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 6.0
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 11.0
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-24T16:16:17Z",
+  "current_since": "2026-12-25T17:05:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-25T13:30:48Z",
+  "last_checked": "2026-12-25T17:05:10Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
