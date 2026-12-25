@@ -858,19 +858,19 @@
    "value": 11.0
   },
   "category": "ท่องเที่ยว",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 11.0
+    "value": 10.0
    },
    "tiers": [
     {
      "label": "ที่พัก",
      "rate": {
       "unit": "%",
-      "value": 11.0
+      "value": 10.0
      },
      "standard": {
       "unit": "%",
@@ -881,7 +881,7 @@
      "label": "เช่ารถ",
      "rate": {
       "unit": "%",
-      "value": 5.0
+      "value": 8.0
      },
      "standard": {
       "unit": "%",
@@ -901,10 +901,10 @@
     }
    ]
   },
-  "current_since": "2026-12-24T17:11:08Z",
+  "current_since": "2026-12-25T17:52:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-25T14:15:29Z",
+  "last_checked": "2026-12-25T17:52:06Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -989,18 +989,18 @@
    "value": 8.0
   },
   "category": "มาร์เก็ตเพลส",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 6.0
+    "value": 5.0
    }
   },
-  "current_since": "2026-12-24T19:06:58Z",
+  "current_since": "2026-12-25T17:57:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-25T14:59:54Z",
+  "last_checked": "2026-12-25T17:57:09Z",
   "last_status": "ok",
   "name": "Central",
   "no_rate_count": 0
@@ -2229,24 +2229,24 @@
  },
  "jd-sports": {
   "best": {
-   "at": "2026-12-21T05:31:49Z",
+   "at": "2026-12-25T18:07:13Z",
    "unit": "%",
    "up_to": false,
-   "value": 6.0
+   "value": 10.0
   },
   "category": "แฟชั่น",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 6.0
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T05:31:49Z",
+  "current_since": "2026-12-25T18:07:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-25T11:15:15Z",
+  "last_checked": "2026-12-25T18:07:13Z",
   "last_status": "ok",
   "name": "JD Sports",
   "no_rate_count": 0
@@ -3152,24 +3152,24 @@
  },
  "nike": {
   "best": {
-   "at": "2026-12-21T06:26:18Z",
+   "at": "2026-12-25T18:02:10Z",
    "unit": "%",
-   "up_to": true,
-   "value": 5.0
+   "up_to": false,
+   "value": 10.0
   },
   "category": "แฟชั่น",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 5.0
+    "up_to": false,
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-21T06:26:18Z",
+  "current_since": "2026-12-25T18:02:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-25T12:01:12Z",
+  "last_checked": "2026-12-25T18:02:10Z",
   "last_status": "ok",
   "name": "Nike",
   "no_rate_count": 0
@@ -3721,18 +3721,18 @@
    "value": 15.0
   },
   "category": "แฟชั่น",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 15.0
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-24T17:28:01Z",
+  "current_since": "2026-12-25T18:12:15Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-25T14:29:28Z",
+  "last_checked": "2026-12-25T18:12:15Z",
   "last_status": "ok",
   "name": "Puma",
   "no_rate_count": 0
