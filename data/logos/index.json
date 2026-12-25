@@ -91529,6 +91529,98 @@
   ],
   "why": "no site found"
  },
+ "savorbeauty": {
+  "checked": "2026-12-25T03:58:11Z",
+  "domain": "www.savorbeauty.com",
+  "file": "savorbeauty.png",
+  "name": "Savor Beauty",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.savorbeauty.com.au 0",
+   "savorbeauty.com.au 0",
+   "www.savorbeauty.com 200"
+  ]
+ },
+ "savoryspice": {
+  "checked": "2026-12-25T03:58:24Z",
+  "domain": "www.savory.com",
+  "file": "savoryspice.png",
+  "name": "Savory Spice",
+  "px": 192,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.savoryspice.com 200 other",
+   "www.savory-spice.com 0",
+   "savory-spice.com 0",
+   "www.savory.com 200"
+  ]
+ },
+ "saxxunderwear": {
+  "checked": "2026-12-25T03:58:27Z",
+  "domain": "www.saxxunderwear.com",
+  "file": "saxxunderwear.png",
+  "name": "SAXX Underwear",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.saxxunderwear.com 200"
+  ]
+ },
+ "sbla": {
+  "checked": "2026-12-25T03:58:32Z",
+  "domain": "sbla.com",
+  "file": "sbla.png",
+  "name": "SBLA",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sbla.com 200"
+  ]
+ },
+ "scandic": {
+  "checked": "2026-12-25T03:59:20Z",
+  "domain": "www.scandic.com",
+  "file": "scandic.png",
+  "name": "Scandic",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scandic.com 0",
+   "scandic.com 200"
+  ]
+ },
+ "scandichotels": {
+  "checked": "2026-12-25T03:59:21Z",
+  "name": "Scandichotels",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.scandichotels.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "scandigolfse": {
+  "checked": "2026-12-25T03:59:35Z",
+  "domain": "www.scandigolf.com",
+  "file": "scandigolfse.jpg",
+  "name": "Scandigolf.se",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scandigolfse.com 0",
+   "scandigolfse.com 0",
+   "www.scandigolf-se.com 0",
+   "scandigolf-se.com 0",
+   "www.scandigolf.com 200"
+  ]
+ },
  "scandinavianoutdoor": {
   "checked": "2026-12-22T03:02:29Z",
   "domain": "scandinavianoutdoor.com",
@@ -91539,6 +91631,76 @@
   "status": "ok",
   "tried": [
    "www.scandinavianoutdoor.com 200"
+  ]
+ },
+ "scandinavianrest": {
+  "checked": "2026-12-25T04:00:43Z",
+  "name": "Scandinavianrest",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.scandinavianrest.com 0",
+   "scandinavianrest.com 0"
+  ],
+  "why": "no site found"
+ },
+ "scarffeya": {
+  "checked": "2026-12-25T04:00:49Z",
+  "domain": "scarffeya.com",
+  "file": "scarffeya.png",
+  "name": "Scarffeya",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scarffeya.com 200"
+  ]
+ },
+ "scarosso": {
+  "checked": "2026-12-25T04:00:49Z",
+  "name": "\uc2a4\uce74\ub85c\uc3d8 (Scarosso)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "scdkey": {
+  "checked": "2026-12-25T04:01:01Z",
+  "name": "SCDKEY",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.scdkey.co.nz 0",
+   "scdkey.co.nz 0",
+   "www.scdkey.com 0",
+   "scdkey.com 0",
+   "www.scdkey.nz 0",
+   "scdkey.nz 0"
+  ],
+  "why": "no site found"
+ },
+ "scentair": {
+  "checked": "2026-12-25T04:01:07Z",
+  "domain": "scentair.com",
+  "file": "scentair.png",
+  "name": "ScentAir",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scentair.com 200"
+  ]
+ },
+ "scentbird": {
+  "checked": "2026-12-25T04:01:12Z",
+  "domain": "www.scentbird.com",
+  "file": "scentbird.png",
+  "name": "ScentBird",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scentbird.com 200"
   ]
  },
  "scentbox": {
@@ -91553,6 +91715,47 @@
    "www.scentbox.com 200"
   ]
  },
+ "scentbysix": {
+  "checked": "2026-12-25T04:01:20Z",
+  "domain": "www.scent.sg",
+  "file": "scentbysix.png",
+  "name": "Scent by SIX",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scent.com.sg 0",
+   "scent.com.sg 0",
+   "www.scent.sg 200"
+  ]
+ },
+ "scentdecant": {
+  "checked": "2026-12-25T04:01:24Z",
+  "domain": "www.scentdecant.com",
+  "file": "scentdecant.png",
+  "name": "Scent Decant",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scentdecant.com 200"
+  ]
+ },
+ "scentedessence": {
+  "checked": "2026-12-25T04:01:36Z",
+  "domain": "scented.com",
+  "file": "scentedessence.png",
+  "name": "SCENTED ESSENCE",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scentedessence.com 403",
+   "www.scented-essence.com 0",
+   "scented-essence.com 0",
+   "www.scented.com 200"
+  ]
+ },
  "scheels": {
   "checked": "2026-12-22T09:57:24Z",
   "name": "SCHEELS",
@@ -91562,6 +91765,55 @@
    "www.scheels.com 403"
   ],
   "why": "store site refused"
+ },
+ "scheppach": {
+  "checked": "2026-12-25T04:01:44Z",
+  "domain": "www.scheppach.com",
+  "file": "scheppach.ico",
+  "name": "scheppach",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scheppach.com 200"
+  ]
+ },
+ "schiesser": {
+  "checked": "2026-12-25T04:01:51Z",
+  "domain": "www.schiesser.com",
+  "file": "schiesser.png",
+  "name": "SCHIESSER",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.schiesser.com 200"
+  ]
+ },
+ "schleich": {
+  "checked": "2026-12-25T04:01:56Z",
+  "domain": "www.schleich.com",
+  "file": "schleich.png",
+  "name": "Schleich",
+  "px": 200,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.schleich.com 200"
+  ]
+ },
+ "schlerhilfe": {
+  "checked": "2026-12-25T04:02:05Z",
+  "name": "Sch\u00fclerhilfe",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.schlerhilfe.com 0",
+   "schlerhilfe.com 0",
+   "www.sch-lerhilfe.com 0",
+   "sch-lerhilfe.com 0"
+  ],
+  "why": "no site found"
  },
  "scholasticstore": {
   "checked": "2026-12-21T18:58:44Z",
@@ -91573,6 +91825,85 @@
   "status": "ok",
   "tried": [
    "www.scholastic.com 200"
+  ]
+ },
+ "schuhede": {
+  "checked": "2026-12-25T04:02:16Z",
+  "name": "Schuhe.de",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.schuhede.com 0",
+   "schuhede.com 0",
+   "www.schuhe-de.com 200 other",
+   "www.schuhe.com 0",
+   "schuhe.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "schutzshoes": {
+  "checked": "2026-12-25T04:02:27Z",
+  "domain": "schutz-shoes.com",
+  "file": "schutzshoes.jpg",
+  "name": "Schutz Shoes",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.schutzshoes.com 0",
+   "schutzshoes.com 0",
+   "www.schutz-shoes.com 200"
+  ]
+ },
+ "sconto": {
+  "checked": "2026-12-25T04:02:32Z",
+  "name": "Sconto",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sconto.com 0",
+   "sconto.com 0"
+  ],
+  "why": "no site found"
+ },
+ "scooterattack": {
+  "checked": "2026-12-25T04:02:42Z",
+  "domain": "www.scooter-attack.com",
+  "file": "scooterattack.ico",
+  "name": "Scooter Attack",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scooterattack.com 0",
+   "scooterattack.com 0",
+   "www.scooter-attack.com 200"
+  ]
+ },
+ "scootway": {
+  "checked": "2026-12-25T04:03:12Z",
+  "name": "Scootway",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.scootway.com.sg 0",
+   "scootway.com.sg 0",
+   "www.scootway.sg 0",
+   "scootway.sg 0",
+   "www.scootway.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "scosche": {
+  "checked": "2026-12-25T04:03:17Z",
+  "domain": "scosche.com",
+  "file": "scosche.png",
+  "name": "Scosche",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.scosche.com 200"
   ]
  },
  "scotchsoda": {
@@ -91589,6 +91920,20 @@
    "www.scotchandsoda.com 200"
   ]
  },
+ "scottsports": {
+  "checked": "2026-12-25T04:03:30Z",
+  "name": "Scott Sports",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.scottsports.com 0",
+   "scottsports.com 0",
+   "www.scott-sports.com 200 other",
+   "www.scott.com 0",
+   "scott.com 0"
+  ],
+  "why": "no site found"
+ },
  "scoutbags": {
   "checked": "2026-12-22T09:57:29Z",
   "domain": "scoutbags.com",
@@ -91600,6 +91945,169 @@
   "tried": [
    "www.scoutbags.com 200"
   ]
+ },
+ "scoutnimble": {
+  "checked": "2026-12-25T04:03:40Z",
+  "name": "Scout & Nimble",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.scoutandnimble.com 200 other",
+   "www.scout-and-nimble.com 0",
+   "scout-and-nimble.com 0",
+   "www.scoutand.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "screamingo": {
+  "checked": "2026-12-25T04:03:45Z",
+  "domain": "screamingo.com",
+  "file": "screamingo.png",
+  "name": "Screaming O",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.screamingo.com 200"
+  ]
+ },
+ "scubacom": {
+  "checked": "2026-12-25T04:03:54Z",
+  "name": "Scuba.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.scuba.com 403",
+   "www.scubacom.com 200 other",
+   "www.scuba-com.com 0",
+   "scuba-com.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "sderstrms": {
+  "checked": "2026-12-25T04:04:06Z",
+  "name": "S\u00f6derstr\u00f6ms",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sderstrms.com 0",
+   "sderstrms.com 0",
+   "www.s-derstr-ms.com 0",
+   "s-derstr-ms.com 0",
+   "www.sderstr.com 0",
+   "sderstr.com 0"
+  ],
+  "why": "no site found"
+ },
+ "seadoo": {
+  "checked": "2026-12-25T04:04:12Z",
+  "domain": "sea-doo.brp.com",
+  "file": "seadoo.svg",
+  "name": "Sea-Doo",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.seadoo.com robots",
+   "www.sea-doo.com 200"
+  ]
+ },
+ "seagm": {
+  "checked": "2026-12-25T04:04:17Z",
+  "domain": "www.seagm.com",
+  "file": "seagm.png",
+  "name": "SEAGM",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.seagm.com 200"
+  ]
+ },
+ "sealameal": {
+  "checked": "2026-12-25T04:04:48Z",
+  "name": "Seal a Meal",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sealameal.com 0",
+   "sealameal.com 0",
+   "www.seal-a-meal.com 0",
+   "seal-a-meal.com 0",
+   "www.seala.com 0",
+   "seala.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sealedwithakissdesigns": {
+  "checked": "2026-12-25T04:05:02Z",
+  "domain": "sealedwithakiss.com",
+  "file": "sealedwithakissdesigns.ico",
+  "name": "Sealed with a Kiss Designs",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sealedwithakissdesigns.com 0",
+   "sealedwithakissdesigns.com 0",
+   "www.sealed-with-a-kiss-designs.com 0",
+   "sealed-with-a-kiss-designs.com 0",
+   "www.sealedwithakiss.com 200"
+  ]
+ },
+ "sealifebangkok": {
+  "checked": "2026-12-25T04:05:16Z",
+  "domain": "shop.sealife.biz",
+  "name": "SEA LIFE Bangkok",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sealifebangkok.com 200 other",
+   "www.sea-life-bangkok.com 0",
+   "sea-life-bangkok.com 0",
+   "www.sealife.com 200"
+  ],
+  "why": "no icon"
+ },
+ "sealifebangkokaquarium": {
+  "checked": "2026-12-25T04:05:39Z",
+  "name": "SEA LIFE Bangkok Aquarium",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sealifebangkokaquarium.com.au 0",
+   "sealifebangkokaquarium.com.au 0",
+   "www.sealifebangkokaquarium.com 0",
+   "sealifebangkokaquarium.com 0",
+   "www.sea-life-bangkok-aquarium.com.au 0",
+   "sea-life-bangkok-aquarium.com.au 0",
+   "www.sea-life-bangkok-aquarium.com 0",
+   "sea-life-bangkok-aquarium.com 0",
+   "www.sealifebangkok.com.au 0",
+   "sealifebangkok.com.au 0",
+   "www.sealifebangkok.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sealifebusanaquarium": {
+  "checked": "2026-12-25T04:06:04Z",
+  "name": "SEA LIFE Busan Aquarium",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sealifebusanaquarium.com.au 0",
+   "sealifebusanaquarium.com.au 0",
+   "www.sealifebusanaquarium.com 0",
+   "sealifebusanaquarium.com 0",
+   "www.sea-life-busan-aquarium.com.au 0",
+   "sea-life-busan-aquarium.com.au 0",
+   "www.sea-life-busan-aquarium.com 0",
+   "sea-life-busan-aquarium.com 0",
+   "www.sealifebusan.com.au 0",
+   "sealifebusan.com.au 0",
+   "www.sealifebusan.com 0",
+   "sealifebusan.com 0"
+  ],
+  "why": "no site found"
  },
  "sealifekellytarltons": {
   "checked": "2026-12-21T06:05:01Z",
@@ -91613,6 +92121,136 @@
    "www.kellytarltons.co.nz 200"
   ]
  },
+ "sealifekellytarltonsaquarium": {
+  "checked": "2026-12-25T04:06:31Z",
+  "name": "SEA LIFE Kelly Tarlton\u2019s Aquarium",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sealifekellytarltonsaquarium.com.au 0",
+   "sealifekellytarltonsaquarium.com.au 0",
+   "www.sealifekellytarltonsaquarium.com 0",
+   "sealifekellytarltonsaquarium.com 0",
+   "www.sea-life-kelly-tarlton-s-aquarium.com.au 0",
+   "sea-life-kelly-tarlton-s-aquarium.com.au 0",
+   "www.sea-life-kelly-tarlton-s-aquarium.com 0",
+   "sea-life-kelly-tarlton-s-aquarium.com 0",
+   "www.sealifekellytarltons.com.au 0",
+   "sealifekellytarltons.com.au 0",
+   "www.sealifekellytarltons.com 0",
+   "sealifekellytarltons.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sealifemelbourneaquarium": {
+  "checked": "2026-12-25T04:08:00Z",
+  "domain": "www.visitsealife.com",
+  "file": "sealifemelbourneaquarium.png",
+  "name": "SEA LIFE Melbourne Aquarium",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sealifemelbourneaquarium.com.au 0",
+   "sealifemelbourneaquarium.com.au 0",
+   "www.sealifemelbourneaquarium.com 0",
+   "sealifemelbourneaquarium.com 0",
+   "www.sea-life-melbourne-aquarium.com.au 0",
+   "sea-life-melbourne-aquarium.com.au 0",
+   "www.sea-life-melbourne-aquarium.com 0",
+   "sea-life-melbourne-aquarium.com 0",
+   "www.sealifemelbourne.com.au 200"
+  ]
+ },
+ "sealifesunshinecoastaquarium": {
+  "checked": "2026-12-25T04:08:24Z",
+  "domain": "www.visitsealife.com",
+  "file": "sealifesunshinecoastaquarium.png",
+  "name": "SEA LIFE Sunshine Coast Aquarium",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sealifesunshinecoastaquarium.com.au 0",
+   "sealifesunshinecoastaquarium.com.au 0",
+   "www.sealifesunshinecoastaquarium.com 0",
+   "sealifesunshinecoastaquarium.com 0",
+   "www.sea-life-sunshine-coast-aquarium.com.au 0",
+   "sea-life-sunshine-coast-aquarium.com.au 0",
+   "www.sea-life-sunshine-coast-aquarium.com 0",
+   "sea-life-sunshine-coast-aquarium.com 0",
+   "www.sealifesunshinecoast.com.au 200"
+  ]
+ },
+ "sealifesydneyaquarium": {
+  "checked": "2026-12-25T04:10:57Z",
+  "domain": "www.visitsealife.com",
+  "file": "sealifesydneyaquarium.png",
+  "name": "SEA LIFE Sydney Aquarium",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sealifesydneyaquarium.com.au 0",
+   "sealifesydneyaquarium.com.au 0",
+   "www.sealifesydneyaquarium.com 0",
+   "sealifesydneyaquarium.com 0",
+   "www.sea-life-sydney-aquarium.com.au 0",
+   "sea-life-sydney-aquarium.com.au 0",
+   "www.sea-life-sydney-aquarium.com 0",
+   "sea-life-sydney-aquarium.com 0",
+   "www.sealifesydney.com.au 200"
+  ]
+ },
+ "sealy": {
+  "checked": "2026-12-25T04:10:59Z",
+  "name": "Sealy",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sealy.com 202"
+  ],
+  "why": "no site found"
+ },
+ "seamoss": {
+  "checked": "2026-12-25T04:11:15Z",
+  "domain": "seamoss.com",
+  "file": "seamoss.png",
+  "name": "Sea Moss",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.seamoss.com 200"
+  ]
+ },
+ "seanewyork": {
+  "checked": "2026-12-25T04:11:24Z",
+  "name": "Sea New York",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.seanewyork.com 200 other",
+   "www.sea-new-york.com 0",
+   "sea-new-york.com 0",
+   "www.seanew.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "sears": {
+  "checked": "2026-12-25T04:11:36Z",
+  "name": "Sears",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sears.com.sg 0",
+   "sears.com.sg 0",
+   "www.sears.sg 0",
+   "sears.sg 0",
+   "www.sears.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "seatgeek": {
   "checked": "2026-12-22T09:57:30Z",
   "name": "SeatGeek",
@@ -91622,6 +92260,96 @@
    "www.seatgeek.com robots"
   ],
   "why": "store site refused"
+ },
+ "seaworld": {
+  "checked": "2026-12-25T04:11:41Z",
+  "domain": "seaworld.com",
+  "file": "seaworld.png",
+  "name": "SeaWorld",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.seaworld.com 200"
+  ]
+ },
+ "seaworldparks": {
+  "checked": "2026-12-25T04:11:52Z",
+  "domain": "seaworld.com",
+  "file": "seaworldparks.png",
+  "name": "SeaWorld Parks",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.seaworldparks.com 200 other",
+   "www.seaworld-parks.com 0",
+   "seaworld-parks.com 0",
+   "www.seaworld.com 200"
+  ]
+ },
+ "sebastiancruzcouture": {
+  "checked": "2026-12-25T04:12:06Z",
+  "name": "Sebastian Cruz Couture",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sebastiancruzcouture.com 200 other",
+   "www.sebastian-cruz-couture.com 0",
+   "sebastian-cruz-couture.com 0",
+   "www.sebastiancruz.com 0",
+   "sebastiancruz.com 0"
+  ],
+  "why": "no site found"
+ },
+ "secondedit": {
+  "checked": "2026-12-25T04:12:45Z",
+  "name": "Second Edit",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.secondedit.com.sg 0",
+   "secondedit.com.sg 0",
+   "www.secondedit.sg 0",
+   "secondedit.sg 0",
+   "www.secondedit.com 403",
+   "www.second-edit.com.sg 0",
+   "second-edit.com.sg 0",
+   "www.second-edit.sg 0",
+   "second-edit.sg 0",
+   "www.second-edit.com 200 other",
+   "www.second.com.sg 0",
+   "second.com.sg 0"
+  ],
+  "why": "store site refused"
+ },
+ "secondwind": {
+  "checked": "2026-12-25T04:13:00Z",
+  "domain": "secondwind.sg",
+  "file": "secondwind.png",
+  "name": "Second Wind",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.secondwind.com.sg 0",
+   "secondwind.com.sg 0",
+   "www.secondwind.sg 200"
+  ]
+ },
+ "secretlab": {
+  "checked": "2026-12-25T04:13:11Z",
+  "domain": "secretlab.sg",
+  "file": "secretlab.png",
+  "name": "Secretlab",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.secretlab.com.sg 0",
+   "secretlab.com.sg 0",
+   "www.secretlab.sg 200"
+  ]
  },
  "selectblinds": {
   "checked": "2026-12-22T10:53:38Z",
