@@ -233,7 +233,7 @@
   "current_since": "2026-12-21T03:50:57Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:25:10Z",
+  "last_checked": "2026-12-25T08:49:01Z",
   "last_status": "ok",
   "name": "adidas",
   "no_rate_count": 0,
@@ -473,12 +473,16 @@
     "unit": "%",
     "up_to": false,
     "value": 4.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 4.0
    }
   },
   "current_since": "2026-12-21T03:49:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:40:40Z",
+  "last_checked": "2026-12-25T08:47:21Z",
   "last_status": "ok",
   "name": "Airbnb",
   "no_rate_count": 0
@@ -4389,7 +4393,7 @@
   "current_since": "2026-12-21T03:52:52Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:26:28Z",
+  "last_checked": "2026-12-25T08:50:42Z",
   "last_status": "ok",
   "name": "Survey Wall",
   "no_rate_count": 0
@@ -6116,7 +6120,7 @@
   "current_since": "2026-12-24T19:07:38Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-25T01:46:01Z",
+  "last_checked": "2026-12-25T08:54:04Z",
   "last_status": "ok",
   "name": "KKday",
   "no_rate_count": 0
@@ -6144,34 +6148,15 @@
     "up_to": true,
     "value": 25.0
    },
-   "tiers": [
-    {
-     "label": "Klook Travel Insurance",
-     "rate": {
-      "unit": "%",
-      "value": 25.0
-     }
-    },
-    {
-     "label": "Participating Klook eSIM (see T&C)",
-     "rate": {
-      "unit": "%",
-      "value": 20.0
-     }
-    },
-    {
-     "label": "Hotel & Staycations",
-     "rate": {
-      "unit": "%",
-      "value": 4.5
-     }
-    }
-   ]
+   "upsized": {
+    "unit": "%",
+    "value": 25.0
+   }
   },
   "current_since": "2026-12-21T03:44:33Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:37:27Z",
+  "last_checked": "2026-12-25T08:40:36Z",
   "last_status": "ok",
   "name": "Klook",
   "no_rate_count": 0
@@ -9210,7 +9195,7 @@
   "current_since": "2026-12-21T03:45:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:38:06Z",
+  "last_checked": "2026-12-25T08:42:18Z",
   "last_status": "ok",
   "name": "Plaud.Ai",
   "no_rate_count": 0
@@ -10338,7 +10323,7 @@
   "current_since": "2026-12-21T03:54:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T08:27:07Z",
+  "last_checked": "2026-12-25T08:52:23Z",
   "last_status": "ok",
   "name": "Sephora",
   "no_rate_count": 0,
@@ -11843,7 +11828,7 @@
   "current_since": "2026-12-21T03:46:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:38:45Z",
+  "last_checked": "2026-12-25T08:43:59Z",
   "last_status": "ok",
   "name": "Tiktok Shop",
   "no_rate_count": 0
@@ -12106,7 +12091,7 @@
   "current_since": "2026-12-21T03:49:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:40:02Z",
+  "last_checked": "2026-12-25T08:45:40Z",
   "last_status": "ok",
   "name": "Traveloka",
   "no_rate_count": 0,
@@ -13083,7 +13068,7 @@
   "current_since": "2026-12-22T05:05:35Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:19:23Z",
+  "last_checked": "2026-12-25T08:30:29Z",
   "last_status": "ok",
   "name": "Wild Cosmetics",
   "no_rate_count": 0
@@ -13195,7 +13180,7 @@
   "current_since": "2026-12-22T05:10:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:23:53Z",
+  "last_checked": "2026-12-25T08:32:10Z",
   "last_status": "ok",
   "name": "WorldFirst",
   "no_rate_count": 0
@@ -13227,7 +13212,7 @@
   "current_since": "2026-12-22T05:11:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:25:11Z",
+  "last_checked": "2026-12-25T08:33:51Z",
   "last_status": "ok",
   "name": "WPS",
   "no_rate_count": 0
@@ -13251,7 +13236,7 @@
   "current_since": "2026-12-22T05:12:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:25:49Z",
+  "last_checked": "2026-12-25T08:35:32Z",
   "last_status": "ok",
   "name": "Xandro Lab",
   "no_rate_count": 0
@@ -13315,7 +13300,7 @@
   "current_since": "2026-12-22T05:13:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:27:46Z",
+  "last_checked": "2026-12-25T08:37:14Z",
   "last_status": "ok",
   "name": "XP-PEN",
   "no_rate_count": 0
@@ -13387,7 +13372,7 @@
   "current_since": "2026-12-22T05:15:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:43Z",
-  "last_checked": "2026-12-24T07:29:05Z",
+  "last_checked": "2026-12-25T08:38:55Z",
   "last_status": "ok",
   "name": "Yoox",
   "no_rate_count": 0
