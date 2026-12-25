@@ -95737,6 +95737,18 @@
   ],
   "why": "store site refused"
  },
+ "sleeprepublic": {
+  "checked": "2026-12-25T08:19:00Z",
+  "domain": "www.sleeprepublic.com.au",
+  "file": "sleeprepublic.png",
+  "name": "Sleep Republic",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sleeprepublic.com.au 200"
+  ]
+ },
  "sleepyheadusa": {
   "checked": "2026-12-22T10:54:54Z",
   "domain": "www.sleepyhead.com.au",
@@ -95756,6 +95768,152 @@
    "www.sleepyhead.com.au 200"
   ]
  },
+ "slidebelts": {
+  "checked": "2026-12-25T08:19:05Z",
+  "domain": "slidebelts.com",
+  "file": "slidebelts.png",
+  "name": "SlideBelts",
+  "px": 750,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.slidebelts.com 200"
+  ]
+ },
+ "slimcenter": {
+  "checked": "2026-12-25T08:19:07Z",
+  "name": "SlimCenter",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.slimcenter.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "slimworldmalaysia": {
+  "checked": "2026-12-25T08:19:17Z",
+  "name": "SlimWorld Malaysia",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.slimworldmalaysia.com 0",
+   "slimworldmalaysia.com 0",
+   "www.slimworld-malaysia.com 0",
+   "slimworld-malaysia.com 0",
+   "www.slimworld.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "slingtv": {
+  "checked": "2026-12-25T08:19:22Z",
+  "domain": "www.sling.com",
+  "file": "slingtv.ico",
+  "name": "Sling TV",
+  "px": 128,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.slingtv.com 200"
+  ]
+ },
+ "slipskungen": {
+  "checked": "2026-12-25T08:19:31Z",
+  "name": "Slipskungen",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.slipskungen.com 0",
+   "slipskungen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sloomoo": {
+  "checked": "2026-12-25T08:19:36Z",
+  "domain": "www.sloomoo.com",
+  "name": "Sloomoo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sloomoo.com 200"
+  ],
+  "why": "no icon"
+ },
+ "slowdown": {
+  "checked": "2026-12-25T08:19:40Z",
+  "name": "Slowdown",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.slowdown.com 0",
+   "slowdown.com 0"
+  ],
+  "why": "no site found"
+ },
+ "smallflowercom": {
+  "checked": "2026-12-25T08:19:51Z",
+  "name": "SmallFlower.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smallflower.com 200 other",
+   "www.smallflowercom.com 0",
+   "smallflowercom.com 0",
+   "www.smallflower-com.com 0",
+   "smallflower-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "smalls": {
+  "checked": "2026-12-25T08:19:55Z",
+  "domain": "www.smalls.com",
+  "file": "smalls.png",
+  "name": "Smalls",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.smalls.com 200"
+  ]
+ },
+ "smartasakerse": {
+  "checked": "2026-12-25T08:20:10Z",
+  "domain": "www.smartasaker.com",
+  "file": "smartasakerse.png",
+  "name": "Smartasaker.se",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.smartasakerse.com 0",
+   "smartasakerse.com 0",
+   "www.smartasaker-se.com 0",
+   "smartasaker-se.com 0",
+   "www.smartasaker.com 200"
+  ]
+ },
+ "smartbox": {
+  "checked": "2026-12-25T08:20:14Z",
+  "domain": "www.smartbox.com",
+  "file": "smartbox.ico",
+  "name": "Smartbox",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.smartbox.com 200"
+  ]
+ },
+ "smartbroker": {
+  "checked": "2026-12-25T08:20:50Z",
+  "name": "SMARTBROKER+",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smartbroker.com 0",
+   "smartbroker.com 0"
+  ],
+  "why": "no site found"
+ },
  "smartbuyglasses": {
   "checked": "2026-12-21T01:45:30Z",
   "name": "Smart Buy Glasses",
@@ -95765,6 +95923,291 @@
    "www.smartbuyglasses.co.nz 405"
   ],
   "why": "store site answered 405"
+ },
+ "smartbuyglassesconz": {
+  "checked": "2026-12-25T08:20:52Z",
+  "name": "Smartbuyglasses.co.nz",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smartbuyglasses.co.nz 405"
+  ],
+  "why": "store site answered 405"
+ },
+ "smarteyes": {
+  "checked": "2026-12-25T08:20:56Z",
+  "name": "Smarteyes",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smarteyes.com 0",
+   "smarteyes.com 0"
+  ],
+  "why": "no site found"
+ },
+ "smartonemobileplan": {
+  "checked": "2026-12-25T08:21:09Z",
+  "name": "SmarTone Mobile Plan (\u6578\u78bc\u901a \u624b\u6a5f\u8a08\u5283\u7533\u8acb)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smartonemobileplan.com 0",
+   "smartonemobileplan.com 0",
+   "www.smartone-mobile-plan.com 0",
+   "smartone-mobile-plan.com 0",
+   "www.smartonemobile.com 0",
+   "smartonemobile.com 0"
+  ],
+  "why": "no site found"
+ },
+ "smartphoto": {
+  "checked": "2026-12-25T08:21:11Z",
+  "name": "Smartphoto",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smartphoto.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "smartsecurity": {
+  "checked": "2026-12-25T08:21:23Z",
+  "domain": "global.smart.com",
+  "file": "smartsecurity.svg",
+  "name": "Smart Security",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.smartsecurity.com 0",
+   "smartsecurity.com 0",
+   "www.smart-security.com 403",
+   "www.smart.com 200"
+  ]
+ },
+ "smartsteuer": {
+  "checked": "2026-12-25T08:22:00Z",
+  "name": "smartsteuer",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smartsteuer.com 0",
+   "smartsteuer.com 0"
+  ],
+  "why": "no site found"
+ },
+ "smartwings": {
+  "checked": "2026-12-25T08:22:07Z",
+  "domain": "www.smartwings.com",
+  "file": "smartwings.png",
+  "name": "Smartwings",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.smartwings.com 200"
+  ]
+ },
+ "smartwool": {
+  "checked": "2026-12-25T08:22:11Z",
+  "domain": "www.smartwool.com",
+  "file": "smartwool.png",
+  "name": "SmartWool",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.smartwool.com 200"
+  ]
+ },
+ "smashproducts": {
+  "checked": "2026-12-25T08:22:37Z",
+  "domain": "smash.com",
+  "name": "Smash Products",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smashproducts.com.au 200 other",
+   "www.smashproducts.com 200 other",
+   "www.smash-products.com.au 0",
+   "smash-products.com.au 0",
+   "www.smash-products.com 0",
+   "smash-products.com 0",
+   "www.smash.com.au 0",
+   "smash.com.au 0",
+   "www.smash.com 200"
+  ],
+  "why": "no icon"
+ },
+ "smashwords": {
+  "checked": "2026-12-25T08:22:40Z",
+  "domain": "www.smashwords.com",
+  "file": "smashwords.png",
+  "name": "Smashwords",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.smashwords.com 200"
+  ]
+ },
+ "smava": {
+  "checked": "2026-12-25T08:22:47Z",
+  "domain": "www.smava.de",
+  "file": "smava.png",
+  "name": "smava",
+  "px": 357,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.smava.com 200"
+  ]
+ },
+ "smidigtcom": {
+  "checked": "2026-12-25T08:22:55Z",
+  "domain": "smidigt.com",
+  "name": "Smidigt.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smidigt.com 0",
+   "smidigt.com 200"
+  ],
+  "why": "no icon"
+ },
+ "smilefloral": {
+  "checked": "2026-12-25T08:22:58Z",
+  "domain": "www.smilefloral.com.sg",
+  "file": "smilefloral.png",
+  "name": "Smile Floral",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.smilefloral.com.sg 200"
+  ]
+ },
+ "smilemakers": {
+  "checked": "2026-12-25T08:23:04Z",
+  "name": "Smile Makers",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smilemakers.com robots",
+   "www.smile-makers.com 200 other",
+   "www.smile.com 200 other"
+  ],
+  "why": "store site refused"
+ },
+ "sminkse": {
+  "checked": "2026-12-25T08:23:17Z",
+  "name": "Smink.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sminkse.com 0",
+   "sminkse.com 0",
+   "www.smink-se.com 0",
+   "smink-se.com 0",
+   "www.smink.com 0",
+   "smink.com 0"
+  ],
+  "why": "no site found"
+ },
+ "smithscity": {
+  "checked": "2026-12-25T08:23:21Z",
+  "domain": "smithscity.co.nz",
+  "file": "smithscity.jpg",
+  "name": "Smiths City",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.smithscity.co.nz 200"
+  ]
+ },
+ "smlandsbdden": {
+  "checked": "2026-12-25T08:23:34Z",
+  "name": "Sm\u00e5landsb\u00e4dden",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smlandsbdden.com 0",
+   "smlandsbdden.com 0",
+   "www.sm-landsb-dden.com 0",
+   "sm-landsb-dden.com 0",
+   "www.smlandsb.com 0",
+   "smlandsb.com 0"
+  ],
+  "why": "no site found"
+ },
+ "smlandsgran": {
+  "checked": "2026-12-25T08:23:42Z",
+  "name": "Sm\u00e5landsgran",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smlandsgran.com 0",
+   "smlandsgran.com 0",
+   "www.sm-landsgran.com 0",
+   "sm-landsgran.com 0"
+  ],
+  "why": "no site found"
+ },
+ "smokeinn": {
+  "checked": "2026-12-25T08:23:47Z",
+  "domain": "www.smokeinn.com",
+  "file": "smokeinn.png",
+  "name": "Smoke Inn",
+  "px": 150,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.smokeinn.com 200"
+  ]
+ },
+ "smttgott": {
+  "checked": "2026-12-25T08:24:00Z",
+  "name": "Sm\u00e5tt & Gott",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smttandgott.com 0",
+   "smttandgott.com 0",
+   "www.sm-tt-and-gott.com 0",
+   "sm-tt-and-gott.com 0",
+   "www.smttand.com 0",
+   "smttand.com 0"
+  ],
+  "why": "no site found"
+ },
+ "smuutiskincom": {
+  "checked": "2026-12-25T08:24:11Z",
+  "name": "Smuutiskin.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.smuutiskin.com 200 other",
+   "www.smuutiskincom.com 0",
+   "smuutiskincom.com 0",
+   "www.smuutiskin-com.com 0",
+   "smuutiskin-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "snabbtestase": {
+  "checked": "2026-12-25T08:24:24Z",
+  "name": "Snabbtesta.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.snabbtestase.com 0",
+   "snabbtestase.com 0",
+   "www.snabbtesta-se.com 0",
+   "snabbtesta-se.com 0",
+   "www.snabbtesta.com 0",
+   "snabbtesta.com 0"
+  ],
+  "why": "no site found"
  },
  "snakeriverfarms": {
   "checked": "2026-12-21T18:59:12Z",
@@ -95794,6 +96237,67 @@
   "px": 192,
   "status": "ok"
  },
+ "snaptrip": {
+  "checked": "2026-12-25T08:24:31Z",
+  "domain": "www.snaptrip.com",
+  "file": "snaptrip.png",
+  "name": "Snaptrip",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.snaptrip.co.nz 0",
+   "snaptrip.co.nz 0",
+   "www.snaptrip.com 200"
+  ]
+ },
+ "sneakersnstuff": {
+  "checked": "2026-12-25T08:24:43Z",
+  "domain": "www.sneakersnstuff.com",
+  "file": "sneakersnstuff.png",
+  "name": "Sneakersnstuff",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sneakersnstuff.com.sg 0",
+   "sneakersnstuff.com.sg 0",
+   "www.sneakersnstuff.sg 0",
+   "sneakersnstuff.sg 0",
+   "www.sneakersnstuff.com 200"
+  ]
+ },
+ "sneakerstvtten": {
+  "checked": "2026-12-25T08:25:28Z",
+  "name": "Sneakerstv\u00e4tten",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sneakerstvtten.com 0",
+   "sneakerstvtten.com 0",
+   "www.sneakerstv-tten.com 0",
+   "sneakerstv-tten.com 0",
+   "www.sneakerstv.com 0",
+   "sneakerstv.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sneaksurf": {
+  "checked": "2026-12-25T08:25:41Z",
+  "domain": "www.sneaksurf.com",
+  "file": "sneaksurf.jpg",
+  "name": "Sneaksurf",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sneaksurf.com.sg 0",
+   "sneaksurf.com.sg 0",
+   "www.sneaksurf.sg 0",
+   "sneaksurf.sg 0",
+   "www.sneaksurf.com 200"
+  ]
+ },
  "snipes": {
   "checked": "2026-12-22T04:00:57Z",
   "name": "Snipes",
@@ -95803,6 +96307,96 @@
    "www.snipes.com 403"
   ],
   "why": "store site refused"
+ },
+ "snoozapetproducts": {
+  "checked": "2026-12-25T08:27:53Z",
+  "name": "Snooza Pet Products",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.snoozapetproducts.com.au 0",
+   "snoozapetproducts.com.au 0",
+   "www.snoozapetproducts.com 0",
+   "snoozapetproducts.com 0",
+   "www.snooza-pet-products.com.au 0",
+   "snooza-pet-products.com.au 0",
+   "www.snooza-pet-products.com 0",
+   "snooza-pet-products.com 0",
+   "www.snoozapet.com.au 0",
+   "snoozapet.com.au 0",
+   "www.snoozapet.com 0",
+   "snoozapet.com 0"
+  ],
+  "why": "no site found"
+ },
+ "snooze": {
+  "checked": "2026-12-25T08:28:00Z",
+  "domain": "www.snooze.com.au",
+  "file": "snooze.ico",
+  "name": "Snooze",
+  "px": 256,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.snooze.com.au 200"
+  ]
+ },
+ "snoozeproject": {
+  "checked": "2026-12-25T08:28:06Z",
+  "domain": "www.snoozeproject.de",
+  "file": "snoozeproject.png",
+  "name": "Snooze Project",
+  "px": 260,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.snoozeproject.com 200"
+  ]
+ },
+ "snow": {
+  "checked": "2026-12-25T08:28:13Z",
+  "domain": "www.snow.com",
+  "file": "snow.ico",
+  "name": "SNOW",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.snow.com.au 200 other",
+   "www.snow.com 200"
+  ]
+ },
+ "snoworalcare": {
+  "checked": "2026-12-25T08:28:31Z",
+  "domain": "snoworal.com",
+  "file": "snoworalcare.jpg",
+  "name": "SNOW Oral Care",
+  "px": 300,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.snoworalcare.com 0",
+   "snoworalcare.com 0",
+   "www.snow-oral-care.com 0",
+   "snow-oral-care.com 0",
+   "www.snoworal.com 200"
+  ]
+ },
+ "snowslumber": {
+  "checked": "2026-12-25T08:28:45Z",
+  "domain": "snowslumber.com",
+  "file": "snowslumber.png",
+  "name": "SNOW SLUMBER",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.snowslumber.com.sg 0",
+   "snowslumber.com.sg 0",
+   "www.snowslumber.sg 0",
+   "snowslumber.sg 0",
+   "www.snowslumber.com 200"
+  ]
  },
  "sobelia": {
   "checked": "2026-12-21T17:00:34Z",
@@ -95816,6 +96410,76 @@
    "www.sobelia.com 200"
   ]
  },
+ "soccergarage": {
+  "checked": "2026-12-25T08:28:50Z",
+  "domain": "www.soccergarage.com",
+  "file": "soccergarage.ico",
+  "name": "Soccer Garage",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.soccergarage.com 200"
+  ]
+ },
+ "society6": {
+  "checked": "2026-12-25T08:28:54Z",
+  "domain": "society6.com",
+  "file": "society6.png",
+  "name": "Society6",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.society6.com 200"
+  ]
+ },
+ "societya": {
+  "checked": "2026-12-25T08:29:25Z",
+  "domain": "society-a.com",
+  "file": "societya.png",
+  "name": "SOCIETY A",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.societya.com.sg 0",
+   "societya.com.sg 0",
+   "www.societya.sg 0",
+   "societya.sg 0",
+   "www.societya.com 403",
+   "www.society-a.com.sg 0",
+   "society-a.com.sg 0",
+   "www.society-a.sg 0",
+   "society-a.sg 0",
+   "www.society-a.com 200"
+  ]
+ },
+ "sockittome": {
+  "checked": "2026-12-25T08:29:28Z",
+  "domain": "www.sockittome.com",
+  "file": "sockittome.png",
+  "name": "Sock It To Me",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sockittome.com 200"
+  ]
+ },
+ "sockshop": {
+  "checked": "2026-12-25T08:30:09Z",
+  "name": "Sock Shop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sockshop.com 0",
+   "sockshop.com 0",
+   "www.sock-shop.com 0",
+   "sock-shop.com 0"
+  ],
+  "why": "no site found"
+ },
  "sockwell": {
   "checked": "2026-12-22T11:52:23Z",
   "name": "SockWell",
@@ -95826,6 +96490,196 @@
    "sockwell.com 0"
   ],
   "why": "no site found"
+ },
+ "sodastream": {
+  "checked": "2026-12-25T08:30:14Z",
+  "domain": "sodastream.com",
+  "file": "sodastream.png",
+  "name": "SodaStream",
+  "px": 120,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sodastream.com 200"
+  ]
+ },
+ "sofa": {
+  "checked": "2026-12-25T08:30:15Z",
+  "name": "Sofa",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sofa.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "sofaandbedsgpteltd": {
+  "checked": "2026-12-25T08:30:57Z",
+  "name": "Sofaandbed.sg Pte Ltd",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sofaandbed.sg 200 other",
+   "www.sofaandbedpteltd.com.sg 0",
+   "sofaandbedpteltd.com.sg 0",
+   "www.sofaandbedpteltd.sg 0",
+   "sofaandbedpteltd.sg 0",
+   "www.sofaandbedpteltd.com 0",
+   "sofaandbedpteltd.com 0",
+   "www.sofaandbed-pte-ltd.com.sg 0",
+   "sofaandbed-pte-ltd.com.sg 0",
+   "www.sofaandbed-pte-ltd.sg 0",
+   "sofaandbed-pte-ltd.sg 0",
+   "www.sofaandbed-pte-ltd.com 0"
+  ],
+  "why": "no site found"
+ },
+ "soffadirektse": {
+  "checked": "2026-12-25T08:31:11Z",
+  "name": "SoffaDirekt.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.soffadirektse.com 0",
+   "soffadirektse.com 0",
+   "www.soffadirekt-se.com 0",
+   "soffadirekt-se.com 0",
+   "www.soffadirekt.com 0",
+   "soffadirekt.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sofistadiumtours": {
+  "checked": "2026-12-25T08:31:21Z",
+  "name": "SoFi Stadium Tours",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sofistadiumtours.com 0",
+   "sofistadiumtours.com 0",
+   "www.sofi-stadium-tours.com 0",
+   "sofi-stadium-tours.com 0",
+   "www.sofistadium.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sofistudentloanrefinance": {
+  "checked": "2026-12-25T08:31:34Z",
+  "name": "SoFi Student Loan Refinance",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sofistudentloanrefinance.com 0",
+   "sofistudentloanrefinance.com 0",
+   "www.sofi-student-loan-refinance.com 0",
+   "sofi-student-loan-refinance.com 0",
+   "www.sofistudentloan.com 0",
+   "sofistudentloan.com 0"
+  ],
+  "why": "no site found"
+ },
+ "softies": {
+  "checked": "2026-12-25T08:31:54Z",
+  "name": "Softies",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.softies.com 0",
+   "softies.com 0"
+  ],
+  "why": "no site found"
+ },
+ "softloft": {
+  "checked": "2026-12-25T08:31:59Z",
+  "domain": "softloft.com.sg",
+  "file": "softloft.png",
+  "name": "Soft Loft",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.softloft.com.sg 200"
+  ]
+ },
+ "softorino": {
+  "checked": "2026-12-25T08:32:06Z",
+  "domain": "softorino.com",
+  "name": "Softorino",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.softorino.com 200"
+  ],
+  "why": "no icon"
+ },
+ "softsnug": {
+  "checked": "2026-12-25T08:32:10Z",
+  "domain": "softsnug.com",
+  "file": "softsnug.png",
+  "name": "Soft Snug",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.softsnug.com 200"
+  ]
+ },
+ "softsurroundings": {
+  "checked": "2026-12-25T08:32:15Z",
+  "domain": "www.softsurroundings.com",
+  "file": "softsurroundings.ico",
+  "name": "Soft Surroundings",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.softsurroundings.com 200"
+  ]
+ },
+ "sogosogoplus": {
+  "checked": "2026-12-25T08:32:22Z",
+  "name": "\u9060\u6771 SOGO (sogoplus)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sogo.com 0",
+   "sogo.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sojiofficial": {
+  "checked": "2026-12-25T08:33:52Z",
+  "name": "SOJI OFFICIAL",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.soji.com 0",
+   "soji.com 0"
+  ],
+  "why": "no site found"
+ },
+ "solago": {
+  "checked": "2026-12-25T08:33:56Z",
+  "name": "solago",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.solago.com 0",
+   "solago.com 0"
+  ],
+  "why": "no site found"
+ },
+ "solarplexius": {
+  "checked": "2026-12-25T08:34:00Z",
+  "domain": "solarplexius.com",
+  "file": "solarplexius.png",
+  "name": "Solarplexius",
+  "px": 280,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.solarplexius.com 200"
+  ]
  },
  "solsticesunglasses": {
   "checked": "2026-12-21T19:55:18Z",
