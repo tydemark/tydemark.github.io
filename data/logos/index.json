@@ -90170,6 +90170,18 @@
   ],
   "why": "no site found"
  },
+ "rugsusa": {
+  "checked": "2026-12-25T02:57:29Z",
+  "domain": "www.rugsusa.com",
+  "file": "rugsusa.png",
+  "name": "Rugs USA",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.rugsusa.com 200"
+  ]
+ },
  "rugvista": {
   "checked": "2026-12-22T03:02:18Z",
   "name": "Rugvista",
@@ -90180,6 +90192,102 @@
   ],
   "why": "store site refused"
  },
+ "ruhens": {
+  "checked": "2026-12-25T02:57:34Z",
+  "domain": "ruhens.com.sg",
+  "name": "Ruhens",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ruhens.com.sg 200"
+  ],
+  "why": "no icon"
+ },
+ "runderwear": {
+  "checked": "2026-12-25T02:57:39Z",
+  "domain": "runderwear.com",
+  "file": "runderwear.png",
+  "name": "Runderwear",
+  "px": 128,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.runderwear.com 200"
+  ]
+ },
+ "rundna": {
+  "checked": "2026-12-25T02:57:40Z",
+  "name": "RunDNA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rundna.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "runninglab": {
+  "checked": "2026-12-25T02:57:54Z",
+  "domain": "runninglab.com",
+  "file": "runninglab.png",
+  "name": "Running Lab",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.runninglab.com.sg 0",
+   "runninglab.com.sg 0",
+   "www.runninglab.sg 0",
+   "runninglab.sg 0",
+   "www.runninglab.com 200"
+  ]
+ },
+ "ruparupa": {
+  "checked": "2026-12-25T02:57:57Z",
+  "name": "ruparupa",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ruparupa.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "ruruhoney": {
+  "checked": "2026-12-25T02:58:02Z",
+  "name": "RURUHONEY",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ruruhoney.com 0",
+   "ruruhoney.com 0"
+  ],
+  "why": "no site found"
+ },
+ "russellstovercandies": {
+  "checked": "2026-12-25T02:58:12Z",
+  "domain": "www.russellstover.com",
+  "file": "russellstovercandies.png",
+  "name": "Russell Stover Candies",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.russellstovercandies.com 200 other",
+   "www.russell-stover-candies.com 0",
+   "russell-stover-candies.com 0",
+   "www.russellstover.com 200"
+  ]
+ },
+ "rustoleum": {
+  "checked": "2026-12-25T02:58:16Z",
+  "domain": "www.rustoleum.com",
+  "name": "Rustoleum",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rustoleum.com 200"
+  ],
+  "why": "no icon"
+ },
  "rusty": {
   "checked": "2026-12-20T19:54:41Z",
   "domain": "rusty.com.au",
@@ -90187,6 +90295,16 @@
   "name": "Rusty",
   "px": 180,
   "status": "ok"
+ },
+ "ruuji": {
+  "checked": "2026-12-25T02:58:18Z",
+  "name": "Ruuji",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.ruuji.com 403"
+  ],
+  "why": "store site refused"
  },
  "rvshare": {
   "checked": "2026-12-21T18:58:37Z",
@@ -90200,6 +90318,28 @@
    "www.rvshare.com 200"
   ]
  },
+ "ry": {
+  "checked": "2026-12-25T02:58:18Z",
+  "name": "RY",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "ryderwear": {
+  "checked": "2026-12-25T02:58:26Z",
+  "domain": "www.ryderwear.com",
+  "file": "ryderwear.png",
+  "name": "Ryderwear",
+  "px": 100,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ryderwear.co.nz 0",
+   "ryderwear.co.nz 0",
+   "www.ryderwear.com 200"
+  ]
+ },
  "rydges": {
   "checked": "2026-12-21T05:19:45Z",
   "name": "Rydges",
@@ -90210,6 +90350,27 @@
   ],
   "why": "store site closed to robots"
  },
+ "rydgeshotelsresorts": {
+  "checked": "2026-12-25T02:58:52Z",
+  "name": "Rydges Hotels & Resorts",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.rydgeshotelsandresorts.com.au 0",
+   "rydgeshotelsandresorts.com.au 0",
+   "www.rydgeshotelsandresorts.com 0",
+   "rydgeshotelsandresorts.com 0",
+   "www.rydges-hotels-and-resorts.com.au 0",
+   "rydges-hotels-and-resorts.com.au 0",
+   "www.rydges-hotels-and-resorts.com 0",
+   "rydges-hotels-and-resorts.com 0",
+   "www.rydgeshotelsand.com.au 0",
+   "rydgeshotelsand.com.au 0",
+   "www.rydgeshotelsand.com 0",
+   "rydgeshotelsand.com 0"
+  ],
+  "why": "no site found"
+ },
  "ryka": {
   "checked": "2026-12-22T09:57:02Z",
   "name": "Ryka",
@@ -90219,6 +90380,14 @@
    "www.ryka.com 403"
   ],
   "why": "store site refused"
+ },
+ "ryrecreateyourself": {
+  "checked": "2026-12-25T02:58:52Z",
+  "name": "RY - Recreate Yourself",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "no site found"
  },
  "saatchiart": {
   "checked": "2026-12-21T16:07:59Z",
@@ -90243,6 +90412,18 @@
    "saatchi.com.sg 0"
   ]
  },
+ "saatva": {
+  "checked": "2026-12-25T02:58:55Z",
+  "domain": "www.saatva.com",
+  "file": "saatva.png",
+  "name": "Saatva",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.saatva.com 200"
+  ]
+ },
  "saba": {
   "checked": "2026-12-20T15:07:04Z",
   "domain": "saba.nz",
@@ -90250,6 +90431,47 @@
   "name": "Saba",
   "px": 180,
   "status": "ok"
+ },
+ "sabaidesign": {
+  "checked": "2026-12-25T02:59:08Z",
+  "name": "Sabai Design",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sabaidesign.com 0",
+   "sabaidesign.com 0",
+   "www.sabai-design.com 0",
+   "sabai-design.com 0",
+   "www.sabai.com 0",
+   "sabai.com 0"
+  ],
+  "why": "no site found"
+ },
+ "saben": {
+  "checked": "2026-12-25T02:59:12Z",
+  "domain": "www.saben.com.au",
+  "file": "saben.png",
+  "name": "SABEN",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.saben.com.au 200"
+  ]
+ },
+ "sabo": {
+  "checked": "2026-12-25T02:59:26Z",
+  "domain": "sabo.com",
+  "file": "sabo.png",
+  "name": "Sabo",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sabo.com.au 0",
+   "sabo.com.au 0",
+   "www.sabo.com 200"
+  ]
  },
  "sabon": {
   "checked": "2026-12-21T09:21:59Z",
@@ -90265,6 +90487,165 @@
    "www.sabon.sg 0",
    "sabon.sg 0",
    "www.sabon.com 200"
+  ]
+ },
+ "sabre": {
+  "checked": "2026-12-25T02:59:28Z",
+  "name": "SABRE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sabre.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sabrinagoh": {
+  "checked": "2026-12-25T02:59:41Z",
+  "domain": "sabrinagoh.com",
+  "file": "sabrinagoh.png",
+  "name": "Sabrinagoh",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sabrinagoh.com.sg 0",
+   "sabrinagoh.com.sg 0",
+   "www.sabrinagoh.sg 0",
+   "sabrinagoh.sg 0",
+   "www.sabrinagoh.com 200"
+  ]
+ },
+ "sachaschuhede": {
+  "checked": "2026-12-25T02:59:54Z",
+  "name": "Sacha Schuhe DE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sachaschuhede.com 0",
+   "sachaschuhede.com 0",
+   "www.sacha-schuhe-de.com 0",
+   "sacha-schuhe-de.com 0",
+   "www.sachaschuhe.com 0",
+   "sachaschuhe.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sachinandbabi": {
+  "checked": "2026-12-25T03:00:02Z",
+  "domain": "www.sachinandbabi.com",
+  "file": "sachinandbabi.jpg",
+  "name": "Sachin and Babi",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sachinandbabi.co.nz 0",
+   "sachinandbabi.co.nz 0",
+   "www.sachinandbabi.com 200"
+  ]
+ },
+ "sachsenenergie": {
+  "checked": "2026-12-25T03:00:08Z",
+  "name": "SachsenEnergie",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sachsenenergie.com 0",
+   "sachsenenergie.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sackit": {
+  "checked": "2026-12-25T03:00:45Z",
+  "name": "SACKit",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sackit.com 0",
+   "sackit.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sadomain": {
+  "checked": "2026-12-25T03:00:45Z",
+  "name": "\u4ed9\u5fb7\u66fc (Sadomain)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "safekid": {
+  "checked": "2026-12-25T03:00:50Z",
+  "name": "Safekid",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.safekid.com 0",
+   "safekid.com 0"
+  ],
+  "why": "no site found"
+ },
+ "safeliteautoglass": {
+  "checked": "2026-12-25T03:01:04Z",
+  "domain": "www.safelite.com",
+  "file": "safeliteautoglass.png",
+  "name": "Safelite AutoGlass",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.safeliteautoglass.com 200 other",
+   "www.safelite-autoglass.com 0",
+   "safelite-autoglass.com 0",
+   "www.safelite.com 200"
+  ]
+ },
+ "safeshellvpn": {
+  "checked": "2026-12-25T03:01:08Z",
+  "domain": "www.safeshellvpn.com",
+  "file": "safeshellvpn.ico",
+  "name": "Safeshell VPN",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.safeshellvpn.com 200"
+  ]
+ },
+ "safetyfit": {
+  "checked": "2026-12-25T03:01:28Z",
+  "domain": "safetyfit.sg",
+  "file": "safetyfit.jpg",
+  "name": "SAFETYFIT",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.safetyfit.com.sg 0",
+   "safetyfit.com.sg 0",
+   "www.safetyfit.sg 200"
+  ]
+ },
+ "safira": {
+  "checked": "2026-12-25T03:01:31Z",
+  "name": "SAFIRA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.safira.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sagefinds": {
+  "checked": "2026-12-25T03:01:37Z",
+  "domain": "www.sagefinds.com",
+  "file": "sagefinds.gif",
+  "name": "SageFinds",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sagefinds.com 200"
   ]
  },
  "saiiresorts": {
@@ -90340,6 +90721,33 @@
   ],
   "why": "store site refused"
  },
+ "saintjames": {
+  "checked": "2026-12-25T03:01:48Z",
+  "domain": "saintjames.com",
+  "file": "saintjames.png",
+  "name": "Saint James",
+  "px": 3508,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.saintjames.com 200"
+  ]
+ },
+ "saints": {
+  "checked": "2026-12-25T03:02:03Z",
+  "name": "Saints",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.saints.com.sg 0",
+   "saints.com.sg 0",
+   "www.saints.sg 0",
+   "saints.sg 0",
+   "www.saints.com 0",
+   "saints.com 0"
+  ],
+  "why": "no site found"
+ },
  "saksfifthavenue": {
   "checked": "2026-12-21T16:09:32Z",
   "name": "Saks Fifth Avenue",
@@ -90397,6 +90805,18 @@
    "salesin.com.au 200"
   ]
  },
+ "salewa": {
+  "checked": "2026-12-25T03:02:08Z",
+  "domain": "www.salewa.com",
+  "file": "salewa.png",
+  "name": "Salewa",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.salewa.com 200"
+  ]
+ },
  "sallybeauty": {
   "checked": "2026-12-22T09:57:13Z",
   "domain": "www.sally.com",
@@ -90411,6 +90831,99 @@
   ],
   "why": "no icon"
  },
+ "salming": {
+  "checked": "2026-12-25T03:02:13Z",
+  "domain": "salming.com",
+  "file": "salming.png",
+  "name": "Salming",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.salming.com 200"
+  ]
+ },
+ "salomon": {
+  "checked": "2026-12-25T03:02:15Z",
+  "name": "Salomon",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.salomon.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "saltlife": {
+  "checked": "2026-12-25T03:02:20Z",
+  "domain": "saltlife.com",
+  "file": "saltlife.png",
+  "name": "Salt Life",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.saltlife.com 200"
+  ]
+ },
+ "saltwaterfishcom": {
+  "checked": "2026-12-25T03:02:31Z",
+  "name": "Saltwaterfish.com",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.saltwaterfish.com 200 other",
+   "www.saltwaterfishcom.com 0",
+   "saltwaterfishcom.com 0",
+   "www.saltwaterfish-com.com 0",
+   "saltwaterfish-com.com 0"
+  ],
+  "why": "no site found"
+ },
+ "salua": {
+  "checked": "2026-12-25T03:02:33Z",
+  "name": "Salua",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.salua.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "salvarity": {
+  "checked": "2026-12-25T03:02:38Z",
+  "domain": "salvarity.com.au",
+  "file": "salvarity.png",
+  "name": "Salvarity",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.salvarity.com.au 200"
+  ]
+ },
+ "samboat": {
+  "checked": "2026-12-25T03:02:46Z",
+  "domain": "www.samboat.com",
+  "name": "SamBoat",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.samboat.com 200"
+  ],
+  "why": "no icon"
+ },
+ "sambonet": {
+  "checked": "2026-12-25T03:02:51Z",
+  "domain": "www.sambonet.com",
+  "file": "sambonet.png",
+  "name": "Sambonet",
+  "px": 144,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sambonet.com 200"
+  ]
+ },
  "samedelman": {
   "checked": "2026-12-22T09:57:20Z",
   "name": "Sam Edelman",
@@ -90422,6 +90935,40 @@
    "sam-edelman.com 0"
   ],
   "why": "store site refused"
+ },
+ "sammydress": {
+  "checked": "2026-12-25T03:03:32Z",
+  "domain": "www.sammy.nz",
+  "name": "Sammy Dress",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sammydress.co.nz 0",
+   "sammydress.co.nz 0",
+   "www.sammydress.com 0",
+   "sammydress.com 0",
+   "www.sammydress.nz 0",
+   "sammydress.nz 0",
+   "www.sammy-dress.co.nz 0",
+   "sammy-dress.co.nz 0",
+   "www.sammy-dress.com 0",
+   "sammy-dress.com 0",
+   "www.sammy-dress.nz 0",
+   "sammy-dress.nz 0"
+  ],
+  "why": "no icon"
+ },
+ "samplize": {
+  "checked": "2026-12-25T03:03:38Z",
+  "domain": "samplize.com",
+  "file": "samplize.png",
+  "name": "Samplize",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.samplize.com 200"
+  ]
  },
  "samsclub": {
   "checked": "2026-12-21T16:09:36Z",
@@ -90470,6 +91017,62 @@
   ],
   "why": "no site found"
  },
+ "samsungeducationstore": {
+  "checked": "2026-12-25T03:04:08Z",
+  "domain": "www.samsung.com",
+  "name": "Samsung Education Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.samsungeducation.com.au 0",
+   "samsungeducation.com.au 0",
+   "www.samsungeducation.com 0",
+   "samsungeducation.com 0",
+   "www.samsung-education.com.au 0",
+   "samsung-education.com.au 0",
+   "www.samsung-education.com 0",
+   "samsung-education.com 0",
+   "www.samsung.com.au 0",
+   "samsung.com.au 0",
+   "www.samsung.com 200"
+  ],
+  "why": "no icon"
+ },
+ "samsunghk": {
+  "checked": "2026-12-25T03:04:10Z",
+  "domain": "www.samsung.com",
+  "name": "Samsung (HK)",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.samsung.com 200"
+  ],
+  "why": "no icon"
+ },
+ "samsungnz": {
+  "checked": "2026-12-25T03:04:50Z",
+  "domain": "www.samsung.com",
+  "name": "Samsung NZ",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.samsung.co.nz 0",
+   "samsung.co.nz 0",
+   "www.samsung.com 200"
+  ],
+  "why": "no icon"
+ },
+ "samtrygg": {
+  "checked": "2026-12-25T03:04:55Z",
+  "domain": "www.samtrygg.com",
+  "file": "samtrygg.webp",
+  "name": "Samtrygg",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.samtrygg.com 200"
+  ]
+ },
  "sandisk": {
   "checked": "2026-12-22T09:57:22Z",
   "name": "SanDisk",
@@ -90477,6 +91080,239 @@
   "status": "none",
   "tried": [
    "www.sandisk.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sandro": {
+  "checked": "2026-12-25T03:05:00Z",
+  "name": "Sandro",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sandro.com 0",
+   "sandro.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sandroparis": {
+  "checked": "2026-12-25T03:05:11Z",
+  "name": "Sandro-Paris",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sandroparis.com 0",
+   "sandroparis.com 0",
+   "www.sandro-paris.com 200 other",
+   "www.sandro.com 0",
+   "sandro.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sandsky": {
+  "checked": "2026-12-25T03:05:19Z",
+  "domain": "www.sandandsky.com",
+  "file": "sandsky.png",
+  "name": "Sand & Sky",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sandandsky.com.au 200 other",
+   "www.sandandsky.com 200"
+  ]
+ },
+ "sanitino": {
+  "checked": "2026-12-25T03:05:23Z",
+  "name": "Sanitino",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sanitino.com 0",
+   "sanitino.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sansui": {
+  "checked": "2026-12-25T03:05:23Z",
+  "name": "\u5c71\u6c34\u8cfc\u7269\u7db2 (SANSUI)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "santander": {
+  "checked": "2026-12-25T03:05:29Z",
+  "domain": "www.santander.com",
+  "file": "santander.png",
+  "name": "Santander",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.santander.com 200"
+  ]
+ },
+ "santonishoes": {
+  "checked": "2026-12-25T03:05:46Z",
+  "domain": "www.santoni.com",
+  "file": "santonishoes.png",
+  "name": "Santoni Shoes",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.santonishoes.com 403",
+   "www.santoni-shoes.com 200 other",
+   "www.santoni.com 200"
+  ]
+ },
+ "santoremedio": {
+  "checked": "2026-12-25T03:05:57Z",
+  "domain": "santo-remedio.com",
+  "file": "santoremedio.jpg",
+  "name": "Santo Remedio",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.santoremedio.com 200 other",
+   "www.santo-remedio.com 200"
+  ]
+ },
+ "santvet": {
+  "checked": "2026-12-25T03:06:05Z",
+  "name": "Sant\u00e9vet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.santvet.com 0",
+   "santvet.com 0",
+   "www.sant-vet.com 0",
+   "sant-vet.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sanuk": {
+  "checked": "2026-12-25T03:06:11Z",
+  "domain": "sanuk.com",
+  "file": "sanuk.jpg",
+  "name": "Sanuk",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sanuk.com 200"
+  ]
+ },
+ "sanwich": {
+  "checked": "2026-12-25T03:06:14Z",
+  "name": "San.wich",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sanwich.com.sg 503"
+  ],
+  "why": "store site answered 503"
+ },
+ "saoustudio": {
+  "checked": "2026-12-25T03:06:40Z",
+  "name": "Saou Studio",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.saoustudio.com.sg 0",
+   "saoustudio.com.sg 0",
+   "www.saoustudio.sg 0",
+   "saoustudio.sg 0",
+   "www.saoustudio.com 200 other",
+   "www.saou-studio.com.sg 0",
+   "saou-studio.com.sg 0",
+   "www.saou-studio.sg 0",
+   "saou-studio.sg 0",
+   "www.saou-studio.com 0",
+   "saou-studio.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sapporodrugstore": {
+  "checked": "2026-12-25T03:08:02Z",
+  "name": "\u672d\u5e4c\u85e5\u599d Sapporo Drug Store",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sapporodrug.com 0",
+   "sapporodrug.com 0",
+   "www.sapporo-drug.com 0",
+   "sapporo-drug.com 0",
+   "www.sapporo.com 0",
+   "sapporo.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sarahflint": {
+  "checked": "2026-12-25T03:08:06Z",
+  "domain": "www.sarahflint.com",
+  "file": "sarahflint.png",
+  "name": "Sarah Flint",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sarahflint.com 200"
+  ]
+ },
+ "sarahwangfinejewellery": {
+  "checked": "2026-12-25T03:08:45Z",
+  "name": "Sarah Wang Fine Jewellery",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sarahwangfinejewellery.com.sg 0",
+   "sarahwangfinejewellery.com.sg 0",
+   "www.sarahwangfinejewellery.sg 0",
+   "sarahwangfinejewellery.sg 0",
+   "www.sarahwangfinejewellery.com 0",
+   "sarahwangfinejewellery.com 0",
+   "www.sarah-wang-fine-jewellery.com.sg 0",
+   "sarah-wang-fine-jewellery.com.sg 0",
+   "www.sarah-wang-fine-jewellery.sg 0",
+   "sarah-wang-fine-jewellery.sg 0",
+   "www.sarah-wang-fine-jewellery.com 0",
+   "sarah-wang-fine-jewellery.com 0"
+  ],
+  "why": "no site found"
+ },
+ "saramonic": {
+  "checked": "2026-12-25T03:08:50Z",
+  "domain": "www.saramonic.com",
+  "file": "saramonic.ico",
+  "name": "Saramonic",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.saramonic.com 200"
+  ]
+ },
+ "sardel": {
+  "checked": "2026-12-25T03:08:54Z",
+  "name": "Sardel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sardel.com 0",
+   "sardel.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sarra": {
+  "checked": "2026-12-25T03:09:03Z",
+  "name": "Sarra",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sarra.com 0",
+   "sarra.com 0"
   ],
   "why": "no site found"
  },
@@ -90493,6 +91329,134 @@
    "www.sasa.com 200"
   ]
  },
+ "sasacosmetics": {
+  "checked": "2026-12-25T03:09:18Z",
+  "name": "SaSa Cosmetics",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sasacosmetics.com.au 0",
+   "sasacosmetics.com.au 0",
+   "www.sasacosmetics.com 403",
+   "www.sasa-cosmetics.com.au 0",
+   "sasa-cosmetics.com.au 0",
+   "www.sasa-cosmetics.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "sasaglobal": {
+  "checked": "2026-12-25T03:09:22Z",
+  "name": "Sasa Global",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sasaglobal.com 200 other",
+   "www.sasa-global.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "sasamalaysia": {
+  "checked": "2026-12-25T03:09:30Z",
+  "name": "Sasa Malaysia",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sasamalaysia.com 0",
+   "sasamalaysia.com 0",
+   "www.sasa-malaysia.com 0",
+   "sasa-malaysia.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sasgroupstore": {
+  "checked": "2026-12-25T03:09:35Z",
+  "name": "SAS GROUP STORE",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sasgroup.com 200 other",
+   "www.sas-group.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "sassierse": {
+  "checked": "2026-12-25T03:09:45Z",
+  "name": "Sassier.se",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sassierse.com 0",
+   "sassierse.com 0",
+   "www.sassier-se.com 0",
+   "sassier-se.com 0",
+   "www.sassier.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "satchelpage": {
+  "checked": "2026-12-25T03:09:50Z",
+  "domain": "www.satchel-page.com",
+  "file": "satchelpage.png",
+  "name": "Satchel & Page",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.satchelandpage.com 200"
+  ]
+ },
+ "saturdayclub": {
+  "checked": "2026-12-25T03:09:54Z",
+  "domain": "saturdayclub.com",
+  "file": "saturdayclub.png",
+  "name": "Saturday Club",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.saturdayclub.com 200"
+  ]
+ },
+ "saturdayclubsingapore": {
+  "checked": "2026-12-25T03:10:09Z",
+  "domain": "saturdayclub.com",
+  "file": "saturdayclubsingapore.png",
+  "name": "SaturdayClub Singapore",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.saturdayclub.com.sg 0",
+   "saturdayclub.com.sg 0",
+   "www.saturdayclub.sg 0",
+   "saturdayclub.sg 0",
+   "www.saturdayclub.com 200"
+  ]
+ },
+ "saturdaysnyc": {
+  "checked": "2026-12-25T03:10:12Z",
+  "domain": "www.saturdaysnyc.com",
+  "file": "saturdaysnyc.jpg",
+  "name": "Saturdays NYC",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.saturdaysnyc.com 200"
+  ]
+ },
+ "satyajewelry": {
+  "checked": "2026-12-25T03:10:16Z",
+  "domain": "www.satyajewelry.com",
+  "file": "satyajewelry.jpg",
+  "name": "Satya Jewelry",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.satyajewelry.com 200"
+  ]
+ },
  "saucony": {
   "checked": "2026-12-21T16:09:39Z",
   "name": "Saucony",
@@ -90502,6 +91466,68 @@
    "www.saucony.com.au 403"
   ],
   "why": "store site answered 403"
+ },
+ "saugella": {
+  "checked": "2026-12-25T03:11:56Z",
+  "name": "\u8cfd\u5409\u5152SAUGELLA",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.saugella.com 0",
+   "saugella.com 0"
+  ],
+  "why": "no site found"
+ },
+ "savagexfenty": {
+  "checked": "2026-12-25T03:12:07Z",
+  "name": "Savage x Fenty",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.savagexfenty.com 403",
+   "www.savage-x-fenty.com 0",
+   "savage-x-fenty.com 0",
+   "www.savagex.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "savannahs": {
+  "checked": "2026-12-25T03:12:12Z",
+  "domain": "savannahs.com",
+  "file": "savannahs.png",
+  "name": "Savannahs",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.savannahs.com 200"
+  ]
+ },
+ "savethegirls": {
+  "checked": "2026-12-25T03:12:18Z",
+  "domain": "savethegirls.com",
+  "file": "savethegirls.png",
+  "name": "Save The Girls",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.savethegirls.com 200"
+  ]
+ },
+ "savilerowcompany": {
+  "checked": "2026-12-25T03:13:16Z",
+  "name": "Savile Row Company",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.savilerowcompany.com 0",
+   "savilerowcompany.com 0",
+   "www.savile-row-company.com 0",
+   "savile-row-company.com 0",
+   "www.savilerow.com 200 other"
+  ],
+  "why": "no site found"
  },
  "scandinavianoutdoor": {
   "checked": "2026-12-22T03:02:29Z",
