@@ -93446,6 +93446,96 @@
   ],
   "why": "no icon"
  },
+ "shinygoods": {
+  "checked": "2026-12-25T05:58:38Z",
+  "domain": "www.shinygoods.com",
+  "file": "shinygoods.png",
+  "name": "\u9583\u7269 SHINYGOODS",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shinygoods.com 200"
+  ]
+ },
+ "ship7": {
+  "checked": "2026-12-25T05:58:46Z",
+  "domain": "www.ship7.com",
+  "file": "ship7.png",
+  "name": "ship7",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.ship7.co.nz 0",
+   "ship7.co.nz 0",
+   "www.ship7.com 200"
+  ]
+ },
+ "shipito": {
+  "checked": "2026-12-25T05:58:51Z",
+  "domain": "www.shipito.com",
+  "file": "shipito.png",
+  "name": "Shipito",
+  "px": 512,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shipito.com 200"
+  ]
+ },
+ "shipstation": {
+  "checked": "2026-12-25T05:58:54Z",
+  "domain": "www.shipstation.com",
+  "file": "shipstation.svg",
+  "name": "ShipStation",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shipstation.com 200"
+  ]
+ },
+ "shiptgrocerydelivery": {
+  "checked": "2026-12-25T05:59:06Z",
+  "name": "Shipt Grocery Delivery",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shiptgrocerydelivery.com 0",
+   "shiptgrocerydelivery.com 0",
+   "www.shipt-grocery-delivery.com 0",
+   "shipt-grocery-delivery.com 0",
+   "www.shiptgrocery.com 0",
+   "shiptgrocery.com 0"
+  ],
+  "why": "no site found"
+ },
+ "shiroi": {
+  "checked": "2026-12-25T05:59:17Z",
+  "name": "Shiroi",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shiroi.com.sg 0",
+   "shiroi.com.sg 0",
+   "www.shiroi.sg 0",
+   "shiroi.sg 0",
+   "www.shiroi.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "shirtscom": {
+  "checked": "2026-12-25T05:59:23Z",
+  "domain": "shirts.com",
+  "file": "shirtscom.png",
+  "name": "Shirts.com",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shirts.com 200"
+  ]
+ },
  "shiseido": {
   "checked": "2026-12-22T10:54:03Z",
   "domain": "www.shiseido.com",
@@ -93456,6 +93546,29 @@
   "status": "ok",
   "tried": [
    "www.shiseido.com 200"
+  ]
+ },
+ "shishicheri": {
+  "checked": "2026-12-25T05:59:27Z",
+  "name": "Shishicheri",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shishicheri.com 0",
+   "shishicheri.com 0"
+  ],
+  "why": "no site found"
+ },
+ "shockdoctor": {
+  "checked": "2026-12-25T05:59:32Z",
+  "domain": "www.shockdoctor.com",
+  "file": "shockdoctor.png",
+  "name": "Shock Doctor",
+  "px": 31,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shockdoctor.com 200"
   ]
  },
  "shoebacca": {
@@ -93480,6 +93593,47 @@
   ],
   "why": "store site refused"
  },
+ "shoemarker": {
+  "checked": "2026-12-25T05:59:32Z",
+  "name": "\uc288\ub9c8\ucee4 (Shoe Marker)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "shoespie": {
+  "checked": "2026-12-25T05:59:34Z",
+  "name": "Shoespie",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shoespie.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "shoessox": {
+  "checked": "2026-12-25T05:59:39Z",
+  "domain": "shoesandsox.com.au",
+  "file": "shoessox.svg",
+  "name": "Shoes & Sox",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shoesandsox.com.au 200"
+  ]
+ },
+ "shoewarehouse": {
+  "checked": "2026-12-25T05:59:44Z",
+  "domain": "shoewarehouse.com.au",
+  "file": "shoewarehouse.jpg",
+  "name": "Shoe Warehouse",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shoewarehouse.com.au 200"
+  ]
+ },
  "shokz": {
   "checked": "2026-12-21T09:22:36Z",
   "domain": "shokz.com.au",
@@ -93490,6 +93644,99 @@
   "status": "ok",
   "tried": [
    "www.shokz.com.au 200"
+  ]
+ },
+ "shop7": {
+  "checked": "2026-12-25T05:59:50Z",
+  "domain": "shop7.com",
+  "file": "shop7.ico",
+  "name": "Shop 7",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shop7.com 200"
+  ]
+ },
+ "shopapotheke": {
+  "checked": "2026-12-25T05:59:58Z",
+  "domain": "www.shop-apotheke.com",
+  "file": "shopapotheke.png",
+  "name": "Shop Apotheke",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shopapotheke.com 200"
+  ]
+ },
+ "shopbackblog": {
+  "checked": "2026-12-25T06:00:31Z",
+  "domain": "www.shopback.sg",
+  "file": "shopbackblog.ico",
+  "name": "ShopBack Blog",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shopbackblog.com.sg 0",
+   "shopbackblog.com.sg 0",
+   "www.shopbackblog.sg 0",
+   "shopbackblog.sg 0",
+   "www.shopbackblog.com 0",
+   "shopbackblog.com 0",
+   "www.shopback-blog.com.sg 0",
+   "shopback-blog.com.sg 0",
+   "www.shopback-blog.sg 0",
+   "shopback-blog.sg 0",
+   "www.shopback-blog.com 0",
+   "shopback-blog.com 0"
+  ]
+ },
+ "shopbacksurveysigmarkets": {
+  "checked": "2026-12-25T06:01:00Z",
+  "domain": "www.shopback.sg",
+  "file": "shopbacksurveysigmarkets.ico",
+  "name": "ShopBack Surveys - IG Markets",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shopbacksurveys.com.sg 0",
+   "shopbacksurveys.com.sg 0",
+   "www.shopbacksurveys.sg 0",
+   "shopbacksurveys.sg 0",
+   "www.shopbacksurveys.com 0",
+   "shopbacksurveys.com 0",
+   "www.shopback-surveys.com.sg 0",
+   "shopback-surveys.com.sg 0",
+   "www.shopback-surveys.sg 0",
+   "shopback-surveys.sg 0",
+   "www.shopback-surveys.com 0",
+   "shopback-surveys.com 0"
+  ]
+ },
+ "shopbacksurveysmanulife": {
+  "checked": "2026-12-25T06:01:16Z",
+  "domain": "www.shopback.sg",
+  "file": "shopbacksurveysmanulife.ico",
+  "name": "ShopBack Surveys - Manulife",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shopbacksurveys.com.sg 0",
+   "shopbacksurveys.com.sg 0",
+   "www.shopbacksurveys.sg 0",
+   "shopbacksurveys.sg 0",
+   "www.shopbacksurveys.com 0",
+   "shopbacksurveys.com 0",
+   "www.shopback-surveys.com.sg 0",
+   "shopback-surveys.com.sg 0",
+   "www.shopback-surveys.sg 0",
+   "shopback-surveys.sg 0",
+   "www.shopback-surveys.com 0",
+   "shopback-surveys.com 0"
   ]
  },
  "shopbacktravelcashbackonhotelsflightsactivitiesandcarrentals": {
@@ -93566,6 +93813,29 @@
    "www.shopee.com 200"
   ]
  },
+ "shopeesupermarket": {
+  "checked": "2026-12-25T06:04:35Z",
+  "domain": "shopee.com",
+  "file": "shopeesupermarket.png",
+  "name": "Shopee Supermarket",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shopeesupermarket.com.sg 0",
+   "shopeesupermarket.com.sg 0",
+   "www.shopeesupermarket.sg 0",
+   "shopeesupermarket.sg 0",
+   "www.shopeesupermarket.com 0",
+   "shopeesupermarket.com 0",
+   "www.shopee-supermarket.com.sg 0",
+   "shopee-supermarket.com.sg 0",
+   "www.shopee-supermarket.sg 0",
+   "shopee-supermarket.sg 0",
+   "www.shopee-supermarket.com 0",
+   "shopee-supermarket.com 0"
+  ]
+ },
  "shopify": {
   "checked": "2026-12-20T22:05:35Z",
   "domain": "www.shopify.com",
@@ -93587,6 +93857,79 @@
    "www.shoplc.com 200"
   ]
  },
+ "shoplet": {
+  "checked": "2026-12-25T06:04:37Z",
+  "name": "Shoplet",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shoplet.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "shopping": {
+  "checked": "2026-12-25T06:04:38Z",
+  "name": "\u89aa\u5b50\u5929\u4e0bShopping",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shopping.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "shopping4netse": {
+  "checked": "2026-12-25T06:04:52Z",
+  "domain": "www.shopping4net.com",
+  "file": "shopping4netse.png",
+  "name": "Shopping4net.se",
+  "px": 57,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shopping4netse.com 0",
+   "shopping4netse.com 0",
+   "www.shopping4net-se.com 0",
+   "shopping4net-se.com 0",
+   "www.shopping4net.com 200"
+  ]
+ },
+ "shoppingresources": {
+  "checked": "2026-12-25T06:06:37Z",
+  "name": "Shopping Resources",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shoppingresources.com.sg 0",
+   "shoppingresources.com.sg 0",
+   "www.shoppingresources.sg 0",
+   "shoppingresources.sg 0",
+   "www.shoppingresources.com 200 other",
+   "www.shopping-resources.com.sg 0",
+   "shopping-resources.com.sg 0",
+   "www.shopping-resources.sg 0",
+   "shopping-resources.sg 0",
+   "www.shopping-resources.com 0",
+   "shopping-resources.com 0",
+   "www.shopping.com.sg 0"
+  ],
+  "why": "store site refused"
+ },
+ "shopsassydream": {
+  "checked": "2026-12-25T06:06:53Z",
+  "domain": "www.shopsassydream.com",
+  "file": "shopsassydream.png",
+  "name": "SHOP SASSY DREAM",
+  "px": 85,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shopsassydream.com.sg 0",
+   "shopsassydream.com.sg 0",
+   "www.shopsassydream.sg 0",
+   "shopsassydream.sg 0",
+   "www.shopsassydream.com 200"
+  ]
+ },
  "shopsimon": {
   "checked": "2026-12-22T10:54:12Z",
   "domain": "shop.simon.com",
@@ -93598,6 +93941,42 @@
   "tried": [
    "www.shopsimon.com 200"
   ]
+ },
+ "shopsonix": {
+  "checked": "2026-12-25T06:06:56Z",
+  "name": "ShopSonix",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shopsonix.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "shopthepaw": {
+  "checked": "2026-12-25T06:07:10Z",
+  "domain": "shopthepaw.com",
+  "file": "shopthepaw.jpg",
+  "name": "Shop The Paw",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shopthepaw.com.sg 0",
+   "shopthepaw.com.sg 0",
+   "www.shopthepaw.sg 0",
+   "shopthepaw.sg 0",
+   "www.shopthepaw.com 200"
+  ]
+ },
+ "shopworn": {
+  "checked": "2026-12-25T06:07:12Z",
+  "name": "ShopWorn",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shopworn.com 200 other"
+  ],
+  "why": "no site found"
  },
  "shopwss": {
   "checked": "2026-12-22T10:54:15Z",
@@ -93611,6 +93990,28 @@
    "www.shopwss.com 200"
   ]
  },
+ "shortpar4": {
+  "checked": "2026-12-25T06:07:17Z",
+  "domain": "shortpar4.com",
+  "file": "shortpar4.png",
+  "name": "Short Par 4",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shortpar4.com 200"
+  ]
+ },
+ "showcase": {
+  "checked": "2026-12-25T06:07:18Z",
+  "name": "Showcase",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.showcase.com robots"
+  ],
+  "why": "store site refused"
+ },
  "showpo": {
   "checked": "2026-12-20T22:05:40Z",
   "domain": "www.showpo.com",
@@ -93620,6 +94021,53 @@
   "rule": 2,
   "status": "ok"
  },
+ "showroom": {
+  "checked": "2026-12-25T06:07:19Z",
+  "name": "SHOWROOM",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.showroom.com.au robots"
+  ],
+  "why": "store site closed to robots"
+ },
+ "showtic": {
+  "checked": "2026-12-25T06:07:24Z",
+  "name": "Showtic",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.showtic.com 0",
+   "showtic.com 0"
+  ],
+  "why": "no site found"
+ },
+ "shunjimatsuo": {
+  "checked": "2026-12-25T06:07:28Z",
+  "domain": "www.shunjimatsuo.com.sg",
+  "file": "shunjimatsuo.png",
+  "name": "Shunji Matsuo",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shunjimatsuo.com.sg 200"
+  ]
+ },
+ "shure": {
+  "checked": "2026-12-25T06:07:37Z",
+  "domain": "www.shure.com",
+  "file": "shure.ico",
+  "name": "Shure",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shure.com.sg 0",
+   "shure.com.sg 0",
+   "www.shure.sg 200"
+  ]
+ },
  "shutterstock": {
   "checked": "2026-12-21T16:09:54Z",
   "name": "\uc154\ud130\uc2a4\ud1a1 (Shutter Stock)",
@@ -93627,6 +94075,18 @@
   "status": "none",
   "tried": [],
   "why": "short name"
+ },
+ "shutupandtakemymoney": {
+  "checked": "2026-12-25T06:07:44Z",
+  "domain": "shutupandtakemymoney.com",
+  "file": "shutupandtakemymoney.png",
+  "name": "ShutUpAndTakeMyMoney",
+  "px": 61,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.shutupandtakemymoney.com 200"
+  ]
  },
  "shuuemura": {
   "checked": "2026-12-21T11:55:34Z",
@@ -93638,6 +94098,45 @@
   ],
   "why": "store site closed to robots"
  },
+ "shuuemuraartofhair": {
+  "checked": "2026-12-25T06:07:57Z",
+  "name": "Shu Uemura Art of Hair",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.shuuemuraartofhair.com 0",
+   "shuuemuraartofhair.com 0",
+   "www.shu-uemura-art-of-hair.com 0",
+   "shu-uemura-art-of-hair.com 0",
+   "www.shuuemuraartof.com 0",
+   "shuuemuraartof.com 0"
+  ],
+  "why": "no site found"
+ },
+ "sicksciencelabs": {
+  "checked": "2026-12-25T06:08:02Z",
+  "domain": "sicksciencelabs.com",
+  "file": "sicksciencelabs.jpg",
+  "name": "SickScience Labs",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sicksciencelabs.com 200"
+  ]
+ },
+ "sicotas": {
+  "checked": "2026-12-25T06:08:06Z",
+  "domain": "www.sicotas.com",
+  "file": "sicotas.jpg",
+  "name": "Sicotas",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sicotas.com 200"
+  ]
+ },
  "sidedeal": {
   "checked": "2026-12-22T10:54:20Z",
   "domain": "sidedeal.com",
@@ -93648,6 +94147,93 @@
   "status": "ok",
   "tried": [
    "www.sidedeal.com 200"
+  ]
+ },
+ "siemenshome": {
+  "checked": "2026-12-25T06:08:16Z",
+  "domain": "www.siemens.com",
+  "file": "siemenshome.svg",
+  "name": "Siemens Home",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.siemenshome.com 0",
+   "siemenshome.com 0",
+   "www.siemens-home.com robots",
+   "www.siemens.com 200"
+  ]
+ },
+ "siennanaturals": {
+  "checked": "2026-12-25T06:08:19Z",
+  "domain": "www.siennanaturals.com",
+  "file": "siennanaturals.png",
+  "name": "Sienna Naturals",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.siennanaturals.com 200"
+  ]
+ },
+ "sierratradingpost": {
+  "checked": "2026-12-25T06:08:55Z",
+  "name": "Sierra Trading Post",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.sierratradingpost.com.sg 0",
+   "sierratradingpost.com.sg 0",
+   "www.sierratradingpost.sg 0",
+   "sierratradingpost.sg 0",
+   "www.sierratradingpost.com 200 other",
+   "www.sierra-trading-post.com.sg 0",
+   "sierra-trading-post.com.sg 0",
+   "www.sierra-trading-post.sg 0",
+   "sierra-trading-post.sg 0",
+   "www.sierra-trading-post.com 0",
+   "sierra-trading-post.com 0",
+   "www.sierratrading.com.sg 0"
+  ],
+  "why": "no site found"
+ },
+ "sifjakobs": {
+  "checked": "2026-12-25T06:09:00Z",
+  "domain": "sifjakobs.com",
+  "file": "sifjakobs.png",
+  "name": "Sif Jakobs",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sifjakobs.com 200"
+  ]
+ },
+ "sifjakobsjewellery": {
+  "checked": "2026-12-25T06:09:11Z",
+  "domain": "sifjakobs.com",
+  "file": "sifjakobsjewellery.png",
+  "name": "Sif Jakobs Jewellery",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sifjakobsjewellery.com 0",
+   "sifjakobsjewellery.com 0",
+   "www.sif-jakobs-jewellery.com 0",
+   "sif-jakobs-jewellery.com 0",
+   "www.sifjakobs.com 200"
+  ]
+ },
+ "sigikid": {
+  "checked": "2026-12-25T06:09:20Z",
+  "domain": "sigikid.de",
+  "file": "sigikid.png",
+  "name": "sigikid",
+  "px": 1147,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sigikid.com 200"
   ]
  },
  "significantother": {
@@ -93671,6 +94257,76 @@
   ],
   "why": "no site found"
  },
+ "sihoo": {
+  "checked": "2026-12-25T06:09:24Z",
+  "domain": "www.sihoo.com",
+  "file": "sihoo.png",
+  "name": "Sihoo",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sihoo.com 200"
+  ]
+ },
+ "sikaic": {
+  "checked": "2026-12-25T06:09:32Z",
+  "domain": "www.sikaic.com",
+  "file": "sikaic.png",
+  "name": "Sikaic",
+  "px": 1001,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.sikaic.com.au 0",
+   "sikaic.com.au 0",
+   "www.sikaic.com 200"
+  ]
+ },
+ "silkcutunderwear": {
+  "checked": "2026-12-25T06:09:36Z",
+  "domain": "silkcutunderwear.com",
+  "file": "silkcutunderwear.png",
+  "name": "SilkCut Underwear",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.silkcutunderwear.com 200"
+  ]
+ },
+ "silkmaison": {
+  "checked": "2026-12-25T06:09:42Z",
+  "name": "Silk Maison",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.silkmaison.com robots",
+   "www.silk-maison.com 0",
+   "silk-maison.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "silkn": {
+  "checked": "2026-12-25T06:10:05Z",
+  "name": "Silk'n",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.silkn.com.sg 0",
+   "silkn.com.sg 0",
+   "www.silkn.sg 0",
+   "silkn.sg 0",
+   "www.silkn.com robots",
+   "www.silk-n.com.sg 0",
+   "silk-n.com.sg 0",
+   "www.silk-n.sg 0",
+   "silk-n.sg 0",
+   "www.silk-n.com 0",
+   "silk-n.com 0"
+  ],
+  "why": "store site refused"
+ },
  "silksilky": {
   "checked": "2026-12-22T10:54:25Z",
   "domain": "silksilky.com",
@@ -93683,6 +94339,26 @@
    "www.silksilky.com 200"
   ]
  },
+ "silkstories": {
+  "checked": "2026-12-25T06:10:28Z",
+  "name": "Silk Stories",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.silkstories.com.sg 0",
+   "silkstories.com.sg 0",
+   "www.silkstories.sg 0",
+   "silkstories.sg 0",
+   "www.silkstories.com 403",
+   "www.silk-stories.com.sg 0",
+   "silk-stories.com.sg 0",
+   "www.silk-stories.sg 0",
+   "silk-stories.sg 0",
+   "www.silk-stories.com 0",
+   "silk-stories.com 0"
+  ],
+  "why": "store site refused"
+ },
  "silpada": {
   "checked": "2026-12-21T18:58:51Z",
   "name": "Silpada",
@@ -93692,6 +94368,55 @@
    "www.silpada.com robots"
   ],
   "why": "store site refused"
+ },
+ "silva": {
+  "checked": "2026-12-25T06:10:32Z",
+  "name": "Silva",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.silva.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "silverjeans": {
+  "checked": "2026-12-25T06:10:36Z",
+  "domain": "www.silverjeans.com",
+  "file": "silverjeans.ico",
+  "name": "Silver Jeans",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.silverjeans.com 200"
+  ]
+ },
+ "silvrahome": {
+  "checked": "2026-12-25T06:10:47Z",
+  "name": "Silvra Home",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.silvrahome.com 0",
+   "silvrahome.com 0",
+   "www.silvra-home.com 0",
+   "silvra-home.com 0",
+   "www.silvra.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "simde": {
+  "checked": "2026-12-25T06:10:56Z",
+  "name": "sim.de",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.simde.com 0",
+   "simde.com 0",
+   "www.sim-de.com 0",
+   "sim-de.com 0"
+  ],
+  "why": "no site found"
  },
  "simify": {
   "checked": "2026-12-21T06:06:11Z",
@@ -93707,6 +94432,125 @@
    "www.simify.com 200"
   ]
  },
+ "simmons": {
+  "checked": "2026-12-25T06:10:58Z",
+  "name": "Simmons",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.simmons.com.sg 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "simoneismith": {
+  "checked": "2026-12-25T06:11:03Z",
+  "domain": "simoneismith.com",
+  "file": "simoneismith.jpg",
+  "name": "Simone I. Smith",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.simoneismith.com 200"
+  ]
+ },
+ "simoneperele": {
+  "checked": "2026-12-25T06:11:37Z",
+  "domain": "simone.co.nz",
+  "file": "simoneperele.png",
+  "name": "Simone Perele",
+  "px": 318,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.simoneperele.co.nz 0",
+   "simoneperele.co.nz 0",
+   "www.simoneperele.com 0",
+   "simoneperele.com 200 other",
+   "www.simoneperele.nz 0",
+   "simoneperele.nz 0",
+   "www.simone-perele.co.nz 0",
+   "simone-perele.co.nz 0",
+   "www.simone-perele.com 200 other",
+   "www.simone-perele.nz 0",
+   "simone-perele.nz 0",
+   "www.simone.co.nz 200"
+  ]
+ },
+ "simonmobile": {
+  "checked": "2026-12-25T06:11:51Z",
+  "domain": "www.simon.com",
+  "file": "simonmobile.png",
+  "name": "SIMon mobile",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.simonmobile.com 0",
+   "simonmobile.com 0",
+   "www.simon-mobile.com 0",
+   "simon-mobile.com 0",
+   "www.simon.com 200"
+  ]
+ },
+ "simons": {
+  "checked": "2026-12-25T06:11:52Z",
+  "name": "Simons",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.simons.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "simoptions": {
+  "checked": "2026-12-25T06:11:55Z",
+  "domain": "www.simoptions.com",
+  "file": "simoptions.png",
+  "name": "SimOptions",
+  "px": 64,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.simoptions.com 200"
+  ]
+ },
+ "simplehuman": {
+  "checked": "2026-12-25T06:11:59Z",
+  "domain": "www.simplehuman.com.sg",
+  "file": "simplehuman.png",
+  "name": "Simple human",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.simplehuman.com.sg 200"
+  ]
+ },
+ "simpletire": {
+  "checked": "2026-12-25T06:12:05Z",
+  "domain": "simpletire.com",
+  "file": "simpletire.png",
+  "name": "SimpleTire",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.simpletire.com 200"
+  ]
+ },
+ "simplewellness": {
+  "checked": "2026-12-25T06:12:11Z",
+  "domain": "simplewellness.com.sg",
+  "file": "simplewellness.jpg",
+  "name": "Simple Wellness",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.simplewellness.com.sg 200"
+  ]
+ },
  "simplicityvacuums": {
   "checked": "2026-12-21T18:59:02Z",
   "name": "Simplicity Vacuums",
@@ -93718,6 +94562,79 @@
    "www.simplicity-vacuums.com 0",
    "simplicity-vacuums.com 0",
    "www.simplicity.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "simplihome": {
+  "checked": "2026-12-25T06:12:19Z",
+  "domain": "www.simpli-home.com",
+  "file": "simplihome.png",
+  "name": "Simpli Home",
+  "px": 24,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.simplihome.com 0",
+   "simplihome.com 0",
+   "www.simpli-home.com 200"
+  ]
+ },
+ "simplycashvisabymoneyhero": {
+  "checked": "2026-12-25T06:12:29Z",
+  "name": "\u6e23\u6253Simply Cash Visa\u5361\u512a\u60e0 by MoneyHero",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.simplycashvisa.com 0",
+   "simplycashvisa.com 0",
+   "www.simply-cash-visa.com 0",
+   "simply-cash-visa.com 0",
+   "www.simplycash.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "simplycom": {
+  "checked": "2026-12-25T06:12:35Z",
+  "domain": "www.simply.com",
+  "file": "simplycom.png",
+  "name": "Simply.com",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.simply.com 200"
+  ]
+ },
+ "simplydreams": {
+  "checked": "2026-12-25T06:12:39Z",
+  "domain": "www.simplydreams.com.sg",
+  "file": "simplydreams.jpg",
+  "name": "Simply Dreams",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.simplydreams.com.sg 200"
+  ]
+ },
+ "simplyhealthchecksnz": {
+  "checked": "2026-12-25T06:14:55Z",
+  "name": "Simply Health Checks NZ",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.simplyhealthchecks.co.nz 0",
+   "simplyhealthchecks.co.nz 0",
+   "www.simplyhealthchecks.com 0",
+   "simplyhealthchecks.com 0",
+   "www.simplyhealthchecks.nz 0",
+   "simplyhealthchecks.nz 0",
+   "www.simply-health-checks.co.nz 0",
+   "simply-health-checks.co.nz 0",
+   "www.simply-health-checks.com 0",
+   "simply-health-checks.com 0",
+   "www.simply-health-checks.nz 0",
+   "simply-health-checks.nz 0"
   ],
   "why": "no site found"
  },
