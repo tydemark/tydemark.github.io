@@ -65,5 +65,37 @@
    "unit": "%",
    "value": 11.0
   }
+ },
+ {
+  "from": "2026-12-25T18:00:05Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 6.0
+  },
+  "tiers": [
+   {
+    "label": "Activities",
+    "rate": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "Car Rental",
+    "rate": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "Hotels",
+    "rate": {
+     "unit": "%",
+     "value": 5.5
+    }
+   }
+  ],
+  "to": "2026-12-25T18:00:05Z"
  }
 ]
