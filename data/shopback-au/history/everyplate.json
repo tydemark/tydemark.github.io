@@ -48,5 +48,46 @@
    "value": 9.0
   },
   "to": "2026-12-25T08:56:03Z"
+ },
+ {
+  "from": "2026-12-26T07:35:59Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 80.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 9.0
+  },
+  "tiers": [
+   {
+    "label": "New EveryPlate Customer",
+    "rate": {
+     "unit": "%",
+     "value": 80.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 9.0
+    }
+   },
+   {
+    "label": "Reactivated EveryPlate Customer",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   }
+  ],
+  "to": "2026-12-26T07:35:59Z",
+  "upsized": {
+   "unit": "%",
+   "value": 80.0
+  }
  }
 ]
