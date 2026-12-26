@@ -2010,18 +2010,18 @@
  },
  "apple": {
   "best": {
-   "at": "2026-12-25T13:12:01Z",
+   "at": "2026-12-25T23:43:36Z",
    "unit": "%",
    "up_to": false,
-   "value": 7.0
+   "value": 8.5
   },
   "category": "Tech",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.0
+    "value": 8.5
    },
    "standard": {
     "unit": "%",
@@ -2029,13 +2029,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 7.0
+    "value": 8.5
    }
   },
-  "current_since": "2026-12-25T13:12:01Z",
+  "current_since": "2026-12-25T23:43:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T13:12:01Z",
+  "last_checked": "2026-12-25T23:43:36Z",
   "last_status": "ok",
   "name": "Apple Store Online",
   "no_rate_count": 0
@@ -9182,28 +9182,28 @@
  },
  "david-jones": {
   "best": {
-   "at": "2026-12-20T04:09:22Z",
+   "at": "2026-12-25T23:42:34Z",
    "unit": "%",
-   "up_to": false,
-   "value": 20.0
+   "up_to": true,
+   "value": 25.0
   },
   "category": "Fashion",
-  "changes": 5,
+  "changes": 6,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 20.0
+    "value": 25.0
    },
    "upsized": {
     "unit": "%",
-    "value": 20.0
+    "value": 25.0
    }
   },
-  "current_since": "2026-12-25T13:07:51Z",
+  "current_since": "2026-12-25T23:42:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T13:07:51Z",
+  "last_checked": "2026-12-25T23:42:34Z",
   "last_status": "ok",
   "name": "David Jones",
   "no_rate_count": 0
@@ -12199,7 +12199,7 @@
   "current_since": "2026-12-19T14:01:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T22:54:46Z",
+  "last_checked": "2026-12-25T23:44:07Z",
   "last_status": "ok",
   "name": "Everton Direct",
   "no_rate_count": 0
@@ -12277,7 +12277,7 @@
   "current_since": "2026-12-19T14:02:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T22:55:17Z",
+  "last_checked": "2026-12-25T23:44:39Z",
   "last_status": "ok",
   "name": "Evolve Skateboards",
   "no_rate_count": 0
@@ -12365,7 +12365,7 @@
   "current_since": "2026-12-19T14:04:40Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T22:55:49Z",
+  "last_checked": "2026-12-25T23:45:10Z",
   "last_status": "ok",
   "name": "ExpressVPN",
   "no_rate_count": 0
@@ -12389,7 +12389,7 @@
   "current_since": "2026-12-19T14:05:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T22:56:20Z",
+  "last_checked": "2026-12-25T23:45:42Z",
   "last_status": "ok",
   "name": "Eyewear Index",
   "no_rate_count": 0
@@ -12413,7 +12413,7 @@
   "current_since": "2026-12-19T14:05:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T22:56:51Z",
+  "last_checked": "2026-12-25T23:46:13Z",
   "last_status": "ok",
   "name": "F1 Store",
   "no_rate_count": 0
@@ -12437,7 +12437,7 @@
   "current_since": "2026-12-19T14:06:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T22:57:22Z",
+  "last_checked": "2026-12-25T23:46:45Z",
   "last_status": "ok",
   "name": "Fabrique",
   "no_rate_count": 0
@@ -12461,7 +12461,7 @@
   "current_since": "2026-12-19T14:06:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T22:57:53Z",
+  "last_checked": "2026-12-25T23:47:16Z",
   "last_status": "ok",
   "name": "Facial Co",
   "no_rate_count": 0
@@ -12485,7 +12485,7 @@
   "current_since": "2026-12-19T14:07:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T22:58:24Z",
+  "last_checked": "2026-12-25T23:47:47Z",
   "last_status": "ok",
   "name": "Factorie",
   "no_rate_count": 0
@@ -12509,7 +12509,7 @@
   "current_since": "2026-12-19T14:07:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T22:58:56Z",
+  "last_checked": "2026-12-25T23:48:18Z",
   "last_status": "ok",
   "name": "Faithfull",
   "no_rate_count": 0
@@ -12561,7 +12561,7 @@
   "current_since": "2026-12-19T14:08:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T22:59:27Z",
+  "last_checked": "2026-12-25T23:48:49Z",
   "last_status": "ok",
   "name": "fansidea",
   "no_rate_count": 0
@@ -12738,7 +12738,7 @@
   "current_since": "2026-12-19T14:11:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T22:59:58Z",
+  "last_checked": "2026-12-25T23:49:20Z",
   "last_status": "ok",
   "name": "Femme Connection",
   "no_rate_count": 0
@@ -12762,7 +12762,7 @@
   "current_since": "2026-12-19T14:12:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:00:30Z",
+  "last_checked": "2026-12-25T23:49:51Z",
   "last_status": "ok",
   "name": "Fenty Beauty",
   "no_rate_count": 0
@@ -12786,7 +12786,7 @@
   "current_since": "2026-12-19T14:12:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:01:02Z",
+  "last_checked": "2026-12-25T23:50:22Z",
   "last_status": "ok",
   "name": "Ferryhopper",
   "no_rate_count": 0
@@ -12853,7 +12853,7 @@
   "current_since": "2026-12-19T14:13:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:01:33Z",
+  "last_checked": "2026-12-25T23:50:53Z",
   "last_status": "ok",
   "name": "Fever",
   "no_rate_count": 0
@@ -12877,7 +12877,7 @@
   "current_since": "2026-12-19T14:13:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:02:04Z",
+  "last_checked": "2026-12-25T23:51:24Z",
   "last_status": "ok",
   "name": "FGMO",
   "no_rate_count": 0
@@ -12925,7 +12925,7 @@
   "current_since": "2026-12-19T14:15:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:02:34Z",
+  "last_checked": "2026-12-25T23:51:55Z",
   "last_status": "ok",
   "name": "Fiitg",
   "no_rate_count": 0
@@ -12949,7 +12949,7 @@
   "current_since": "2026-12-19T14:15:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:03:05Z",
+  "last_checked": "2026-12-25T23:52:27Z",
   "last_status": "ok",
   "name": "Fila",
   "no_rate_count": 0
@@ -12981,7 +12981,7 @@
   "current_since": "2026-12-19T14:16:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:03:37Z",
+  "last_checked": "2026-12-25T23:52:58Z",
   "last_status": "ok",
   "name": "Finspo – Mortgage Broker",
   "no_rate_count": 0
@@ -13005,7 +13005,7 @@
   "current_since": "2026-12-19T14:17:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:04:08Z",
+  "last_checked": "2026-12-25T23:53:30Z",
   "last_status": "ok",
   "name": "Firefly Airlines",
   "no_rate_count": 0
@@ -13029,7 +13029,7 @@
   "current_since": "2026-12-19T14:17:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:04:39Z",
+  "last_checked": "2026-12-25T23:54:00Z",
   "last_status": "ok",
   "name": "Firstbase",
   "no_rate_count": 0
@@ -13060,7 +13060,7 @@
   "current_since": "2026-12-19T14:43:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:05:09Z",
+  "last_checked": "2026-12-25T23:54:32Z",
   "last_status": "ok",
   "name": "FitVille",
   "no_rate_count": 0
@@ -13084,7 +13084,7 @@
   "current_since": "2026-12-19T14:43:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:05:40Z",
+  "last_checked": "2026-12-25T23:55:03Z",
   "last_status": "ok",
   "name": "Fiverr",
   "no_rate_count": 0
@@ -13112,7 +13112,7 @@
   "current_since": "2026-12-19T14:44:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:06:11Z",
+  "last_checked": "2026-12-25T23:55:34Z",
   "last_status": "ok",
   "name": "Flashforge",
   "no_rate_count": 0
@@ -13192,7 +13192,7 @@
   "current_since": "2026-12-19T14:46:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:06:42Z",
+  "last_checked": "2026-12-25T23:56:06Z",
   "last_status": "ok",
   "name": "Flo & Frankie",
   "no_rate_count": 0
@@ -13216,7 +13216,7 @@
   "current_since": "2026-12-19T14:46:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:07:13Z",
+  "last_checked": "2026-12-25T23:56:37Z",
   "last_status": "ok",
   "name": "Flora and Fauna",
   "no_rate_count": 0
@@ -13240,7 +13240,7 @@
   "current_since": "2026-12-19T14:47:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:07:45Z",
+  "last_checked": "2026-12-25T23:57:09Z",
   "last_status": "ok",
   "name": "Floraly",
   "no_rate_count": 0
@@ -13264,7 +13264,7 @@
   "current_since": "2026-12-19T14:47:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:08:17Z",
+  "last_checked": "2026-12-25T23:57:40Z",
   "last_status": "ok",
   "name": "Florsheim",
   "no_rate_count": 0
@@ -13320,7 +13320,7 @@
   "current_since": "2026-12-19T14:49:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:08:48Z",
+  "last_checked": "2026-12-25T23:58:11Z",
   "last_status": "ok",
   "name": "Foot Locker",
   "no_rate_count": 0
@@ -13344,7 +13344,7 @@
   "current_since": "2026-12-19T14:49:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:09:20Z",
+  "last_checked": "2026-12-25T23:58:43Z",
   "last_status": "ok",
   "name": "Forcast",
   "no_rate_count": 0
@@ -13464,7 +13464,7 @@
   "current_since": "2026-12-19T14:52:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:09:51Z",
+  "last_checked": "2026-12-25T23:59:15Z",
   "last_status": "ok",
   "name": "Fossil",
   "no_rate_count": 0
@@ -13488,7 +13488,7 @@
   "current_since": "2026-12-19T14:52:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:10:22Z",
+  "last_checked": "2026-12-25T23:59:46Z",
   "last_status": "ok",
   "name": "Foxtel",
   "no_rate_count": 0
@@ -13512,7 +13512,7 @@
   "current_since": "2026-12-19T14:53:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:10:53Z",
+  "last_checked": "2026-12-26T00:00:17Z",
   "last_status": "ok",
   "name": "Fragrance Net",
   "no_rate_count": 0
@@ -13536,7 +13536,7 @@
   "current_since": "2026-12-19T14:53:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:11:25Z",
+  "last_checked": "2026-12-26T00:00:48Z",
   "last_status": "ok",
   "name": "Frank and Beans",
   "no_rate_count": 0
@@ -13616,7 +13616,7 @@
   "current_since": "2026-12-19T14:54:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:11:57Z",
+  "last_checked": "2026-12-26T00:01:20Z",
   "last_status": "ok",
   "name": "Frank Darling",
   "no_rate_count": 0
@@ -13640,7 +13640,7 @@
   "current_since": "2026-12-19T14:55:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:12:27Z",
+  "last_checked": "2026-12-26T00:01:51Z",
   "last_status": "ok",
   "name": "Frank via Compare Club",
   "no_rate_count": 0
@@ -13664,7 +13664,7 @@
   "current_since": "2026-12-19T14:55:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:12:58Z",
+  "last_checked": "2026-12-26T00:02:21Z",
   "last_status": "ok",
   "name": "FRANKBROS",
   "no_rate_count": 0
@@ -13688,7 +13688,7 @@
   "current_since": "2026-12-19T14:56:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:13:29Z",
+  "last_checked": "2026-12-26T00:02:53Z",
   "last_status": "ok",
   "name": "Freddy",
   "no_rate_count": 0
@@ -13735,7 +13735,7 @@
   "current_since": "2026-12-19T14:56:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:14:01Z",
+  "last_checked": "2026-12-26T00:03:24Z",
   "last_status": "ok",
   "name": "Freedom",
   "no_rate_count": 0
@@ -13791,7 +13791,7 @@
   "current_since": "2026-12-19T14:57:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:14:32Z",
+  "last_checked": "2026-12-26T00:03:55Z",
   "last_status": "ok",
   "name": "Free People",
   "no_rate_count": 0
@@ -13815,7 +13815,7 @@
   "current_since": "2026-12-19T14:58:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:15:04Z",
+  "last_checked": "2026-12-26T00:04:26Z",
   "last_status": "ok",
   "name": "freezeFrame",
   "no_rate_count": 0
@@ -13863,7 +13863,7 @@
   "current_since": "2026-12-19T14:59:19Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:15:34Z",
+  "last_checked": "2026-12-26T00:04:56Z",
   "last_status": "ok",
   "name": "Fruugo",
   "no_rate_count": 0
@@ -13887,7 +13887,7 @@
   "current_since": "2026-12-19T14:59:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:16:06Z",
+  "last_checked": "2026-12-26T00:05:28Z",
   "last_status": "ok",
   "name": "Funny Fuzzy",
   "no_rate_count": 0
@@ -13911,7 +13911,7 @@
   "current_since": "2026-12-19T15:00:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:16:37Z",
+  "last_checked": "2026-12-26T00:05:59Z",
   "last_status": "ok",
   "name": "Funwhole",
   "no_rate_count": 0
@@ -13935,7 +13935,7 @@
   "current_since": "2026-12-19T15:00:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:17:08Z",
+  "last_checked": "2026-12-26T00:06:30Z",
   "last_status": "ok",
   "name": "FutureLearn",
   "no_rate_count": 0
@@ -13959,7 +13959,7 @@
   "current_since": "2026-12-19T15:01:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:17:40Z",
+  "last_checked": "2026-12-26T00:07:02Z",
   "last_status": "ok",
   "name": "G-Star RAW",
   "no_rate_count": 0
@@ -13983,7 +13983,7 @@
   "current_since": "2026-12-19T15:01:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:18:11Z",
+  "last_checked": "2026-12-26T00:07:33Z",
   "last_status": "ok",
   "name": "G2A",
   "no_rate_count": 0
@@ -14007,7 +14007,7 @@
   "current_since": "2026-12-19T15:02:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-24T23:18:43Z",
+  "last_checked": "2026-12-26T00:08:04Z",
   "last_status": "ok",
   "name": "Garden of Wellness",
   "no_rate_count": 0
@@ -14998,7 +14998,7 @@
   "current_since": "2026-12-24T05:26:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T02:46:54Z",
+  "last_checked": "2026-12-26T00:08:36Z",
   "last_status": "ok",
   "name": "Groupon",
   "no_rate_count": 0
@@ -15270,7 +15270,7 @@
   "current_since": "2026-12-24T05:27:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T02:47:25Z",
+  "last_checked": "2026-12-26T00:09:07Z",
   "last_status": "ok",
   "name": "Hairhouse",
   "no_rate_count": 0
@@ -15909,7 +15909,7 @@
   "current_since": "2026-12-22T08:40:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T02:47:56Z",
+  "last_checked": "2026-12-26T00:09:37Z",
   "last_status": "ok",
   "name": "HelloFresh",
   "no_rate_count": 0,
@@ -19522,27 +19522,53 @@
  },
  "la-roche-posay": {
   "best": {
-   "at": "2026-12-19T18:07:53Z",
+   "at": "2026-12-26T00:10:09Z",
    "unit": "%",
    "up_to": false,
-   "value": 18.0
+   "value": 20.0
   },
   "category": "Cosmetics",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 8.0
+    "up_to": false,
+    "value": 20.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "tiers": [
+    {
+     "cap": "Capped at $20 per order",
+     "cap_amount": 20.0,
+     "label": "Standard Cashback",
+     "rate": {
+      "unit": "%",
+      "value": 20.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 20.0
    }
   },
-  "current_since": "2026-12-21T05:36:53Z",
+  "current_since": "2026-12-26T00:10:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T02:48:27Z",
+  "last_checked": "2026-12-26T00:10:09Z",
   "last_status": "ok",
   "name": "La Roche-Posay",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $20 per order"
+  ]
  },
  "laithwaites": {
   "best": {
@@ -20400,7 +20426,7 @@
   "current_since": "2026-12-25T03:02:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T03:02:26Z",
+  "last_checked": "2026-12-26T00:10:40Z",
   "last_status": "ok",
   "name": "LG AU",
   "no_rate_count": 0
@@ -20922,7 +20948,7 @@
   "current_since": "2026-12-24T05:28:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T03:24:05Z",
+  "last_checked": "2026-12-26T00:11:12Z",
   "last_status": "ok",
   "name": "Lovehoney",
   "no_rate_count": 0,
@@ -23806,24 +23832,24 @@
  },
  "myer": {
   "best": {
-   "at": "2026-12-25T13:07:19Z",
+   "at": "2026-12-25T23:42:03Z",
    "unit": "%",
    "up_to": true,
-   "value": 8.0
+   "value": 22.0
   },
   "category": "Marketplace",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 8.0
+    "value": 22.0
    }
   },
-  "current_since": "2026-12-25T13:07:19Z",
+  "current_since": "2026-12-25T23:42:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T13:07:19Z",
+  "last_checked": "2026-12-25T23:42:03Z",
   "last_status": "ok",
   "name": "Myer",
   "no_rate_count": 0
@@ -24015,7 +24041,7 @@
   "current_since": "2026-12-24T05:29:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T03:24:36Z",
+  "last_checked": "2026-12-26T00:11:44Z",
   "last_status": "ok",
   "name": "Myprotein",
   "no_rate_count": 0
@@ -24367,18 +24393,50 @@
    "value": 8.4
   },
   "category": "Cosmetics",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 8.4
+   },
+   "standard": {
+    "unit": "%",
     "value": 5.0
+   },
+   "tiers": [
+    {
+     "label": "New Customer",
+     "rate": {
+      "unit": "%",
+      "value": 8.4
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Existing Customer",
+     "rate": {
+      "unit": "%",
+      "value": 4.9
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 8.4
    }
   },
-  "current_since": "2026-12-21T06:20:59Z",
+  "current_since": "2026-12-26T00:12:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T03:25:07Z",
+  "last_checked": "2026-12-26T00:12:16Z",
   "last_status": "ok",
   "name": "Natio",
   "no_rate_count": 0
@@ -24574,7 +24632,7 @@
   "current_since": "2026-12-24T05:30:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T03:25:38Z",
+  "last_checked": "2026-12-26T00:12:47Z",
   "last_status": "ok",
   "name": "NET-A-PORTER",
   "no_rate_count": 0
@@ -27297,21 +27355,24 @@
    "value": 17.0
   },
   "category": "Pets",
-  "changes": 6,
+  "changes": 7,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 9.0
+    "value": 17.0
    }
   },
-  "current_since": "2026-12-25T13:09:55Z",
+  "current_since": "2026-12-25T23:43:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T13:09:55Z",
+  "last_checked": "2026-12-25T23:43:05Z",
   "last_status": "ok",
   "name": "Petbarn",
-  "no_rate_count": 0
+  "no_rate_count": 0,
+  "terms": [
+   "Capped at $25 per order"
+  ]
  },
  "peter-jackson": {
   "best": {
