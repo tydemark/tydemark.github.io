@@ -3840,7 +3840,7 @@
   "current_since": "2026-12-21T13:47:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:25:06Z",
+  "last_checked": "2026-12-26T08:21:07Z",
   "last_status": "ok",
   "name": "Berlei",
   "no_rate_count": 0
@@ -3896,7 +3896,7 @@
   "current_since": "2026-12-23T14:33:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:25:37Z",
+  "last_checked": "2026-12-26T08:21:38Z",
   "last_status": "ok",
   "name": "Bessemer",
   "no_rate_count": 0
@@ -4000,7 +4000,7 @@
   "current_since": "2026-12-23T14:33:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:26:08Z",
+  "last_checked": "2026-12-26T08:22:09Z",
   "last_status": "ok",
   "name": "BidSlam",
   "no_rate_count": 0
@@ -4056,7 +4056,7 @@
   "current_since": "2026-12-23T14:34:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:26:39Z",
+  "last_checked": "2026-12-26T08:22:40Z",
   "last_status": "ok",
   "name": "Big Little Campers",
   "no_rate_count": 0
@@ -4112,7 +4112,7 @@
   "current_since": "2026-12-23T14:34:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:27:09Z",
+  "last_checked": "2026-12-26T08:23:11Z",
   "last_status": "ok",
   "name": "Billini",
   "no_rate_count": 0
@@ -4296,7 +4296,7 @@
   "current_since": "2026-12-23T14:35:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:27:41Z",
+  "last_checked": "2026-12-26T08:23:42Z",
   "last_status": "ok",
   "name": "BISSELL",
   "no_rate_count": 0
@@ -4400,7 +4400,7 @@
   "current_since": "2026-12-23T14:35:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:28:11Z",
+  "last_checked": "2026-12-26T08:24:12Z",
   "last_status": "ok",
   "name": "Black Pepper",
   "no_rate_count": 0
@@ -4581,18 +4581,18 @@
  },
  "blue-travel-insurance": {
   "best": {
-   "at": "2026-12-21T14:29:42Z",
+   "at": "2026-12-26T08:24:43Z",
    "unit": "%",
    "up_to": false,
-   "value": 16.0
+   "value": 18.0
   },
   "category": "Insurance",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 16.0
+    "value": 18.0
    },
    "standard": {
     "unit": "%",
@@ -4600,13 +4600,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 16.0
+    "value": 18.0
    }
   },
-  "current_since": "2026-12-23T14:36:18Z",
+  "current_since": "2026-12-26T08:24:43Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:28:42Z",
+  "last_checked": "2026-12-26T08:24:43Z",
   "last_status": "ok",
   "name": "Blue Travel Insurance",
   "no_rate_count": 0
@@ -4638,7 +4638,7 @@
   "current_since": "2026-12-23T14:36:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:29:13Z",
+  "last_checked": "2026-12-26T08:25:14Z",
   "last_status": "ok",
   "name": "Bluebella",
   "no_rate_count": 0
@@ -4718,7 +4718,7 @@
   "current_since": "2026-12-21T14:31:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:29:44Z",
+  "last_checked": "2026-12-26T08:25:45Z",
   "last_status": "ok",
   "name": "Bluetti",
   "no_rate_count": 0
@@ -4773,18 +4773,18 @@
  },
  "bobbi-brown": {
   "best": {
-   "at": "2026-12-19T08:50:04Z",
+   "at": "2026-12-26T08:26:16Z",
    "unit": "%",
    "up_to": false,
-   "value": 12.0
+   "value": 23.0
   },
   "category": "Cosmetics",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 12.0
+    "value": 23.0
    },
    "standard": {
     "unit": "%",
@@ -4792,13 +4792,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 12.0
+    "value": 23.0
    }
   },
-  "current_since": "2026-12-23T14:37:52Z",
+  "current_since": "2026-12-26T08:26:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:30:15Z",
+  "last_checked": "2026-12-26T08:26:16Z",
   "last_status": "ok",
   "name": "Bobbi Brown",
   "no_rate_count": 0
@@ -4998,41 +4998,17 @@
   "current_since": "2026-12-23T14:38:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T10:30:46Z",
+  "last_checked": "2026-12-26T08:26:46Z",
   "last_status": "ok",
   "name": "Boody",
   "no_rate_count": 0
  },
  "boohoo": {
   "best": {
-   "at": "2026-12-19T08:54:15Z",
+   "at": "2026-12-26T08:27:49Z",
    "unit": "%",
    "up_to": false,
-   "value": 10.5
-  },
-  "category": "Fashion",
-  "changes": 1,
-  "current": {
-   "headline": {
-    "unit": "%",
-    "up_to": false,
-    "value": 3.0
-   }
-  },
-  "current_since": "2026-12-21T14:36:59Z",
-  "details_read": true,
-  "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T11:05:59Z",
-  "last_status": "ok",
-  "name": "boohoo",
-  "no_rate_count": 0
- },
- "boohooman": {
-  "best": {
-   "at": "2026-12-19T08:54:47Z",
-   "unit": "%",
-   "up_to": false,
-   "value": 10.0
+   "value": 18.0
   },
   "category": "Fashion",
   "changes": 2,
@@ -5040,7 +5016,7 @@
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
+    "value": 18.0
    },
    "standard": {
     "unit": "%",
@@ -5048,13 +5024,45 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 10.0
+    "value": 18.0
    }
   },
-  "current_since": "2026-12-23T14:39:26Z",
+  "current_since": "2026-12-26T08:27:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T11:06:30Z",
+  "last_checked": "2026-12-26T08:27:49Z",
+  "last_status": "ok",
+  "name": "boohoo",
+  "no_rate_count": 0
+ },
+ "boohooman": {
+  "best": {
+   "at": "2026-12-26T08:28:19Z",
+   "unit": "%",
+   "up_to": false,
+   "value": 18.0
+  },
+  "category": "Fashion",
+  "changes": 3,
+  "current": {
+   "headline": {
+    "unit": "%",
+    "up_to": false,
+    "value": 18.0
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 18.0
+   }
+  },
+  "current_since": "2026-12-26T08:28:19Z",
+  "details_read": true,
+  "first_seen": "2026-12-19T05:43:51Z",
+  "last_checked": "2026-12-26T08:28:19Z",
   "last_status": "ok",
   "name": "BoohooMan",
   "no_rate_count": 0
@@ -5154,7 +5162,7 @@
   "current_since": "2026-12-21T14:39:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T11:07:01Z",
+  "last_checked": "2026-12-26T08:28:50Z",
   "last_status": "ok",
   "name": "Boost Mobile",
   "no_rate_count": 0,
@@ -5379,7 +5387,7 @@
   "current_since": "2026-12-23T14:40:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T11:07:32Z",
+  "last_checked": "2026-12-26T08:29:21Z",
   "last_status": "ok",
   "name": "Breville",
   "no_rate_count": 0
@@ -5614,7 +5622,7 @@
   "current_since": "2026-12-23T14:41:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T11:08:03Z",
+  "last_checked": "2026-12-26T08:29:52Z",
   "last_status": "ok",
   "name": "Bugaboo",
   "no_rate_count": 0
@@ -5741,7 +5749,7 @@
   "current_since": "2026-12-23T14:41:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T11:08:34Z",
+  "last_checked": "2026-12-26T08:30:23Z",
   "last_status": "ok",
   "name": "ButcherCrowd",
   "no_rate_count": 0
@@ -5965,7 +5973,7 @@
   "current_since": "2026-12-23T14:42:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T11:09:06Z",
+  "last_checked": "2026-12-26T08:30:53Z",
   "last_status": "ok",
   "name": "Cable Melbourne",
   "no_rate_count": 0
@@ -6136,7 +6144,7 @@
   "current_since": "2026-12-23T14:42:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T11:09:37Z",
+  "last_checked": "2026-12-26T08:31:24Z",
   "last_status": "ok",
   "name": "CAMILLA",
   "no_rate_count": 0
@@ -22832,7 +22840,7 @@
   "current_since": "2026-12-24T11:59:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T11:05:27Z",
+  "last_checked": "2026-12-26T08:27:17Z",
   "last_status": "ok",
   "name": "Modibodi",
   "no_rate_count": 0
@@ -28193,7 +28201,7 @@
   "current_since": "2026-12-19T23:52:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:18:48Z",
+  "last_checked": "2026-12-26T08:00:59Z",
   "last_status": "ok",
   "name": "Paris Saint-Germain Store",
   "no_rate_count": 0
@@ -28217,7 +28225,7 @@
   "current_since": "2026-12-19T23:52:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:19:20Z",
+  "last_checked": "2026-12-26T08:01:30Z",
   "last_status": "ok",
   "name": "PTC Phone Tech & Comm",
   "no_rate_count": 0
@@ -28322,7 +28330,7 @@
   "current_since": "2026-12-19T23:54:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:19:51Z",
+  "last_checked": "2026-12-26T08:02:01Z",
   "last_status": "ok",
   "name": "Pure Milford",
   "no_rate_count": 0
@@ -28346,7 +28354,7 @@
   "current_since": "2026-12-19T23:55:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:20:23Z",
+  "last_checked": "2026-12-26T08:02:32Z",
   "last_status": "ok",
   "name": "Purebaby",
   "no_rate_count": 0
@@ -28394,7 +28402,7 @@
   "current_since": "2026-12-19T23:56:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:20:54Z",
+  "last_checked": "2026-12-26T08:03:03Z",
   "last_status": "ok",
   "name": "Purple Leaf",
   "no_rate_count": 0
@@ -28450,7 +28458,7 @@
   "current_since": "2026-12-19T23:57:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:21:26Z",
+  "last_checked": "2026-12-26T08:03:33Z",
   "last_status": "ok",
   "name": "QBD Books",
   "no_rate_count": 0
@@ -28474,7 +28482,7 @@
   "current_since": "2026-12-19T23:57:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:21:57Z",
+  "last_checked": "2026-12-26T08:04:04Z",
   "last_status": "ok",
   "name": "QT Hotels & Resorts",
   "no_rate_count": 0
@@ -28498,7 +28506,7 @@
   "current_since": "2026-12-19T23:58:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:22:28Z",
+  "last_checked": "2026-12-26T08:04:35Z",
   "last_status": "ok",
   "name": "Quay Australia",
   "no_rate_count": 0
@@ -28522,7 +28530,7 @@
   "current_since": "2026-12-19T23:58:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:22:59Z",
+  "last_checked": "2026-12-26T08:05:06Z",
   "last_status": "ok",
   "name": "Quicklens",
   "no_rate_count": 0
@@ -28546,7 +28554,7 @@
   "current_since": "2026-12-19T23:59:23Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:23:30Z",
+  "last_checked": "2026-12-26T08:05:37Z",
   "last_status": "ok",
   "name": "Quiksilver",
   "no_rate_count": 0
@@ -28604,7 +28612,7 @@
   "current_since": "2026-12-20T00:00:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:24:02Z",
+  "last_checked": "2026-12-26T08:06:08Z",
   "last_status": "ok",
   "name": "Raco",
   "no_rate_count": 0
@@ -28628,7 +28636,7 @@
   "current_since": "2026-12-20T00:00:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:24:33Z",
+  "last_checked": "2026-12-26T08:06:39Z",
   "last_status": "ok",
   "name": "Radisson Hotels",
   "no_rate_count": 0
@@ -28656,7 +28664,7 @@
   "current_since": "2026-12-20T00:01:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:25:04Z",
+  "last_checked": "2026-12-26T08:07:10Z",
   "last_status": "ok",
   "name": "Rageism Beauty",
   "no_rate_count": 0
@@ -28680,7 +28688,7 @@
   "current_since": "2026-12-20T00:01:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:25:36Z",
+  "last_checked": "2026-12-26T08:07:41Z",
   "last_status": "ok",
   "name": "Rakuten Global Express",
   "no_rate_count": 0
@@ -28704,7 +28712,7 @@
   "current_since": "2026-12-20T00:02:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:26:07Z",
+  "last_checked": "2026-12-26T08:08:12Z",
   "last_status": "ok",
   "name": "Rakuten Kobo",
   "no_rate_count": 0
@@ -28771,7 +28779,7 @@
   "current_since": "2026-12-20T00:03:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:26:39Z",
+  "last_checked": "2026-12-26T08:08:43Z",
   "last_status": "ok",
   "name": "Rakuten Travel",
   "no_rate_count": 0
@@ -28851,7 +28859,7 @@
   "current_since": "2026-12-20T00:04:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:27:10Z",
+  "last_checked": "2026-12-26T08:09:14Z",
   "last_status": "ok",
   "name": "RC & Co",
   "no_rate_count": 0
@@ -28907,7 +28915,7 @@
   "current_since": "2026-12-20T00:05:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:27:42Z",
+  "last_checked": "2026-12-26T08:09:45Z",
   "last_status": "ok",
   "name": "Real Smart",
   "no_rate_count": 0
@@ -28931,7 +28939,7 @@
   "current_since": "2026-12-20T00:05:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:28:13Z",
+  "last_checked": "2026-12-26T08:10:15Z",
   "last_status": "ok",
   "name": "rebel",
   "no_rate_count": 0
@@ -28955,7 +28963,7 @@
   "current_since": "2026-12-20T00:06:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:28:44Z",
+  "last_checked": "2026-12-26T08:10:46Z",
   "last_status": "ok",
   "name": "RECESS",
   "no_rate_count": 0
@@ -29003,7 +29011,7 @@
   "current_since": "2026-12-20T00:07:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:29:16Z",
+  "last_checked": "2026-12-26T08:11:17Z",
   "last_status": "ok",
   "name": "Red Equipment",
   "no_rate_count": 0
@@ -29051,7 +29059,7 @@
   "current_since": "2026-12-20T00:08:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:29:46Z",
+  "last_checked": "2026-12-26T08:11:48Z",
   "last_status": "ok",
   "name": "Redbubble",
   "no_rate_count": 0
@@ -29107,7 +29115,7 @@
   "current_since": "2026-12-20T00:09:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:30:18Z",
+  "last_checked": "2026-12-26T08:12:19Z",
   "last_status": "ok",
   "name": "Regent",
   "no_rate_count": 0
@@ -29131,7 +29139,7 @@
   "current_since": "2026-12-20T00:09:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:30:49Z",
+  "last_checked": "2026-12-26T08:12:50Z",
   "last_status": "ok",
   "name": "Reliquia",
   "no_rate_count": 0
@@ -29155,7 +29163,7 @@
   "current_since": "2026-12-20T00:10:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:31:21Z",
+  "last_checked": "2026-12-26T08:13:22Z",
   "last_status": "ok",
   "name": "Remarkable Outdoor Living",
   "no_rate_count": 0
@@ -29179,7 +29187,7 @@
   "current_since": "2026-12-20T00:10:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:31:52Z",
+  "last_checked": "2026-12-26T08:13:53Z",
   "last_status": "ok",
   "name": "Remedy Drinks",
   "no_rate_count": 0
@@ -29203,7 +29211,7 @@
   "current_since": "2026-12-20T00:11:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:32:23Z",
+  "last_checked": "2026-12-26T08:14:24Z",
   "last_status": "ok",
   "name": "Remitly",
   "no_rate_count": 0
@@ -29227,7 +29235,7 @@
   "current_since": "2026-12-20T00:11:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:32:54Z",
+  "last_checked": "2026-12-26T08:14:54Z",
   "last_status": "ok",
   "name": "Renogy",
   "no_rate_count": 0
@@ -29251,7 +29259,7 @@
   "current_since": "2026-12-20T00:12:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:33:25Z",
+  "last_checked": "2026-12-26T08:15:26Z",
   "last_status": "ok",
   "name": "Renovator Store",
   "no_rate_count": 0
@@ -29275,7 +29283,7 @@
   "current_since": "2026-12-20T00:12:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:33:56Z",
+  "last_checked": "2026-12-26T08:15:56Z",
   "last_status": "ok",
   "name": "ResMed",
   "no_rate_count": 0
@@ -29299,7 +29307,7 @@
   "current_since": "2026-12-20T00:13:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:34:28Z",
+  "last_checked": "2026-12-26T08:16:28Z",
   "last_status": "ok",
   "name": "Respect Health",
   "no_rate_count": 0
@@ -29323,7 +29331,7 @@
   "current_since": "2026-12-20T01:11:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:34:59Z",
+  "last_checked": "2026-12-26T08:16:59Z",
   "last_status": "ok",
   "name": "Reversible",
   "no_rate_count": 0
@@ -29379,7 +29387,7 @@
   "current_since": "2026-12-20T01:12:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:35:30Z",
+  "last_checked": "2026-12-26T08:17:30Z",
   "last_status": "ok",
   "name": "Revolve",
   "no_rate_count": 0
@@ -29403,7 +29411,7 @@
   "current_since": "2026-12-20T01:13:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:36:01Z",
+  "last_checked": "2026-12-26T08:18:01Z",
   "last_status": "ok",
   "name": "Ride Electric",
   "no_rate_count": 0
@@ -29451,7 +29459,7 @@
   "current_since": "2026-12-20T01:14:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:36:32Z",
+  "last_checked": "2026-12-26T08:18:33Z",
   "last_status": "ok",
   "name": "Rip Curl",
   "no_rate_count": 0
@@ -29539,7 +29547,7 @@
   "current_since": "2026-12-20T01:16:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:37:03Z",
+  "last_checked": "2026-12-26T08:19:04Z",
   "last_status": "ok",
   "name": "Robinsons",
   "no_rate_count": 0
@@ -29595,7 +29603,7 @@
   "current_since": "2026-12-20T01:17:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:37:35Z",
+  "last_checked": "2026-12-26T08:19:35Z",
   "last_status": "ok",
   "name": "Rockmans",
   "no_rate_count": 0
@@ -29675,7 +29683,7 @@
   "current_since": "2026-12-20T01:18:18Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:38:06Z",
+  "last_checked": "2026-12-26T08:20:06Z",
   "last_status": "ok",
   "name": "Rodd and Gunn",
   "no_rate_count": 0
@@ -29699,7 +29707,7 @@
   "current_since": "2026-12-20T01:18:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-25T07:38:37Z",
+  "last_checked": "2026-12-26T08:20:37Z",
   "last_status": "ok",
   "name": "Rolife",
   "no_rate_count": 0
