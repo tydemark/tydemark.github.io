@@ -1547,7 +1547,7 @@
   "current_since": "2026-12-25T17:09:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-26T14:17:57Z",
+  "last_checked": "2026-12-26T21:09:22Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -1664,61 +1664,18 @@
    "value": 9.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 9.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 5.0
-   },
-   "tiers": [
-    {
-     "label": "Hotels",
-     "rate": {
-      "unit": "%",
-      "value": 9.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.0
-     }
-    },
-    {
-     "label": "Activity",
-     "rate": {
-      "unit": "%",
-      "value": 2.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.5
-     }
-    },
-    {
-     "label": "Package",
-     "rate": {
-      "unit": "%",
-      "value": 1.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 1.0
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 9.0
    }
   },
-  "current_since": "2026-12-25T17:17:42Z",
+  "current_since": "2026-12-26T21:19:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-26T14:19:15Z",
+  "last_checked": "2026-12-26T21:19:24Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -3528,7 +3485,7 @@
   "current_since": "2026-12-25T17:00:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-26T14:16:40Z",
+  "last_checked": "2026-12-26T20:59:21Z",
   "last_status": "ok",
   "name": "Nike",
   "no_rate_count": 0
@@ -4064,7 +4021,7 @@
   "current_since": "2026-12-25T17:13:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-26T14:18:36Z",
+  "last_checked": "2026-12-26T21:14:23Z",
   "last_status": "ok",
   "name": "Puma",
   "no_rate_count": 0
@@ -5107,7 +5064,7 @@
   "current_since": "2026-12-25T17:05:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-26T14:17:19Z",
+  "last_checked": "2026-12-26T21:04:21Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
