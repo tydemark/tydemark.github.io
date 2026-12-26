@@ -18,7 +18,7 @@
   "current_since": "2026-12-21T03:58:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T07:31:01Z",
+  "last_checked": "2026-12-26T08:09:28Z",
   "last_status": "ok",
   "name": "3721 Nutrition 叁七廿一",
   "no_rate_count": 0
@@ -42,7 +42,7 @@
   "current_since": "2026-12-21T03:58:52Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T07:33:33Z",
+  "last_checked": "2026-12-26T08:11:46Z",
   "last_status": "ok",
   "name": "4S eSim",
   "no_rate_count": 0
@@ -66,7 +66,7 @@
   "current_since": "2026-12-21T03:59:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T07:36:04Z",
+  "last_checked": "2026-12-26T08:14:04Z",
   "last_status": "ok",
   "name": "Accor Greater China",
   "no_rate_count": 0
@@ -90,7 +90,7 @@
   "current_since": "2026-12-21T04:00:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T07:38:36Z",
+  "last_checked": "2026-12-26T08:16:21Z",
   "last_status": "ok",
   "name": "ALL Accor+",
   "no_rate_count": 0
@@ -114,7 +114,7 @@
   "current_since": "2026-12-21T04:00:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T07:41:07Z",
+  "last_checked": "2026-12-26T08:18:39Z",
   "last_status": "ok",
   "name": "Adidas",
   "no_rate_count": 0
@@ -138,7 +138,7 @@
   "current_since": "2026-12-21T04:01:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T07:43:40Z",
+  "last_checked": "2026-12-26T08:20:57Z",
   "last_status": "ok",
   "name": "Ador",
   "no_rate_count": 0
@@ -485,7 +485,7 @@
   "current_since": "2026-12-21T03:56:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T07:28:29Z",
+  "last_checked": "2026-12-26T08:07:10Z",
   "last_status": "ok",
   "name": "Apple Music",
   "no_rate_count": 0
@@ -2989,7 +2989,7 @@
   "current_since": "2026-12-23T17:14:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T01:22:47Z",
+  "last_checked": "2026-12-26T08:23:16Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -3074,53 +3074,18 @@
    "value": 8.0
   },
   "category": "時尚服飾",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 8.0
-   },
-   "tiers": [
-    {
-     "label": "全部商品（下列商品除外）",
-     "rate": {
-      "unit": "%",
-      "value": 8.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 1.5
-     }
-    },
-    {
-     "label": "特選客戶",
-     "rate": {
-      "unit": "%",
-      "value": 2.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.0
-     }
-    },
-    {
-     "label": "美妝產品",
-     "rate": {
-      "unit": "%",
-      "value": 1.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 1.5
-     }
-    }
-   ]
+    "value": 2.0
+   }
   },
-  "current_since": "2026-12-21T03:54:21Z",
+  "current_since": "2026-12-26T08:04:52Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T07:25:58Z",
+  "last_checked": "2026-12-26T08:04:52Z",
   "last_status": "ok",
   "name": "Farfetch",
   "no_rate_count": 0
@@ -4068,7 +4033,7 @@
   "current_since": "2026-12-24T19:12:23Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T01:27:49Z",
+  "last_checked": "2026-12-26T08:25:34Z",
   "last_status": "ok",
   "name": "Hotels.com",
   "no_rate_count": 0
@@ -6601,7 +6566,7 @@
   "current_since": "2026-12-21T03:53:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-25T07:23:26Z",
+  "last_checked": "2026-12-26T08:02:32Z",
   "last_status": "ok",
   "name": "OLIVE YOUNG",
   "no_rate_count": 0
