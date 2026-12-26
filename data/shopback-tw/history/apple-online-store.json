@@ -7,5 +7,38 @@
    "value": 1.0
   },
   "to": "2026-12-26T08:06:28Z"
+ },
+ {
+  "from": "2026-12-26T16:54:22Z",
+  "headline": {
+   "unit": "%",
+   "up_to": false,
+   "value": 4.0
+  },
+  "tiers": [
+   {
+    "label": "全館商品(部分商品除外)",
+    "rate": {
+     "unit": "%",
+     "value": 4.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   },
+   {
+    "label": "部分預購品、部分新品、Bose產品、iTunes、Other Services(詳見如下)",
+    "rate": {
+     "unit": "%",
+     "value": 0.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-26T16:54:22Z"
  }
 ]

@@ -113,5 +113,49 @@
    "value": 6.0
   },
   "to": "2026-12-26T09:16:48Z"
+ },
+ {
+  "from": "2026-12-26T16:53:04Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "tiers": [
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 15.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 15.0
+    }
+   },
+   {
+    "label": "住宿",
+    "rate": {
+     "unit": "%",
+     "value": 11.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 10.0
+    }
+   },
+   {
+    "label": "交通・旅遊服務・休閒娛樂・美食飲食・戶外活動・Wi-Fi",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 9.0
+    }
+   }
+  ],
+  "to": "2026-12-26T16:53:04Z"
  }
 ]
