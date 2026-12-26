@@ -113899,6 +113899,69 @@
    "www.wacom.com 200"
   ]
  },
+ "wahl": {
+  "checked": "2026-12-26T01:08:22Z",
+  "domain": "wahl.com",
+  "file": "wahl.webp",
+  "name": "Wahl",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wahl.com.au 0",
+   "wahl.com.au 0",
+   "www.wahl.com 200"
+  ]
+ },
+ "waiputv": {
+  "checked": "2026-12-26T01:09:13Z",
+  "name": "waipu.tv",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.waiputv.com 403",
+   "www.waipu-tv.com 0",
+   "waipu-tv.com 0",
+   "www.waipu.com 0",
+   "waipu.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "waistshaperz": {
+  "checked": "2026-12-26T01:09:14Z",
+  "name": "WaistShaperz",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.waistshaperz.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "waiyuentong": {
+  "checked": "2026-12-26T01:09:30Z",
+  "name": "\u4f4d\u5143\u5802 Wai Yuen Tong",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.waiyuentong.com 0",
+   "waiyuentong.com 0",
+   "www.wai-yuen-tong.com 0",
+   "wai-yuen-tong.com 0",
+   "www.waiyuen.com 0",
+   "waiyuen.com 0"
+  ],
+  "why": "no site found"
+ },
+ "walbusch": {
+  "checked": "2026-12-26T01:10:06Z",
+  "name": "Walbusch",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.walbusch.com 0",
+   "walbusch.com 0"
+  ],
+  "why": "no site found"
+ },
  "walgreens": {
   "checked": "2026-12-21T10:16:35Z",
   "domain": "www.walgreens.com",
@@ -113913,6 +113976,18 @@
    "www.walgreens.sg 0",
    "walgreens.sg 0",
    "www.walgreens.com 200"
+  ]
+ },
+ "walkfit": {
+  "checked": "2026-12-26T01:10:11Z",
+  "domain": "walkfit.com",
+  "file": "walkfit.png",
+  "name": "WalkFit",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.walkfit.com 200"
   ]
  },
  "walkingpad": {
@@ -113939,6 +114014,49 @@
    "www.walkinlab.com 200"
   ]
  },
+ "walkplus": {
+  "checked": "2026-12-26T01:10:48Z",
+  "name": "\u7e54\u6b65\u52a0 Walkplus",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.walkplus.com 0",
+   "walkplus.com 0"
+  ],
+  "why": "no site found"
+ },
+ "wallabyshop": {
+  "checked": "2026-12-26T01:10:51Z",
+  "name": "Wallaby Shop",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wallabyshop.com.au 403"
+  ],
+  "why": "store site answered 403"
+ },
+ "wallester": {
+  "checked": "2026-12-26T01:10:57Z",
+  "domain": "wallester.com",
+  "file": "wallester.png",
+  "name": "Wallester",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wallester.com 200"
+  ]
+ },
+ "wallinspo": {
+  "checked": "2026-12-26T01:11:00Z",
+  "name": "Wallinspo",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wallinspo.com 200 other"
+  ],
+  "why": "no site found"
+ },
  "walmart": {
   "checked": "2026-12-21T10:16:39Z",
   "domain": "www.walmart.com",
@@ -113951,6 +114069,131 @@
    "www.walmart.com 200"
   ]
  },
+ "waltlife": {
+  "checked": "2026-12-26T01:11:05Z",
+  "domain": "www.waltlife.com",
+  "name": "Walt Life",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.waltlife.com 200"
+  ],
+  "why": "no icon"
+ },
+ "waltrix": {
+  "checked": "2026-12-26T01:11:07Z",
+  "name": "Waltrix",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.waltrix.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "wamaya": {
+  "checked": "2026-12-26T01:11:09Z",
+  "name": "Wamaya",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wamaya.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "wanderbeauty": {
+  "checked": "2026-12-26T01:11:12Z",
+  "domain": "www.wanderbeauty.com",
+  "file": "wanderbeauty.png",
+  "name": "Wander Beauty",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wanderbeauty.com 200"
+  ]
+ },
+ "wanderlustadventuresyachtrental": {
+  "checked": "2026-12-26T01:11:41Z",
+  "domain": "wanderlust-adventures.com",
+  "file": "wanderlustadventuresyachtrental.png",
+  "name": "Wanderlust Adventures: Yacht Rental",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wanderlustadventures.com.sg 0",
+   "wanderlustadventures.com.sg 0",
+   "www.wanderlustadventures.sg 0",
+   "wanderlustadventures.sg 0",
+   "www.wanderlustadventures.com 403",
+   "www.wanderlust-adventures.com.sg 0",
+   "wanderlust-adventures.com.sg 0",
+   "www.wanderlust-adventures.sg 0",
+   "wanderlust-adventures.sg 0",
+   "www.wanderlust-adventures.com 200"
+  ]
+ },
+ "wandervacation": {
+  "checked": "2026-12-26T01:11:54Z",
+  "domain": "www.wander.com",
+  "file": "wandervacation.png",
+  "name": "Wander Vacation",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wandervacation.com 0",
+   "wandervacation.com 0",
+   "www.wander-vacation.com 0",
+   "wander-vacation.com 0",
+   "www.wander.com 200"
+  ]
+ },
+ "wanridani": {
+  "checked": "2026-12-26T01:11:56Z",
+  "name": "WANRIDANI",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wanridani.com robots"
+  ],
+  "why": "store site refused"
+ },
+ "wantskincare": {
+  "checked": "2026-12-26T01:12:21Z",
+  "name": "Want Skincare",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wantskincare.com.sg 0",
+   "wantskincare.com.sg 0",
+   "www.wantskincare.sg 0",
+   "wantskincare.sg 0",
+   "www.wantskincare.com 0",
+   "wantskincare.com 0",
+   "www.want-skincare.com.sg 0",
+   "want-skincare.com.sg 0",
+   "www.want-skincare.sg 0",
+   "want-skincare.sg 0",
+   "www.want-skincare.com 0",
+   "want-skincare.com 0"
+  ],
+  "why": "no site found"
+ },
+ "warehaus": {
+  "checked": "2026-12-26T01:12:38Z",
+  "domain": "warehaus.sg",
+  "file": "warehaus.png",
+  "name": "Warehaus",
+  "px": 50,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.warehaus.com.sg 0",
+   "warehaus.com.sg 0",
+   "www.warehaus.sg 200"
+  ]
+ },
  "warmies": {
   "checked": "2026-12-22T15:55:37Z",
   "name": "Warmies",
@@ -113960,6 +114203,91 @@
    "www.warmies.com 403"
   ],
   "why": "store site refused"
+ },
+ "washologi": {
+  "checked": "2026-12-26T01:12:44Z",
+  "domain": "washologi.com",
+  "file": "washologi.jpg",
+  "name": "WASHOLOGI",
+  "px": 750,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.washologi.com 200"
+  ]
+ },
+ "wasinsurance": {
+  "checked": "2026-12-26T01:13:19Z",
+  "name": "WAS Insurance",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wasinsurance.com.au 0",
+   "wasinsurance.com.au 0",
+   "www.wasinsurance.com 403",
+   "www.was-insurance.com.au 0",
+   "was-insurance.com.au 0",
+   "www.was-insurance.com 0",
+   "was-insurance.com 0"
+  ],
+  "why": "store site refused"
+ },
+ "watchclub": {
+  "checked": "2026-12-26T01:13:24Z",
+  "domain": "watchclub.com.sg",
+  "file": "watchclub.png",
+  "name": "Watch Club",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.watchclub.com.sg 200"
+  ]
+ },
+ "watchempires": {
+  "checked": "2026-12-26T01:13:29Z",
+  "domain": "watchempires.com",
+  "file": "watchempires.png",
+  "name": "Watch Empires",
+  "px": 96,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.watchempires.com 200"
+  ]
+ },
+ "watches2u": {
+  "checked": "2026-12-26T01:13:32Z",
+  "name": "Watches2U",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.watches2u.com 405"
+  ],
+  "why": "no site found"
+ },
+ "watchesxlab": {
+  "checked": "2026-12-26T01:13:35Z",
+  "domain": "www.watchesxlab.com",
+  "name": "Watchesxlab",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.watchesxlab.com 200"
+  ],
+  "why": "no icon"
+ },
+ "watchgang": {
+  "checked": "2026-12-26T01:13:40Z",
+  "domain": "www.watchgang.com",
+  "file": "watchgang.png",
+  "name": "Watch Gang",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.watchgang.com 200"
+  ]
  },
  "watchmaxx": {
   "checked": "2026-12-22T15:55:42Z",
@@ -113973,6 +114301,32 @@
    "www.watchmaxx.com 200"
   ]
  },
+ "watchspree": {
+  "checked": "2026-12-26T01:13:43Z",
+  "domain": "www.watchspree.com.sg",
+  "file": "watchspree.png",
+  "name": "Watchspree",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.watchspree.com.sg 200"
+  ]
+ },
+ "watchstation": {
+  "checked": "2026-12-26T01:14:33Z",
+  "name": "Watch Station",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.watchstation.com 403",
+   "www.watch-station.com 0",
+   "watch-station.com 0",
+   "www.watch.com 0",
+   "watch.com robots"
+  ],
+  "why": "store site refused"
+ },
  "watchwarehouse": {
   "checked": "2026-12-21T17:05:31Z",
   "domain": "watchwarehouse.com",
@@ -113985,6 +114339,34 @@
    "www.watchwarehouse.com 200"
   ],
   "why": "no icon"
+ },
+ "watelier": {
+  "checked": "2026-12-26T01:14:49Z",
+  "domain": "www.watelier.com",
+  "file": "watelier.ico",
+  "name": "W. Atelier",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.watelier.com.sg 0",
+   "watelier.com.sg 0",
+   "www.watelier.sg 0",
+   "watelier.sg 0",
+   "www.watelier.com 200"
+  ]
+ },
+ "wateranywhere": {
+  "checked": "2026-12-26T01:14:54Z",
+  "domain": "wateranywhere.com",
+  "file": "wateranywhere.jpg",
+  "name": "WaterAnywhere",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wateranywhere.com 200"
+  ]
  },
  "waterdrop": {
   "checked": "2026-12-21T04:20:19Z",
@@ -114000,6 +114382,18 @@
    "www.waterdrop.com 200"
   ]
  },
+ "waterford": {
+  "checked": "2026-12-26T01:14:59Z",
+  "domain": "waterford.com",
+  "file": "waterford.png",
+  "name": "Waterford",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.waterford.com 200"
+  ]
+ },
  "waterguru": {
   "checked": "2026-12-22T15:55:46Z",
   "domain": "waterguru.com",
@@ -114011,6 +114405,43 @@
   "tried": [
    "www.waterguru.com 200"
   ]
+ },
+ "waterpik": {
+  "checked": "2026-12-26T01:15:05Z",
+  "domain": "waterpik.com.sg",
+  "file": "waterpik.png",
+  "name": "Waterpik",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.waterpik.com.sg 200"
+  ]
+ },
+ "watertogo": {
+  "checked": "2026-12-26T01:15:20Z",
+  "name": "Water-To-Go",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.watertogo.com 0",
+   "watertogo.com 0",
+   "www.water-to-go.com 0",
+   "water-to-go.com 0",
+   "www.waterto.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "watertrade": {
+  "checked": "2026-12-26T01:15:24Z",
+  "name": "Watertrade",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.watertrade.com 0",
+   "watertrade.com 0"
+  ],
+  "why": "no site found"
  },
  "watsons": {
   "checked": "2026-12-21T07:34:04Z",
@@ -114024,6 +114455,21 @@
    "www.watsons.com 200"
   ]
  },
+ "watsonswine": {
+  "checked": "2026-12-26T01:15:33Z",
+  "domain": "www.watsons.com",
+  "file": "watsonswine.png",
+  "name": "Watson's Wine",
+  "px": 130,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.watsonswine.com robots",
+   "www.watson-s-wine.com 0",
+   "watson-s-wine.com 0",
+   "www.watsons.com 200"
+  ]
+ },
  "waydoo": {
   "checked": "2026-12-22T08:20:06Z",
   "domain": "waydoo.com",
@@ -114034,6 +114480,246 @@
   "status": "ok",
   "tried": [
    "www.waydoo.com 200"
+  ]
+ },
+ "waysim": {
+  "checked": "2026-12-26T01:15:33Z",
+  "name": "\u5a01\u8a0a (Waysim)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "wayspa": {
+  "checked": "2026-12-26T01:15:36Z",
+  "domain": "www.wayspa.com",
+  "file": "wayspa.ico",
+  "name": "WaySpa",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wayspa.com 200"
+  ]
+ },
+ "waystosaveonamazon": {
+  "checked": "2026-12-26T01:15:49Z",
+  "name": "Ways to Save on Amazon",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.waystosaveonamazon.com 0",
+   "waystosaveonamazon.com 0",
+   "www.ways-to-save-on-amazon.com 0",
+   "ways-to-save-on-amazon.com 0",
+   "www.waystosaveon.com 0",
+   "waystosaveon.com 0"
+  ],
+  "why": "no site found"
+ },
+ "wconcept": {
+  "checked": "2026-12-26T01:15:49Z",
+  "name": "\ub354\ube14\uc720\ucee8\uc149 (WConcept)",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "wd": {
+  "checked": "2026-12-26T01:15:49Z",
+  "name": "WD",
+  "rule": 3,
+  "status": "none",
+  "tried": [],
+  "why": "short name"
+ },
+ "wdeurope": {
+  "checked": "2026-12-26T01:15:57Z",
+  "name": "WD Europe",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wdeurope.com 0",
+   "wdeurope.com 0",
+   "www.wd-europe.com 0",
+   "wd-europe.com 0"
+  ],
+  "why": "no site found"
+ },
+ "wearbums": {
+  "checked": "2026-12-26T01:16:24Z",
+  "name": "Wear Bums",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wearbums.com.sg 0",
+   "wearbums.com.sg 0",
+   "www.wearbums.sg 0",
+   "wearbums.sg 0",
+   "www.wearbums.com 200 other",
+   "www.wear-bums.com.sg 0",
+   "wear-bums.com.sg 0",
+   "www.wear-bums.sg 0",
+   "wear-bums.sg 0",
+   "www.wear-bums.com 0",
+   "wear-bums.com 0"
+  ],
+  "why": "no site found"
+ },
+ "wearecozzy": {
+  "checked": "2026-12-26T01:16:39Z",
+  "domain": "wearecozzy.com",
+  "file": "wearecozzy.png",
+  "name": "We Are Cozzy",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wearecozzy.com.sg 0",
+   "wearecozzy.com.sg 0",
+   "www.wearecozzy.sg 0",
+   "wearecozzy.sg 0",
+   "www.wearecozzy.com 200"
+  ]
+ },
+ "weareready": {
+  "checked": "2026-12-26T01:16:49Z",
+  "domain": "weareready.sg",
+  "file": "weareready.png",
+  "name": "We Are Ready",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.weareready.com.sg 0",
+   "weareready.com.sg 0",
+   "www.weareready.sg 0",
+   "weareready.sg 200"
+  ]
+ },
+ "wearetravel": {
+  "checked": "2026-12-26T01:17:04Z",
+  "domain": "www.we-are.travel",
+  "file": "wearetravel.png",
+  "name": "we-are.travel",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wearetravel.com 403",
+   "www.we-are-travel.com 200"
+  ]
+ },
+ "wearnala": {
+  "checked": "2026-12-26T01:17:09Z",
+  "domain": "wearnala.com",
+  "file": "wearnala.png",
+  "name": "Wearnala",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wearnala.co.nz 200"
+  ]
+ },
+ "weavvehome": {
+  "checked": "2026-12-26T01:17:29Z",
+  "domain": "weavvehome.com",
+  "file": "weavvehome.png",
+  "name": "Weavvehome",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.weavvehome.com.sg 0",
+   "weavvehome.com.sg 0",
+   "www.weavvehome.sg 200 other",
+   "www.weavvehome.com 200"
+  ]
+ },
+ "webeyecare": {
+  "checked": "2026-12-26T01:17:35Z",
+  "domain": "webeyecare.com",
+  "file": "webeyecare.png",
+  "name": "WebEyeCare",
+  "px": 188,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.webeyecare.com 200"
+  ]
+ },
+ "webhallen": {
+  "checked": "2026-12-26T01:17:40Z",
+  "domain": "www.webhallen.com",
+  "file": "webhallen.png",
+  "name": "Webhallen",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.webhallen.com 200"
+  ]
+ },
+ "webroot": {
+  "checked": "2026-12-26T01:17:44Z",
+  "domain": "www.webroot.com",
+  "file": "webroot.png",
+  "name": "Webroot",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.webroot.com 200"
+  ]
+ },
+ "wecy": {
+  "checked": "2026-12-26T01:17:47Z",
+  "name": "WECY",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wecy.com 200 other"
+  ],
+  "why": "no site found"
+ },
+ "wecycle": {
+  "checked": "2026-12-26T01:18:28Z",
+  "name": "we cycle",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wecycle.com 0",
+   "wecycle.com 0",
+   "www.we-cycle.com 0",
+   "we-cycle.com 0"
+  ],
+  "why": "no site found"
+ },
+ "weddingandpartymall": {
+  "checked": "2026-12-26T01:18:38Z",
+  "domain": "strongdomains.com",
+  "name": "Wedding and Party Mall",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.weddingandpartymall.com robots",
+   "www.wedding-and-party-mall.com 0",
+   "wedding-and-party-mall.com 0",
+   "www.weddingandparty.com 200"
+  ],
+  "why": "no icon"
+ },
+ "weddingstar": {
+  "checked": "2026-12-26T01:18:43Z",
+  "domain": "www.weddingstar.com",
+  "file": "weddingstar.gif",
+  "name": "Weddingstar",
+  "px": 16,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.weddingstar.com 200"
   ]
  },
  "wedgwood": {
@@ -114058,6 +114744,40 @@
   ],
   "why": "store site refused"
  },
+ "weekendsundries": {
+  "checked": "2026-12-26T01:19:27Z",
+  "domain": "www.weekend.com",
+  "name": "Weekend Sundries",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.weekendsundries.com.sg 0",
+   "weekendsundries.com.sg 0",
+   "www.weekendsundries.sg 0",
+   "weekendsundries.sg 0",
+   "www.weekendsundries.com robots",
+   "www.weekend-sundries.com.sg 0",
+   "weekend-sundries.com.sg 0",
+   "www.weekend-sundries.sg 0",
+   "weekend-sundries.sg 0",
+   "www.weekend-sundries.com 0",
+   "weekend-sundries.com 0",
+   "www.weekend.com.sg 0"
+  ],
+  "why": "no icon"
+ },
+ "wegde": {
+  "checked": "2026-12-26T01:20:06Z",
+  "name": "Weg.de",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wegde.com 200 other",
+   "www.weg-de.com 0",
+   "weg-de.com 0"
+  ],
+  "why": "no site found"
+ },
  "wego": {
   "checked": "2026-12-21T17:05:42Z",
   "domain": "www.wego.com",
@@ -114070,6 +114790,42 @@
    "www.wego.com 200"
   ]
  },
+ "wegotravel": {
+  "checked": "2026-12-26T01:20:47Z",
+  "name": "Wego Travel",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wegotravel.com 0",
+   "wegotravel.com 0",
+   "www.wego-travel.com 0",
+   "wego-travel.com 0"
+  ],
+  "why": "no site found"
+ },
+ "weibulls": {
+  "checked": "2026-12-26T01:20:50Z",
+  "domain": "www.weibulls.com",
+  "file": "weibulls.png",
+  "name": "Weibulls",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.weibulls.com 200"
+  ]
+ },
+ "weider": {
+  "checked": "2026-12-26T01:20:54Z",
+  "domain": "www.weider.com",
+  "name": "\u5a01\u5fb7\u4fdd\u5065\u98df\u54c1 Weider",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.weider.com 200"
+  ],
+  "why": "no icon"
+ },
  "weightwatchers": {
   "checked": "2026-12-21T17:05:48Z",
   "domain": "www.weightwatchers.com",
@@ -114080,6 +114836,102 @@
   "status": "ok",
   "tried": [
    "www.weightwatchers.co.nz 200"
+  ]
+ },
+ "weightworld": {
+  "checked": "2026-12-26T01:20:58Z",
+  "domain": "www.weightworld.com",
+  "file": "weightworld.png",
+  "name": "Weightworld",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.weightworld.com 200"
+  ]
+ },
+ "weinfreunde": {
+  "checked": "2026-12-26T01:21:34Z",
+  "name": "Weinfreunde",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.weinfreunde.com 0",
+   "weinfreunde.com 0"
+  ],
+  "why": "no site found"
+ },
+ "weinfrst": {
+  "checked": "2026-12-26T01:21:45Z",
+  "name": "Weinf\u00fcrst",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.weinfrst.com 0",
+   "weinfrst.com 0",
+   "www.weinf-rst.com 0",
+   "weinf-rst.com 0",
+   "www.weinf.com 403"
+  ],
+  "why": "store site refused"
+ },
+ "weleda": {
+  "checked": "2026-12-26T01:21:53Z",
+  "domain": "www.weleda.com",
+  "file": "weleda.png",
+  "name": "Weleda",
+  "px": 180,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.weleda.com 200"
+  ]
+ },
+ "wellbred": {
+  "checked": "2026-12-26T01:22:18Z",
+  "name": "Well Bred",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wellbred.com.sg 0",
+   "wellbred.com.sg 0",
+   "www.wellbred.sg 0",
+   "wellbred.sg 0",
+   "www.wellbred.com 200 other",
+   "www.well-bred.com.sg 0",
+   "well-bred.com.sg 0",
+   "www.well-bred.sg 0",
+   "well-bred.sg 0",
+   "www.well-bred.com 0",
+   "well-bred.com 0"
+  ],
+  "why": "no site found"
+ },
+ "wellcome": {
+  "checked": "2026-12-26T01:22:39Z",
+  "name": "Well-Come \u597d\u5409\u5eb7\u5065\u8eab\u5fd7\u696d",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.wellcome.com 0",
+   "wellcome.com 0",
+   "www.well-come.com 0",
+   "well-come.com 0"
+  ],
+  "why": "no site found"
+ },
+ "wellnessresources": {
+  "checked": "2026-12-26T01:22:49Z",
+  "domain": "wellnessresources.com",
+  "file": "wellnessresources.png",
+  "name": "Wellness Resources",
+  "px": 32,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.wellnessresources.com.au 0",
+   "wellnessresources.com.au 0",
+   "www.wellnessresources.com 200"
   ]
  },
  "weloveholidays": {
