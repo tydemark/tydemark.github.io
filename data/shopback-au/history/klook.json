@@ -78,5 +78,37 @@
    "unit": "%",
    "value": 20.0
   }
+ },
+ {
+  "from": "2026-12-26T16:19:51Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "tiers": [
+   {
+    "label": "Participating Klook eSIM (see T&C)",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    }
+   },
+   {
+    "label": "Hotel & Staycations in Europe & US",
+    "rate": {
+     "unit": "%",
+     "value": 5.5
+    }
+   },
+   {
+    "label": "Car Rentals in Europe & US",
+    "rate": {
+     "unit": "%",
+     "value": 5.5
+    }
+   }
+  ],
+  "to": "2026-12-26T16:19:51Z"
  }
 ]
