@@ -858,19 +858,19 @@
    "value": 11.0
   },
   "category": "ท่องเที่ยว",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 10.0
+    "value": 9.0
    },
    "tiers": [
     {
      "label": "ที่พัก",
      "rate": {
       "unit": "%",
-      "value": 10.0
+      "value": 9.0
      },
      "standard": {
       "unit": "%",
@@ -901,10 +901,10 @@
     }
    ]
   },
-  "current_since": "2026-12-25T17:52:06Z",
+  "current_since": "2026-12-26T17:51:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T14:54:40Z",
+  "last_checked": "2026-12-26T17:51:02Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -5049,7 +5049,7 @@
   "current_since": "2026-12-24T17:13:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T11:14:05Z",
+  "last_checked": "2026-12-26T17:56:05Z",
   "last_status": "ok",
   "name": "Uniqlo",
   "no_rate_count": 0
