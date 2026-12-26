@@ -1,20 +1,20 @@
 {
  "collecting_since": "2026-12-21T03:39:41Z",
  "history_version": 2,
+ "hold_until": "2026-12-26T10:50:38Z",
  "last_ok": "2026-12-26T08:55:24Z",
  "last_run": {
-  "changed": 1,
-  "checked": 34,
+  "changed": 0,
+  "checked": 0,
+  "detail": "403 on https://www.shopback.co.kr/robots.txt",
   "errors": 0,
-  "finished": "2026-12-26T09:22:14Z",
-  "listed": 36,
-  "listed_moved": 3,
+  "finished": "2026-12-26T09:50:38Z",
   "new_stores": 0,
   "no_rate": 0,
-  "requests": 37,
-  "result": "ok",
-  "started": "2026-12-26T08:55:24Z"
+  "requests": 1,
+  "result": "blocked",
+  "started": "2026-12-26T09:50:37Z"
  },
- "refusals_in_a_row": 0,
+ "refusals_in_a_row": 1,
  "sitemap_fetched": "2026-12-21T03:39:41Z"
 }
