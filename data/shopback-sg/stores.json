@@ -3224,12 +3224,12 @@
    "value": 15.0
   },
   "category": "Fashion",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 12.0
+    "value": 13.5
    },
    "standard": {
     "unit": "%",
@@ -3237,13 +3237,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 12.0
+    "value": 13.5
    }
   },
-  "current_since": "2026-12-25T17:56:12Z",
+  "current_since": "2026-12-26T16:55:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:03:14Z",
+  "last_checked": "2026-12-26T16:55:08Z",
   "last_status": "ok",
   "name": "Crocs",
   "no_rate_count": 0
@@ -4023,7 +4023,7 @@
   "current_since": "2026-12-23T16:02:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:01:02Z",
+  "last_checked": "2026-12-26T17:02:25Z",
   "last_status": "ok",
   "name": "Dyson",
   "no_rate_count": 0
@@ -4114,7 +4114,7 @@
   "current_since": "2026-12-24T16:11:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:21:20Z",
+  "last_checked": "2026-12-26T17:15:45Z",
   "last_status": "ok",
   "name": "ECCO",
   "no_rate_count": 0
@@ -4422,7 +4422,7 @@
   "current_since": "2026-12-25T20:09:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T09:57:39Z",
+  "last_checked": "2026-12-26T17:00:00Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -5672,22 +5672,18 @@
    "value": 11.25
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 11.25
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 11.25
+    "value": 4.0
    }
   },
-  "current_since": "2026-12-23T16:05:06Z",
+  "current_since": "2026-12-26T16:58:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:04:26Z",
+  "last_checked": "2026-12-26T16:58:47Z",
   "last_status": "ok",
   "name": "GetYourGuide",
   "no_rate_count": 0
@@ -6084,7 +6080,7 @@
   "current_since": "2026-12-23T16:03:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:02:44Z",
+  "last_checked": "2026-12-26T17:03:38Z",
   "last_status": "ok",
   "name": "Guardian",
   "no_rate_count": 0
@@ -6949,18 +6945,22 @@
    "value": 12.0
   },
   "category": "Health",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 0.5
+    "value": 7.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-25T18:00:44Z",
+  "current_since": "2026-12-26T16:52:43Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:11:00Z",
+  "last_checked": "2026-12-26T16:52:43Z",
   "last_status": "ok",
   "name": "iHerb",
   "no_rate_count": 0
@@ -6973,12 +6973,12 @@
    "value": 9.0
   },
   "category": "Travel",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.5
+    "value": 6.0
    },
    "standard": {
     "unit": "%",
@@ -6986,13 +6986,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 7.5
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-25T17:56:51Z",
+  "current_since": "2026-12-26T16:56:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:04:20Z",
+  "last_checked": "2026-12-26T16:56:22Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -7745,7 +7745,7 @@
   "current_since": "2026-12-23T16:07:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:07:49Z",
+  "last_checked": "2026-12-26T17:06:03Z",
   "last_status": "ok",
   "name": "Kiehl's",
   "no_rate_count": 0
@@ -8278,7 +8278,7 @@
   "current_since": "2026-12-24T16:08:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:17:57Z",
+  "last_checked": "2026-12-26T17:13:19Z",
   "last_status": "ok",
   "name": "Lazada Official Store",
   "no_rate_count": 0
@@ -9904,7 +9904,7 @@
   "current_since": "2026-12-21T16:04:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:11:12Z",
+  "last_checked": "2026-12-26T17:08:29Z",
   "last_status": "ok",
   "name": "Myprotein",
   "no_rate_count": 0
@@ -10185,12 +10185,12 @@
    "value": 13.0
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 13.0
+    "value": 12.0
    },
    "standard": {
     "unit": "%",
@@ -10198,13 +10198,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 13.0
+    "value": 12.0
    }
   },
-  "current_since": "2026-12-25T17:58:08Z",
+  "current_since": "2026-12-26T16:57:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:06:34Z",
+  "last_checked": "2026-12-26T16:57:34Z",
   "last_status": "ok",
   "name": "Nike SG",
   "no_rate_count": 0
@@ -10809,7 +10809,7 @@
   "current_since": "2026-12-24T00:08:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:09:30Z",
+  "last_checked": "2026-12-26T17:07:16Z",
   "last_status": "ok",
   "name": "Pan Pacific Hotels Group",
   "no_rate_count": 0
@@ -11608,7 +11608,7 @@
   "current_since": "2026-12-23T16:06:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:06:07Z",
+  "last_checked": "2026-12-26T17:04:51Z",
   "last_status": "ok",
   "name": "Puma SG",
   "no_rate_count": 0
@@ -11695,7 +11695,7 @@
   "current_since": "2026-12-21T16:06:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:14:34Z",
+  "last_checked": "2026-12-26T17:10:54Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
@@ -12619,12 +12619,12 @@
    "value": 10.0
   },
   "category": "Fashion",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 8.0
+    "value": 9.0
    },
    "standard": {
     "unit": "%",
@@ -12632,13 +12632,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 8.0
+    "value": 9.0
    }
   },
-  "current_since": "2026-12-25T17:55:33Z",
+  "current_since": "2026-12-26T16:53:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:02:07Z",
+  "last_checked": "2026-12-26T16:53:56Z",
   "last_status": "ok",
   "name": "Selfridges",
   "no_rate_count": 0
@@ -12906,7 +12906,7 @@
   "current_since": "2026-12-24T16:07:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:16:15Z",
+  "last_checked": "2026-12-26T17:12:07Z",
   "last_status": "ok",
   "name": "Shopee Official Store",
   "no_rate_count": 0
@@ -13907,7 +13907,7 @@
   "current_since": "2026-12-20T17:12:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T09:59:20Z",
+  "last_checked": "2026-12-26T17:01:13Z",
   "last_status": "ok",
   "name": "Surfshark VPN",
   "no_rate_count": 0
@@ -15062,18 +15062,61 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 5,
+  "changes": 6,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 13.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 6.0
+   },
+   "tiers": [
+    {
+     "label": "Car Rentals",
+     "rate": {
+      "unit": "%",
+      "value": 13.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Airport Transfers",
+     "rate": {
+      "unit": "%",
+      "value": 11.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Hotels & Homes",
+     "rate": {
+      "unit": "%",
+      "value": 8.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 13.0
    }
   },
-  "current_since": "2026-12-25T17:58:48Z",
+  "current_since": "2026-12-26T16:51:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:07:40Z",
+  "last_checked": "2026-12-26T16:51:30Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -15271,7 +15314,7 @@
   "current_since": "2026-12-22T07:30:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:12:53Z",
+  "last_checked": "2026-12-26T17:09:42Z",
   "last_status": "ok",
   "name": "Turkish Airlines",
   "no_rate_count": 0
@@ -15466,7 +15509,7 @@
   "current_since": "2026-12-24T16:09:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T10:19:39Z",
+  "last_checked": "2026-12-26T17:14:32Z",
   "last_status": "ok",
   "name": "Uniqlo",
   "no_rate_count": 0
