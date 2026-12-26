@@ -32,5 +32,46 @@
    "value": 10.0
   },
   "to": "2026-12-26T07:31:21Z"
+ },
+ {
+  "from": "2026-12-26T13:09:09Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 18.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 2.5
+  },
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 18.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "ASICS SUPERBLAST 3, ASICS Work Shoes and Safety Boots, ASICS METASPEED RAY, ASICS METASPEED SKY, ASICS METASPEED EDGE, ASICS MEGABLAST, ASICS SONICBLAST 2, GEL-NIMBUS 29, all pre-order products, Gift Cards, and EQL Draw purchases.",
+    "rate": {
+     "unit": "%",
+     "value": 0.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-26T13:09:09Z",
+  "upsized": {
+   "unit": "%",
+   "value": 18.0
+  }
  }
 ]

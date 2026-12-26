@@ -57,5 +57,37 @@
    "value": 8.0
   },
   "to": "2026-12-26T03:58:17Z"
+ },
+ {
+  "from": "2026-12-26T13:10:43Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 2.7
+  },
+  "tiers": [
+   {
+    "label": "Fashion",
+    "rate": {
+     "unit": "%",
+     "value": 2.7
+    }
+   },
+   {
+    "label": "Lingerie & Sleepwear",
+    "rate": {
+     "unit": "%",
+     "value": 2.7
+    }
+   },
+   {
+    "label": "Accessories & Watches",
+    "rate": {
+     "unit": "%",
+     "value": 2.7
+    }
+   }
+  ],
+  "to": "2026-12-26T13:10:43Z"
  }
 ]
