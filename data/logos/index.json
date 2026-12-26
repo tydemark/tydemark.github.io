@@ -66655,6 +66655,18 @@
   ],
   "why": "store site refused"
  },
+ "masterclass": {
+  "checked": "2026-12-26T07:03:14Z",
+  "name": "MasterClass",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.masterclass.com.au 0",
+   "masterclass.com.au 0",
+   "www.masterclass.com 403"
+  ],
+  "why": "store site refused"
+ },
  "matakh": {
   "checked": "2026-12-24T07:14:51Z",
   "name": "Matakh",
@@ -82751,6 +82763,18 @@
   ],
   "why": "store site refused"
  },
+ "pk9gear": {
+  "checked": "2026-12-26T07:03:20Z",
+  "domain": "pk9gear.com.au",
+  "file": "pk9gear.png",
+  "name": "PK9 Gear",
+  "px": 48,
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.pk9gear.com.au 200"
+  ]
+ },
  "pkwteile": {
   "checked": "2026-12-24T19:59:15Z",
   "name": "pkwteile",
@@ -97417,6 +97441,17 @@
   "status": "ok",
   "tried": [
    "www.spacenk.com 200"
+  ]
+ },
+ "spaceship": {
+  "checked": "2026-12-26T07:03:26Z",
+  "domain": "www.spaceship.com.au",
+  "file": "spaceship.svg",
+  "name": "Spaceship",
+  "rule": 3,
+  "status": "ok",
+  "tried": [
+   "www.spaceship.com.au 200"
   ]
  },
  "spaceshiprentals": {
