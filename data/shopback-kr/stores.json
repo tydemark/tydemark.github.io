@@ -127,7 +127,7 @@
    "value": 20.0
   },
   "category": "여행",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "%",
@@ -147,6 +147,17 @@
      }
     },
     {
+     "label": "숙소",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
+    },
+    {
      "label": "즐길 거리 (공항 이동 교통편 포함)",
      "rate": {
       "unit": "%",
@@ -156,24 +167,13 @@
       "unit": "%",
       "value": 3.5
      }
-    },
-    {
-     "label": "숙소",
-     "rate": {
-      "unit": "%",
-      "value": 4.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.5
-     }
     }
    ]
   },
-  "current_since": "2026-12-23T19:10:51Z",
+  "current_since": "2026-12-27T19:21:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-27T12:20:56Z",
+  "last_checked": "2026-12-27T19:21:27Z",
   "last_status": "ok",
   "name": "아고다 (Agoda)",
   "no_rate_count": 0
@@ -1307,7 +1307,7 @@
   "current_since": "2026-12-26T09:17:40Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-27T12:17:16Z",
+  "last_checked": "2026-12-27T19:13:04Z",
   "last_status": "ok",
   "name": "에미레이트 항공 (Emirates)",
   "no_rate_count": 0
@@ -2225,7 +2225,7 @@
   "current_since": "2026-12-22T03:08:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-27T12:19:06Z",
+  "last_checked": "2026-12-27T19:17:15Z",
   "last_status": "ok",
   "name": "호텔스닷컴 (Hotels.com Korea)",
   "no_rate_count": 0
@@ -3530,7 +3530,7 @@
   "current_since": "2026-12-25T12:13:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-27T12:11:49Z",
+  "last_checked": "2026-12-27T19:00:29Z",
   "last_status": "ok",
   "name": "노드패스 (Nordpass)",
   "no_rate_count": 0
@@ -3554,7 +3554,7 @@
   "current_since": "2026-12-25T12:13:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-27T12:13:38Z",
+  "last_checked": "2026-12-27T19:04:40Z",
   "last_status": "ok",
   "name": "노드VPN (NordVPN)",
   "no_rate_count": 0
@@ -5067,7 +5067,7 @@
   "current_since": "2026-12-26T22:07:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-27T12:15:27Z",
+  "last_checked": "2026-12-27T19:08:52Z",
   "last_status": "ok",
   "name": "터키항공 (Turkish Airlines)",
   "no_rate_count": 0
