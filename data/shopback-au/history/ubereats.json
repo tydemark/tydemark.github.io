@@ -49,5 +49,30 @@
    "unit": "$",
    "value": 25.0
   }
+ },
+ {
+  "from": "2026-12-27T14:50:16Z",
+  "headline": {
+   "unit": "$",
+   "up_to": true,
+   "value": 5.0
+  },
+  "tiers": [
+   {
+    "label": "New Uber Eats Customers",
+    "rate": {
+     "unit": "$",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Existing Uber Eats Customers",
+    "rate": {
+     "unit": "$",
+     "value": 0.08
+    }
+   }
+  ],
+  "to": "2026-12-27T14:50:16Z"
  }
 ]
