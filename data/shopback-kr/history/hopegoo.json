@@ -174,5 +174,49 @@
    }
   ],
   "to": "2026-12-27T13:25:32Z"
+ },
+ {
+  "from": "2026-12-27T20:07:38Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 50.0
+  },
+  "tiers": [
+   {
+    "label": "eSIM 및 SIM",
+    "rate": {
+     "unit": "%",
+     "value": 50.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.0
+    }
+   },
+   {
+    "label": "호텔",
+    "rate": {
+     "unit": "%",
+     "value": 13.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.5
+    }
+   },
+   {
+    "label": "항공권",
+    "rate": {
+     "unit": "%",
+     "value": 6.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-27T20:07:38Z"
  }
 ]
