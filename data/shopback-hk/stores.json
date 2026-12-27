@@ -221,7 +221,7 @@
   "current_since": "2026-12-21T03:44:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T07:06:20Z",
+  "last_checked": "2026-12-27T08:05:32Z",
   "last_status": "ok",
   "name": "Agoda",
   "no_rate_count": 0
@@ -437,7 +437,7 @@
   "current_since": "2026-12-21T03:52:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T07:10:58Z",
+  "last_checked": "2026-12-27T08:10:11Z",
   "last_status": "ok",
   "name": "澳覓 Aomi",
   "no_rate_count": 0
@@ -2726,7 +2726,7 @@
   "current_since": "2026-12-26T11:50:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:36:19Z",
+  "last_checked": "2026-12-27T08:25:20Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -2990,7 +2990,7 @@
   "current_since": "2026-12-23T17:14:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:17:43Z",
+  "last_checked": "2026-12-27T08:12:32Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -4599,7 +4599,7 @@
   "current_since": "2026-12-25T21:10:00Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:29:32Z",
+  "last_checked": "2026-12-27T08:20:41Z",
   "last_status": "ok",
   "name": "Jo Malone London",
   "no_rate_count": 0
@@ -4791,7 +4791,7 @@
   "current_since": "2026-12-22T16:25:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:39:41Z",
+  "last_checked": "2026-12-27T08:27:39Z",
   "last_status": "ok",
   "name": "肯德基 KFC",
   "no_rate_count": 0
@@ -4911,7 +4911,7 @@
   "current_since": "2026-12-21T03:46:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T07:08:39Z",
+  "last_checked": "2026-12-27T08:07:52Z",
   "last_status": "ok",
   "name": "KKday",
   "no_rate_count": 0
@@ -4954,47 +4954,12 @@
     "unit": "%",
     "up_to": true,
     "value": 25.0
-   },
-   "tiers": [
-    {
-     "label": "Klook旅遊保險",
-     "rate": {
-      "unit": "%",
-      "value": 25.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 25.0
-     }
-    },
-    {
-     "label": "限定Klook eSIM(詳見條款)",
-     "rate": {
-      "unit": "%",
-      "value": 20.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 20.0
-     }
-    },
-    {
-     "label": "酒店住宿",
-     "rate": {
-      "unit": "%",
-      "value": 8.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 7.0
-     }
-    }
-   ]
+   }
   },
   "current_since": "2026-12-21T03:43:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T07:05:10Z",
+  "last_checked": "2026-12-27T08:04:22Z",
   "last_status": "ok",
   "name": "Klook",
   "no_rate_count": 0
@@ -5443,7 +5408,7 @@
   "current_since": "2026-12-25T21:15:02Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:31:13Z",
+  "last_checked": "2026-12-27T08:21:51Z",
   "last_status": "ok",
   "name": "Love Bonito",
   "no_rate_count": 0
@@ -5862,7 +5827,7 @@
   "current_since": "2026-12-24T13:17:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:19:24Z",
+  "last_checked": "2026-12-27T08:13:42Z",
   "last_status": "ok",
   "name": "Mercari",
   "no_rate_count": 0
@@ -6065,7 +6030,7 @@
   "current_since": "2026-12-23T12:07:19Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:34:37Z",
+  "last_checked": "2026-12-27T08:24:10Z",
   "last_status": "ok",
   "name": "MR PORTER",
   "no_rate_count": 0
@@ -6292,7 +6257,7 @@
   "current_since": "2026-12-23T19:16:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:38:00Z",
+  "last_checked": "2026-12-27T08:26:30Z",
   "last_status": "ok",
   "name": "NET-A-PORTER",
   "no_rate_count": 0
@@ -6364,7 +6329,7 @@
   "current_since": "2026-12-24T13:26:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:21:05Z",
+  "last_checked": "2026-12-27T08:14:52Z",
   "last_status": "ok",
   "name": "NordPass",
   "no_rate_count": 0
@@ -6388,7 +6353,7 @@
   "current_since": "2026-12-23T17:21:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:24:28Z",
+  "last_checked": "2026-12-27T08:17:12Z",
   "last_status": "ok",
   "name": "NordVPN",
   "no_rate_count": 0
@@ -6628,7 +6593,7 @@
   "current_since": "2026-12-24T13:32:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:22:47Z",
+  "last_checked": "2026-12-27T08:16:02Z",
   "last_status": "ok",
   "name": "Pan Pacific Hotels Group",
   "no_rate_count": 0
@@ -6892,7 +6857,7 @@
   "current_since": "2026-12-22T16:30:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:41:23Z",
+  "last_checked": "2026-12-27T08:28:49Z",
   "last_status": "ok",
   "name": "必勝客 Pizza Hut",
   "no_rate_count": 0
@@ -6916,7 +6881,7 @@
   "current_since": "2026-12-25T14:56:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:32:55Z",
+  "last_checked": "2026-12-27T08:23:01Z",
   "last_status": "ok",
   "name": "Plaud",
   "no_rate_count": 0
@@ -7132,7 +7097,7 @@
   "current_since": "2026-12-24T14:14:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:27:51Z",
+  "last_checked": "2026-12-27T08:19:32Z",
   "last_status": "ok",
   "name": "Pricerite 實惠",
   "no_rate_count": 0
@@ -7933,7 +7898,7 @@
   "current_since": "2026-12-25T20:59:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T01:26:09Z",
+  "last_checked": "2026-12-27T08:18:22Z",
   "last_status": "ok",
   "name": "Selfridges",
   "no_rate_count": 0
@@ -7957,7 +7922,7 @@
   "current_since": "2026-12-21T03:53:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T07:12:07Z",
+  "last_checked": "2026-12-27T08:11:22Z",
   "last_status": "ok",
   "name": "Sephora",
   "no_rate_count": 0
@@ -9157,7 +9122,7 @@
   "current_since": "2026-12-21T03:45:19Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T07:07:29Z",
+  "last_checked": "2026-12-27T08:06:42Z",
   "last_status": "ok",
   "name": "Uniqlo",
   "no_rate_count": 0
@@ -9237,7 +9202,7 @@
   "current_since": "2026-12-21T03:51:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T07:09:48Z",
+  "last_checked": "2026-12-27T08:09:01Z",
   "last_status": "ok",
   "name": "Watsons (屈臣氏)",
   "no_rate_count": 0
