@@ -104,5 +104,49 @@
    "value": 5.5
   },
   "to": "2026-12-27T11:04:14Z"
+ },
+ {
+  "from": "2026-12-27T15:50:05Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 10.0
+  },
+  "tiers": [
+   {
+    "label": "숙소",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   },
+   {
+    "label": "렌터카",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "즐길 거리",
+    "rate": {
+     "unit": "%",
+     "value": 4.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.5
+    }
+   }
+  ],
+  "to": "2026-12-27T15:50:05Z"
  }
 ]
