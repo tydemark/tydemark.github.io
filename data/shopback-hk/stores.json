@@ -1051,18 +1051,53 @@
    "value": 10.0
   },
   "category": "旅遊",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 5.5
-   }
+    "value": 10.0
+   },
+   "tiers": [
+    {
+     "label": "住宿",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.5
+     }
+    },
+    {
+     "label": "租車",
+     "rate": {
+      "unit": "%",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "景點/活動",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-23T17:08:32Z",
+  "current_since": "2026-12-27T16:50:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T13:20:49Z",
+  "last_checked": "2026-12-27T16:50:47Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -2979,18 +3014,53 @@
    "value": 10.0
   },
   "category": "旅遊",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 5.5
-   }
+    "value": 9.0
+   },
+   "tiers": [
+    {
+     "label": "住宿",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.5
+     }
+    },
+    {
+     "label": "機票",
+     "rate": {
+      "unit": "$",
+      "value": 5.0
+     },
+     "standard": {
+      "unit": "$",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "租車",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 3.5
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-23T17:14:51Z",
+  "current_since": "2026-12-27T16:52:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T15:12:57Z",
+  "last_checked": "2026-12-27T16:52:06Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -3975,18 +4045,18 @@
    "value": 20.0
   },
   "category": "旅遊",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 4.0
+    "value": 13.5
    }
   },
-  "current_since": "2026-12-25T16:58:41Z",
+  "current_since": "2026-12-27T16:48:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T09:22:42Z",
+  "last_checked": "2026-12-27T16:48:49Z",
   "last_status": "ok",
   "name": "HopeGoo",
   "no_rate_count": 0
@@ -4360,24 +4430,24 @@
  },
  "iherb": {
   "best": {
-   "at": "2026-12-22T16:15:28Z",
+   "at": "2026-12-27T16:48:10Z",
    "unit": "%",
    "up_to": true,
-   "value": 6.0
+   "value": 15.0
   },
   "category": "保健",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 6.0
+    "value": 15.0
    }
   },
-  "current_since": "2026-12-22T16:15:28Z",
+  "current_since": "2026-12-27T16:48:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T13:17:07Z",
+  "last_checked": "2026-12-27T16:48:10Z",
   "last_status": "ok",
   "name": "iHerb",
   "no_rate_count": 0
@@ -4894,24 +4964,24 @@
  },
  "kkday": {
   "best": {
-   "at": "2026-12-21T03:46:37Z",
+   "at": "2026-12-27T16:49:29Z",
    "unit": "%",
    "up_to": true,
-   "value": 2.5
+   "value": 23.0
   },
   "category": "旅遊",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 2.5
+    "value": 23.0
    }
   },
-  "current_since": "2026-12-21T03:46:37Z",
+  "current_since": "2026-12-27T16:49:29Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T08:07:52Z",
+  "last_checked": "2026-12-27T16:49:29Z",
   "last_status": "ok",
   "name": "KKday",
   "no_rate_count": 0
@@ -6833,31 +6903,31 @@
   "current_since": "2026-12-21T10:37:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:48:25Z",
+  "last_checked": "2026-12-27T16:52:46Z",
   "last_status": "ok",
   "name": "Pippit",
   "no_rate_count": 0
  },
  "pizzahut": {
   "best": {
-   "at": "2026-12-22T16:30:34Z",
+   "at": "2026-12-27T16:51:27Z",
    "unit": "%",
    "up_to": false,
-   "value": 10.0
+   "value": 17.0
   },
   "category": "外賣",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
+    "value": 17.0
    }
   },
-  "current_since": "2026-12-22T16:30:34Z",
+  "current_since": "2026-12-27T16:51:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T08:28:49Z",
+  "last_checked": "2026-12-27T16:51:27Z",
   "last_status": "ok",
   "name": "必勝客 Pizza Hut",
   "no_rate_count": 0
@@ -6905,7 +6975,7 @@
   "current_since": "2026-12-21T11:10:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:49:04Z",
+  "last_checked": "2026-12-27T16:53:26Z",
   "last_status": "ok",
   "name": "Plaza Premium Global",
   "no_rate_count": 0
@@ -6929,7 +6999,7 @@
   "current_since": "2026-12-21T11:10:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:49:43Z",
+  "last_checked": "2026-12-27T16:54:06Z",
   "last_status": "ok",
   "name": "POLO Ralph Lauren",
   "no_rate_count": 0
@@ -6953,7 +7023,7 @@
   "current_since": "2026-12-21T11:11:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:50:22Z",
+  "last_checked": "2026-12-27T16:54:46Z",
   "last_status": "ok",
   "name": "PopChill 拍拍圈",
   "no_rate_count": 0
@@ -6977,7 +7047,7 @@
   "current_since": "2026-12-21T11:12:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:51:00Z",
+  "last_checked": "2026-12-27T16:55:25Z",
   "last_status": "ok",
   "name": "Pots & Pans (美亞廚具)",
   "no_rate_count": 0
@@ -7025,7 +7095,7 @@
   "current_since": "2026-12-21T11:12:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:51:39Z",
+  "last_checked": "2026-12-27T16:56:04Z",
   "last_status": "ok",
   "name": "Power Living",
   "no_rate_count": 0
@@ -7049,7 +7119,7 @@
   "current_since": "2026-12-21T11:13:28Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:52:18Z",
+  "last_checked": "2026-12-27T16:56:44Z",
   "last_status": "ok",
   "name": "Preply Learners",
   "no_rate_count": 0
@@ -7073,7 +7143,7 @@
   "current_since": "2026-12-21T11:14:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:52:57Z",
+  "last_checked": "2026-12-27T16:57:24Z",
   "last_status": "ok",
   "name": "Prettyme",
   "no_rate_count": 0
@@ -7121,7 +7191,7 @@
   "current_since": "2026-12-21T11:15:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:53:35Z",
+  "last_checked": "2026-12-27T16:58:04Z",
   "last_status": "ok",
   "name": "安信EarnMORE銀聯鑽石卡優惠 by MoneyHero",
   "no_rate_count": 0
@@ -7145,7 +7215,7 @@
   "current_since": "2026-12-21T11:16:03Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:54:14Z",
+  "last_checked": "2026-12-27T16:58:42Z",
   "last_status": "ok",
   "name": "安信WeWa Visa Signature卡優惠 by MoneyHero",
   "no_rate_count": 0
@@ -7204,7 +7274,7 @@
   "current_since": "2026-12-21T11:16:42Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:54:53Z",
+  "last_checked": "2026-12-27T16:59:21Z",
   "last_status": "ok",
   "name": "Private Internet Access VPN",
   "no_rate_count": 0
@@ -7228,7 +7298,7 @@
   "current_since": "2026-12-21T11:17:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:55:32Z",
+  "last_checked": "2026-12-27T17:00:00Z",
   "last_status": "ok",
   "name": "Proton",
   "no_rate_count": 0
@@ -7252,7 +7322,7 @@
   "current_since": "2026-12-21T11:18:01Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:56:11Z",
+  "last_checked": "2026-12-27T17:00:39Z",
   "last_status": "ok",
   "name": "Puma",
   "no_rate_count": 0
@@ -7276,7 +7346,7 @@
   "current_since": "2026-12-21T11:18:40Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:56:50Z",
+  "last_checked": "2026-12-27T17:01:18Z",
   "last_status": "ok",
   "name": "PureVPN",
   "no_rate_count": 0
@@ -7324,7 +7394,7 @@
   "current_since": "2026-12-21T11:19:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:57:29Z",
+  "last_checked": "2026-12-27T17:01:57Z",
   "last_status": "ok",
   "name": "Qmomo",
   "no_rate_count": 0
@@ -7348,7 +7418,7 @@
   "current_since": "2026-12-21T11:20:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:58:08Z",
+  "last_checked": "2026-12-27T17:02:35Z",
   "last_status": "ok",
   "name": "Q-Pets",
   "no_rate_count": 0
@@ -7372,7 +7442,7 @@
   "current_since": "2026-12-21T11:21:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:58:47Z",
+  "last_checked": "2026-12-27T17:03:15Z",
   "last_status": "ok",
   "name": "Quico",
   "no_rate_count": 0
@@ -7396,7 +7466,7 @@
   "current_since": "2026-12-21T11:21:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T15:59:25Z",
+  "last_checked": "2026-12-27T17:03:54Z",
   "last_status": "ok",
   "name": "Radisson Hotels",
   "no_rate_count": 0
@@ -7420,7 +7490,7 @@
   "current_since": "2026-12-21T11:22:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:00:04Z",
+  "last_checked": "2026-12-27T17:04:33Z",
   "last_status": "ok",
   "name": "Rakuten Global Express",
   "no_rate_count": 0
@@ -7479,7 +7549,7 @@
   "current_since": "2026-12-21T11:23:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:00:43Z",
+  "last_checked": "2026-12-27T17:05:12Z",
   "last_status": "ok",
   "name": "Rakuten Travel",
   "no_rate_count": 0
@@ -7503,7 +7573,7 @@
   "current_since": "2026-12-21T11:23:52Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:01:21Z",
+  "last_checked": "2026-12-27T17:05:51Z",
   "last_status": "ok",
   "name": "Rasonic",
   "no_rate_count": 0
@@ -7527,7 +7597,7 @@
   "current_since": "2026-12-21T11:24:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:02:00Z",
+  "last_checked": "2026-12-27T17:06:30Z",
   "last_status": "ok",
   "name": "RedBox Storage",
   "no_rate_count": 0
@@ -7551,7 +7621,7 @@
   "current_since": "2026-12-21T11:25:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:02:39Z",
+  "last_checked": "2026-12-27T17:07:09Z",
   "last_status": "ok",
   "name": "Regal Hotel",
   "no_rate_count": 0
@@ -7575,7 +7645,7 @@
   "current_since": "2026-12-21T11:25:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:03:18Z",
+  "last_checked": "2026-12-27T17:07:48Z",
   "last_status": "ok",
   "name": "Revolve",
   "no_rate_count": 0
@@ -7599,7 +7669,7 @@
   "current_since": "2026-12-21T11:26:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:03:56Z",
+  "last_checked": "2026-12-27T17:08:27Z",
   "last_status": "ok",
   "name": "RMK",
   "no_rate_count": 0
@@ -7623,7 +7693,7 @@
   "current_since": "2026-12-21T11:27:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:04:36Z",
+  "last_checked": "2026-12-27T17:09:06Z",
   "last_status": "ok",
   "name": "Sabon",
   "no_rate_count": 0
@@ -7647,7 +7717,7 @@
   "current_since": "2026-12-21T11:27:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:05:14Z",
+  "last_checked": "2026-12-27T17:09:45Z",
   "last_status": "ok",
   "name": "SAii Resorts (GLOBAL)",
   "no_rate_count": 0
@@ -7671,7 +7741,7 @@
   "current_since": "2026-12-21T11:28:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:05:53Z",
+  "last_checked": "2026-12-27T17:10:25Z",
   "last_status": "ok",
   "name": "Saily (eSIM)",
   "no_rate_count": 0
@@ -7695,7 +7765,7 @@
   "current_since": "2026-12-21T11:29:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:06:32Z",
+  "last_checked": "2026-12-27T17:11:04Z",
   "last_status": "ok",
   "name": "Sakura Mobile",
   "no_rate_count": 0
@@ -7719,7 +7789,7 @@
   "current_since": "2026-12-21T11:29:45Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:07:10Z",
+  "last_checked": "2026-12-27T17:11:43Z",
   "last_status": "ok",
   "name": "Samsung (HK)",
   "no_rate_count": 0
@@ -7732,18 +7802,42 @@
    "value": 17.0
   },
   "category": "化妝品",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 2.5
-   }
+    "value": 9.0
+   },
+   "tiers": [
+    {
+     "label": "全部商品 (排除商品除外)",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "排除商品",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-25T16:59:22Z",
+  "current_since": "2026-12-27T16:50:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T10:23:47Z",
+  "last_checked": "2026-12-27T16:50:08Z",
   "last_status": "ok",
   "name": "Sasa (莎莎)",
   "no_rate_count": 0
@@ -7767,7 +7861,7 @@
   "current_since": "2026-12-21T11:30:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:07:49Z",
+  "last_checked": "2026-12-27T17:12:21Z",
   "last_status": "ok",
   "name": "渣打國泰Mastercard - 優先理財優惠 by MoneyHero",
   "no_rate_count": 0
@@ -7791,7 +7885,7 @@
   "current_since": "2026-12-21T11:31:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T16:08:28Z",
+  "last_checked": "2026-12-27T17:13:01Z",
   "last_status": "ok",
   "name": "渣打國泰Mastercard - 優先私人理財優惠 by MoneyHero",
   "no_rate_count": 0
@@ -8847,18 +8941,53 @@
    "value": 18.0
   },
   "category": "旅遊",
-  "changes": 5,
+  "changes": 6,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 6.0
-   }
+    "value": 18.0
+   },
+   "tiers": [
+    {
+     "label": "機場接送",
+     "rate": {
+      "unit": "%",
+      "value": 18.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 18.0
+     }
+    },
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 16.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 16.0
+     }
+    },
+    {
+     "label": "租車",
+     "rate": {
+      "unit": "%",
+      "value": 13.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 13.0
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-25T16:58:00Z",
+  "current_since": "2026-12-27T16:47:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T09:20:53Z",
+  "last_checked": "2026-12-27T16:47:31Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0

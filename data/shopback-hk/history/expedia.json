@@ -104,5 +104,49 @@
    "value": 5.5
   },
   "to": "2026-12-27T15:12:57Z"
+ },
+ {
+  "from": "2026-12-27T16:52:06Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 9.0
+  },
+  "tiers": [
+   {
+    "label": "住宿",
+    "rate": {
+     "unit": "%",
+     "value": 9.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   },
+   {
+    "label": "機票",
+    "rate": {
+     "unit": "$",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "租車",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   }
+  ],
+  "to": "2026-12-27T16:52:06Z"
  }
 ]
