@@ -1664,18 +1664,61 @@
    "value": 9.0
   },
   "category": "Travel",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 9.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 5.0
+   },
+   "tiers": [
+    {
+     "label": "Hotels",
+     "rate": {
+      "unit": "%",
+      "value": 9.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 5.0
+     }
+    },
+    {
+     "label": "Activity",
+     "rate": {
+      "unit": "%",
+      "value": 2.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Package",
+     "rate": {
+      "unit": "%",
+      "value": 1.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 9.0
    }
   },
-  "current_since": "2026-12-26T21:19:24Z",
+  "current_since": "2026-12-27T17:08:42Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T11:17:09Z",
+  "last_checked": "2026-12-27T17:08:42Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -2289,24 +2332,32 @@
  },
  "iherb": {
   "best": {
-   "at": "2026-12-21T03:53:35Z",
+   "at": "2026-12-27T17:03:41Z",
    "unit": "%",
    "up_to": false,
-   "value": 1.5
+   "value": 8.0
   },
   "category": "Health",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 8.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.5
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 8.0
    }
   },
-  "current_since": "2026-12-21T03:53:35Z",
+  "current_since": "2026-12-27T17:03:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T09:11:59Z",
+  "last_checked": "2026-12-27T17:03:41Z",
   "last_status": "ok",
   "name": "iHerb",
   "no_rate_count": 0
@@ -3477,7 +3528,7 @@
   "current_since": "2026-12-25T17:00:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T10:14:29Z",
+  "last_checked": "2026-12-27T17:13:43Z",
   "last_status": "ok",
   "name": "Nike",
   "no_rate_count": 0
@@ -5041,18 +5092,61 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
+    "value": 18.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 6.0
+   },
+   "tiers": [
+    {
+     "label": "Airport Transfers",
+     "rate": {
+      "unit": "%",
+      "value": 18.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 16.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
+    {
+     "label": "Car Rentals",
+     "rate": {
+      "unit": "%",
+      "value": 13.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 18.0
    }
   },
-  "current_since": "2026-12-25T17:05:10Z",
+  "current_since": "2026-12-27T16:58:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T11:11:43Z",
+  "last_checked": "2026-12-27T16:58:39Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
