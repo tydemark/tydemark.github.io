@@ -507,7 +507,7 @@
   "current_since": "2026-12-25T00:07:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:14:51Z",
+  "last_checked": "2026-12-27T03:11:22Z",
   "last_status": "ok",
   "name": "Agoda",
   "no_rate_count": 0
@@ -555,7 +555,7 @@
   "current_since": "2026-12-21T16:04:33Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T10:06:22Z",
+  "last_checked": "2026-12-27T03:21:43Z",
   "last_status": "ok",
   "name": "Airalo",
   "no_rate_count": 0
@@ -1149,7 +1149,7 @@
   "current_since": "2026-12-26T16:54:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T16:54:22Z",
+  "last_checked": "2026-12-27T03:28:23Z",
   "last_status": "ok",
   "name": "Apple",
   "no_rate_count": 0
@@ -1939,7 +1939,7 @@
   "current_since": "2026-12-26T16:53:43Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T16:53:43Z",
+  "last_checked": "2026-12-27T03:27:38Z",
   "last_status": "ok",
   "name": "Booking.com",
   "no_rate_count": 0
@@ -2095,18 +2095,18 @@
    "value": 5.0
   },
   "category": "綜合購物",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 5.0
+    "value": 1.5
    }
   },
-  "current_since": "2026-12-25T17:02:28Z",
+  "current_since": "2026-12-27T03:16:33Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:53:34Z",
+  "last_checked": "2026-12-27T03:16:33Z",
   "last_status": "ok",
   "name": "生活市集",
   "no_rate_count": 0
@@ -3896,7 +3896,7 @@
   "current_since": "2026-12-26T15:10:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T15:10:49Z",
+  "last_checked": "2026-12-27T03:26:09Z",
   "last_status": "ok",
   "name": "阿聯酋航空 Emirates",
   "no_rate_count": 0
@@ -4111,7 +4111,7 @@
   "current_since": "2026-12-25T16:59:11Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:18:07Z",
+  "last_checked": "2026-12-27T03:13:35Z",
   "last_status": "ok",
   "name": "誠品線上 eslite.com",
   "no_rate_count": 0
@@ -4468,42 +4468,18 @@
    "value": 12.0
   },
   "category": "戶外旅遊",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 12.0
-   },
-   "tiers": [
-    {
-     "label": "飯店",
-     "rate": {
-      "unit": "%",
-      "value": 12.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.0
-     }
-    },
-    {
-     "label": "當地玩樂",
-     "rate": {
-      "unit": "%",
-      "value": 2.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.0
-     }
-    }
-   ]
+    "value": 4.0
+   }
   },
-  "current_since": "2026-12-25T17:03:07Z",
+  "current_since": "2026-12-27T03:17:17Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:55:10Z",
+  "last_checked": "2026-12-27T03:17:17Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -4862,7 +4838,7 @@
   "current_since": "2026-12-22T17:06:34Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:13:33Z",
+  "last_checked": "2026-12-27T03:09:53Z",
   "last_status": "ok",
   "name": "foodpanda",
   "no_rate_count": 0
@@ -5378,18 +5354,18 @@
    "value": 11.25
   },
   "category": "戶外旅遊",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 11.25
+    "value": 4.0
    }
   },
-  "current_since": "2026-12-24T14:20:16Z",
+  "current_since": "2026-12-27T03:20:15Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T10:01:34Z",
+  "last_checked": "2026-12-27T03:20:15Z",
   "last_status": "ok",
   "name": "GetYourGuide",
   "no_rate_count": 0
@@ -5509,7 +5485,7 @@
   "current_since": "2026-12-22T05:15:29Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:10:56Z",
+  "last_checked": "2026-12-27T03:06:56Z",
   "last_status": "ok",
   "name": "Global wifi",
   "no_rate_count": 0
@@ -5797,7 +5773,7 @@
   "current_since": "2026-12-25T07:39:22Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:14:12Z",
+  "last_checked": "2026-12-27T03:10:38Z",
   "last_status": "ok",
   "name": "GU",
   "no_rate_count": 0
@@ -6180,18 +6156,18 @@
    "value": 7.0
   },
   "category": "傢俱裝飾",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.0
+    "value": 3.0
    }
   },
-  "current_since": "2026-12-24T14:38:48Z",
+  "current_since": "2026-12-27T03:20:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T10:03:10Z",
+  "last_checked": "2026-12-27T03:20:59Z",
   "last_status": "ok",
   "name": "H&D東稻家居",
   "no_rate_count": 0
@@ -6359,7 +6335,7 @@
   "current_since": "2026-12-26T16:55:01Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T16:55:01Z",
+  "last_checked": "2026-12-27T03:29:08Z",
   "last_status": "ok",
   "name": "Hotels.com",
   "no_rate_count": 0
@@ -6525,7 +6501,7 @@
   "current_since": "2026-12-24T16:10:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T10:14:21Z",
+  "last_checked": "2026-12-27T03:25:25Z",
   "last_status": "ok",
   "name": "愛上新鮮i3Fresh",
   "no_rate_count": 0
@@ -6739,7 +6715,7 @@
   "current_since": "2026-12-26T16:56:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T16:56:18Z",
+  "last_checked": "2026-12-27T03:30:36Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts 洲際酒店集團",
   "no_rate_count": 0
@@ -7718,7 +7694,7 @@
   "current_since": "2026-12-25T00:14:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T10:07:58Z",
+  "last_checked": "2026-12-27T03:22:27Z",
   "last_status": "ok",
   "name": "金石堂",
   "no_rate_count": 0
@@ -8242,7 +8218,7 @@
   "current_since": "2026-12-24T16:08:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T10:12:45Z",
+  "last_checked": "2026-12-27T03:24:40Z",
   "last_status": "ok",
   "name": "LINE GO",
   "no_rate_count": 0
@@ -10104,7 +10080,7 @@
   "current_since": "2026-12-23T19:25:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:12:14Z",
+  "last_checked": "2026-12-27T03:08:24Z",
   "last_status": "ok",
   "name": "NET-A-PORTER",
   "no_rate_count": 0
@@ -10200,7 +10176,7 @@
   "current_since": "2026-12-25T17:03:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:56:47Z",
+  "last_checked": "2026-12-27T03:18:02Z",
   "last_status": "ok",
   "name": "Nike",
   "no_rate_count": 0
@@ -10320,7 +10296,7 @@
   "current_since": "2026-12-26T16:56:57Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T16:56:57Z",
+  "last_checked": "2026-12-27T03:31:20Z",
   "last_status": "ok",
   "name": "NordVPN",
   "no_rate_count": 0
@@ -10885,18 +10861,18 @@
    "value": 10.0
   },
   "category": "綜合購物",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 5.0
+    "value": 1.5
    }
   },
-  "current_since": "2026-12-25T17:04:25Z",
+  "current_since": "2026-12-27T03:18:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:58:23Z",
+  "last_checked": "2026-12-27T03:18:47Z",
   "last_status": "ok",
   "name": "松果購物",
   "no_rate_count": 0
@@ -11563,7 +11539,7 @@
   "current_since": "2026-12-22T17:55:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:59:58Z",
+  "last_checked": "2026-12-27T03:19:31Z",
   "last_status": "ok",
   "name": "家速配",
   "no_rate_count": 0
@@ -11730,7 +11706,7 @@
   "current_since": "2026-12-25T17:01:09Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:50:21Z",
+  "last_checked": "2026-12-27T03:15:49Z",
   "last_status": "ok",
   "name": "樂天市場",
   "no_rate_count": 0
@@ -12600,7 +12576,7 @@
   "current_since": "2026-12-23T22:16:36Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:16:09Z",
+  "last_checked": "2026-12-27T03:12:51Z",
   "last_status": "ok",
   "name": "Dyson",
   "no_rate_count": 0
@@ -12648,7 +12624,7 @@
   "current_since": "2026-12-25T17:00:30Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:19:25Z",
+  "last_checked": "2026-12-27T03:15:05Z",
   "last_status": "ok",
   "name": "蝦皮直營",
   "no_rate_count": 0
@@ -12672,7 +12648,7 @@
   "current_since": "2026-12-25T16:59:50Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:18:46Z",
+  "last_checked": "2026-12-27T03:14:20Z",
   "last_status": "ok",
   "name": "蝦皮",
   "no_rate_count": 0
@@ -13402,7 +13378,7 @@
   "current_since": "2026-12-26T16:55:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T16:55:39Z",
+  "last_checked": "2026-12-27T03:29:52Z",
   "last_status": "ok",
   "name": "Surfshark VPN",
   "no_rate_count": 0
@@ -14321,7 +14297,7 @@
   "current_since": "2026-12-26T16:53:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T16:53:04Z",
+  "last_checked": "2026-12-27T03:26:53Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -14561,7 +14537,7 @@
   "current_since": "2026-12-24T16:05:55Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T10:09:34Z",
+  "last_checked": "2026-12-27T03:23:12Z",
   "last_status": "ok",
   "name": "Uber Eats",
   "no_rate_count": 0
@@ -14657,7 +14633,7 @@
   "current_since": "2026-12-22T17:05:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:12:54Z",
+  "last_checked": "2026-12-27T03:09:09Z",
   "last_status": "ok",
   "name": "萬家福線上購物",
   "no_rate_count": 0
@@ -14681,7 +14657,7 @@
   "current_since": "2026-12-24T16:07:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T10:11:10Z",
+  "last_checked": "2026-12-27T03:23:56Z",
   "last_status": "ok",
   "name": "UNIQLO",
   "no_rate_count": 0
@@ -14955,7 +14931,7 @@
   "current_since": "2026-12-23T22:06:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:15:30Z",
+  "last_checked": "2026-12-27T03:12:06Z",
   "last_status": "ok",
   "name": "voicetube",
   "no_rate_count": 0
@@ -15251,7 +15227,7 @@
   "current_since": "2026-12-22T05:16:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:11:35Z",
+  "last_checked": "2026-12-27T03:07:40Z",
   "last_status": "ok",
   "name": "台灣租借 Wifi",
   "no_rate_count": 0
@@ -15347,7 +15323,7 @@
   "current_since": "2026-12-24T23:52:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-26T09:10:17Z",
+  "last_checked": "2026-12-27T03:06:12Z",
   "last_status": "ok",
   "name": "WorldFirst",
   "no_rate_count": 0
