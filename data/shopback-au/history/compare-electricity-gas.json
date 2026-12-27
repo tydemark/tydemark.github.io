@@ -120,5 +120,57 @@
    "value": 75.0
   },
   "to": "2026-12-26T22:10:26Z"
+ },
+ {
+  "from": "2026-12-27T16:11:34Z",
+  "headline": {
+   "unit": "$",
+   "up_to": true,
+   "value": 250.0
+  },
+  "standard": {
+   "unit": "$",
+   "value": 75.0
+  },
+  "tiers": [
+   {
+    "label": "New Gas & Electricity Signups",
+    "rate": {
+     "unit": "$",
+     "value": 250.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 75.0
+    }
+   },
+   {
+    "label": "New Electricity Signups",
+    "rate": {
+     "unit": "$",
+     "value": 130.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 45.0
+    }
+   },
+   {
+    "label": "New Gas Signups",
+    "rate": {
+     "unit": "$",
+     "value": 120.0
+    },
+    "standard": {
+     "unit": "$",
+     "value": 30.0
+    }
+   }
+  ],
+  "to": "2026-12-27T16:11:34Z",
+  "upsized": {
+   "unit": "$",
+   "value": 250.0
+  }
  }
 ]
