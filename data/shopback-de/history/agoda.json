@@ -48,5 +48,30 @@
    }
   ],
   "to": "2026-12-26T23:13:49Z"
+ },
+ {
+  "from": "2026-12-27T17:43:07Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.0
+  },
+  "tiers": [
+   {
+    "label": "Hotels",
+    "rate": {
+     "unit": "%",
+     "value": 8.0
+    }
+   },
+   {
+    "label": "Flüge",
+    "rate": {
+     "unit": "%",
+     "value": 1.0
+    }
+   }
+  ],
+  "to": "2026-12-27T17:43:07Z"
  }
 ]
