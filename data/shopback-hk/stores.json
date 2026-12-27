@@ -2761,7 +2761,7 @@
   "current_since": "2026-12-26T11:50:47Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T08:25:20Z",
+  "last_checked": "2026-12-27T19:16:20Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -3276,7 +3276,7 @@
   "current_since": "2026-12-23T04:09:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T11:01:37Z",
+  "last_checked": "2026-12-27T19:24:40Z",
   "last_status": "ok",
   "name": "foodpanda",
   "no_rate_count": 0
@@ -4861,7 +4861,7 @@
   "current_since": "2026-12-22T16:25:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T08:27:39Z",
+  "last_checked": "2026-12-27T19:17:50Z",
   "last_status": "ok",
   "name": "肯德基 KFC",
   "no_rate_count": 0
@@ -5251,7 +5251,7 @@
   "current_since": "2026-12-26T14:10:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T10:49:02Z",
+  "last_checked": "2026-12-27T19:22:23Z",
   "last_status": "ok",
   "name": "Lenovo",
   "no_rate_count": 0
@@ -6100,7 +6100,7 @@
   "current_since": "2026-12-23T12:07:19Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T08:24:10Z",
+  "last_checked": "2026-12-27T19:15:34Z",
   "last_status": "ok",
   "name": "MR PORTER",
   "no_rate_count": 0
@@ -6148,7 +6148,7 @@
   "current_since": "2026-12-26T19:19:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T09:15:26Z",
+  "last_checked": "2026-12-27T19:19:21Z",
   "last_status": "ok",
   "name": "MyProtein",
   "no_rate_count": 0
@@ -6172,7 +6172,7 @@
   "current_since": "2026-12-25T17:12:56Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T10:24:26Z",
+  "last_checked": "2026-12-27T19:21:37Z",
   "last_status": "ok",
   "name": "Mytheresa",
   "no_rate_count": 0
@@ -6327,7 +6327,7 @@
   "current_since": "2026-12-23T19:16:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T08:26:30Z",
+  "last_checked": "2026-12-27T19:17:05Z",
   "last_status": "ok",
   "name": "NET-A-PORTER",
   "no_rate_count": 0
@@ -6796,18 +6796,18 @@
    "value": 10.0
   },
   "category": "外賣",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
+    "value": 2.0
    }
   },
-  "current_since": "2026-12-23T13:09:08Z",
+  "current_since": "2026-12-27T19:18:35Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T09:13:38Z",
+  "last_checked": "2026-12-27T19:18:35Z",
   "last_status": "ok",
   "name": "PHD",
   "no_rate_count": 0
@@ -7370,7 +7370,7 @@
   "current_since": "2026-12-22T12:09:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T10:53:13Z",
+  "last_checked": "2026-12-27T19:23:09Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
@@ -8376,7 +8376,7 @@
   "current_since": "2026-12-26T21:03:01Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T10:57:25Z",
+  "last_checked": "2026-12-27T19:23:55Z",
   "last_status": "ok",
   "name": "Steak King",
   "no_rate_count": 0
@@ -8448,7 +8448,7 @@
   "current_since": "2026-12-25T22:10:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T09:17:15Z",
+  "last_checked": "2026-12-27T19:20:06Z",
   "last_status": "ok",
   "name": "Stylevana",
   "no_rate_count": 0
@@ -9059,7 +9059,7 @@
   "current_since": "2026-12-21T12:22:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:46:57Z",
+  "last_checked": "2026-12-27T19:01:09Z",
   "last_status": "ok",
   "name": "Trivago",
   "no_rate_count": 0
@@ -9083,7 +9083,7 @@
   "current_since": "2026-12-21T12:22:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:47:49Z",
+  "last_checked": "2026-12-27T19:01:54Z",
   "last_status": "ok",
   "name": "TUMI",
   "no_rate_count": 0
@@ -9107,7 +9107,7 @@
   "current_since": "2026-12-26T21:53:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T11:05:49Z",
+  "last_checked": "2026-12-27T19:25:25Z",
   "last_status": "ok",
   "name": "Turkish Airlines",
   "no_rate_count": 0
@@ -9131,7 +9131,7 @@
   "current_since": "2026-12-21T12:24:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:48:41Z",
+  "last_checked": "2026-12-27T19:02:40Z",
   "last_status": "ok",
   "name": "TWIST",
   "no_rate_count": 0
@@ -9155,7 +9155,7 @@
   "current_since": "2026-12-21T12:24:45Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:49:36Z",
+  "last_checked": "2026-12-27T19:03:25Z",
   "last_status": "ok",
   "name": "TYPO",
   "no_rate_count": 0
@@ -9179,7 +9179,7 @@
   "current_since": "2026-12-21T13:15:50Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:50:28Z",
+  "last_checked": "2026-12-27T19:04:11Z",
   "last_status": "ok",
   "name": "Ubigi",
   "no_rate_count": 0
@@ -9203,7 +9203,7 @@
   "current_since": "2026-12-21T13:17:15Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:51:20Z",
+  "last_checked": "2026-12-27T19:04:57Z",
   "last_status": "ok",
   "name": "UGG",
   "no_rate_count": 0
@@ -9227,7 +9227,7 @@
   "current_since": "2026-12-25T16:20:15Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T09:19:04Z",
+  "last_checked": "2026-12-27T19:20:51Z",
   "last_status": "ok",
   "name": "Under Armour",
   "no_rate_count": 0
@@ -9275,7 +9275,7 @@
   "current_since": "2026-12-21T13:20:06Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:52:12Z",
+  "last_checked": "2026-12-27T19:05:42Z",
   "last_status": "ok",
   "name": "Veritickets",
   "no_rate_count": 0
@@ -9307,7 +9307,7 @@
   "current_since": "2026-12-21T13:22:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:53:04Z",
+  "last_checked": "2026-12-27T19:06:28Z",
   "last_status": "ok",
   "name": "位元堂 Wai Yuen Tong",
   "no_rate_count": 0
@@ -9355,7 +9355,7 @@
   "current_since": "2026-12-21T13:24:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:53:56Z",
+  "last_checked": "2026-12-27T19:07:13Z",
   "last_status": "ok",
   "name": "Watson's Wine",
   "no_rate_count": 0
@@ -9379,7 +9379,7 @@
   "current_since": "2026-12-21T13:25:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:54:48Z",
+  "last_checked": "2026-12-27T19:07:58Z",
   "last_status": "ok",
   "name": "Wego Travel",
   "no_rate_count": 0
@@ -9403,7 +9403,7 @@
   "current_since": "2026-12-21T13:27:14Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:55:40Z",
+  "last_checked": "2026-12-27T19:08:44Z",
   "last_status": "ok",
   "name": "Wild Cosmetics",
   "no_rate_count": 0
@@ -9486,7 +9486,7 @@
   "current_since": "2026-12-21T13:28:40Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:56:32Z",
+  "last_checked": "2026-12-27T19:09:30Z",
   "last_status": "ok",
   "name": "Xandro Lab",
   "no_rate_count": 0
@@ -9545,7 +9545,7 @@
   "current_since": "2026-12-21T13:30:05Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:57:24Z",
+  "last_checked": "2026-12-27T19:10:16Z",
   "last_status": "ok",
   "name": "Xiaomi",
   "no_rate_count": 0
@@ -9569,7 +9569,7 @@
   "current_since": "2026-12-21T13:31:29Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:58:16Z",
+  "last_checked": "2026-12-27T19:11:02Z",
   "last_status": "ok",
   "name": "YA-MAN",
   "no_rate_count": 0
@@ -9593,7 +9593,7 @@
   "current_since": "2026-12-21T13:32:54Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:59:07Z",
+  "last_checked": "2026-12-27T19:11:47Z",
   "last_status": "ok",
   "name": "YesStyle",
   "no_rate_count": 0
@@ -9617,7 +9617,7 @@
   "current_since": "2026-12-21T13:34:18Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T17:59:58Z",
+  "last_checked": "2026-12-27T19:12:33Z",
   "last_status": "ok",
   "name": "YOOX",
   "no_rate_count": 0
@@ -9641,7 +9641,7 @@
   "current_since": "2026-12-21T13:35:44Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T18:00:49Z",
+  "last_checked": "2026-12-27T19:13:18Z",
   "last_status": "ok",
   "name": "YSL Beauty",
   "no_rate_count": 0
@@ -9665,7 +9665,7 @@
   "current_since": "2026-12-21T13:37:08Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T18:01:41Z",
+  "last_checked": "2026-12-27T19:14:03Z",
   "last_status": "ok",
   "name": "Yves Rocher",
   "no_rate_count": 0
@@ -9689,7 +9689,7 @@
   "current_since": "2026-12-24T16:16:37Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-27T11:10:01Z",
+  "last_checked": "2026-12-27T19:26:11Z",
   "last_status": "ok",
   "name": "Zalora",
   "no_rate_count": 0
@@ -9713,7 +9713,7 @@
   "current_since": "2026-12-21T13:39:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:45Z",
-  "last_checked": "2026-12-26T18:02:32Z",
+  "last_checked": "2026-12-27T19:14:49Z",
   "last_status": "ok",
   "name": "Herbs HK (草姬)",
   "no_rate_count": 0
