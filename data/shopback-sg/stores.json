@@ -1157,7 +1157,7 @@
   "current_since": "2026-12-19T05:07:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:52:53Z",
+  "last_checked": "2026-12-27T17:09:20Z",
   "last_status": "ok",
   "name": "Ashford",
   "no_rate_count": 0
@@ -1220,7 +1220,7 @@
   "current_since": "2026-12-19T05:09:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:54:18Z",
+  "last_checked": "2026-12-27T17:10:24Z",
   "last_status": "ok",
   "name": "ASOS",
   "no_rate_count": 0
@@ -1244,7 +1244,7 @@
   "current_since": "2026-12-19T05:44:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:55:43Z",
+  "last_checked": "2026-12-27T17:11:27Z",
   "last_status": "ok",
   "name": "ASUS",
   "no_rate_count": 0
@@ -1276,7 +1276,7 @@
   "current_since": "2026-12-19T05:45:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:57:07Z",
+  "last_checked": "2026-12-27T17:12:32Z",
   "last_status": "ok",
   "name": "Atura Hotels",
   "no_rate_count": 0
@@ -1332,7 +1332,7 @@
   "current_since": "2026-12-19T05:48:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:58:32Z",
+  "last_checked": "2026-12-27T17:13:35Z",
   "last_status": "ok",
   "name": "aussieBum",
   "no_rate_count": 0
@@ -1364,7 +1364,7 @@
   "current_since": "2026-12-19T05:49:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T15:59:56Z",
+  "last_checked": "2026-12-27T17:14:39Z",
   "last_status": "ok",
   "name": "Auto Europe",
   "no_rate_count": 0
@@ -1388,7 +1388,7 @@
   "current_since": "2026-12-19T05:50:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T16:01:21Z",
+  "last_checked": "2026-12-27T17:15:42Z",
   "last_status": "ok",
   "name": "Autodesk",
   "no_rate_count": 0
@@ -1484,7 +1484,7 @@
   "current_since": "2026-12-19T05:55:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T16:02:45Z",
+  "last_checked": "2026-12-27T17:16:46Z",
   "last_status": "ok",
   "name": "Banyan Tree Bintan",
   "no_rate_count": 0
@@ -1524,7 +1524,7 @@
   "current_since": "2026-12-19T05:56:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T16:04:10Z",
+  "last_checked": "2026-12-27T17:17:49Z",
   "last_status": "ok",
   "name": "Base Piece",
   "no_rate_count": 0
@@ -1644,7 +1644,7 @@
   "current_since": "2026-12-19T06:03:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-26T16:05:35Z",
+  "last_checked": "2026-12-27T17:18:53Z",
   "last_status": "ok",
   "name": "Beddinginn",
   "no_rate_count": 0
@@ -4016,18 +4016,18 @@
    "value": 25.0
   },
   "category": "Electronics",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 25.0
+    "up_to": false,
+    "value": 1.0
    }
   },
-  "current_since": "2026-12-23T16:02:08Z",
+  "current_since": "2026-12-27T17:05:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T15:11:20Z",
+  "last_checked": "2026-12-27T17:05:04Z",
   "last_status": "ok",
   "name": "Dyson",
   "no_rate_count": 0
@@ -6695,26 +6695,18 @@
    "value": 8.0
   },
   "category": "Electronics",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 2.5
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.0
    }
   },
-  "current_since": "2026-12-24T16:14:11Z",
+  "current_since": "2026-12-27T17:07:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T11:06:17Z",
+  "last_checked": "2026-12-27T17:07:12Z",
   "last_status": "ok",
   "name": "HP",
   "no_rate_count": 0
@@ -6949,22 +6941,18 @@
    "value": 12.0
   },
   "category": "Health",
-  "changes": 5,
+  "changes": 6,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 7.0
+    "value": 0.5
    }
   },
-  "current_since": "2026-12-26T16:52:43Z",
+  "current_since": "2026-12-27T17:02:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T13:28:45Z",
+  "last_checked": "2026-12-27T17:02:57Z",
   "last_status": "ok",
   "name": "iHerb",
   "no_rate_count": 0
@@ -6977,26 +6965,18 @@
    "value": 9.0
   },
   "category": "Travel",
-  "changes": 5,
+  "changes": 6,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 6.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 1.5
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 6.0
    }
   },
-  "current_since": "2026-12-26T16:56:22Z",
+  "current_since": "2026-12-27T17:04:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T13:31:58Z",
+  "last_checked": "2026-12-27T17:04:01Z",
   "last_status": "ok",
   "name": "IHG Hotels & Resorts",
   "no_rate_count": 0
@@ -7350,18 +7330,18 @@
  },
  "jd-sports": {
   "best": {
-   "at": "2026-12-24T16:12:40Z",
+   "at": "2026-12-27T16:58:43Z",
    "unit": "%",
    "up_to": false,
-   "value": 14.0
+   "value": 16.0
   },
   "category": "Fashion",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 12.6
+    "value": 16.0
    },
    "standard": {
     "unit": "%",
@@ -7369,13 +7349,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 12.6
+    "value": 16.0
    }
   },
-  "current_since": "2026-12-25T17:54:54Z",
+  "current_since": "2026-12-27T16:58:43Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T12:15:25Z",
+  "last_checked": "2026-12-27T16:58:43Z",
   "last_status": "ok",
   "name": "JD Sports",
   "no_rate_count": 0
@@ -8230,26 +8210,18 @@
    "value": 40.0
   },
   "category": "Marketplace",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 40.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 15.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 40.0
+    "value": 8.0
    }
   },
-  "current_since": "2026-12-24T16:20:14Z",
+  "current_since": "2026-12-27T17:00:49Z",
   "details_read": true,
   "first_seen": "2026-12-20T13:02:36Z",
-  "last_checked": "2026-12-27T11:10:41Z",
+  "last_checked": "2026-12-27T17:00:49Z",
   "last_status": "ok",
   "name": "Lazada",
   "no_rate_count": 0
@@ -8286,22 +8258,22 @@
    "value": 40.0
   },
   "category": "Marketplace",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 40.0
+    "value": 8.0
    },
    "upsized": {
     "unit": "%",
-    "value": 40.0
+    "value": 8.0
    }
   },
-  "current_since": "2026-12-24T16:08:07Z",
+  "current_since": "2026-12-27T16:57:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T10:12:02Z",
+  "last_checked": "2026-12-27T16:57:38Z",
   "last_status": "ok",
   "name": "Lazada Official Store",
   "no_rate_count": 0
@@ -8441,26 +8413,18 @@
    "value": 4.5
   },
   "category": "Electronics",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 4.5
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 4.5
+    "up_to": true,
+    "value": 2.0
    }
   },
-  "current_since": "2026-12-24T16:17:13Z",
+  "current_since": "2026-12-27T17:06:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T11:08:55Z",
+  "last_checked": "2026-12-27T17:06:08Z",
   "last_status": "ok",
   "name": "Lenovo",
   "no_rate_count": 0
@@ -12914,22 +12878,22 @@
    "value": 40.0
   },
   "category": "Marketplace",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 40.0
+    "value": 3.8
    },
    "upsized": {
     "unit": "%",
-    "value": 40.0
+    "value": 3.8
    }
   },
-  "current_since": "2026-12-24T16:07:21Z",
+  "current_since": "2026-12-27T16:55:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T15:17:03Z",
+  "last_checked": "2026-12-27T16:55:30Z",
   "last_status": "ok",
   "name": "Shopee Official Store",
   "no_rate_count": 0
@@ -12966,22 +12930,22 @@
    "value": 40.0
   },
   "category": "Marketplace",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 40.0
+    "value": 3.8
    },
    "upsized": {
     "unit": "%",
-    "value": 40.0
+    "value": 3.8
    }
   },
-  "current_since": "2026-12-24T16:20:59Z",
+  "current_since": "2026-12-27T16:59:46Z",
   "details_read": true,
   "first_seen": "2026-12-20T13:02:36Z",
-  "last_checked": "2026-12-27T11:11:34Z",
+  "last_checked": "2026-12-27T16:59:46Z",
   "last_status": "ok",
   "name": "Shopee",
   "no_rate_count": 0,
@@ -13915,22 +13879,18 @@
    "value": 95.0
   },
   "category": "Tools & Services",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 95.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 95.0
+    "value": 35.0
    }
   },
-  "current_since": "2026-12-20T17:12:44Z",
+  "current_since": "2026-12-27T17:08:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T15:10:37Z",
+  "last_checked": "2026-12-27T17:08:15Z",
   "last_status": "ok",
   "name": "Surfshark VPN",
   "no_rate_count": 0
@@ -15085,18 +15045,40 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 6,
+  "changes": 7,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 13.0
+    "value": 18.0
    },
    "standard": {
     "unit": "%",
     "value": 6.0
    },
    "tiers": [
+    {
+     "label": "Airport Transfers",
+     "rate": {
+      "unit": "%",
+      "value": 18.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "eSIM",
+     "rate": {
+      "unit": "%",
+      "value": 16.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 2.5
+     }
+    },
     {
      "label": "Car Rentals",
      "rate": {
@@ -15107,39 +15089,17 @@
       "unit": "%",
       "value": 6.0
      }
-    },
-    {
-     "label": "Airport Transfers",
-     "rate": {
-      "unit": "%",
-      "value": 11.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 6.0
-     }
-    },
-    {
-     "label": "Hotels & Homes",
-     "rate": {
-      "unit": "%",
-      "value": 8.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 4.5
-     }
     }
    ],
    "upsized": {
     "unit": "%",
-    "value": 13.0
+    "value": 18.0
    }
   },
-  "current_since": "2026-12-26T16:51:30Z",
+  "current_since": "2026-12-27T16:56:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T13:27:41Z",
+  "last_checked": "2026-12-27T16:56:34Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -15532,7 +15492,7 @@
   "current_since": "2026-12-24T16:09:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T10:13:59Z",
+  "last_checked": "2026-12-27T17:19:57Z",
   "last_status": "ok",
   "name": "Uniqlo",
   "no_rate_count": 0
@@ -16250,12 +16210,12 @@
    "value": 7.0
   },
   "category": "Health",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 7.0
+    "value": 5.0
    },
    "standard": {
     "unit": "%",
@@ -16263,13 +16223,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 7.0
+    "value": 5.0
    }
   },
-  "current_since": "2026-12-24T16:21:45Z",
+  "current_since": "2026-12-27T17:01:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T11:12:27Z",
+  "last_checked": "2026-12-27T17:01:53Z",
   "last_status": "ok",
   "name": "Xandro Lab",
   "no_rate_count": 0
