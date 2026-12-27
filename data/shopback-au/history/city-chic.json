@@ -57,5 +57,46 @@
    "unit": "%",
    "value": 18.0
   }
+ },
+ {
+  "from": "2026-12-27T07:38:25Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 2.0
+  },
+  "tiers": [
+   {
+    "label": "Returning Customers",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "New Customers",
+    "rate": {
+     "unit": "%",
+     "value": 4.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   }
+  ],
+  "to": "2026-12-27T07:38:25Z",
+  "upsized": {
+   "unit": "%",
+   "value": 7.0
+  }
  }
 ]
