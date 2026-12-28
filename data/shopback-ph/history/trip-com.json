@@ -172,5 +172,57 @@
    "unit": "%",
    "value": 18.0
   }
+ },
+ {
+  "from": "2026-12-28T16:07:11Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 15.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 2.5
+  },
+  "tiers": [
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 15.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Airport Transfers",
+    "rate": {
+     "unit": "%",
+     "value": 11.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 6.0
+    }
+   },
+   {
+    "label": "Hotels & Homes",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.0
+    }
+   }
+  ],
+  "to": "2026-12-28T16:07:11Z",
+  "upsized": {
+   "unit": "%",
+   "value": 15.0
+  }
  }
 ]

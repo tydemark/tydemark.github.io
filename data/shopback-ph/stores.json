@@ -96,7 +96,7 @@
   "current_since": "2026-12-24T08:35:10Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T08:05:31Z",
+  "last_checked": "2026-12-28T16:31:26Z",
   "last_status": "ok",
   "name": "Adobe",
   "no_rate_count": 0
@@ -176,18 +176,26 @@
    "value": 25.0
   },
   "category": "Telco",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
+    "value": 25.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 20.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 25.0
    }
   },
-  "current_since": "2026-12-22T18:20:47Z",
+  "current_since": "2026-12-28T16:10:19Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T12:27:55Z",
+  "last_checked": "2026-12-28T16:10:19Z",
   "last_status": "ok",
   "name": "Airalo",
   "no_rate_count": 0
@@ -1903,7 +1911,7 @@
   "current_since": "2026-12-27T13:04:21Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T09:47:19Z",
+  "last_checked": "2026-12-28T16:32:13Z",
   "last_status": "ok",
   "name": "foodpanda",
   "no_rate_count": 0
@@ -2199,28 +2207,28 @@
  },
  "hm": {
   "best": {
-   "at": "2026-12-21T03:45:11Z",
+   "at": "2026-12-28T16:08:45Z",
    "unit": "%",
    "up_to": false,
-   "value": 5.0
+   "value": 8.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 5.0
+    "value": 8.0
    },
    "upsized": {
     "unit": "%",
-    "value": 5.0
+    "value": 8.0
    }
   },
-  "current_since": "2026-12-21T03:45:11Z",
+  "current_since": "2026-12-28T16:08:45Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T09:26:04Z",
+  "last_checked": "2026-12-28T16:08:45Z",
   "last_status": "ok",
   "name": "H&M",
   "no_rate_count": 0
@@ -2282,26 +2290,18 @@
    "value": 9.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 9.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 4.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 9.0
    }
   },
-  "current_since": "2026-12-26T16:58:19Z",
+  "current_since": "2026-12-28T16:09:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T11:15:52Z",
+  "last_checked": "2026-12-28T16:09:32Z",
   "last_status": "ok",
   "name": "Hotels.com",
   "no_rate_count": 0
@@ -3645,22 +3645,18 @@
    "value": 6.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 6.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 6.0
+    "value": 3.0
    }
   },
-  "current_since": "2026-12-23T16:18:16Z",
+  "current_since": "2026-12-28T16:30:39Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T08:00:29Z",
+  "last_checked": "2026-12-28T16:30:39Z",
   "last_status": "ok",
   "name": "Pan Pacific Hotels Group",
   "no_rate_count": 0
@@ -4072,7 +4068,7 @@
   "current_since": "2026-12-25T17:13:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T07:55:28Z",
+  "last_checked": "2026-12-28T16:29:52Z",
   "last_status": "ok",
   "name": "Puma",
   "no_rate_count": 0
@@ -4503,7 +4499,7 @@
   "current_since": "2026-12-21T07:56:16Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:08:48Z",
+  "last_checked": "2026-12-28T16:11:06Z",
   "last_status": "ok",
   "name": "Sephora",
   "no_rate_count": 0
@@ -4623,7 +4619,7 @@
   "current_since": "2026-12-21T07:56:55Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:09:36Z",
+  "last_checked": "2026-12-28T16:11:54Z",
   "last_status": "ok",
   "name": "Shopify",
   "no_rate_count": 0
@@ -4671,7 +4667,7 @@
   "current_since": "2026-12-21T07:57:33Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:10:24Z",
+  "last_checked": "2026-12-28T16:12:40Z",
   "last_status": "ok",
   "name": "SSENSE",
   "no_rate_count": 0
@@ -4695,7 +4691,7 @@
   "current_since": "2026-12-21T07:58:12Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:11:13Z",
+  "last_checked": "2026-12-28T16:13:27Z",
   "last_status": "ok",
   "name": "StockX",
   "no_rate_count": 0
@@ -4743,7 +4739,7 @@
   "current_since": "2026-12-21T07:58:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:12:02Z",
+  "last_checked": "2026-12-28T16:14:14Z",
   "last_status": "ok",
   "name": "Stress Free Car Rental",
   "no_rate_count": 0
@@ -4767,7 +4763,7 @@
   "current_since": "2026-12-21T07:59:31Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:12:50Z",
+  "last_checked": "2026-12-28T16:15:00Z",
   "last_status": "ok",
   "name": "SukiGrocerMNL Official Store",
   "no_rate_count": 0
@@ -4816,7 +4812,7 @@
   "current_since": "2026-12-21T08:00:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:13:39Z",
+  "last_checked": "2026-12-28T16:15:47Z",
   "last_status": "ok",
   "name": "Sun Siyam Resorts (GLOBAL)",
   "no_rate_count": 0
@@ -4840,7 +4836,7 @@
   "current_since": "2026-12-21T08:01:27Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:48:39Z",
+  "last_checked": "2026-12-28T16:16:35Z",
   "last_status": "ok",
   "name": "Surfshark",
   "no_rate_count": 0
@@ -4888,7 +4884,7 @@
   "current_since": "2026-12-21T08:02:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:49:39Z",
+  "last_checked": "2026-12-28T16:17:22Z",
   "last_status": "ok",
   "name": "SUUNTO",
   "no_rate_count": 0
@@ -4967,7 +4963,7 @@
   "current_since": "2026-12-21T09:18:04Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:50:37Z",
+  "last_checked": "2026-12-28T16:18:10Z",
   "last_status": "ok",
   "name": "Threadless",
   "no_rate_count": 0
@@ -4991,7 +4987,7 @@
   "current_since": "2026-12-21T09:19:17Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:51:37Z",
+  "last_checked": "2026-12-28T16:18:57Z",
   "last_status": "ok",
   "name": "Ticket liquidator",
   "no_rate_count": 0
@@ -5015,7 +5011,7 @@
   "current_since": "2026-12-21T09:20:29Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:52:36Z",
+  "last_checked": "2026-12-28T16:19:43Z",
   "last_status": "ok",
   "name": "Tiny Buds",
   "no_rate_count": 0
@@ -5039,7 +5035,7 @@
   "current_since": "2026-12-21T09:21:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:53:35Z",
+  "last_checked": "2026-12-28T16:20:30Z",
   "last_status": "ok",
   "name": "Tommy Hilfiger",
   "no_rate_count": 0
@@ -5087,7 +5083,7 @@
   "current_since": "2026-12-21T09:22:54Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:54:34Z",
+  "last_checked": "2026-12-28T16:21:17Z",
   "last_status": "ok",
   "name": "Trend Micro",
   "no_rate_count": 0
@@ -5100,34 +5096,23 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 18.0
+    "value": 15.0
    },
    "standard": {
     "unit": "%",
-    "value": 6.0
+    "value": 2.5
    },
    "tiers": [
-    {
-     "label": "Airport Transfers",
-     "rate": {
-      "unit": "%",
-      "value": 18.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 6.0
-     }
-    },
     {
      "label": "eSIM",
      "rate": {
       "unit": "%",
-      "value": 16.0
+      "value": 15.0
      },
      "standard": {
       "unit": "%",
@@ -5135,26 +5120,37 @@
      }
     },
     {
-     "label": "Car Rentals",
+     "label": "Airport Transfers",
      "rate": {
       "unit": "%",
-      "value": 13.0
+      "value": 11.0
      },
      "standard": {
       "unit": "%",
       "value": 6.0
      }
+    },
+    {
+     "label": "Hotels & Homes",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.0
+     }
     }
    ],
    "upsized": {
     "unit": "%",
-    "value": 18.0
+    "value": 15.0
    }
   },
-  "current_since": "2026-12-27T16:58:39Z",
+  "current_since": "2026-12-28T16:07:11Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T13:36:46Z",
+  "last_checked": "2026-12-28T16:07:11Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -5178,7 +5174,7 @@
   "current_since": "2026-12-21T09:24:07Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:55:33Z",
+  "last_checked": "2026-12-28T16:22:04Z",
   "last_status": "ok",
   "name": "TripAdvisor",
   "no_rate_count": 0
@@ -5202,7 +5198,7 @@
   "current_since": "2026-12-21T09:25:20Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:56:32Z",
+  "last_checked": "2026-12-28T16:22:51Z",
   "last_status": "ok",
   "name": "Trivago",
   "no_rate_count": 0
@@ -5250,7 +5246,7 @@
   "current_since": "2026-12-21T09:26:32Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:57:31Z",
+  "last_checked": "2026-12-28T16:23:38Z",
   "last_status": "ok",
   "name": "Ubigi",
   "no_rate_count": 0
@@ -5274,7 +5270,7 @@
   "current_since": "2026-12-21T09:27:46Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:58:30Z",
+  "last_checked": "2026-12-28T16:24:24Z",
   "last_status": "ok",
   "name": "Ustore Philippines",
   "no_rate_count": 0
@@ -5323,7 +5319,7 @@
   "current_since": "2026-12-21T09:30:11Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T15:59:28Z",
+  "last_checked": "2026-12-28T16:25:10Z",
   "last_status": "ok",
   "name": "ViaGoGo",
   "no_rate_count": 0
@@ -5347,7 +5343,7 @@
   "current_since": "2026-12-21T09:31:24Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T16:00:31Z",
+  "last_checked": "2026-12-28T16:25:57Z",
   "last_status": "ok",
   "name": "Viator",
   "no_rate_count": 0
@@ -5447,7 +5443,7 @@
   "current_since": "2026-12-21T09:32:36Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T16:01:33Z",
+  "last_checked": "2026-12-28T16:26:43Z",
   "last_status": "ok",
   "name": "Wego",
   "no_rate_count": 0
@@ -5471,7 +5467,7 @@
   "current_since": "2026-12-21T09:33:48Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T16:02:33Z",
+  "last_checked": "2026-12-28T16:27:30Z",
   "last_status": "ok",
   "name": "Wild Cosmetic",
   "no_rate_count": 0
@@ -5520,7 +5516,7 @@
   "current_since": "2026-12-21T09:36:13Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T16:03:32Z",
+  "last_checked": "2026-12-28T16:28:17Z",
   "last_status": "ok",
   "name": "Wish",
   "no_rate_count": 0
@@ -5544,7 +5540,7 @@
   "current_since": "2026-12-21T09:37:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-27T16:04:31Z",
+  "last_checked": "2026-12-28T16:29:04Z",
   "last_status": "ok",
   "name": "WorldFirst",
   "no_rate_count": 0
@@ -5647,24 +5643,28 @@
  },
  "zalora-promo-code": {
   "best": {
-   "at": "2026-12-21T03:50:59Z",
+   "at": "2026-12-28T16:07:58Z",
    "unit": "%",
    "up_to": false,
-   "value": 4.0
+   "value": 6.0
   },
   "category": "Fashion",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 4.0
+    "value": 6.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-21T03:50:59Z",
+  "current_since": "2026-12-28T16:07:58Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T09:35:58Z",
+  "last_checked": "2026-12-28T16:07:58Z",
   "last_status": "ok",
   "name": "ZALORA",
   "no_rate_count": 0,
