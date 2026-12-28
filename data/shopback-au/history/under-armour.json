@@ -40,5 +40,30 @@
    "unit": "%",
    "value": 6.0
   }
+ },
+ {
+  "from": "2026-12-28T18:29:17Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 3.5
+  },
+  "tiers": [
+   {
+    "label": "Full Price",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "Outlet/ Markdown",
+    "rate": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-28T18:29:17Z"
  }
 ]

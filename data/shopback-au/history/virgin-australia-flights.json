@@ -43,5 +43,37 @@
    "unit": "%",
    "value": 4.0
   }
+ },
+ {
+  "from": "2026-12-28T18:23:35Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 0.75
+  },
+  "tiers": [
+   {
+    "label": "Domestic",
+    "rate": {
+     "unit": "%",
+     "value": 0.75
+    }
+   },
+   {
+    "label": "Short Haul",
+    "rate": {
+     "unit": "%",
+     "value": 0.5
+    }
+   },
+   {
+    "label": "Long Haul",
+    "rate": {
+     "unit": "%",
+     "value": 0.25
+    }
+   }
+  ],
+  "to": "2026-12-28T18:23:35Z"
  }
 ]
