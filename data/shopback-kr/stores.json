@@ -3145,7 +3145,7 @@
   "current_since": "2026-12-24T11:14:36Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-28T12:24:37Z",
+  "last_checked": "2026-12-28T19:11:47Z",
   "last_status": "ok",
   "name": "미스터포터 (MR PORTER)",
   "no_rate_count": 0
@@ -3342,53 +3342,18 @@
    "value": 10.0
   },
   "category": "패션",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 10.0
-   },
-   "tiers": [
-    {
-     "label": "신규 고객 정가 제품 구매 시",
-     "rate": {
-      "unit": "%",
-      "value": 10.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.0
-     }
-    },
-    {
-     "label": "뷰티상품 구매 시",
-     "rate": {
-      "unit": "%",
-      "value": 2.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.0
-     }
-    },
-    {
-     "label": "기존 고객 정가 제품 구매 시",
-     "rate": {
-      "unit": "%",
-      "value": 2.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.0
-     }
-    }
-   ]
+    "value": 2.0
+   }
   },
-  "current_since": "2026-12-24T11:18:31Z",
+  "current_since": "2026-12-28T19:16:49Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-28T12:27:47Z",
+  "last_checked": "2026-12-28T19:16:49Z",
   "last_status": "ok",
   "name": "네타포르테 (NET-A-PORTER)",
   "no_rate_count": 0
@@ -3641,18 +3606,18 @@
    "value": 6.0
   },
   "category": "여행",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 6.0
+    "value": 3.0
    }
   },
-  "current_since": "2026-12-24T11:25:44Z",
+  "current_since": "2026-12-28T19:21:51Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:41Z",
-  "last_checked": "2026-12-28T12:30:57Z",
+  "last_checked": "2026-12-28T19:21:51Z",
   "last_status": "ok",
   "name": "팬 퍼시픽 호텔 (Pan Pacific Hotels Group)",
   "no_rate_count": 0
