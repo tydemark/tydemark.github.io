@@ -1986,6 +1986,19 @@
    "www.agjeansoutlet.com 200"
   ]
  },
+ "agnsb": {
+  "checked": "2026-12-28T05:16:19Z",
+  "name": "agn\u00e8s b",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.agnsb.com 0",
+   "agnsb.com 0",
+   "www.agn-s-b.com 0",
+   "agn-s-b.com 0"
+  ],
+  "why": "no site found"
+ },
  "agoda": {
   "checked": "2026-12-20T23:04:30Z",
   "name": "Agoda",
@@ -94428,6 +94441,20 @@
    "www.silvra.com 403"
   ],
   "why": "store site refused"
+ },
+ "simcreditcardbymoneyhero": {
+  "checked": "2026-12-28T05:16:30Z",
+  "name": "sim Credit Card by MoneyHero",
+  "rule": 3,
+  "status": "none",
+  "tried": [
+   "www.simcreditcard.com 0",
+   "simcreditcard.com 0",
+   "www.sim-credit-card.com 0",
+   "sim-credit-card.com 0",
+   "www.simcredit.com 404"
+  ],
+  "why": "no site found"
  },
  "simde": {
   "checked": "2026-12-25T06:10:56Z",
