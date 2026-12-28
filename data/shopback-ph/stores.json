@@ -1672,61 +1672,18 @@
    "value": 9.0
   },
   "category": "Travel",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 9.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 5.0
-   },
-   "tiers": [
-    {
-     "label": "Hotels",
-     "rate": {
-      "unit": "%",
-      "value": 9.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 5.0
-     }
-    },
-    {
-     "label": "Activity",
-     "rate": {
-      "unit": "%",
-      "value": 2.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.5
-     }
-    },
-    {
-     "label": "Package",
-     "rate": {
-      "unit": "%",
-      "value": 1.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 1.0
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 9.0
    }
   },
-  "current_since": "2026-12-27T17:08:42Z",
+  "current_since": "2026-12-28T20:05:53Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T13:38:26Z",
+  "last_checked": "2026-12-28T20:05:53Z",
   "last_status": "ok",
   "name": "Expedia",
   "no_rate_count": 0
@@ -2357,7 +2314,7 @@
   "current_since": "2026-12-27T17:03:41Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T13:37:36Z",
+  "last_checked": "2026-12-28T20:00:52Z",
   "last_status": "ok",
   "name": "iHerb",
   "no_rate_count": 0
@@ -3536,7 +3493,7 @@
   "current_since": "2026-12-25T17:00:59Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:42Z",
-  "last_checked": "2026-12-28T13:39:15Z",
+  "last_checked": "2026-12-28T20:10:54Z",
   "last_status": "ok",
   "name": "Nike",
   "no_rate_count": 0
