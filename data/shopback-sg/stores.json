@@ -1684,7 +1684,7 @@
   "current_since": "2026-12-19T06:05:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T19:02:36Z",
+  "last_checked": "2026-12-28T19:07:13Z",
   "last_status": "ok",
   "name": "Berjaya Hotels and Resorts",
   "no_rate_count": 0
@@ -4398,7 +4398,7 @@
   "current_since": "2026-12-25T20:09:36Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T12:19:48Z",
+  "last_checked": "2026-12-28T19:13:32Z",
   "last_status": "ok",
   "name": "Emirates",
   "no_rate_count": 0
@@ -5667,7 +5667,7 @@
   "current_since": "2026-12-26T16:58:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T12:18:32Z",
+  "last_checked": "2026-12-28T19:10:22Z",
   "last_status": "ok",
   "name": "GetYourGuide",
   "no_rate_count": 0
@@ -6064,7 +6064,7 @@
   "current_since": "2026-12-23T16:03:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T12:21:09Z",
+  "last_checked": "2026-12-28T19:16:41Z",
   "last_status": "ok",
   "name": "Guardian",
   "no_rate_count": 0
@@ -9891,7 +9891,7 @@
   "current_since": "2026-12-21T16:04:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T12:26:16Z",
+  "last_checked": "2026-12-28T19:22:59Z",
   "last_status": "ok",
   "name": "Myprotein",
   "no_rate_count": 0
@@ -10793,26 +10793,18 @@
    "value": 6.0
   },
   "category": "Travel",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 6.0
-   },
-   "standard": {
-    "unit": "%",
     "value": 3.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 6.0
    }
   },
-  "current_since": "2026-12-24T00:08:34Z",
+  "current_since": "2026-12-28T19:19:50Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T12:24:59Z",
+  "last_checked": "2026-12-28T19:19:50Z",
   "last_status": "ok",
   "name": "Pan Pacific Hotels Group",
   "no_rate_count": 0
@@ -11706,7 +11698,7 @@
   "current_since": "2026-12-21T16:06:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T12:28:50Z",
+  "last_checked": "2026-12-28T19:29:17Z",
   "last_status": "ok",
   "name": "Qatar Airways",
   "no_rate_count": 0
@@ -15313,7 +15305,7 @@
   "current_since": "2026-12-22T07:30:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T12:27:33Z",
+  "last_checked": "2026-12-28T19:26:08Z",
   "last_status": "ok",
   "name": "Turkish Airlines",
   "no_rate_count": 0
