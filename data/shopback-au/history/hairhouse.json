@@ -89,5 +89,46 @@
    "unit": "%",
    "value": 5.6
   }
+ },
+ {
+  "from": "2026-12-28T14:44:01Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.4
+  },
+  "standard": {
+   "unit": "%",
+   "value": 2.5
+  },
+  "tiers": [
+   {
+    "label": "New Customers Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "Existing Customers Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 1.5
+    }
+   }
+  ],
+  "to": "2026-12-28T14:44:01Z",
+  "upsized": {
+   "unit": "%",
+   "value": 8.4
+  }
  }
 ]

@@ -57,5 +57,46 @@
    "unit": "%",
    "value": 16.0
   }
+ },
+ {
+  "from": "2026-12-28T14:48:09Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 16.0
+  },
+  "standard": {
+   "unit": "%",
+   "value": 3.5
+  },
+  "tiers": [
+   {
+    "label": "Standard Cashback",
+    "rate": {
+     "unit": "%",
+     "value": 16.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "Clearance",
+    "rate": {
+     "unit": "%",
+     "value": 10.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 0.0
+    }
+   }
+  ],
+  "to": "2026-12-28T14:48:09Z",
+  "upsized": {
+   "unit": "%",
+   "value": 16.0
+  }
  }
 ]

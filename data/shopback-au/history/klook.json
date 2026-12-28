@@ -110,5 +110,53 @@
    }
   ],
   "to": "2026-12-27T12:25:37Z"
+ },
+ {
+  "from": "2026-12-28T14:24:49Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "tiers": [
+   {
+    "label": "Participating Klook eSIM (see T&C)",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 20.0
+    }
+   },
+   {
+    "label": "Hotel & Staycations in Europe & US",
+    "rate": {
+     "unit": "%",
+     "value": 5.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   },
+   {
+    "label": "Car Rentals in Europe & US",
+    "rate": {
+     "unit": "%",
+     "value": 6.75
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   }
+  ],
+  "to": "2026-12-28T14:24:49Z",
+  "upsized": {
+   "unit": "%",
+   "value": 20.0
+  }
  }
 ]
