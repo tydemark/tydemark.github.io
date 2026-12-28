@@ -7,5 +7,49 @@
    "value": 3.0
   },
   "to": "2026-12-27T14:07:32Z"
+ },
+ {
+  "from": "2026-12-28T14:34:58Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 7.0
+  },
+  "tiers": [
+   {
+    "label": "eSIM",
+    "rate": {
+     "unit": "%",
+     "value": 7.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.0
+    }
+   },
+   {
+    "label": "國內外住宿、露營、運動旅遊、行程&體驗、景點票券、包車接送",
+    "rate": {
+     "unit": "%",
+     "value": 5.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   },
+   {
+    "label": "郵輪假期",
+    "rate": {
+     "unit": "%",
+     "value": 3.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.0
+    }
+   }
+  ],
+  "to": "2026-12-28T14:34:58Z"
  }
 ]
