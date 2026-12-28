@@ -73,5 +73,38 @@
    }
   ],
   "to": "2026-12-27T15:16:55Z"
+ },
+ {
+  "from": "2026-12-28T16:30:29Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 8.4
+  },
+  "tiers": [
+   {
+    "label": "New Customers & Returning Customers making a supscription",
+    "rate": {
+     "unit": "%",
+     "value": 8.4
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Existing Customers",
+    "rate": {
+     "unit": "%",
+     "value": 5.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-28T16:30:29Z"
  }
 ]
