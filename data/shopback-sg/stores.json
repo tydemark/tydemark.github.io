@@ -404,22 +404,22 @@
    "value": 25.0
   },
   "category": "Travel",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 17.0
+    "value": 25.0
    },
    "upsized": {
     "unit": "%",
-    "value": 17.0
+    "value": 25.0
    }
   },
-  "current_since": "2026-12-22T17:05:48Z",
+  "current_since": "2026-12-28T17:06:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:33:15Z",
+  "last_checked": "2026-12-28T17:06:45Z",
   "last_status": "ok",
   "name": "Airalo",
   "no_rate_count": 0
@@ -632,18 +632,18 @@
    "value": 55.0
   },
   "category": "Travel",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": true,
-    "value": 52.0
+    "value": 55.0
    }
   },
-  "current_since": "2026-12-22T17:07:50Z",
+  "current_since": "2026-12-28T17:04:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:36:13Z",
+  "last_checked": "2026-12-28T17:04:41Z",
   "last_status": "ok",
   "name": "Allianz Travel Insurance",
   "no_rate_count": 0
@@ -1037,7 +1037,7 @@
   "current_since": "2026-12-19T05:03:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T16:01:18Z",
+  "last_checked": "2026-12-28T17:16:59Z",
   "last_status": "ok",
   "name": "Apple Store Online",
   "no_rate_count": 0
@@ -1069,7 +1069,7 @@
   "current_since": "2026-12-19T05:04:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T16:04:26Z",
+  "last_checked": "2026-12-28T17:18:01Z",
   "last_status": "ok",
   "name": "Arabian Adventures",
   "no_rate_count": 0
@@ -1109,7 +1109,7 @@
   "current_since": "2026-12-19T05:05:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-27T16:07:36Z",
+  "last_checked": "2026-12-28T17:19:03Z",
   "last_status": "ok",
   "name": "Arsenal Direct",
   "no_rate_count": 0
@@ -2648,7 +2648,7 @@
   "current_since": "2026-12-22T17:06:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:34:14Z",
+  "last_checked": "2026-12-28T17:20:04Z",
   "last_status": "ok",
   "name": "Cinch",
   "no_rate_count": 0
@@ -3122,22 +3122,34 @@
    "value": 10.0
   },
   "category": "Fashion",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 8.0
+    "up_to": true,
+    "value": 6.0
    },
-   "upsized": {
-    "unit": "%",
-    "value": 8.0
-   }
+   "tiers": [
+    {
+     "label": "Cotton On new customer",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Cotton On existing customer",
+     "rate": {
+      "unit": "%",
+      "value": 4.0
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-24T16:19:29Z",
+  "current_since": "2026-12-28T17:13:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T14:49:04Z",
+  "last_checked": "2026-12-28T17:13:54Z",
   "last_status": "ok",
   "name": "Cotton On",
   "no_rate_count": 0
@@ -3196,26 +3208,18 @@
    "value": 15.0
   },
   "category": "Fashion",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 13.5
-   },
-   "standard": {
-    "unit": "%",
-    "value": 6.6
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 13.5
+    "value": 3.5
    }
   },
-  "current_since": "2026-12-26T16:55:08Z",
+  "current_since": "2026-12-28T17:10:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:42:07Z",
+  "last_checked": "2026-12-28T17:10:51Z",
   "last_status": "ok",
   "name": "Crocs",
   "no_rate_count": 0
@@ -3984,18 +3988,18 @@
    "value": 25.0
   },
   "category": "Electronics",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 1.0
+    "up_to": true,
+    "value": 10.0
    }
   },
-  "current_since": "2026-12-27T17:05:04Z",
+  "current_since": "2026-12-28T17:05:43Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T13:34:36Z",
+  "last_checked": "2026-12-28T17:05:43Z",
   "last_status": "ok",
   "name": "Dyson",
   "no_rate_count": 0
@@ -4195,7 +4199,7 @@
   "current_since": "2026-12-22T04:03:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:39:10Z",
+  "last_checked": "2026-12-28T17:23:08Z",
   "last_status": "ok",
   "name": "Electrolux",
   "no_rate_count": 0
@@ -4681,7 +4685,7 @@
   "current_since": "2026-12-28T04:13:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:44:07Z",
+  "last_checked": "2026-12-28T17:26:12Z",
   "last_status": "ok",
   "name": "Eu Yan Sang",
   "no_rate_count": 0
@@ -4950,22 +4954,18 @@
    "value": 9.5
   },
   "category": "Fashion",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.0
+    "value": 1.0
    }
   },
-  "current_since": "2026-12-24T17:20:03Z",
+  "current_since": "2026-12-28T17:12:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T14:50:00Z",
+  "last_checked": "2026-12-28T17:12:54Z",
   "last_status": "ok",
   "name": "FARFETCH",
   "no_rate_count": 0
@@ -6467,7 +6467,7 @@
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
+    "up_to": false,
     "value": 7.0
    },
    "upsized": {
@@ -6478,7 +6478,7 @@
   "current_since": "2026-12-20T17:10:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:40:09Z",
+  "last_checked": "2026-12-28T17:24:09Z",
   "last_status": "ok",
   "name": "H&M",
   "no_rate_count": 0
@@ -7316,12 +7316,12 @@
    "value": 16.0
   },
   "category": "Fashion",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 16.0
+    "value": 13.0
    },
    "standard": {
     "unit": "%",
@@ -7329,13 +7329,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 16.0
+    "value": 13.0
    }
   },
-  "current_since": "2026-12-27T16:58:43Z",
+  "current_since": "2026-12-28T17:03:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T13:30:06Z",
+  "last_checked": "2026-12-28T17:03:39Z",
   "last_status": "ok",
   "name": "JD Sports",
   "no_rate_count": 0
@@ -7694,22 +7694,18 @@
    "value": 8.4
   },
   "category": "Cosmetics",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 8.4
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
+    "value": 7.0
    }
   },
-  "current_since": "2026-12-23T16:07:03Z",
+  "current_since": "2026-12-28T17:15:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T12:23:43Z",
+  "last_checked": "2026-12-28T17:15:57Z",
   "last_status": "ok",
   "name": "Kiehl's",
   "no_rate_count": 0
@@ -8307,24 +8303,67 @@
  },
  "lego-sg": {
   "best": {
-   "at": "2026-12-19T16:55:19Z",
+   "at": "2026-12-28T17:07:46Z",
    "unit": "%",
-   "up_to": false,
-   "value": 1.5
+   "up_to": true,
+   "value": 6.0
   },
   "category": "Lifestyle",
-  "changes": 0,
+  "changes": 1,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
+    "up_to": true,
+    "value": 6.0
+   },
+   "standard": {
+    "unit": "%",
     "value": 1.5
+   },
+   "tiers": [
+    {
+     "label": "Others",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    },
+    {
+     "label": "Exclusive Collection",
+     "rate": {
+      "unit": "%",
+      "value": 2.57
+     },
+     "standard": {
+      "unit": "%",
+      "value": 1.5
+     }
+    },
+    {
+     "label": "Bricklink",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ],
+   "upsized": {
+    "unit": "%",
+    "value": 6.0
    }
   },
-  "current_since": "2026-12-19T16:55:19Z",
+  "current_since": "2026-12-28T17:07:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T01:24:54Z",
+  "last_checked": "2026-12-28T17:07:46Z",
   "last_status": "ok",
   "name": "LEGO.com",
   "no_rate_count": 0
@@ -8844,7 +8883,7 @@
   "current_since": "2026-12-20T17:09:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:38:11Z",
+  "last_checked": "2026-12-28T17:22:07Z",
   "last_status": "ok",
   "name": "Lufthansa",
   "no_rate_count": 0
@@ -9726,7 +9765,7 @@
   "current_since": "2026-12-21T05:20:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:37:12Z",
+  "last_checked": "2026-12-28T17:21:05Z",
   "last_status": "ok",
   "name": "MR PORTER",
   "no_rate_count": 0
@@ -10055,18 +10094,34 @@
    "value": 14.0
   },
   "category": "Fashion",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 14.0
-   }
+    "value": 3.5
+   },
+   "tiers": [
+    {
+     "label": "Others",
+     "rate": {
+      "unit": "%",
+      "value": 3.5
+     }
+    },
+    {
+     "label": "Excluded Styles & Welcome code",
+     "rate": {
+      "unit": "%",
+      "value": 0.0
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-24T16:15:42Z",
+  "current_since": "2026-12-28T17:11:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T14:48:07Z",
+  "last_checked": "2026-12-28T17:11:52Z",
   "last_status": "ok",
   "name": "New Balance",
   "no_rate_count": 0
@@ -10152,7 +10207,7 @@
   "current_since": "2026-12-26T16:57:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:43:07Z",
+  "last_checked": "2026-12-28T17:25:11Z",
   "last_status": "ok",
   "name": "Nike SG",
   "no_rate_count": 0
@@ -11537,26 +11592,34 @@
    "value": 15.0
   },
   "category": "Fashion",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 10.0
+    "up_to": true,
+    "value": 2.0
    },
-   "standard": {
-    "unit": "%",
-    "value": 3.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.0
-   }
+   "tiers": [
+    {
+     "label": "New Puma Customers",
+     "rate": {
+      "unit": "%",
+      "value": 2.0
+     }
+    },
+    {
+     "label": "Existing Puma Customers",
+     "rate": {
+      "unit": "%",
+      "value": 0.75
+     }
+    }
+   ]
   },
-  "current_since": "2026-12-23T16:06:04Z",
+  "current_since": "2026-12-28T17:14:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T12:22:27Z",
+  "last_checked": "2026-12-28T17:14:55Z",
   "last_status": "ok",
   "name": "Puma SG",
   "no_rate_count": 0
@@ -12567,26 +12630,18 @@
    "value": 10.0
   },
   "category": "Fashion",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 9.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 4.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 9.0
+    "value": 2.0
    }
   },
-  "current_since": "2026-12-26T16:53:56Z",
+  "current_since": "2026-12-28T17:09:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:41:08Z",
+  "last_checked": "2026-12-28T17:09:49Z",
   "last_status": "ok",
   "name": "Selfridges",
   "no_rate_count": 0
@@ -14922,18 +14977,18 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 12.0
+    "value": 18.0
    }
   },
-  "current_since": "2026-12-22T17:07:10Z",
+  "current_since": "2026-12-28T17:02:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T10:35:14Z",
+  "last_checked": "2026-12-28T17:02:38Z",
   "last_status": "ok",
   "name": "Traveloka",
   "no_rate_count": 0
@@ -15006,12 +15061,12 @@
    "value": 18.0
   },
   "category": "Travel",
-  "changes": 7,
+  "changes": 8,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 18.0
+    "value": 12.0
    },
    "standard": {
     "unit": "%",
@@ -15019,48 +15074,48 @@
    },
    "tiers": [
     {
-     "label": "Airport Transfers",
-     "rate": {
-      "unit": "%",
-      "value": 18.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 6.0
-     }
-    },
-    {
-     "label": "eSIM",
-     "rate": {
-      "unit": "%",
-      "value": 16.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.5
-     }
-    },
-    {
      "label": "Car Rentals",
      "rate": {
       "unit": "%",
-      "value": 13.0
+      "value": 12.0
      },
      "standard": {
       "unit": "%",
       "value": 6.0
+     }
+    },
+    {
+     "label": "Airport Transfers",
+     "rate": {
+      "unit": "%",
+      "value": 6.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 6.0
+     }
+    },
+    {
+     "label": "Hotels & Homes",
+     "rate": {
+      "unit": "%",
+      "value": 4.5
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
      }
     }
    ],
    "upsized": {
     "unit": "%",
-    "value": 18.0
+    "value": 12.0
    }
   },
-  "current_since": "2026-12-27T16:56:34Z",
+  "current_since": "2026-12-28T17:01:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T13:28:35Z",
+  "last_checked": "2026-12-28T17:01:37Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
@@ -15410,50 +15465,18 @@
    "value": 7.0
   },
   "category": "Fashion",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": true,
-    "value": 7.0
-   },
-   "standard": {
-    "unit": "%",
+    "up_to": false,
     "value": 2.5
-   },
-   "tiers": [
-    {
-     "label": "Regular Price & Sales Items",
-     "rate": {
-      "unit": "%",
-      "value": 7.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.5
-     }
-    },
-    {
-     "label": "Limited Offer Item & APP Member Exclusive Price items",
-     "rate": {
-      "unit": "%",
-      "value": 2.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 2.5
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 7.0
    }
   },
-  "current_since": "2026-12-24T16:09:38Z",
+  "current_since": "2026-12-28T17:08:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T03:29:04Z",
-  "last_checked": "2026-12-28T13:37:38Z",
+  "last_checked": "2026-12-28T17:08:48Z",
   "last_status": "ok",
   "name": "Uniqlo",
   "no_rate_count": 0

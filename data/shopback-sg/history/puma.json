@@ -49,5 +49,30 @@
    "unit": "%",
    "value": 10.0
   }
+ },
+ {
+  "from": "2026-12-28T17:14:55Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 2.0
+  },
+  "tiers": [
+   {
+    "label": "New Puma Customers",
+    "rate": {
+     "unit": "%",
+     "value": 2.0
+    }
+   },
+   {
+    "label": "Existing Puma Customers",
+    "rate": {
+     "unit": "%",
+     "value": 0.75
+    }
+   }
+  ],
+  "to": "2026-12-28T17:14:55Z"
  }
 ]
