@@ -4025,7 +4025,7 @@
   "current_since": "2026-12-23T14:33:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:20:02Z",
+  "last_checked": "2026-12-28T19:05:31Z",
   "last_status": "ok",
   "name": "Bessemer",
   "no_rate_count": 0
@@ -4129,7 +4129,7 @@
   "current_since": "2026-12-23T14:33:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:20:34Z",
+  "last_checked": "2026-12-28T19:06:02Z",
   "last_status": "ok",
   "name": "BidSlam",
   "no_rate_count": 0
@@ -4185,7 +4185,7 @@
   "current_since": "2026-12-23T14:34:13Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:21:05Z",
+  "last_checked": "2026-12-28T19:06:33Z",
   "last_status": "ok",
   "name": "Big Little Campers",
   "no_rate_count": 0
@@ -4241,7 +4241,7 @@
   "current_since": "2026-12-23T14:34:44Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:21:36Z",
+  "last_checked": "2026-12-28T19:07:05Z",
   "last_status": "ok",
   "name": "Billini",
   "no_rate_count": 0
@@ -4425,7 +4425,7 @@
   "current_since": "2026-12-23T14:35:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:10:33Z",
+  "last_checked": "2026-12-28T19:28:54Z",
   "last_status": "ok",
   "name": "BISSELL",
   "no_rate_count": 0
@@ -4510,26 +4510,18 @@
    "value": 10.5
   },
   "category": "Fashion",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.5
-   },
-   "standard": {
-    "unit": "%",
     "value": 2.8
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.5
    }
   },
-  "current_since": "2026-12-23T14:35:46Z",
+  "current_since": "2026-12-28T19:29:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:11:04Z",
+  "last_checked": "2026-12-28T19:29:26Z",
   "last_status": "ok",
   "name": "Black Pepper",
   "no_rate_count": 0
@@ -4735,7 +4727,7 @@
   "current_since": "2026-12-27T01:38:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:11:35Z",
+  "last_checked": "2026-12-28T19:29:57Z",
   "last_status": "ok",
   "name": "Blue Travel Insurance",
   "no_rate_count": 0
@@ -4748,26 +4740,18 @@
    "value": 8.4
   },
   "category": "Fashion",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 8.4
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
+    "up_to": true,
+    "value": 4.0
    }
   },
-  "current_since": "2026-12-23T14:36:50Z",
+  "current_since": "2026-12-28T19:30:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:12:07Z",
+  "last_checked": "2026-12-28T19:30:29Z",
   "last_status": "ok",
   "name": "Bluebella",
   "no_rate_count": 0
@@ -4847,7 +4831,7 @@
   "current_since": "2026-12-21T14:31:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:12:37Z",
+  "last_checked": "2026-12-28T19:31:00Z",
   "last_status": "ok",
   "name": "Bluetti",
   "no_rate_count": 0
@@ -4927,7 +4911,7 @@
   "current_since": "2026-12-27T01:40:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:13:08Z",
+  "last_checked": "2026-12-28T19:31:31Z",
   "last_status": "ok",
   "name": "Bobbi Brown",
   "no_rate_count": 0
@@ -5084,50 +5068,41 @@
    "value": 9.0
   },
   "category": "Fashion",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 9.0
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
+    "value": 6.0
    },
    "tiers": [
     {
-     "label": "New Customers",
+     "label": "New Customer with NonSale Order",
      "rate": {
       "unit": "%",
-      "value": 9.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 0.0
+      "value": 6.0
      }
     },
     {
-     "label": "Existing Customers",
+     "label": "New Customer with Sale Order",
      "rate": {
       "unit": "%",
-      "value": 4.2
-     },
-     "standard": {
+      "value": 3.0
+     }
+    },
+    {
+     "label": "Existing Customer with NonSale Order",
+     "rate": {
       "unit": "%",
-      "value": 0.0
+      "value": 1.5
      }
     }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 9.0
-   }
+   ]
   },
-  "current_since": "2026-12-23T14:38:23Z",
+  "current_since": "2026-12-28T19:32:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:14:10Z",
+  "last_checked": "2026-12-28T19:32:02Z",
   "last_status": "ok",
   "name": "Boody",
   "no_rate_count": 0
@@ -5140,18 +5115,26 @@
    "value": 18.0
   },
   "category": "Fashion",
-  "changes": 3,
+  "changes": 4,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 3.0
+    "value": 10.5
+   },
+   "standard": {
+    "unit": "%",
+    "value": 0.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 10.5
    }
   },
-  "current_since": "2026-12-27T02:40:43Z",
+  "current_since": "2026-12-28T19:33:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:15:13Z",
+  "last_checked": "2026-12-28T19:33:05Z",
   "last_status": "ok",
   "name": "boohoo",
   "no_rate_count": 0
@@ -5183,7 +5166,7 @@
   "current_since": "2026-12-27T02:41:14Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:15:44Z",
+  "last_checked": "2026-12-28T19:33:36Z",
   "last_status": "ok",
   "name": "BoohooMan",
   "no_rate_count": 0
@@ -5279,7 +5262,7 @@
   "current_since": "2026-12-21T14:39:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:16:16Z",
+  "last_checked": "2026-12-28T19:34:07Z",
   "last_status": "ok",
   "name": "Boost Mobile",
   "no_rate_count": 0,
@@ -5485,12 +5468,12 @@
    "value": 10.0
   },
   "category": "Home & Living",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.0
+    "value": 9.8
    },
    "standard": {
     "unit": "%",
@@ -5498,13 +5481,13 @@
    },
    "upsized": {
     "unit": "%",
-    "value": 10.0
+    "value": 9.8
    }
   },
-  "current_since": "2026-12-23T14:40:29Z",
+  "current_since": "2026-12-28T19:34:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:16:47Z",
+  "last_checked": "2026-12-28T19:34:38Z",
   "last_status": "ok",
   "name": "Breville",
   "no_rate_count": 0
@@ -5747,7 +5730,7 @@
   "current_since": "2026-12-23T14:41:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:17:19Z",
+  "last_checked": "2026-12-28T19:35:09Z",
   "last_status": "ok",
   "name": "Bugaboo",
   "no_rate_count": 0
@@ -5855,26 +5838,18 @@
    "value": 10.5
   },
   "category": "Food Delivery",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 10.5
-   },
-   "standard": {
-    "unit": "%",
     "value": 4.2
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 10.5
    }
   },
-  "current_since": "2026-12-23T14:41:31Z",
+  "current_since": "2026-12-28T19:35:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:17:50Z",
+  "last_checked": "2026-12-28T19:35:39Z",
   "last_status": "ok",
   "name": "ButcherCrowd",
   "no_rate_count": 0
@@ -6071,26 +6046,18 @@
    "value": 8.4
   },
   "category": "Fashion",
-  "changes": 2,
+  "changes": 3,
   "current": {
    "headline": {
     "unit": "%",
-    "up_to": false,
-    "value": 8.4
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
-   },
-   "upsized": {
-    "unit": "%",
-    "value": 8.4
+    "up_to": true,
+    "value": 3.5
    }
   },
-  "current_since": "2026-12-23T14:42:02Z",
+  "current_since": "2026-12-28T19:36:10Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:18:21Z",
+  "last_checked": "2026-12-28T19:36:10Z",
   "last_status": "ok",
   "name": "Cable Melbourne",
   "no_rate_count": 0
@@ -22995,50 +22962,18 @@
    "value": 4.9
   },
   "category": "Fashion",
-  "changes": 1,
+  "changes": 2,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": true,
-    "value": 4.9
-   },
-   "standard": {
-    "unit": "%",
-    "value": 0.0
-   },
-   "tiers": [
-    {
-     "label": "New Customers",
-     "rate": {
-      "unit": "%",
-      "value": 4.9
-     },
-     "standard": {
-      "unit": "%",
-      "value": 0.0
-     }
-    },
-    {
-     "label": "Existing Customers",
-     "rate": {
-      "unit": "%",
-      "value": 2.5
-     },
-     "standard": {
-      "unit": "%",
-      "value": 0.0
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "%",
-    "value": 4.9
+    "value": 3.6
    }
   },
-  "current_since": "2026-12-24T11:59:52Z",
+  "current_since": "2026-12-28T19:32:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:14:41Z",
+  "last_checked": "2026-12-28T19:32:34Z",
   "last_status": "ok",
   "name": "Modibodi",
   "no_rate_count": 0
@@ -37008,7 +36943,7 @@
   "current_since": "2026-12-20T08:08:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:49:09Z",
+  "last_checked": "2026-12-28T19:07:35Z",
   "last_status": "ok",
   "name": "Velvet Lust",
   "no_rate_count": 0
@@ -37032,7 +36967,7 @@
   "current_since": "2026-12-20T08:09:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:49:40Z",
+  "last_checked": "2026-12-28T19:08:06Z",
   "last_status": "ok",
   "name": "Verali Shoes",
   "no_rate_count": 0
@@ -37056,7 +36991,7 @@
   "current_since": "2026-12-20T08:09:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:50:11Z",
+  "last_checked": "2026-12-28T19:08:38Z",
   "last_status": "ok",
   "name": "Verve Portraits",
   "no_rate_count": 0
@@ -37080,7 +37015,7 @@
   "current_since": "2026-12-20T08:10:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:50:42Z",
+  "last_checked": "2026-12-28T19:09:09Z",
   "last_status": "ok",
   "name": "VetSupply",
   "no_rate_count": 0
@@ -37104,7 +37039,7 @@
   "current_since": "2026-12-20T08:11:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:51:14Z",
+  "last_checked": "2026-12-28T19:09:40Z",
   "last_status": "ok",
   "name": "Vetz Petz",
   "no_rate_count": 0
@@ -37128,7 +37063,7 @@
   "current_since": "2026-12-20T08:11:33Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:51:45Z",
+  "last_checked": "2026-12-28T19:10:12Z",
   "last_status": "ok",
   "name": "VEVOR",
   "no_rate_count": 0
@@ -37152,7 +37087,7 @@
   "current_since": "2026-12-20T08:12:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:52:16Z",
+  "last_checked": "2026-12-28T19:10:42Z",
   "last_status": "ok",
   "name": "Viagogo",
   "no_rate_count": 0
@@ -37206,7 +37141,7 @@
   "current_since": "2026-12-20T08:13:06Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:52:47Z",
+  "last_checked": "2026-12-28T19:11:14Z",
   "last_status": "ok",
   "name": "Vibe Hotels",
   "no_rate_count": 0
@@ -37230,7 +37165,7 @@
   "current_since": "2026-12-20T08:13:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:53:18Z",
+  "last_checked": "2026-12-28T19:11:45Z",
   "last_status": "ok",
   "name": "VicOffroad",
   "no_rate_count": 0
@@ -37254,7 +37189,7 @@
   "current_since": "2026-12-20T08:14:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:53:50Z",
+  "last_checked": "2026-12-28T19:12:16Z",
   "last_status": "ok",
   "name": "Vida Glow",
   "no_rate_count": 0
@@ -37278,7 +37213,7 @@
   "current_since": "2026-12-20T08:14:41Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:54:21Z",
+  "last_checked": "2026-12-28T19:12:48Z",
   "last_status": "ok",
   "name": "vidaXL",
   "no_rate_count": 0
@@ -37302,7 +37237,7 @@
   "current_since": "2026-12-20T08:15:12Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:54:53Z",
+  "last_checked": "2026-12-28T19:13:19Z",
   "last_status": "ok",
   "name": "Vignette Collection",
   "no_rate_count": 0
@@ -37552,7 +37487,7 @@
   "current_since": "2026-12-20T08:18:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:55:25Z",
+  "last_checked": "2026-12-28T19:13:50Z",
   "last_status": "ok",
   "name": "VIVAIA",
   "no_rate_count": 0
@@ -37576,7 +37511,7 @@
   "current_since": "2026-12-20T08:19:24Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:55:56Z",
+  "last_checked": "2026-12-28T19:14:21Z",
   "last_status": "ok",
   "name": "Vivobarefoot",
   "no_rate_count": 0
@@ -37600,7 +37535,7 @@
   "current_since": "2026-12-20T08:19:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:56:27Z",
+  "last_checked": "2026-12-28T19:14:52Z",
   "last_status": "ok",
   "name": "Vivoo",
   "no_rate_count": 0
@@ -37632,7 +37567,7 @@
   "current_since": "2026-12-20T08:20:27Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:56:58Z",
+  "last_checked": "2026-12-28T19:15:23Z",
   "last_status": "ok",
   "name": "Vodafone Mobile",
   "no_rate_count": 0,
@@ -37662,7 +37597,7 @@
   "current_since": "2026-12-20T08:20:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:57:30Z",
+  "last_checked": "2026-12-28T19:15:54Z",
   "last_status": "ok",
   "name": "Voghion",
   "no_rate_count": 0
@@ -37686,7 +37621,7 @@
   "current_since": "2026-12-20T08:21:31Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:58:02Z",
+  "last_checked": "2026-12-28T19:16:26Z",
   "last_status": "ok",
   "name": "Volcom Australia",
   "no_rate_count": 0
@@ -37734,7 +37669,7 @@
   "current_since": "2026-12-20T08:22:34Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:58:33Z",
+  "last_checked": "2026-12-28T19:16:57Z",
   "last_status": "ok",
   "name": "Voltx Energy",
   "no_rate_count": 0
@@ -37758,7 +37693,7 @@
   "current_since": "2026-12-20T08:23:05Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:59:04Z",
+  "last_checked": "2026-12-28T19:17:28Z",
   "last_status": "ok",
   "name": "Vrbo.com",
   "no_rate_count": 0
@@ -37782,7 +37717,7 @@
   "current_since": "2026-12-20T08:23:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T17:59:36Z",
+  "last_checked": "2026-12-28T19:18:00Z",
   "last_status": "ok",
   "name": "VUSH",
   "no_rate_count": 0
@@ -37806,7 +37741,7 @@
   "current_since": "2026-12-20T08:24:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:00:07Z",
+  "last_checked": "2026-12-28T19:18:31Z",
   "last_status": "ok",
   "name": "Wahl",
   "no_rate_count": 0
@@ -37830,7 +37765,7 @@
   "current_since": "2026-12-20T08:24:39Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:00:39Z",
+  "last_checked": "2026-12-28T19:19:02Z",
   "last_status": "ok",
   "name": "Wallaby Shop",
   "no_rate_count": 0
@@ -37849,12 +37784,16 @@
     "unit": "%",
     "up_to": true,
     "value": 16.0
+   },
+   "upsized": {
+    "unit": "%",
+    "value": 16.0
    }
   },
   "current_since": "2026-12-20T08:25:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:01:11Z",
+  "last_checked": "2026-12-28T19:19:33Z",
   "last_status": "ok",
   "name": "WAS Insurance",
   "no_rate_count": 0
@@ -37878,7 +37817,7 @@
   "current_since": "2026-12-20T08:25:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:01:42Z",
+  "last_checked": "2026-12-28T19:20:04Z",
   "last_status": "ok",
   "name": "Watch Warehouse",
   "no_rate_count": 0
@@ -37934,7 +37873,7 @@
   "current_since": "2026-12-20T08:26:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:02:14Z",
+  "last_checked": "2026-12-28T19:20:35Z",
   "last_status": "ok",
   "name": "Wedgwood",
   "no_rate_count": 0
@@ -37958,7 +37897,7 @@
   "current_since": "2026-12-20T08:27:17Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:02:45Z",
+  "last_checked": "2026-12-28T19:21:07Z",
   "last_status": "ok",
   "name": "WW (Weight Watchers)",
   "no_rate_count": 0
@@ -37981,7 +37920,7 @@
   "current_since": "2026-12-20T08:27:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:03:17Z",
+  "last_checked": "2026-12-28T19:21:38Z",
   "last_status": "ok",
   "name": "Wellness Resources",
   "no_rate_count": 0
@@ -38045,7 +37984,7 @@
   "current_since": "2026-12-20T08:29:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:03:48Z",
+  "last_checked": "2026-12-28T19:22:08Z",
   "last_status": "ok",
   "name": "White & Co",
   "no_rate_count": 0
@@ -38069,7 +38008,7 @@
   "current_since": "2026-12-20T08:30:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:04:19Z",
+  "last_checked": "2026-12-28T19:22:39Z",
   "last_status": "ok",
   "name": "White Fox Boutique",
   "no_rate_count": 0
@@ -38093,7 +38032,7 @@
   "current_since": "2026-12-20T08:30:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:04:50Z",
+  "last_checked": "2026-12-28T19:23:10Z",
   "last_status": "ok",
   "name": "White Glo",
   "no_rate_count": 0
@@ -38149,7 +38088,7 @@
   "current_since": "2026-12-20T08:31:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:05:21Z",
+  "last_checked": "2026-12-28T19:23:42Z",
   "last_status": "ok",
   "name": "Who Gives A Crap",
   "no_rate_count": 0
@@ -38173,7 +38112,7 @@
   "current_since": "2026-12-20T08:32:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:05:52Z",
+  "last_checked": "2026-12-28T19:24:13Z",
   "last_status": "ok",
   "name": "Who is Elijah",
   "no_rate_count": 0
@@ -38245,7 +38184,7 @@
   "current_since": "2026-12-20T08:33:04Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:06:22Z",
+  "last_checked": "2026-12-28T19:24:44Z",
   "last_status": "ok",
   "name": "Wild Earth",
   "no_rate_count": 0
@@ -38293,7 +38232,7 @@
   "current_since": "2026-12-20T08:54:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:06:54Z",
+  "last_checked": "2026-12-28T19:25:15Z",
   "last_status": "ok",
   "name": "Wild Secrets Lingerie",
   "no_rate_count": 0
@@ -38317,7 +38256,7 @@
   "current_since": "2026-12-20T08:55:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:07:26Z",
+  "last_checked": "2026-12-28T19:25:47Z",
   "last_status": "ok",
   "name": "WILD LIFE Sydney Zoo",
   "no_rate_count": 0
@@ -38365,7 +38304,7 @@
   "current_since": "2026-12-20T08:56:11Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:07:57Z",
+  "last_checked": "2026-12-28T19:26:18Z",
   "last_status": "ok",
   "name": "Windsor Smith",
   "no_rate_count": 0
@@ -38389,7 +38328,7 @@
   "current_since": "2026-12-20T08:56:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:08:28Z",
+  "last_checked": "2026-12-28T19:26:49Z",
   "last_status": "ok",
   "name": "Wine Selectors",
   "no_rate_count": 0
@@ -38445,7 +38384,7 @@
   "current_since": "2026-12-20T08:57:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:08:59Z",
+  "last_checked": "2026-12-28T19:27:20Z",
   "last_status": "ok",
   "name": "With Jéan",
   "no_rate_count": 0
@@ -38501,7 +38440,7 @@
   "current_since": "2026-12-20T08:58:48Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:09:30Z",
+  "last_checked": "2026-12-28T19:27:51Z",
   "last_status": "ok",
   "name": "Wolven",
   "no_rate_count": 0
@@ -38525,7 +38464,7 @@
   "current_since": "2026-12-20T08:59:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-27T18:10:01Z",
+  "last_checked": "2026-12-28T19:28:23Z",
   "last_status": "ok",
   "name": "Womanizer",
   "no_rate_count": 0
