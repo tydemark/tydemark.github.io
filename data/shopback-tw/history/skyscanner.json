@@ -6,6 +6,30 @@
    "up_to": true,
    "value": 4.2
   },
-  "to": "2026-12-27T23:01:46Z"
+  "tiers": [
+   {
+    "label": "訂房",
+    "rate": {
+     "unit": "%",
+     "value": 4.2
+    },
+    "standard": {
+     "unit": "%",
+     "value": 4.2
+    }
+   },
+   {
+    "label": "租車",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 3.5
+    }
+   }
+  ],
+  "to": "2026-12-29T00:08:39Z"
  }
 ]
