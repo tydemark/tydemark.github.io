@@ -1984,18 +1984,18 @@
    "value": 10.0
   },
   "category": "ท่องเที่ยว",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "%",
     "up_to": false,
-    "value": 9.0
+    "value": 4.0
    }
   },
-  "current_since": "2026-12-28T17:07:42Z",
+  "current_since": "2026-12-29T20:09:29Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-29T13:31:44Z",
+  "last_checked": "2026-12-29T20:09:29Z",
   "last_status": "ok",
   "name": "Hotels.com",
   "no_rate_count": 0
@@ -4752,7 +4752,7 @@
    "value": 18.0
   },
   "category": "ท่องเที่ยว",
-  "changes": 6,
+  "changes": 7,
   "current": {
    "headline": {
     "unit": "%",
@@ -4772,6 +4772,17 @@
      }
     },
     {
+     "label": "โรงแรมและที่พัก",
+     "rate": {
+      "unit": "%",
+      "value": 10.0
+     },
+     "standard": {
+      "unit": "%",
+      "value": 4.5
+     }
+    },
+    {
      "label": "การเดินทาง, บริการท่องเที่ยว, กิจกรรมยามว่าง, อาหารและเครื่องดื่ม, กิจกรรมกลางแจ้ง และ Wi-Fi",
      "rate": {
       "unit": "%",
@@ -4781,24 +4792,13 @@
       "unit": "%",
       "value": 2.5
      }
-    },
-    {
-     "label": "บริการรถรับ-ส่งสนามบิน",
-     "rate": {
-      "unit": "%",
-      "value": 6.0
-     },
-     "standard": {
-      "unit": "%",
-      "value": 6.0
-     }
     }
    ]
   },
-  "current_since": "2026-12-28T17:07:03Z",
+  "current_since": "2026-12-29T20:04:26Z",
   "details_read": true,
   "first_seen": "2026-12-21T03:39:44Z",
-  "last_checked": "2026-12-29T13:29:47Z",
+  "last_checked": "2026-12-29T20:04:26Z",
   "last_status": "ok",
   "name": "Trip.com",
   "no_rate_count": 0
