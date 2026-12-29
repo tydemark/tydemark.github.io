@@ -6,6 +6,29 @@
    "up_to": true,
    "value": 20.0
   },
-  "to": "2026-12-27T18:07:20Z"
+  "tiers": [
+   {
+    "label": "Participating Klook eSIM (see T&C)",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    }
+   },
+   {
+    "label": "Attractions & Shows",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    }
+   },
+   {
+    "label": "Tours, Experiences & Cruises",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    }
+   }
+  ],
+  "to": "2026-12-29T15:12:01Z"
  }
 ]
