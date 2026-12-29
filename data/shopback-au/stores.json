@@ -31,61 +31,18 @@
    "value": 250.0
   },
   "category": "Utilities",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": true,
-    "value": 200.0
-   },
-   "standard": {
-    "unit": "$",
     "value": 75.0
-   },
-   "tiers": [
-    {
-     "label": "New Gas & Electricity Signups",
-     "rate": {
-      "unit": "$",
-      "value": 200.0
-     },
-     "standard": {
-      "unit": "$",
-      "value": 75.0
-     }
-    },
-    {
-     "label": "New Electricity Signups",
-     "rate": {
-      "unit": "$",
-      "value": 105.0
-     },
-     "standard": {
-      "unit": "$",
-      "value": 45.0
-     }
-    },
-    {
-     "label": "New Gas Signups",
-     "rate": {
-      "unit": "$",
-      "value": 95.0
-     },
-     "standard": {
-      "unit": "$",
-      "value": 30.0
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "$",
-    "value": 200.0
    }
   },
-  "current_since": "2026-12-27T15:19:00Z",
+  "current_since": "2026-12-29T19:32:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T17:09:58Z",
+  "last_checked": "2026-12-29T19:32:38Z",
   "last_status": "ok",
   "name": "1st Energy (Econnex)",
   "no_rate_count": 0
@@ -314,61 +271,18 @@
    "value": 250.0
   },
   "category": "Utilities",
-  "changes": 4,
+  "changes": 5,
   "current": {
    "headline": {
     "unit": "$",
     "up_to": true,
-    "value": 200.0
-   },
-   "standard": {
-    "unit": "$",
     "value": 75.0
-   },
-   "tiers": [
-    {
-     "label": "New Gas & Electricity Signups",
-     "rate": {
-      "unit": "$",
-      "value": 200.0
-     },
-     "standard": {
-      "unit": "$",
-      "value": 75.0
-     }
-    },
-    {
-     "label": "New Electricity Signups",
-     "rate": {
-      "unit": "$",
-      "value": 105.0
-     },
-     "standard": {
-      "unit": "$",
-      "value": 45.0
-     }
-    },
-    {
-     "label": "New Gas Signups",
-     "rate": {
-      "unit": "$",
-      "value": 95.0
-     },
-     "standard": {
-      "unit": "$",
-      "value": 30.0
-     }
-    }
-   ],
-   "upsized": {
-    "unit": "$",
-    "value": 200.0
    }
   },
-  "current_since": "2026-12-27T15:19:31Z",
+  "current_since": "2026-12-29T19:33:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T17:10:28Z",
+  "last_checked": "2026-12-29T19:33:09Z",
   "last_status": "ok",
   "name": "ActewAGL (Econnex)",
   "no_rate_count": 0
@@ -7638,7 +7552,7 @@
   "current_since": "2026-12-28T16:03:38Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:03:38Z",
+  "last_checked": "2026-12-29T19:03:24Z",
   "last_status": "ok",
   "name": "Clinique",
   "no_rate_count": 0
@@ -8307,7 +8221,7 @@
   "current_since": "2026-12-28T16:28:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:28:26Z",
+  "last_checked": "2026-12-29T19:28:28Z",
   "last_status": "ok",
   "name": "COS",
   "no_rate_count": 0
@@ -20019,7 +19933,7 @@
   "current_since": "2026-12-26T04:00:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:27:54Z",
+  "last_checked": "2026-12-29T19:27:56Z",
   "last_status": "ok",
   "name": "Linen House",
   "no_rate_count": 0
@@ -20846,7 +20760,7 @@
   "current_since": "2026-12-19T19:45:32Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:04:40Z",
+  "last_checked": "2026-12-29T19:04:26Z",
   "last_status": "ok",
   "name": "Lyca Mobile",
   "no_rate_count": 0,
@@ -20876,7 +20790,7 @@
   "current_since": "2026-12-19T19:46:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:05:11Z",
+  "last_checked": "2026-12-29T19:04:57Z",
   "last_status": "ok",
   "name": "Lyka",
   "no_rate_count": 0,
@@ -20986,7 +20900,7 @@
   "current_since": "2026-12-19T19:48:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:05:42Z",
+  "last_checked": "2026-12-29T19:05:29Z",
   "last_status": "ok",
   "name": "Mad Paws",
   "no_rate_count": 0
@@ -21298,7 +21212,7 @@
   "current_since": "2026-12-19T19:54:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:06:13Z",
+  "last_checked": "2026-12-29T19:06:00Z",
   "last_status": "ok",
   "name": "MANNING CARTELL",
   "no_rate_count": 0
@@ -21955,7 +21869,7 @@
   "current_since": "2026-12-19T20:07:15Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:06:44Z",
+  "last_checked": "2026-12-29T19:06:31Z",
   "last_status": "ok",
   "name": "Meshki",
   "no_rate_count": 0
@@ -22339,7 +22253,7 @@
   "current_since": "2026-12-19T20:44:20Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:07:15Z",
+  "last_checked": "2026-12-29T19:07:03Z",
   "last_status": "ok",
   "name": "Mocka",
   "no_rate_count": 0
@@ -22526,7 +22440,7 @@
   "current_since": "2026-12-19T20:47:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:07:46Z",
+  "last_checked": "2026-12-29T19:07:34Z",
   "last_status": "ok",
   "name": "MoneyGram",
   "no_rate_count": 0
@@ -22598,7 +22512,7 @@
   "current_since": "2026-12-19T20:49:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:08:17Z",
+  "last_checked": "2026-12-29T19:08:05Z",
   "last_status": "ok",
   "name": "Moomoo",
   "no_rate_count": 0,
@@ -23015,7 +22929,7 @@
   "current_since": "2026-12-19T20:56:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:08:48Z",
+  "last_checked": "2026-12-29T19:08:36Z",
   "last_status": "ok",
   "name": "Muscle Nation",
   "no_rate_count": 0
@@ -23146,7 +23060,7 @@
   "current_since": "2026-12-19T20:59:01Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:09:19Z",
+  "last_checked": "2026-12-29T19:09:07Z",
   "last_status": "ok",
   "name": "My Muscle Chef",
   "no_rate_count": 0,
@@ -23578,7 +23492,7 @@
   "current_since": "2026-12-19T21:04:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:09:50Z",
+  "last_checked": "2026-12-29T19:09:39Z",
   "last_status": "ok",
   "name": "mytheresa.com",
   "no_rate_count": 0
@@ -23722,7 +23636,7 @@
   "current_since": "2026-12-19T21:07:53Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:10:21Z",
+  "last_checked": "2026-12-29T19:10:10Z",
   "last_status": "ok",
   "name": "Naked Wines",
   "no_rate_count": 0
@@ -24042,7 +23956,7 @@
   "current_since": "2026-12-19T21:14:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:10:52Z",
+  "last_checked": "2026-12-29T19:10:42Z",
   "last_status": "ok",
   "name": "NENA AND PASADENA",
   "no_rate_count": 0
@@ -24118,7 +24032,7 @@
   "current_since": "2026-12-19T21:40:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:11:23Z",
+  "last_checked": "2026-12-29T19:11:13Z",
   "last_status": "ok",
   "name": "Neverland Store",
   "no_rate_count": 0
@@ -24462,7 +24376,7 @@
   "current_since": "2026-12-19T21:48:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:11:54Z",
+  "last_checked": "2026-12-29T19:11:45Z",
   "last_status": "ok",
   "name": "Nomad eSIM",
   "no_rate_count": 0
@@ -24534,7 +24448,7 @@
   "current_since": "2026-12-19T21:50:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:12:25Z",
+  "last_checked": "2026-12-29T19:12:16Z",
   "last_status": "ok",
   "name": "NordPass",
   "no_rate_count": 0,
@@ -24692,7 +24606,7 @@
   "current_since": "2026-12-19T21:53:28Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:12:55Z",
+  "last_checked": "2026-12-29T19:12:46Z",
   "last_status": "ok",
   "name": "Nude by Nature",
   "no_rate_count": 0
@@ -25365,7 +25279,7 @@
   "current_since": "2026-12-19T22:07:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:13:26Z",
+  "last_checked": "2026-12-29T19:13:18Z",
   "last_status": "ok",
   "name": "Optus",
   "no_rate_count": 0,
@@ -25647,7 +25561,7 @@
   "current_since": "2026-12-19T22:14:21Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:13:57Z",
+  "last_checked": "2026-12-29T19:13:50Z",
   "last_status": "ok",
   "name": "OtterBox",
   "no_rate_count": 0
@@ -25887,7 +25801,7 @@
   "current_since": "2026-12-19T22:18:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:14:28Z",
+  "last_checked": "2026-12-29T19:14:21Z",
   "last_status": "ok",
   "name": "OzTrail",
   "no_rate_count": 0
@@ -25935,7 +25849,7 @@
   "current_since": "2026-12-19T22:20:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:15:00Z",
+  "last_checked": "2026-12-29T19:14:52Z",
   "last_status": "ok",
   "name": "Pagnian Imports",
   "no_rate_count": 0
@@ -26341,7 +26255,7 @@
   "current_since": "2026-12-23T11:13:08Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:29:58Z",
+  "last_checked": "2026-12-29T19:30:01Z",
   "last_status": "ok",
   "name": "PAZZION",
   "no_rate_count": 0
@@ -26389,7 +26303,7 @@
   "current_since": "2026-12-19T22:28:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:15:31Z",
+  "last_checked": "2026-12-29T19:15:24Z",
   "last_status": "ok",
   "name": "P.E Nation",
   "no_rate_count": 0,
@@ -26419,7 +26333,7 @@
   "current_since": "2026-12-19T22:29:22Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:16:02Z",
+  "last_checked": "2026-12-29T19:15:55Z",
   "last_status": "ok",
   "name": "Peak Chocolate",
   "no_rate_count": 0
@@ -26491,7 +26405,7 @@
   "current_since": "2026-12-19T22:30:55Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:16:33Z",
+  "last_checked": "2026-12-29T19:16:26Z",
   "last_status": "ok",
   "name": "Peoplecare via Compare Club",
   "no_rate_count": 0
@@ -26519,7 +26433,7 @@
   "current_since": "2026-12-19T22:31:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:17:04Z",
+  "last_checked": "2026-12-29T19:16:57Z",
   "last_status": "ok",
   "name": "Pepperstone Crypto",
   "no_rate_count": 0,
@@ -26597,7 +26511,7 @@
   "current_since": "2026-12-19T22:32:58Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:17:36Z",
+  "last_checked": "2026-12-29T19:17:29Z",
   "last_status": "ok",
   "name": "PERGOLUX",
   "no_rate_count": 0
@@ -26621,7 +26535,7 @@
   "current_since": "2026-12-19T22:33:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:18:06Z",
+  "last_checked": "2026-12-29T19:18:00Z",
   "last_status": "ok",
   "name": "Perri Cutten",
   "no_rate_count": 0
@@ -26645,7 +26559,7 @@
   "current_since": "2026-12-19T22:34:00Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:18:37Z",
+  "last_checked": "2026-12-29T19:18:31Z",
   "last_status": "ok",
   "name": "Perricone MD",
   "no_rate_count": 0
@@ -26797,7 +26711,7 @@
   "current_since": "2026-12-19T22:37:37Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:19:08Z",
+  "last_checked": "2026-12-29T19:19:02Z",
   "last_status": "ok",
   "name": "Petpost",
   "no_rate_count": 0
@@ -27173,7 +27087,7 @@
   "current_since": "2026-12-19T23:42:49Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:19:39Z",
+  "last_checked": "2026-12-29T19:19:35Z",
   "last_status": "ok",
   "name": "P.Louise",
   "no_rate_count": 0
@@ -27269,7 +27183,7 @@
   "current_since": "2026-12-19T23:44:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:20:10Z",
+  "last_checked": "2026-12-29T19:20:06Z",
   "last_status": "ok",
   "name": "Powershop (Econnex)",
   "no_rate_count": 0,
@@ -27443,7 +27357,7 @@
   "current_since": "2026-12-19T23:47:59Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:20:41Z",
+  "last_checked": "2026-12-29T19:20:38Z",
   "last_status": "ok",
   "name": "Amazon Prime Video",
   "no_rate_count": 0
@@ -27467,7 +27381,7 @@
   "current_since": "2026-12-19T23:48:30Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:21:13Z",
+  "last_checked": "2026-12-29T19:21:09Z",
   "last_status": "ok",
   "name": "Princess Cruise Line",
   "no_rate_count": 0,
@@ -27565,7 +27479,7 @@
   "current_since": "2026-12-19T23:50:02Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:21:44Z",
+  "last_checked": "2026-12-29T19:21:41Z",
   "last_status": "ok",
   "name": "Private Internet Access VPN",
   "no_rate_count": 0
@@ -27716,7 +27630,7 @@
   "current_since": "2026-12-19T23:53:09Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:22:14Z",
+  "last_checked": "2026-12-29T19:22:12Z",
   "last_status": "ok",
   "name": "Pulse Charge",
   "no_rate_count": 0
@@ -27845,7 +27759,7 @@
   "current_since": "2026-12-19T23:55:45Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:22:45Z",
+  "last_checked": "2026-12-29T19:22:43Z",
   "last_status": "ok",
   "name": "PureVPN",
   "no_rate_count": 0
@@ -28045,7 +27959,7 @@
   "current_since": "2026-12-19T23:59:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:23:16Z",
+  "last_checked": "2026-12-29T19:23:15Z",
   "last_status": "ok",
   "name": "QuiteLike",
   "no_rate_count": 0,
@@ -29726,7 +29640,7 @@
   "current_since": "2026-12-20T01:30:25Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:23:47Z",
+  "last_checked": "2026-12-29T19:23:46Z",
   "last_status": "ok",
   "name": "Sand & Sky",
   "no_rate_count": 0
@@ -29750,7 +29664,7 @@
   "current_since": "2026-12-20T01:30:57Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:24:18Z",
+  "last_checked": "2026-12-29T19:24:17Z",
   "last_status": "ok",
   "name": "SaSa Cosmetics",
   "no_rate_count": 0
@@ -30078,7 +29992,7 @@
   "current_since": "2026-12-20T01:37:47Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:24:49Z",
+  "last_checked": "2026-12-29T19:24:48Z",
   "last_status": "ok",
   "name": "Sephora",
   "no_rate_count": 0,
@@ -35430,7 +35344,7 @@
   "current_since": "2026-12-27T14:50:16Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:04:09Z",
+  "last_checked": "2026-12-29T19:03:55Z",
   "last_status": "ok",
   "name": "Uber Eats",
   "no_rate_count": 0
@@ -36358,7 +36272,7 @@
   "current_since": "2026-12-21T10:16:54Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:25:20Z",
+  "last_checked": "2026-12-29T19:25:19Z",
   "last_status": "ok",
   "name": "Vine Apparel",
   "no_rate_count": 0
@@ -36461,7 +36375,7 @@
   "current_since": "2026-12-28T16:25:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:25:51Z",
+  "last_checked": "2026-12-29T19:25:51Z",
   "last_status": "ok",
   "name": "Virgin Wines",
   "no_rate_count": 0
@@ -36520,7 +36434,7 @@
   "current_since": "2026-12-24T08:58:42Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:26:21Z",
+  "last_checked": "2026-12-29T19:26:22Z",
   "last_status": "ok",
   "name": "Vision Direct",
   "no_rate_count": 0
@@ -36552,7 +36466,7 @@
   "current_since": "2026-12-28T16:26:52Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:26:52Z",
+  "last_checked": "2026-12-29T19:26:53Z",
   "last_status": "ok",
   "name": "VistaPrint",
   "no_rate_count": 0
@@ -36742,7 +36656,7 @@
   "current_since": "2026-12-27T15:13:46Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:27:23Z",
+  "last_checked": "2026-12-29T19:27:25Z",
   "last_status": "ok",
   "name": "Volley",
   "no_rate_count": 0
@@ -36946,7 +36860,7 @@
   "current_since": "2026-12-24T10:09:03Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:28:56Z",
+  "last_checked": "2026-12-29T19:28:59Z",
   "last_status": "ok",
   "name": "Waterdrop",
   "no_rate_count": 0
@@ -37049,7 +36963,7 @@
   "current_since": "2026-12-24T10:09:35Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:29:27Z",
+  "last_checked": "2026-12-29T19:29:30Z",
   "last_status": "ok",
   "name": "Western Union",
   "no_rate_count": 0
@@ -37257,7 +37171,7 @@
   "current_since": "2026-12-28T16:30:29Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:30:29Z",
+  "last_checked": "2026-12-29T19:30:33Z",
   "last_status": "ok",
   "name": "Wild",
   "no_rate_count": 0
@@ -37457,7 +37371,7 @@
   "current_since": "2026-12-24T10:11:07Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:31:00Z",
+  "last_checked": "2026-12-29T19:31:04Z",
   "last_status": "ok",
   "name": "Witchery",
   "no_rate_count": 0
@@ -37601,7 +37515,7 @@
   "current_since": "2026-12-26T20:15:51Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:02:36Z",
+  "last_checked": "2026-12-29T19:02:21Z",
   "last_status": "ok",
   "name": "Wotif",
   "no_rate_count": 0
@@ -37889,7 +37803,7 @@
   "current_since": "2026-12-28T17:08:56Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T17:08:56Z",
+  "last_checked": "2026-12-29T19:31:36Z",
   "last_status": "ok",
   "name": "Yarra Trail",
   "no_rate_count": 0
@@ -38239,7 +38153,7 @@
   "current_since": "2026-12-27T14:30:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T16:03:07Z",
+  "last_checked": "2026-12-29T19:02:53Z",
   "last_status": "ok",
   "name": "YSL Beauty",
   "no_rate_count": 0,
@@ -38266,7 +38180,7 @@
   "current_since": "2026-12-28T17:09:26Z",
   "details_read": true,
   "first_seen": "2026-12-19T05:43:51Z",
-  "last_checked": "2026-12-28T17:09:26Z",
+  "last_checked": "2026-12-29T19:32:07Z",
   "last_status": "ok",
   "name": "Zamels",
   "no_rate_count": 0
