@@ -158,5 +158,53 @@
    "unit": "%",
    "value": 20.0
   }
+ },
+ {
+  "from": "2026-12-29T17:06:08Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 20.0
+  },
+  "tiers": [
+   {
+    "label": "Participating Klook eSIM (see T&C)",
+    "rate": {
+     "unit": "%",
+     "value": 20.0
+    },
+    "standard": {
+     "unit": "%",
+     "value": 20.0
+    }
+   },
+   {
+    "label": "Hotel & Staycations in Asia & Rest of World",
+    "rate": {
+     "unit": "%",
+     "value": 7.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 7.0
+    }
+   },
+   {
+    "label": "Hotel & Staycations in Europe & US",
+    "rate": {
+     "unit": "%",
+     "value": 5.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.5
+    }
+   }
+  ],
+  "to": "2026-12-29T17:06:08Z",
+  "upsized": {
+   "unit": "%",
+   "value": 20.0
+  }
  }
 ]
