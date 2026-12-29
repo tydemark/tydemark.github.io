@@ -7,5 +7,46 @@
    "value": 5.0
   },
   "to": "2026-12-28T01:49:24Z"
+ },
+ {
+  "from": "2026-12-29T04:34:33Z",
+  "headline": {
+   "unit": "%",
+   "up_to": true,
+   "value": 10.01
+  },
+  "standard": {
+   "unit": "%",
+   "value": 5.0
+  },
+  "tiers": [
+   {
+    "label": "Full Price Items",
+    "rate": {
+     "unit": "%",
+     "value": 10.01
+    },
+    "standard": {
+     "unit": "%",
+     "value": 5.0
+    }
+   },
+   {
+    "label": "Sale Items",
+    "rate": {
+     "unit": "%",
+     "value": 3.5
+    },
+    "standard": {
+     "unit": "%",
+     "value": 2.5
+    }
+   }
+  ],
+  "to": "2026-12-29T04:34:33Z",
+  "upsized": {
+   "unit": "%",
+   "value": 10.01
+  }
  }
 ]
