@@ -1,20 +1,20 @@
 {
  "collecting_since": "2026-12-19T03:29:04Z",
  "history_version": 2,
- "hold_until": "2026-12-30T08:04:41Z",
+ "hold_until": "2026-12-30T20:20:32Z",
  "last_ok": "2026-12-28T23:55:09Z",
  "last_run": {
   "changed": 0,
   "checked": 0,
   "detail": "403 on https://www.shopback.sg/",
   "errors": 0,
-  "finished": "2026-12-29T20:04:41Z",
+  "finished": "2026-12-30T08:20:32Z",
   "new_stores": 0,
   "no_rate": 0,
   "requests": 2,
   "result": "blocked",
-  "started": "2026-12-29T20:04:10Z"
+  "started": "2026-12-30T08:20:01Z"
  },
- "refusals_in_a_row": 5,
+ "refusals_in_a_row": 6,
  "sitemap_fetched": "2026-12-26T03:59:02Z"
 }
