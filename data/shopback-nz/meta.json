@@ -1,20 +1,20 @@
 {
  "collecting_since": "2026-12-19T04:48:08Z",
  "history_version": 2,
- "hold_until": "2027-01-02T17:52:21Z",
+ "hold_until": "2027-01-03T06:59:40Z",
  "last_ok": "2026-12-24T01:16:44Z",
  "last_run": {
   "changed": 0,
   "checked": 0,
   "detail": "403 on https://www.shopback.co.nz/upsizes-today",
   "errors": 0,
-  "finished": "2027-01-02T05:52:21Z",
-  "new_stores": 0,
+  "finished": "2027-01-02T18:59:40Z",
+  "new_stores": 4,
   "no_rate": 0,
-  "requests": 2,
+  "requests": 3,
   "result": "blocked",
-  "started": "2027-01-02T05:51:50Z"
+  "started": "2027-01-02T18:58:38Z"
  },
- "refusals_in_a_row": 21,
- "sitemap_fetched": "2026-12-26T08:56:35Z"
+ "refusals_in_a_row": 22,
+ "sitemap_fetched": "2027-01-02T18:58:38Z"
 }
