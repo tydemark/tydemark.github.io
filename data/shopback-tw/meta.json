@@ -1,20 +1,20 @@
 {
  "collecting_since": "2026-12-21T03:39:44Z",
  "history_version": 2,
- "hold_until": "2027-01-02T02:05:19Z",
+ "hold_until": "2027-01-02T15:01:53Z",
  "last_ok": "2026-12-29T04:13:26Z",
  "last_run": {
   "changed": 0,
   "checked": 0,
   "detail": "403 on https://www.shopback.com.tw/",
   "errors": 0,
-  "finished": "2027-01-01T14:05:19Z",
+  "finished": "2027-01-02T03:01:53Z",
   "new_stores": 0,
   "no_rate": 0,
   "requests": 2,
   "result": "blocked",
-  "started": "2027-01-01T14:04:48Z"
+  "started": "2027-01-02T03:01:22Z"
  },
- "refusals_in_a_row": 10,
+ "refusals_in_a_row": 11,
  "sitemap_fetched": "2026-12-28T04:04:30Z"
 }
