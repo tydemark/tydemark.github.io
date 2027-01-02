@@ -1,20 +1,20 @@
 {
  "collecting_since": "2026-12-19T04:48:07Z",
  "history_version": 2,
- "hold_until": "2027-01-01T23:56:18Z",
+ "hold_until": "2027-01-02T13:05:01Z",
  "last_ok": "2026-12-30T05:08:25Z",
  "last_run": {
   "changed": 0,
   "checked": 0,
   "detail": "403 on https://www.shopback.com.au/",
   "errors": 0,
-  "finished": "2027-01-01T11:56:18Z",
+  "finished": "2027-01-02T01:05:01Z",
   "new_stores": 0,
   "no_rate": 0,
   "requests": 2,
   "result": "blocked",
-  "started": "2027-01-01T11:55:47Z"
+  "started": "2027-01-02T01:04:30Z"
  },
- "refusals_in_a_row": 8,
+ "refusals_in_a_row": 9,
  "sitemap_fetched": "2026-12-26T05:58:12Z"
 }
